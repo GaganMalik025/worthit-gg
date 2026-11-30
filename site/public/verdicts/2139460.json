@@ -1,50 +1,62 @@
 {
   "appid": "2139460",
   "game_name": "Once Human",
-  "generated_at": "2026-08-12T10:30:29Z",
+  "generated_at": "2026-11-30T02:52:39Z",
+  "claims_verified": true,
+  "art": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2139460/c18b08a2f93dec32fcc5fa71bc2da44ee42de1f0/header.jpg?t=1786675226",
+    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2139460/71f8ca678f3eb4f9ac609603cefc02216cabcdb1/capsule_231x87.jpg?t=1786675226",
+    "grid": "https://cdn2.steamgriddb.com/grid/054308fd84875f427cc68960078067fa.png"
+  },
   "model": {
     "extraction": "gemini-3.5-flash-lite",
     "synthesis": "gemini-3.5-flash-lite"
   },
+  "cost": {
+    "model_calls": 13,
+    "basis": "gemini requests charged to this appid on this quota day, on the machine that generated it. equals this run's cost on a fresh CI runner; a same-day regeneration on a dev machine accumulates. pipeline diagnostic - never rendered."
+  },
   "verdict": {
     "word": "Buy",
-    "tagline": "Rough technical starts give way to a sprawling survival adventure.",
+    "tagline": "Survive a sprawling open world, but navigate a maze of menus.",
     "for_you_if": [
-      "you want a deep survival game to master",
-      "you enjoy complex crafting systems"
+      "you enjoy deep crafting and base building",
+      "you can overlook a steep learning curve",
+      "you want an expansive survival adventure"
     ],
     "not_for_you_if": [
-      "you encounter heavy performance stutters during combat",
-      "you play on linux or steam deck hardware"
+      "you struggle with technical stuttering and freezing",
+      "you are sensitive to aggressive microtransactions",
+      "you dislike complex and cluttered user interfaces"
     ]
   },
   "split_bar": [
     {
       "bucket": "refund_window",
       "label": "<2h refund window",
-      "pool_n": 44,
-      "pct_positive": 25.0,
+      "pool_n": 70,
+      "pct_positive": 48.6,
       "muted": false
     },
     {
       "bucket": "early",
       "label": "2-20h",
-      "pool_n": 511,
-      "pct_positive": 88.3,
+      "pool_n": 477,
+      "pct_positive": 93.1,
       "muted": false
     },
     {
       "bucket": "mid",
       "label": "20-100h",
-      "pool_n": 314,
-      "pct_positive": 91.7,
+      "pool_n": 376,
+      "pct_positive": 93.9,
       "muted": false
     },
     {
       "bucket": "veteran",
       "label": "100h+",
-      "pool_n": 398,
-      "pct_positive": 87.9,
+      "pool_n": 491,
+      "pct_positive": 89.8,
       "muted": false
     }
   ],
@@ -54,49 +66,64 @@
       "type": "segmentation",
       "direction": null,
       "shape": "rise_then_fall",
-      "sentence": "Sentiment shifts dramatically from heavy negativity during initial loading and combat friction to broad satisfaction as players settle into the long-term experience.",
+      "sentence": "Initial reviews show mixed sentiment before rising sharply for established players and tapering slightly in the late stages.",
       "evidence": {
         "sequence": [
           {
             "cohort": "refund_window",
             "label": "under 2 hours",
-            "pct_positive": 25.0,
-            "pool_n": 44
+            "pct_positive": 48.6,
+            "pool_n": 70
           },
           {
             "cohort": "early",
             "label": "2-20 hours",
-            "pct_positive": 88.3,
-            "pool_n": 511
+            "pct_positive": 93.1,
+            "pool_n": 477
           },
           {
             "cohort": "mid",
             "label": "20-100 hours",
-            "pct_positive": 91.7,
-            "pool_n": 314
+            "pct_positive": 93.9,
+            "pool_n": 376
           },
           {
             "cohort": "veteran",
             "label": "over 100 hours",
-            "pct_positive": 87.9,
-            "pool_n": 398
+            "pct_positive": 89.8,
+            "pool_n": 491
           }
         ],
         "shape": "rise_then_fall",
         "low_cohort": "refund_window",
         "low_cohort_label": "under 2 hours",
-        "low_pct_positive": 25.0,
-        "low_pool_n": 44,
+        "low_pct_positive": 48.6,
+        "low_pool_n": 70,
         "high_cohort": "mid",
         "high_cohort_label": "20-100 hours",
-        "high_pct_positive": 91.7,
-        "high_pool_n": 314,
-        "gap_pts": 66.7,
+        "high_pct_positive": 93.9,
+        "high_pool_n": 376,
+        "gap_pts": 45.3,
         "peak_cohort": "mid",
-        "peak_pct_positive": 91.7,
+        "peak_pct_positive": 93.9,
         "post_peak_low_cohort": "veteran",
-        "post_peak_low_pct_positive": 87.9,
-        "drop_after_peak_pts": 3.8
+        "post_peak_low_pct_positive": 89.8,
+        "drop_after_peak_pts": 4.1
+      }
+    },
+    {
+      "flag_id": "recency_shift",
+      "type": "recency",
+      "direction": "improved",
+      "shape": null,
+      "sentence": "Recent reviews score higher than lifetime averages for the title.",
+      "evidence": {
+        "recent_pool_pct_positive": 90.0,
+        "recent_pool_n": 1414,
+        "recent_window_days": 365,
+        "steam_lifetime_pct_positive": 81.2,
+        "steam_total_reviews": 96230,
+        "delta_pts": 8.8
       }
     }
   ],
@@ -105,155 +132,50 @@
       "bucket": "refund_window",
       "label": "<2h refund window",
       "hours_range": "under 2 hours",
-      "pool_n": 44,
-      "pct_positive": 25.0,
+      "pool_n": 70,
+      "pct_positive": 48.6,
       "muted": false,
       "n_note": null,
-      "summary": "Initial players encounter severe loading failures, combat stutters, and unchangeable key bindings.",
+      "summary": "Initial attempts face technical obstacles, including loading screen crashes and locked keybind configurations.",
       "themes": [
         {
           "theme": "performance",
           "claims": [
             {
-              "claim_id": "ref-546d7f",
-              "claim": "Reviewers report getting stuck on loading screens or experiencing black screens upon launching the game.",
+              "claim_id": "ref-446386",
+              "claim": "Reviewers experience freezing or crashing on the loading screen, preventing them from playing.",
               "citation_verdict": "negative",
               "citation_split": {
                 "positive": 0,
-                "negative": 5
+                "negative": 3
               },
               "citations": [
                 {
-                  "recommendationid": "232577673",
-                  "hours_at_review": 0.8,
+                  "recommendationid": "242649527",
+                  "hours_at_review": 0.3,
+                  "minutes_at_review": 21,
                   "voted_up": false,
-                  "date": "2026-08-11",
-                  "review_text": "iv seen more black screen then the game its self. got stuck on the settings finally got thru it and got stuck on character making. cant even make one nor type a name without bashing keyboard for an hour to get it to work. finally try to play a game and guess what... you guessed it more black screen. 0 gameplay 0 graphics 0 out of 10 recommend. THIS GAME NEEDS MAJOR WORK BADLY BEFORE RELEASE for console. ITS NOT READY",
-                  "truncated": false,
-                  "minutes_at_review": 48
+                  "date": "2026-11-29",
+                  "review_text": "Every time I play, I need to enter my pin\nI can't even play the game because it freezes on the loading screen",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "232456585",
-                  "hours_at_review": 0.8,
-                  "voted_up": false,
-                  "date": "2026-08-09",
-                  "review_text": "why is my game black screen??\n",
-                  "truncated": false,
-                  "minutes_at_review": 49
-                },
-                {
-                  "recommendationid": "232246487",
+                  "recommendationid": "240020413",
                   "hours_at_review": 0.2,
+                  "minutes_at_review": 12,
                   "voted_up": false,
-                  "date": "2026-08-07",
-                  "review_text": "Downloaded the Game and its gets to 100% loading and nothing happens,\nI can see the CPU is at 10% so its doing somthing, but after 10 minutes i gave up.\n",
-                  "truncated": false,
-                  "minutes_at_review": 10
+                  "date": "2026-11-12",
+                  "review_text": "i keep trying to play it, but i get stuck on the initial loading screen. it's so bad i have to pull up Task Manager to close it. did i get a bugged version or something?",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "232059203",
-                  "hours_at_review": 1.4,
+                  "recommendationid": "239345125",
+                  "hours_at_review": 0.2,
+                  "minutes_at_review": 14,
                   "voted_up": false,
-                  "date": "2026-08-04",
-                  "review_text": "it never let me in game for hours i tryed just to sav time for otheerx",
-                  "truncated": false,
-                  "minutes_at_review": 85
-                },
-                {
-                  "recommendationid": "231463484",
-                  "hours_at_review": 0.1,
-                  "voted_up": false,
-                  "date": "2026-07-27",
-                  "review_text": "cant get past the loading screen? wish i could experience this game but no matter what im always getting suck at the loading screen it says everything is loaded and the music is going and the moster is moving idk what to do\n\n",
-                  "truncated": false,
-                  "minutes_at_review": 9
-                }
-              ]
-            },
-            {
-              "claim_id": "ref-339373",
-              "claim": "Reviewers experience stutters and performance drops specifically when firing weapons during combat.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "232049187",
-                  "hours_at_review": 0.8,
-                  "voted_up": false,
-                  "date": "2026-08-04",
-                  "review_text": "cant play because of stutters and the stupid controls. every time i shoot at an enemy, my game stutters. i get above 200fps when im running around but when i shoot it stutters like crazy. and why cant i have first person ads all the time? i cant unbind the tpp aim and there is some option to unlink the tpp aim and it just puts me in an endless loop of fpp aim. if i click the aim button, it puts me in fpp aim and i cant un-aim. i have to click esc to exit out of aiming. just so many stupid annoyances that shouldnt even be there to start.",
-                  "truncated": false,
-                  "minutes_at_review": 48
-                },
-                {
-                  "recommendationid": "231615601",
-                  "hours_at_review": 0.3,
-                  "voted_up": false,
-                  "date": "2026-07-29",
-                  "review_text": "Extremely unoptimized—even on recommended specs I am running a system that fully meets the recommended specifications, but the performance is completely unacceptable. This game is incredibly unoptimized across the board.\nChanging the graphics settings makes absolutely no difference. Whether you drop everything to the lowest preset or push it higher, the poor performance remains exactly the same. The most glaring issue is how it runs on Intel hardware. It is severely unoptimized for Intel users, leading to constant frame drops and a nearly unplayable experience.",
-                  "truncated": false,
-                  "minutes_at_review": 20
-                }
-              ]
-            },
-            {
-              "claim_id": "ref-7e845e",
-              "claim": "Reviewers experience stuttering during combat when shooting enemies.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "232049187",
-                  "hours_at_review": 0.8,
-                  "voted_up": false,
-                  "date": "2026-08-04",
-                  "review_text": "cant play because of stutters and the stupid controls. every time i shoot at an enemy, my game stutters. i get above 200fps when im running around but when i shoot it stutters like crazy. and why cant i have first person ads all the time? i cant unbind the tpp aim and there is some option to unlink the tpp aim and it just puts me in an endless loop of fpp aim. if i click the aim button, it puts me in fpp aim and i cant un-aim. i have to click esc to exit out of aiming. just so many stupid annoyances that shouldnt even be there to start.",
-                  "truncated": false,
-                  "minutes_at_review": 48
-                },
-                {
-                  "recommendationid": "231615601",
-                  "hours_at_review": 0.3,
-                  "voted_up": false,
-                  "date": "2026-07-29",
-                  "review_text": "Extremely unoptimized—even on recommended specs I am running a system that fully meets the recommended specifications, but the performance is completely unacceptable. This game is incredibly unoptimized across the board.\nChanging the graphics settings makes absolutely no difference. Whether you drop everything to the lowest preset or push it higher, the poor performance remains exactly the same. The most glaring issue is how it runs on Intel hardware. It is severely unoptimized for Intel users, leading to constant frame drops and a nearly unplayable experience.",
-                  "truncated": false,
-                  "minutes_at_review": 20
-                }
-              ]
-            },
-            {
-              "claim_id": "ref-df4b3e",
-              "claim": "Reviewers note that changing graphics settings has no impact on performance issues and frame drops.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "231852636",
-                  "hours_at_review": 1.6,
-                  "voted_up": false,
-                  "date": "2026-08-01",
-                  "review_text": "Spent 99 minutes just trying to adjust graphics settings rather than play the game.\nFirst review I've ever made on a game honestly.",
-                  "truncated": false,
-                  "minutes_at_review": 99
-                },
-                {
-                  "recommendationid": "231615601",
-                  "hours_at_review": 0.3,
-                  "voted_up": false,
-                  "date": "2026-07-29",
-                  "review_text": "Extremely unoptimized—even on recommended specs I am running a system that fully meets the recommended specifications, but the performance is completely unacceptable. This game is incredibly unoptimized across the board.\nChanging the graphics settings makes absolutely no difference. Whether you drop everything to the lowest preset or push it higher, the poor performance remains exactly the same. The most glaring issue is how it runs on Intel hardware. It is severely unoptimized for Intel users, leading to constant frame drops and a nearly unplayable experience.",
-                  "truncated": false,
-                  "minutes_at_review": 20
+                  "date": "2026-11-04",
+                  "review_text": "Wasnt able to play, couldnt get past loading screen and it would crash. Tried fixing it but ended up being a waste of my time >:(",
+                  "truncated": false
                 }
               ]
             }
@@ -263,8 +185,8 @@
           "theme": "difficulty",
           "claims": [
             {
-              "claim_id": "ref-685ee9",
-              "claim": "Reviewers note that certain fundamental movement keys cannot be rebound in the control settings.",
+              "claim_id": "ref-836aa7",
+              "claim": "Reviewers report that keybinds cannot be changed due to shortcut conflicts.",
               "citation_verdict": "negative",
               "citation_split": {
                 "positive": 0,
@@ -272,63 +194,35 @@
               },
               "citations": [
                 {
-                  "recommendationid": "232049187",
-                  "hours_at_review": 0.8,
+                  "recommendationid": "240771552",
+                  "hours_at_review": 0.3,
+                  "minutes_at_review": 21,
                   "voted_up": false,
-                  "date": "2026-08-04",
-                  "review_text": "cant play because of stutters and the stupid controls. every time i shoot at an enemy, my game stutters. i get above 200fps when im running around but when i shoot it stutters like crazy. and why cant i have first person ads all the time? i cant unbind the tpp aim and there is some option to unlink the tpp aim and it just puts me in an endless loop of fpp aim. if i click the aim button, it puts me in fpp aim and i cant un-aim. i have to click esc to exit out of aiming. just so many stupid annoyances that shouldnt even be there to start.",
-                  "truncated": false,
-                  "minutes_at_review": 48
+                  "date": "2026-11-22",
+                  "review_text": "That was a long download to find that you can't remap your keys.\n\n\"Shortcut conflicts with some bullshit (cannot be changed).  Please try again.\"",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "231854020",
-                  "hours_at_review": 0.5,
+                  "recommendationid": "239635442",
+                  "hours_at_review": 0.3,
+                  "minutes_at_review": 17,
                   "voted_up": false,
-                  "date": "2026-08-01",
-                  "review_text": "I got convinced to try out this game despite seeing the reviews that they basically don't make any improvements anymore, but I figured I'd give it a shot. I get into the game and the first thing I do is  spend forever on my character and I think its so cool how many options there are and stuff....then I go to customize my controls and I can't rebind \"F\" or \"H\" keys....which is what I use for directional movement. I was shocked. I literally can't play the game unless I externally remap my keyboard controls. What a dumb feature. I know it'll never get fixed so I uninstalled. Other developers do NOT hardcode a damn keybind. That's insanity!",
-                  "truncated": false,
-                  "minutes_at_review": 31
-                }
-              ]
-            },
-            {
-              "claim_id": "ref-c84232",
-              "claim": "Reviewers describe encountering bugs or softlocks that prevent them from finishing the tutorial.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "231242171",
-                  "hours_at_review": 0.7,
-                  "voted_up": false,
-                  "date": "2026-07-25",
-                  "review_text": "Could not finish the tutorial without encountering a game breaking bug",
-                  "truncated": false,
-                  "minutes_at_review": 44
-                },
-                {
-                  "recommendationid": "230980977",
-                  "hours_at_review": 2.0,
-                  "voted_up": false,
-                  "date": "2026-07-21",
-                  "review_text": "got softlocked in the tutorial :] nice",
-                  "truncated": false,
-                  "minutes_at_review": 118
+                  "date": "2026-11-07",
+                  "review_text": "Contains unchangable keybinds, one of the cardinal accessibility sins of games.",
+                  "truncated": false
                 }
               ]
             }
           ]
         }
       ],
+      "single_points": [],
       "sourcing": {
         "level": "baseline",
         "triggers": [],
-        "cited_reviews": 11,
+        "cited_reviews": 5,
         "cited_recommend": 0,
-        "divergence_p": 0.0422,
+        "divergence_p": 0.0359,
         "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
       }
     },
@@ -336,18 +230,74 @@
       "bucket": "early",
       "label": "2-20h",
       "hours_range": "2-20 hours",
-      "pool_n": 511,
-      "pct_positive": 88.3,
+      "pool_n": 477,
+      "pct_positive": 93.1,
       "muted": false,
       "n_note": null,
-      "summary": "Early progress brings intricate crafting requirements, tutorial bugs, and steep microtransaction prices.",
+      "summary": "The opening phase brings confusion from unguided features and technical issues like stuttering and clipping.",
       "themes": [
         {
           "theme": "difficulty",
           "claims": [
             {
-              "claim_id": "ear-e9240c",
-              "claim": "Reviewers report that the initial crafting system requires combining multiple nested ingredients and crafting materials by hand.",
+              "claim_id": "ear-1bb12f",
+              "claim": "Reviewers describe the opening hours as confusing with a complex menu or UI system that takes time to learn.",
+              "citation_verdict": "positive",
+              "citation_split": {
+                "positive": 5,
+                "negative": 0
+              },
+              "citations": [
+                {
+                  "recommendationid": "242423838",
+                  "hours_at_review": 14.7,
+                  "minutes_at_review": 879,
+                  "voted_up": true,
+                  "date": "2026-11-28",
+                  "review_text": "Complex menu system but well worth learning. Awesome game and free to boot!",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "242063036",
+                  "hours_at_review": 16.0,
+                  "minutes_at_review": 959,
+                  "voted_up": true,
+                  "date": "2026-11-26",
+                  "review_text": "Me and two of my friends started playing this game and it  was confusing at first but we got the hang of it and had fun.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "241977572",
+                  "hours_at_review": 9.8,
+                  "minutes_at_review": 585,
+                  "voted_up": true,
+                  "date": "2026-11-26",
+                  "review_text": "Nice and fun, is a bit complex as a first time player but had fun eather way.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "239063284",
+                  "hours_at_review": 9.8,
+                  "minutes_at_review": 586,
+                  "voted_up": true,
+                  "date": "2026-11-01",
+                  "review_text": "Enjoying this game more than expected. Confusing at the start but once you figure out what you are doing its a ton of fun",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "238983130",
+                  "hours_at_review": 12.7,
+                  "minutes_at_review": 759,
+                  "voted_up": true,
+                  "date": "2026-10-31",
+                  "review_text": "Its a little confusing for someone just getting into PC gaming. but I love the graphics and the concept of the game.",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "ear-0da5dc",
+              "claim": "Reviewers describe the opening hours as confusing and complex, noting that the game dumps many features without sufficient explanation.",
               "citation_verdict": "mixed",
               "citation_split": {
                 "positive": 1,
@@ -355,178 +305,78 @@
               },
               "citations": [
                 {
-                  "recommendationid": "232545003",
-                  "hours_at_review": 6.3,
+                  "recommendationid": "242063036",
+                  "hours_at_review": 16.0,
+                  "minutes_at_review": 959,
+                  "voted_up": true,
+                  "date": "2026-11-26",
+                  "review_text": "Me and two of my friends started playing this game and it  was confusing at first but we got the hang of it and had fun.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "239041145",
+                  "hours_at_review": 2.6,
+                  "minutes_at_review": 158,
                   "voted_up": false,
-                  "date": "2026-08-11",
-                  "review_text": "basically, they give you a really bad crossbow that will get you killed 35 times. You can make one but it will be weak as well. You scramble for heal potions, food, everything must be crafted by hand. Absolutely horrible first few hours... you need ingredients to make other ingredients to make another thing that you can combine into the ingredient you needed in the first place. this game is insane..",
-                  "truncated": false,
-                  "minutes_at_review": 381
-                },
-                {
-                  "recommendationid": "232621455",
-                  "hours_at_review": 6.5,
-                  "voted_up": true,
-                  "date": "2026-08-12",
-                  "review_text": "I enjoy the process of gathering resources, it's so fulfilling. The crafting system's depth allows for some really cool builds.",
-                  "truncated": false,
-                  "minutes_at_review": 392
-                }
-              ]
-            },
-            {
-              "claim_id": "ear-aa5f7a",
-              "claim": "Reviewers note that the game features a lengthy or uninformative tutorial, with some encountering bugs that required resetting.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 4,
-                "negative": 0
-              },
-              "citations": [
-                {
-                  "recommendationid": "232553226",
-                  "hours_at_review": 11.5,
-                  "voted_up": true,
-                  "date": "2026-08-11",
-                  "review_text": "Pretty fun so far, tutorial glitched out and i had to reset but other than that no issues.",
-                  "truncated": false,
-                  "minutes_at_review": 689
-                },
-                {
-                  "recommendationid": "232530646",
-                  "hours_at_review": 12.9,
-                  "voted_up": true,
-                  "date": "2026-08-10",
-                  "review_text": "Overwhelming at first, but great game for free if you are into Destiny. Tutorial was a bit bugged for me, but I made it work somehow.",
-                  "truncated": false,
-                  "minutes_at_review": 774
-                },
-                {
-                  "recommendationid": "232363376",
-                  "hours_at_review": 5.1,
-                  "voted_up": true,
-                  "date": "2026-08-08",
-                  "review_text": "Fun Multiplayer Game, that is easy to play with friends, and even though the tutorial is kinda long and not very informative, the Game is free and totally worth it.",
-                  "truncated": false,
-                  "minutes_at_review": 308
-                },
-                {
-                  "recommendationid": "232265105",
-                  "hours_at_review": 4.4,
-                  "voted_up": true,
-                  "date": "2026-08-07",
-                  "review_text": "i like this game in all but i think it lacks tutorial.",
-                  "truncated": false,
-                  "minutes_at_review": 265
-                }
-              ]
-            },
-            {
-              "claim_id": "ear-bd1e91",
-              "claim": "Reviewers report that the tutorial has bugs that require resetting or finding workaround methods.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 2,
-                "negative": 0
-              },
-              "citations": [
-                {
-                  "recommendationid": "232553226",
-                  "hours_at_review": 11.5,
-                  "voted_up": true,
-                  "date": "2026-08-11",
-                  "review_text": "Pretty fun so far, tutorial glitched out and i had to reset but other than that no issues.",
-                  "truncated": false,
-                  "minutes_at_review": 689
-                },
-                {
-                  "recommendationid": "232530646",
-                  "hours_at_review": 12.9,
-                  "voted_up": true,
-                  "date": "2026-08-10",
-                  "review_text": "Overwhelming at first, but great game for free if you are into Destiny. Tutorial was a bit bugged for me, but I made it work somehow.",
-                  "truncated": false,
-                  "minutes_at_review": 774
+                  "date": "2026-10-31",
+                  "review_text": "Quite the disapointment. Basicaly no tutorial, it just dumps tons of features on you and dosent explain anything. And the story is really boring and not interesting.",
+                  "truncated": false
                 }
               ]
             }
           ]
         },
         {
-          "theme": "access",
+          "theme": "performance",
           "claims": [
             {
-              "claim_id": "ear-006dc8",
-              "claim": "Reviewers point out issues with platform compatibility, specifically noting a lack of proper Steam Deck support or login failures on Linux.",
+              "claim_id": "ear-075094",
+              "claim": "Reviewers describe technical issues including clipping, pop-in, lag, and random stuttering.",
               "citation_verdict": "negative",
               "citation_split": {
-                "positive": 0,
+                "positive": 1,
                 "negative": 2
               },
               "citations": [
                 {
-                  "recommendationid": "232425286",
-                  "hours_at_review": 4.9,
+                  "recommendationid": "239067892",
+                  "hours_at_review": 8.9,
+                  "minutes_at_review": 535,
                   "voted_up": false,
-                  "date": "2026-08-09",
-                  "review_text": "No steam deck support is just terrible",
-                  "truncated": false,
-                  "minutes_at_review": 295
+                  "date": "2026-11-01",
+                  "review_text": "I started off impressed by the setting and it seemed like a game I was about to be addicted to. Unfortunately between clipping, immersion killing rapid respawning, clunky combat and terrible physics (getting blasted through solid structures) it just ended up coming off like a lesser mobile game.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "230455018",
-                  "hours_at_review": 3.0,
+                  "recommendationid": "239076539",
+                  "hours_at_review": 6.3,
+                  "minutes_at_review": 379,
                   "voted_up": false,
-                  "date": "2026-07-14",
-                  "review_text": " This game doesnt let me login on linux and ive never had this issue for a live service or steam cloud save game on linux. the login screen does not work on any proton version (og proton, ge, hotfix, cachyos, dw, experimental) and only lets me log onto a guest account (none of my progress from playing before on windows with a once human account and steam account doesnt sync either, says profile not found); thats unacceptable for a live service game, so i dont reccommned this game if you game on linux since there are much better games you can spend your time with anyway that actually cloud/server-side save or can be run locally. out of all games ive played on linux, this has been the only game that hasnt had a login option (it logs onto guest account so no progress is saved) plus a couple of the times i tried launching the game it crashed my gpu drivers. also this is an authentication level issue on the server side since when i click \"exit\" out of character creator when entering game on guest account since it didnt load my data properly, for a split second a frame loads of my character i created on my official once human account inside the game world before transitioning to the main menu so this is definitely a backend issue, and ive tried both the official launcher and steam launcher vers of the game and same reproducible results. my first install of the game was on steam with windows but after that i switched to linux with the same steam account and steam ID. the data exists on the server but there is clearly some sort of authentication issue going on here since the authentication process is being blocked on linux while i remember it working on windows. Trying it on linux i reinstalled this 4 times (over 400gb btw) to try test workarounds and tried deleting prefixes, repaired files and nothing worked.  imo only play this if your bound to windows cuz of ring 0 anticheat games otherwise dont bother. dont know why this is gold on proton db when it fails to even log yo…",
-                  "truncated": true,
-                  "minutes_at_review": 179
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "theme": "monetization",
-          "claims": [
-            {
-              "claim_id": "ear-2a970a",
-              "claim": "Reviewers state that shop prices for microtransactions are expensive and offer little value.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 2,
-                "negative": 0
-              },
-              "citations": [
-                {
-                  "recommendationid": "232394774",
-                  "hours_at_review": 15.7,
-                  "voted_up": true,
-                  "date": "2026-08-09",
-                  "review_text": "this review is based solely on a console player just transitioning to PC. I am enjoying this game greatly but keep in mind im still very new tom the game so im still in the honeymoon phase of things. So far whats been presented is enjoyable and i have had great fun playing with friends. Im not sure to recommend this to just solo players but im sure you can make friends well within this game as I have came across multiple strangers and tagged up for events and missions with ease. I would def. recommended this to those that are looking for a open world survival game to help pass the time away by yourself or with friends. the only negative i would have for the game is of course the shop as prices can be steep and expensive with little value to what you paid for. outside of that its a great game!",
-                  "truncated": false,
-                  "minutes_at_review": 940
+                  "date": "2026-11-01",
+                  "review_text": "Could not remove the random stutter on Linux, regardless or proton version or arguments passed. For the 2 days been searching for a way to fix it because I really wanted to play this game. The pop-in is also really bad.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "230360605",
-                  "hours_at_review": 8.7,
+                  "recommendationid": "239069009",
+                  "hours_at_review": 4.3,
+                  "minutes_at_review": 258,
                   "voted_up": true,
-                  "date": "2026-07-13",
-                  "review_text": "biggest blockblaster this one is, combination of death stranding rust life after scum fallout.. sound design and graphics is top notch, performance is well optimized , gun play is snappy building is easy and apart from micro transaction the game is free! 10/10",
-                  "truncated": false,
-                  "minutes_at_review": 523
+                  "date": "2026-11-01",
+                  "review_text": "really realistic and fun, but makes me lag alot",
+                  "truncated": false
                 }
               ]
             }
           ]
         }
       ],
+      "single_points": [],
       "sourcing": {
         "level": "baseline",
         "triggers": [],
-        "cited_reviews": 10,
-        "cited_recommend": 7,
-        "divergence_p": 0.102,
+        "cited_reviews": 9,
+        "cited_recommend": 6,
+        "divergence_p": 0.0201,
         "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
       }
     },
@@ -534,97 +384,88 @@
       "bucket": "mid",
       "label": "20-100h",
       "hours_range": "20-100 hours",
-      "pool_n": 314,
-      "pct_positive": 91.7,
+      "pool_n": 376,
+      "pct_positive": 93.9,
       "muted": false,
       "n_note": null,
-      "summary": "Mid-game survivors navigate overwhelming menus, confusing shop currencies, and gear repair loops.",
+      "summary": "Base building mechanics stand out while players grapple with complicated menus, monetization pop-ups, and seasonal resets.",
       "themes": [
         {
           "theme": "difficulty",
           "claims": [
             {
-              "claim_id": "mid-4ce0ca",
-              "claim": "Reviewers report that the early game features an overwhelming amount of menus, tasks, and confusing systems, making it difficult to figure out what items do or how mechanics work.",
+              "claim_id": "mid-8517aa",
+              "claim": "Reviewers describe the user interface and menus as over-complicated, messy, and hard to navigate.",
               "citation_verdict": "positive",
               "citation_split": {
                 "positive": 3,
-                "negative": 1
+                "negative": 0
               },
               "citations": [
                 {
-                  "recommendationid": "232501063",
-                  "hours_at_review": 49.2,
-                  "voted_up": false,
-                  "date": "2026-08-10",
-                  "review_text": "The game in itself is quite fun, but it really doesn't know what it's supposed to be. The militaristic post apocalypse vibe is fun and you can get quite immersed in farming and base building. But then that gets ruined when you see people running about in bikini's and pirate costumes, who build sparkling clean bases with paid cosmetics that they really don't belong in this type of scenario.\r\n\r\nThe game itself is quite difficult to get into if you're just starting and don't have someone walking you through it. There are just far too many miscellaneous or potentially useful things (which aren't really explained if you should be hoarding them of disassembling them). At the start you'll find your inventory cluttered with all sorts of junk. I tried for a while but got bored of trying to learn what everything did. After 50 hours of playing I can honestly say that I still don't know what most of the things in this game do.\r\n\r\nWhen it comes to paid cosmetics, even that is overcomplicated to the extreme. There are at least 15 different currencies (Not even joking) for paying for things in the cosmetic shops. I considered buying some things, but was turned away because I really didn't know how to get the currency that I needed for the specific cosmetic pack that I was wanting. Nothing about it was clear. They could fix this by removing 90% of the currencies and just have one for in game purchases off of shopkeepers etc (Free to play), and one for the cosmetic shop (Pay)\r\n\r\nThe cosmetic shop prices are insane as well. I was looking at purchasing the glass walls so i could decorate my base a bit more, only to see it was nearly £50 for the glass cosmetic pack. I get that 5-10% of the player base fund the entire game with their disposable incomes and lapping up the high price tags, but for the average gamer that's just crazy.\r\n\r\nThe game is beautiful graphics wise, it plays smoothly and the gameplay is fun. It's just a shame that they didn't stick to one theme, instead of having a…",
-                  "truncated": true,
-                  "minutes_at_review": 2953
+                  "recommendationid": "242643729",
+                  "hours_at_review": 22.7,
+                  "minutes_at_review": 1364,
+                  "voted_up": true,
+                  "date": "2026-11-29",
+                  "review_text": "For a free game it's great, but the underlying problem of all free to play games comes back to be revenue - the aggressive monetization and on-purpose complicated menu-ing that funnels you to the store and hope you accidentally click on it.. it's just not good. The game cannibalizes its own integrity to get money, and a game like that can never be above 7/10. \n\n- The game runs extremely well. Only performance issues are enemies sometimes lag when running around.\n- The menu and UI is a disaster.\n- Shooting is meh, maybe better in instanced content, haven't done that yet.\n- Building is great but there are better builders out there (Enshrouded!)\n- I don't follow the story, world seems cool, enemies look great, but AI could use some more variety. All enemies I encountered so far can be isolated. For zombies this is ideal, but human enemies need some more touch up.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "232228731",
-                  "hours_at_review": 35.0,
+                  "recommendationid": "242461152",
+                  "hours_at_review": 65.0,
+                  "minutes_at_review": 3901,
                   "voted_up": true,
-                  "date": "2026-08-06",
-                  "review_text": "This game is really fun to play and the visuals are great. The early game can be confusing as there are so many tasks to follow and a lot of pages in the menu. Despite being a bit confusing in that sense, the game is enjoyable.",
-                  "truncated": false,
-                  "minutes_at_review": 2099
+                  "date": "2026-11-28",
+                  "review_text": "I never thought in a million years that I would enjoy a game like this, but honestly, this game is absolutely amazing, especially considering it's free to play. Just when you think it can't get any better, along come new upgrades, abilities, powers, and even more things to discover.\r\n\r\nIf I had one complaint, it would be the endless layers of menus within menus just to unlock certain things. It can definitely get a little overwhelming at times. But if you're not interested in digging through all of that and just want to jump in and enjoy the game, you can easily avoid most of those headaches.\r\n\r\nOverall, this game has genuinely surprised me, and I can't believe how much it offers for a free game.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "232207622",
-                  "hours_at_review": 71.6,
+                  "recommendationid": "239106941",
+                  "hours_at_review": 45.9,
+                  "minutes_at_review": 2751,
                   "voted_up": true,
-                  "date": "2026-08-06",
-                  "review_text": "Got into it a while ago, didn't quite understand it and the GUI was pretty weird at first. It looked a lot like a pubg mobile type system, despite the decent guides on Youtube I definitely had some struggles learning what certain things did, how certain bosses/dungeons worked or the meaning of some icons on the gui which we're not as thoroughly explained as I guess I needed it to be.\r\n\r\nI came back a week ago and I feel as if there are a lot of changes that made the game simpler to understand and make you realize how insanely good the game actually is easily letting you sink hours of playtime in it because it really takes the best out of everything. Want a big world to explore? Different maps? Into  base building? With friends? Clans? PvP? Not your thing? Try PvE with Dungeon like gamemodes, Bosses, with friends or alone and unique build making catering everything exactly to how YOU want to play the game. I could truly go on and on, I don't know if I'm plain old stupid or if other people had issues figuring the game out aswell, But I have to say once you learn how to play and progress fast the game really takes ahold of you.",
-                  "truncated": false,
-                  "minutes_at_review": 4295
-                },
-                {
-                  "recommendationid": "232096136",
-                  "hours_at_review": 69.5,
-                  "voted_up": true,
-                  "date": "2026-08-05",
-                  "review_text": "Good game, fun, but so COMPLEX and confusing. I didn't understand anything from the main story, and you need to do a PhD to learn and understand the mechanics of this game, there are a lot of things to learn and master, it is really difficult and it takes time to learn",
-                  "truncated": false,
-                  "minutes_at_review": 4167
+                  "date": "2026-11-01",
+                  "review_text": "UI in game can be annoying to deal with and very over complicated. having bases literally everywhere can take away from the game when doing missions as well.",
+                  "truncated": false
                 }
               ]
             },
             {
-              "claim_id": "mid-9e7394",
-              "claim": "Reviewers report that the game requires managing gear repair mechanics.",
-              "citation_verdict": "negative",
+              "claim_id": "mid-40e911",
+              "claim": "Reviewers report that the learning curve is steep and the game does not always explain its systems well to new players.",
+              "citation_verdict": "positive",
               "citation_split": {
-                "positive": 1,
-                "negative": 2
+                "positive": 3,
+                "negative": 0
               },
               "citations": [
                 {
-                  "recommendationid": "232484713",
-                  "hours_at_review": 22.1,
-                  "voted_up": false,
-                  "date": "2026-08-10",
-                  "review_text": "While the cosmic-horror and surreal world in an apocalyptic setting is intriguing, it's not enough to keep going.\r\nThe voice acting is very hit and miss and not everything (especially some side quests) are not voiced and there's translation issues with the subtitles where the spoken dialogue and subtitles don't line up and it be annoying and detracts from the immersion of the story.\r\nThe Narrative delivery, character writing, and pacing of the quests feel generic as all get out and makes the story feel shoehorned in and secondary to the survival gameplay. I would have liked a happy balance of both.\r\nThe difficulty balancing is terrible. I played on Easy mode, as I'm more interested in the worldbuilding and story elements then the survival aspects and there were times where the combat was clunky and incredibly brutal  and getting hit by zombie like creatures results in death after no less then 3 hits. Not to mention having to constantly keep up with repairing gear and persistantly engaging in the survival elements, it brought my engagement and interest to progress the story content come to a screeching halt.\r\n\r\nOverall: if your big into the survival and building gameplay elements in these type of games, this is for you. If your looking for a unique and engaging story with quality delivery, decent combat gameplay and passable voice acting and balanced difficulty, this isn't it. In short: I picked this game up multiple time and have come to the conclusion, this isn't for me.",
-                  "truncated": false,
-                  "minutes_at_review": 1329
-                },
-                {
-                  "recommendationid": "232379861",
-                  "hours_at_review": 72.2,
-                  "voted_up": false,
-                  "date": "2026-08-08",
-                  "review_text": "[h2]Great base building, but the survival grind will test your actual sanity.[/h2]\r\n\r\nIf you are looking for an open-world survival shooter to play with a small group of friends, Once Human has some surprisingly solid bones. However, it also makes a few design choices that feel like they actively want to disrespect your time.\r\n\r\n[h3]The Good[/h3] (Why we stuck around):\r\n[list]\r\n[*] Snappy Combat: The controls and aiming feel incredibly responsive.\r\n[*] Top-Tier Base Building: If you enjoyed Fallout 76's camp system, you'll feel right at home here. The absolute best feature? You can freely move objects around your base after placing them. It's a game-changer for builders.\r\n[*] Server Costs: At the time of playing, I was able to rent a custom 4-player server for under $3 a month. It is hard to beat that value for a private co-op experience.\r\n[*] Progression: The leveling and tech tree are well-paced and satisfying.\r\n[/list]\r\n\r\n[h3]The Bad[/h3] (Why it gets frustrating):\r\n[list]\r\n[*] The \"Sanity\" Mechanic: This is just a dumb mechanic. It adds unnecessary frustration, traps you in miserable death loops, and causes excessive damage to your gear. It is the opposite of fun.\r\n[*] The Survival Tedium: Food and water drain way too fast. Combine that with punishing gear durability, and you are forced into a constant loot-farming loop just to keep your equipment repaired.\r\n[*] Missing Basics: We have this great building system, but there are no ramps in the building menu? Make it make sense.\r\n[*] Narrative & UI Flaws: The story and characters are very \"meh.\" Voice acting is limited, and for the unvoiced missions, the text flies by so fast you literally cannot read it. Also, quest levels are frequently mismatched with the level of the area they are in.\r\n[*] Absurd Microtransactions: Cosmetics are entirely too expensive. I am not paying $40+ for a cosmetic base set when I can spend $20 on a complete indie game that includes far more building parts right out of the box.\r\n[/list]\r…",
-                  "truncated": true,
-                  "minutes_at_review": 4333
-                },
-                {
-                  "recommendationid": "232204886",
-                  "hours_at_review": 41.0,
+                  "recommendationid": "242315773",
+                  "hours_at_review": 21.8,
+                  "minutes_at_review": 1309,
                   "voted_up": true,
-                  "date": "2026-08-06",
-                  "review_text": "Nice game for those who love looter shooter, survival and tons of crafting.\r\nWorst thing in game is repairing mechanic. So why all equipment must be repaired? Devs maby delete this mechanic?",
-                  "truncated": false,
-                  "minutes_at_review": 2458
+                  "date": "2026-11-28",
+                  "review_text": "This is an excellent game to sink hours upon hours in, and the things that you can do, creative-wise are amazing. The Dev team listens to their player base and  even the microtransactions  aren't all in your face like most FTP games. \n\nThe only downside that I have come across thus far is that the learning curve is a bit hard. Granted, it's a survival game and most of the aspects are self explanatory, but others, are not so much. Even in the Novice server I was a bit confused at times as to what did what, and why etc. I do have to say though, that every player that I have come across thus far has been nothing but nice and helpful, and more then make up for whatever confusion that I had/have. I truly think that we are getting spoiled with this game and the fact that it is free. I can't wait to see what more they add next to it! :)\n\nI almost forgot! If you are looking for lore heavy games as well?? This is it. I can't even remember half the lore that I have been told thus far, and as of writing this, I'm only 21 hours in...Immersive is an understatement.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "241903654",
+                  "hours_at_review": 31.2,
+                  "minutes_at_review": 1874,
+                  "voted_up": true,
+                  "date": "2026-11-26",
+                  "review_text": "Fun game thus far, really doesnt explain stuff at times",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "239002162",
+                  "hours_at_review": 83.8,
+                  "minutes_at_review": 5025,
+                  "voted_up": true,
+                  "date": "2026-10-31",
+                  "review_text": "is fun, just lots of confusing directions you need to learn",
+                  "truncated": false
                 }
               ]
             }
@@ -634,42 +475,51 @@
           "theme": "monetization",
           "claims": [
             {
-              "claim_id": "mid-72fa69",
-              "claim": "Reviewers report that the cosmetic shop features multiple currencies that are difficult to understand or acquire.",
-              "citation_verdict": "negative",
+              "claim_id": "mid-b78a96",
+              "claim": "Reviewers note that microtransactions and promotional pop-ups can feel aggressive or intrusive.",
+              "citation_verdict": "positive",
               "citation_split": {
-                "positive": 0,
-                "negative": 2
+                "positive": 3,
+                "negative": 0
               },
               "citations": [
                 {
-                  "recommendationid": "232501063",
-                  "hours_at_review": 49.2,
-                  "voted_up": false,
-                  "date": "2026-08-10",
-                  "review_text": "The game in itself is quite fun, but it really doesn't know what it's supposed to be. The militaristic post apocalypse vibe is fun and you can get quite immersed in farming and base building. But then that gets ruined when you see people running about in bikini's and pirate costumes, who build sparkling clean bases with paid cosmetics that they really don't belong in this type of scenario.\r\n\r\nThe game itself is quite difficult to get into if you're just starting and don't have someone walking you through it. There are just far too many miscellaneous or potentially useful things (which aren't really explained if you should be hoarding them of disassembling them). At the start you'll find your inventory cluttered with all sorts of junk. I tried for a while but got bored of trying to learn what everything did. After 50 hours of playing I can honestly say that I still don't know what most of the things in this game do.\r\n\r\nWhen it comes to paid cosmetics, even that is overcomplicated to the extreme. There are at least 15 different currencies (Not even joking) for paying for things in the cosmetic shops. I considered buying some things, but was turned away because I really didn't know how to get the currency that I needed for the specific cosmetic pack that I was wanting. Nothing about it was clear. They could fix this by removing 90% of the currencies and just have one for in game purchases off of shopkeepers etc (Free to play), and one for the cosmetic shop (Pay)\r\n\r\nThe cosmetic shop prices are insane as well. I was looking at purchasing the glass walls so i could decorate my base a bit more, only to see it was nearly £50 for the glass cosmetic pack. I get that 5-10% of the player base fund the entire game with their disposable incomes and lapping up the high price tags, but for the average gamer that's just crazy.\r\n\r\nThe game is beautiful graphics wise, it plays smoothly and the gameplay is fun. It's just a shame that they didn't stick to one theme, instead of having a…",
-                  "truncated": true,
-                  "minutes_at_review": 2953
+                  "recommendationid": "242643729",
+                  "hours_at_review": 22.7,
+                  "minutes_at_review": 1364,
+                  "voted_up": true,
+                  "date": "2026-11-29",
+                  "review_text": "For a free game it's great, but the underlying problem of all free to play games comes back to be revenue - the aggressive monetization and on-purpose complicated menu-ing that funnels you to the store and hope you accidentally click on it.. it's just not good. The game cannibalizes its own integrity to get money, and a game like that can never be above 7/10. \n\n- The game runs extremely well. Only performance issues are enemies sometimes lag when running around.\n- The menu and UI is a disaster.\n- Shooting is meh, maybe better in instanced content, haven't done that yet.\n- Building is great but there are better builders out there (Enshrouded!)\n- I don't follow the story, world seems cool, enemies look great, but AI could use some more variety. All enemies I encountered so far can be isolated. For zombies this is ideal, but human enemies need some more touch up.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "232313581",
-                  "hours_at_review": 20.8,
-                  "voted_up": false,
-                  "date": "2026-08-08",
-                  "review_text": "I've played gatcha games with less monetisation than Once Human. There are a ridiculous amount of different currencies here. Also they didn't disclose their use of GenAI on the store page, so ♥♥♥♥ 'em. Never would have downloaded the game in the first place if I knew that.\n\nIf they ripped out all the GenAI ♥♥♥♥ and reduced the stupid number of different currencies, this game would still be a janky bloated mess, but at least okay to screw around in.",
-                  "truncated": false,
-                  "minutes_at_review": 1249
+                  "recommendationid": "242159300",
+                  "hours_at_review": 82.3,
+                  "minutes_at_review": 4938,
+                  "voted_up": true,
+                  "date": "2026-11-27",
+                  "review_text": "I spent 83 hours in Once Human and completed an entire scenario. I genuinely enjoyed the game, especially its unique concept, beautiful graphics, exploration and progression system.\r\n\r\nUnfortunately, once I unlocked pretty much everything, I found myself just waiting for the next scenario. By the time it arrived, I had already lost the motivation to start over.\r\n\r\nThe microtransactions and constant promotional pop-ups can get pretty annoying. Did I still spend money on the game? Unfortunately, yes. I guess they got me.\r\n\r\nDespite losing interest, I don't regret a single hour I spent playing it. It's a great game, but the seasonal system just isn't for me.\r\n\r\n83 hours well spent. Definitely worth trying, especially considering it's free.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "241905081",
+                  "hours_at_review": 59.8,
+                  "minutes_at_review": 3585,
+                  "voted_up": true,
+                  "date": "2026-11-26",
+                  "review_text": "game cool i love this really, but so much ways  of spend money.. like  really",
+                  "truncated": false
                 }
               ]
             }
           ]
         },
         {
-          "theme": "performance",
+          "theme": "content",
           "claims": [
             {
-              "claim_id": "mid-455def",
-              "claim": "Reviewers note that large updates require significant download sizes and can introduce bugs or alter basic UI functions.",
+              "claim_id": "mid-d73722",
+              "claim": "Reviewers note that seasonal progress resets raise concerns about losing earned items and having to restart from the beginning.",
               "citation_verdict": "mixed",
               "citation_split": {
                 "positive": 1,
@@ -677,34 +527,88 @@
               },
               "citations": [
                 {
-                  "recommendationid": "232184546",
-                  "hours_at_review": 91.9,
+                  "recommendationid": "242465839",
+                  "hours_at_review": 60.3,
+                  "minutes_at_review": 3619,
                   "voted_up": true,
-                  "date": "2026-08-06",
-                  "review_text": "lot of big update during a month, what are you doing ? internet is expensive in here .\ngood game by the way",
-                  "truncated": false,
-                  "minutes_at_review": 5514
+                  "date": "2026-11-28",
+                  "review_text": "For a free game this is great but could keep playing when they resetted all progress.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "232155847",
-                  "hours_at_review": 90.1,
+                  "recommendationid": "239051107",
+                  "hours_at_review": 25.4,
+                  "minutes_at_review": 1523,
                   "voted_up": false,
-                  "date": "2026-08-06",
-                  "review_text": "Is a good game, good graphics but the updates are too frequent, I am uninstalling as each week a 25GB update is required that many times introduces bugs that needs (a new small patch), Many times these updates introduce a total remake of basic functions of the UI/game so if you do not play for one month it feels like learning a total new game.",
-                  "truncated": false,
-                  "minutes_at_review": 5404
+                  "date": "2026-10-31",
+                  "review_text": "Great survival game, so big content but there is time limit, as i find out later, you have 6 weeks to do everything and after that you lose most of it, so no clue yet how this will turn out, so far when i stop play after i find out as its waste of my time. its really big game and you might need 100+ hours to do it, First of all this is not MMO, not even multiplayer, im 32 level and didnt see more then 2 players in 25h of gameplay.\n\ni explore maybe 10% of map in 3 weeks, as i love to explore, most of map i cover with player bases and noone around, so i asume people try it and leave it, game ahve a lot to do and its big story, as i watch some streamers, so far i dodnt do anything as progress, and i waiting right now to see what i will lose as reset hit, do i need to start story from screach one or what i left in my invenory or even worst do i have to do all over it again, so right now as much great this game its, i dont recommend i as long they not separate basic game from seasons, like Diable, whe you can play season or campanian game, so you learn what game have.",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "mid-6edf92",
+              "claim": "Reviewers state that the game includes building systems and mechanics for constructing bases.",
+              "citation_verdict": "positive",
+              "citation_split": {
+                "positive": 3,
+                "negative": 0
+              },
+              "citations": [
+                {
+                  "recommendationid": "242585378",
+                  "hours_at_review": 97.6,
+                  "minutes_at_review": 5857,
+                  "voted_up": true,
+                  "date": "2026-11-29",
+                  "review_text": "This game is so addictive & it has everything you can imagine: built your home, collect deviants, team up with others, go solo, exploring, looting, zombies, creature-like-beings like you are having a fever dream & the option to play different servers & to choose pvp or pve.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "242548641",
+                  "hours_at_review": 30.2,
+                  "minutes_at_review": 1813,
+                  "voted_up": true,
+                  "date": "2026-11-29",
+                  "review_text": "Amazing game, gorgeous characters, many many many things to get lost in. I personally appreciate the love and care they've put into their building system, as that is what i most enjoy. The storytelling is not their strength, but what it lacks in that dept, it more than makes up for with their scenario and vision wheel themed events and activities. I am very glad to see this game still being supported and running. I plan to spend many many more hours in it.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "239052655",
+                  "hours_at_review": 78.7,
+                  "minutes_at_review": 4724,
+                  "voted_up": true,
+                  "date": "2026-10-31",
+                  "review_text": "Love the game! Can't stop playing it. I love all the things you can do and focus on, the building, the exploring, the shooting, the crafting, cooking and a lot more, can't wait to upgrade my stuff.",
+                  "truncated": false
                 }
               ]
             }
           ]
         }
       ],
+      "single_points": [
+        {
+          "point_id": "one-a8627d0f",
+          "text": "One reviewer says joining friends who are far ahead can ruin your experience because they kill bosses before you can even experience the fight.",
+          "theme": "difficulty",
+          "citation": {
+            "recommendationid": "239103420",
+            "hours_at_review": 47.3,
+            "minutes_at_review": 2840,
+            "voted_up": false,
+            "date": "2026-11-01",
+            "review_text": "[h1]There is a game I wanted to enjoy here, but I can't recommend it anymore[/h1]\n\nMy opinion of Once Human has changed the longer I've played. There are still things I like, especially the outfits, building, and the theme of Endless Dream. But the frustrating parts have started outweighing the fun, particularly when playing with friends at different stages of progression.\n\n[h2]Playing with friends can leave you watching instead of playing[/h2]\n\n[b]If you're starting out, I really wouldn't recommend joining friends who have already power-levelled far ahead of you.[/b]\n\nI've had bosses die before I even finished watching the cutscene. By the time I'm ready to experience the fight, it's already over. Playing together should mean actually getting to participate, and this completely takes the excitement out of encountering a boss for the first time.\n\nMeanwhile, some bosses and world events have killed me in one hit, even when I appeared to be at the appropriate level. Between getting instantly killed and having higher-level friends instantly kill everything for you, it can feel like there's barely a fight to experience at all.\n\nIf you do play, my advice is to go solo or start alongside someone and keep your level and gear progression close together. Joining people who are far ahead can really spoil your first experience, even if they're only trying to help.\n\n[h2]A weak introduction, followed by a better scenario[/h2]\n\nI originally started with the free Isles of Abyss expansion, and it wasn't a good introduction. Boat building was interesting, but the rest felt shallow and repetitive. Compared with what I experienced later, too much of the core gameplay felt stripped back.\n\nThe large enemy ships I encountered felt like the same ship with different names, and the pirate AI was buggy. Bigger ships with more interesting boarding fights could have made a huge difference. Building space also felt cramped, with player structures absolutely everywhere.\n\nSwitching to Endless Dre…",
+            "truncated": true
+          }
+        }
+      ],
       "sourcing": {
         "level": "baseline",
         "triggers": [],
-        "cited_reviews": 10,
-        "cited_recommend": 5,
-        "divergence_p": 0.000695,
+        "cited_reviews": 13,
+        "cited_recommend": 12,
+        "divergence_p": 0.559,
         "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
       }
     },
@@ -712,59 +616,50 @@
       "bucket": "veteran",
       "label": "100h+",
       "hours_range": "over 100 hours",
-      "pool_n": 398,
-      "pct_positive": 87.9,
+      "pool_n": 491,
+      "pct_positive": 89.8,
       "muted": false,
       "n_note": null,
-      "summary": "Long-term players manage scarce resources and expensive cash shops alongside minor physics glitches.",
+      "summary": "Long-term progression centers on heavy blueprint farming alongside pervasive monetization and convoluted interfaces.",
       "themes": [
         {
           "theme": "monetization",
           "claims": [
             {
-              "claim_id": "vet-ee2f9d",
-              "claim": "Some cosmetic items and lootboxes in the cash shop are described as very expensive.",
-              "citation_verdict": "positive",
+              "claim_id": "vet-942ff2",
+              "claim": "Reviewers report that the game features aggressive monetization with overpriced bundles, loot crates, and multiple premium currencies.",
+              "citation_verdict": "negative",
               "citation_split": {
-                "positive": 4,
-                "negative": 0
+                "positive": 1,
+                "negative": 2
               },
               "citations": [
                 {
-                  "recommendationid": "232572872",
-                  "hours_at_review": 306.0,
-                  "voted_up": true,
-                  "date": "2026-08-11",
-                  "review_text": "at first.. it was so complicated. after update everone gets the memetic without issue. now grinding much easier, house design is very good. only part is the cosmetic... some so expensive and such. payed like $400 already buying from this acc server, us server and second acc too. not that i want to play once... i play it alot. yes i may not do what others do but atleast it helps me finish all story. its very good for manibus. next time will be other to try. but for now im playing manubus as long i want. its the best gameplay i ever wanted. only i hate is way of winter... too cold....",
-                  "truncated": false,
-                  "minutes_at_review": 18358
+                  "recommendationid": "242318949",
+                  "hours_at_review": 230.3,
+                  "minutes_at_review": 13816,
+                  "voted_up": false,
+                  "date": "2026-11-28",
+                  "review_text": "The game is good, that being said these fucks obfuscate paid currency to where you have to go to a specific page to be able to see how many that you have. There is a tab that shows currencies, but notably obfuscates specific currencies that you have available until you go to specific pages of the store. I, myself, do not like that, and I will not be spending another dime on this game until every currency is shown on the same tab. As much as I like the gameplay, it disconnects frequently, the music is primarily obviously made A.I slop music, and the progression for certain scenarios is locked behind retardedly high tech point costs, to the point that you have to A: get stupidly lucky to find blueprints , the item itself to be able to progress, or grind out the materials to make the items that give some amount of tech points to progress. I will say with the amount of money this game has likely gotten from sad sacks of shit like myself, they could afford to actually get real songs, and spend an actual modicum of effort to play the damn game themselves to be able to see how fucked the progression is, and course correct. At the end of the day, no matter how average the gameplay is, it's nothing more than a cash grab by greedy developers and stockholders to milk the community at large for what it's worth, only for them to eventually abandon the game and it's players, who have spent more on the game for cosmetics  than what it is actually worth for gameplay. To be honest the developer should be ashamed of themselves for pumping out a shit tier rust clone, when the game could have stood on it own as a paid title with the skins as rewards rather than try to fuck the community at large with lackluster skins at bullshit prices, but hey, they won't read this and will likely continue to pump out more shit. While it is a decent game, I can't honestly recommend it to anyone who actually has a life, as you will gain nothing worthwhile playing as a FTP,  it does not matter what bull…",
+                  "truncated": true
                 },
                 {
-                  "recommendationid": "232478980",
-                  "hours_at_review": 263.3,
+                  "recommendationid": "242294666",
+                  "hours_at_review": 611.8,
+                  "minutes_at_review": 36710,
                   "voted_up": true,
-                  "date": "2026-08-10",
-                  "review_text": "This game has been a power force for me and my girlfriend! Nothing like conquering Manibus and the different scenarios together! Be weary of the shop tho.. The prices are no joke lol",
-                  "truncated": false,
-                  "minutes_at_review": 15800
+                  "date": "2026-11-28",
+                  "review_text": "[h1]Welcome Meta[/h1]\nA huge map to explore, several scenarios to try, dungeons and bosses to fight, an interesting gear management, an advance building mechanic, companions and pets to get, a good set of customization, permanent and custom servers, no pay-to-win... Well this game have a lot of good features making it a really interesting and nice Post-Apocalyptic Survival MMO.\n\nhttps://steamcommunity.com/sharedfiles/filedetails/?id=3826566795\nBut there is also some negative points to talk about: scenarios updates slow-downed a lot since the release making the game quite repetitive, a lot of micro-transactions for customization and skins at huge prices (with heavily restricted free ones), features also gatcha with insane amount of money required to unlock the rewards (skins etc.), many changes that can be quite boring to follow (buff/nerf of gears, mechanics, etc.), no real buff for old weapons that aren't meta since a few years now, some server lags occur sometimes which can be really frustrating in dungeon, some scenarios can be quite frustrating also (like \"The Way of Winter\").\n\n[b]Honestly, even with these negative points, I still recommend this game as it was a really nice discovery and a game I still want to play. It can be really enjoyable and the exploration is quite decent, while having some different and fun scenarios to try and not being pay-to-win![/b]\n\n[h1]🏆 Achievements 🏆[/h1]\nYou must play through most of the scenarios in public servers. \"Manibus\" will certainly be the scenario that will take the most time to finish. You can follow [u][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3787009250]this guide[/url][/u] for more information.\n[b]~100h+ to 100%[/b]",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "232291266",
-                  "hours_at_review": 193.6,
-                  "voted_up": true,
-                  "date": "2026-08-07",
-                  "review_text": "Lets start off by saying that I have had an over all great experience with the game. At points it feels like Lovecraft mixed with SCP. The world is big with plenty to explore. The weapons and armor upgrades work well. The base building here is some of my favorite when it comes to base building games. While I do recommend this game, there is a massive BUT. The monetization here and lootbox mechanics are some of the worst I have ever seen. I thought WoW, Diablo, and Call of Duty were bad but Once Human is on a completely different level! An average skin in those other games are around $20ish? Here you are looking at closer to $100-$200 due to the lootbox nature of it. \n\nIf you are looking for a fun game to build bases, grind levels and gear, and explore creepy environments this is the game for you. I would avoid the cash shop if you want cool skins. At least there is no pay to win. Well not that I have noticed at least.",
-                  "truncated": false,
-                  "minutes_at_review": 11615
-                },
-                {
-                  "recommendationid": "230388356",
-                  "hours_at_review": 127.7,
-                  "voted_up": true,
-                  "date": "2026-07-13",
-                  "review_text": "Once Human fell under my radar and I wish I had found it sooner. It has a good progression but lacks a good quest tracking ability. The building system works very well except for the lack of being able to build a remote second base for oil and stardust collection. The cosmetics are very expensive, so a way to collect more of them internal to the game would be useful. Overall a great game, definitely recommend, and it is free to play.",
-                  "truncated": false,
-                  "minutes_at_review": 7662
+                  "recommendationid": "239023341",
+                  "hours_at_review": 1051.7,
+                  "minutes_at_review": 63104,
+                  "voted_up": false,
+                  "date": "2026-10-31",
+                  "review_text": "As someone with **1,051.7 hours** in this game, let me start with this: **It's not bad.**\n\nThe progression system ramps up pretty well once you get the hang of the combat, farming, and crafting. The different combinations of weapons, armor, and mods allow you to play more or less how you want, and experimenting with different builds can actually be pretty enjoyable.\n\n**That's where this review will stop with the positives.**\n\nOnce Human, like so many other games nowadays, operates like a trash mobile game. Anything aesthetically appealing seems to be locked behind a paywall. And on top of that, the aesthetics are arguably the only thing this game consistently has going for it anymore.\n\nThe monetization is ridiculous. I'm not against a free-to-play game making money through cosmetics. I understand that development costs money. But there's a difference between selling cosmetics and building an entire casino around them. Overpriced bundles, loot crates, multiple premium currencies, limited-time offers, and constant incentives to spend money. It's excessive. And frankly, some of the prices are laughable for what you're actually getting.\n\nThen there's the UI. **Too many currencies. Too many convoluted menus. Too many roundabout ways of navigating basic features.** Why does everything need its own submenu, reward screen, claim button, and currency? Half the time, navigating this game's interface feels more complicated than actually playing it. Even managing your inventory, storage, seasonal transfers, and Eternaland becomes an unnecessarily confusing experience. Complexity for the sake of complexity isn't depth. It's just bad design.\n\nAnd speaking of depth, where exactly is it?\n\nOnce you've gotten through the initial progression, built a reasonably competent character, and figured out the mechanics, you start realizing how little there actually is to do.\n\nRun the same silos. Fight the same bosses. Farm the same materials. Hope the RNG gods bless you with the mods you need…",
+                  "truncated": true
                 }
               ]
             }
@@ -774,8 +669,8 @@
           "theme": "difficulty",
           "claims": [
             {
-              "claim_id": "vet-e4ac45",
-              "claim": "Certain important resources are limited and overcrowded, making them difficult to acquire.",
+              "claim_id": "vet-571fcd",
+              "claim": "Reviewers note that the user interface and menu system are convoluted, cluttered with unending monetization options, and overly packed with submenus and multiple currencies.",
               "citation_verdict": "mixed",
               "citation_split": {
                 "positive": 1,
@@ -783,33 +678,28 @@
               },
               "citations": [
                 {
-                  "recommendationid": "232254058",
-                  "hours_at_review": 162.2,
+                  "recommendationid": "238970484",
+                  "hours_at_review": 282.9,
+                  "minutes_at_review": 16977,
                   "voted_up": true,
-                  "date": "2026-08-07",
-                  "review_text": "The base building in intuitive, relocating your base is easy and very convenient. There is always mobs to hunt, and the boss fights are fun. The only draw back is, some of the important resources are limited and are always overcrowded so you cant get them, limiting growth a little. Would recommend giving it a go if you enjoy adventure, weapons, base building and boss fights.",
-                  "truncated": false,
-                  "minutes_at_review": 9731
+                  "date": "2026-10-31",
+                  "review_text": "I played the aquatic expansion and got to tier 5 gear/areas. It's been fun but not without flaws. Here's some problems I've had while playing. \r\n\r\nHard to aim at right chest/object in your base\r\nExtremely packed and bloated menu with unending monetization options. \r\nDrunk enemies that can be avoided by slowly walking away.\r\nNPCs are soulless husks and the voice acting feels the same. Can't relate to any characters. \r\nThere's no story, quests are just : \"go there, do that, come back, repeat\".\r\nAnnoying debuffs that don't make the game harder but more irritating. \r\nThere's no incentive/occasion to interact with other players, they may as well just be bots.\r\n\r\nIn conclusion, some aspects of the game have barely changed since release. There's been some balance changes, new scenarios, the map was expanded and crafting system simplified.\r\nBut the game still feels unpolished and buggy, while being excessively monetized and cluttered with stuff you never asked for. \r\n\r\n3/5 stars. Play this if you have nothing better to do and extra money to burn.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "230478009",
-                  "hours_at_review": 113.5,
+                  "recommendationid": "239023341",
+                  "hours_at_review": 1051.7,
+                  "minutes_at_review": 63104,
                   "voted_up": false,
-                  "date": "2026-07-14",
-                  "review_text": "I cam back to the game after trying it a while ago, The building is ok, gun play is ok, Ive only done pve as when I tried a pvp server and I didn't find anyone online could have been time of day, early game is fun and not to complicated, in my pve experiance going solo to a certain point using certain builds seem plausable but if your specifically thinking of coming into this game as a solo the grind is gonna be rough, and at some point your gonna need to join up with others to do higher tier stuff. I will admit the server Im playing is as a pve player is practically dead a few players pop in hear and there and they farm prime wars mainly. some of the events need a bit more instruction and some of the information needs to be updated as well. all and all I had fun till the lvl 40 monolith, 12 hours looking for iteams to craft tier 4 gear as im still rocking tier 3 gear and ive only found 1 of what i need.",
-                  "truncated": false,
-                  "minutes_at_review": 6808
+                  "date": "2026-10-31",
+                  "review_text": "As someone with **1,051.7 hours** in this game, let me start with this: **It's not bad.**\n\nThe progression system ramps up pretty well once you get the hang of the combat, farming, and crafting. The different combinations of weapons, armor, and mods allow you to play more or less how you want, and experimenting with different builds can actually be pretty enjoyable.\n\n**That's where this review will stop with the positives.**\n\nOnce Human, like so many other games nowadays, operates like a trash mobile game. Anything aesthetically appealing seems to be locked behind a paywall. And on top of that, the aesthetics are arguably the only thing this game consistently has going for it anymore.\n\nThe monetization is ridiculous. I'm not against a free-to-play game making money through cosmetics. I understand that development costs money. But there's a difference between selling cosmetics and building an entire casino around them. Overpriced bundles, loot crates, multiple premium currencies, limited-time offers, and constant incentives to spend money. It's excessive. And frankly, some of the prices are laughable for what you're actually getting.\n\nThen there's the UI. **Too many currencies. Too many convoluted menus. Too many roundabout ways of navigating basic features.** Why does everything need its own submenu, reward screen, claim button, and currency? Half the time, navigating this game's interface feels more complicated than actually playing it. Even managing your inventory, storage, seasonal transfers, and Eternaland becomes an unnecessarily confusing experience. Complexity for the sake of complexity isn't depth. It's just bad design.\n\nAnd speaking of depth, where exactly is it?\n\nOnce you've gotten through the initial progression, built a reasonably competent character, and figured out the mechanics, you start realizing how little there actually is to do.\n\nRun the same silos. Fight the same bosses. Farm the same materials. Hope the RNG gods bless you with the mods you need…",
+                  "truncated": true
                 }
               ]
-            }
-          ]
-        },
-        {
-          "theme": "performance",
-          "claims": [
+            },
             {
-              "claim_id": "vet-a7ba9f",
-              "claim": "The game suffers from various bugs and glitches, including clipping through the ground and malfunctioning furniture.",
+              "claim_id": "vet-ac780b",
+              "claim": "Reviewers describe the end-game progression as heavily reliant on intense farming for specific mods and blueprints.",
               "citation_verdict": "mixed",
               "citation_split": {
                 "positive": 1,
@@ -817,90 +707,58 @@
               },
               "citations": [
                 {
-                  "recommendationid": "232168936",
-                  "hours_at_review": 782.0,
+                  "recommendationid": "239143813",
+                  "hours_at_review": 382.2,
+                  "minutes_at_review": 22935,
                   "voted_up": true,
-                  "date": "2026-08-06",
-                  "review_text": "the game has a steep learning curve and not much info online because alot of changes has happen to it.\ni have great friends in the hive that plays regularly having fun and helping each other.\n the game is kinda buggy here and there like glitchng through the ground, my fridge that nv works for crops but works for cooked food, that bounce bow with 100% bounce chance but doesnt bow on a certain basic mob\n the dev likes to release stuff that is not fully tested then after giving some time comes back to nerf it leaving us disappointed.\nbut somehow overall im addicted to this game , im a working adult with 782hr on this game in 4months, avging 6+hr a day\ni guess imma recommend this game",
-                  "truncated": false,
-                  "minutes_at_review": 46922
+                  "date": "2026-11-01",
+                  "review_text": "I started when it first came out and I enjoyed it enough to put in a couple hundred hours. I believe the best part is leveling and exploring until you get to end game. End game is extremely farm intensive for mods and such, which make or break builds. But you could get 30 hours before you get to end game and for free I can't complain.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "230434100",
-                  "hours_at_review": 217.4,
+                  "recommendationid": "238972172",
+                  "hours_at_review": 589.5,
+                  "minutes_at_review": 35369,
                   "voted_up": false,
-                  "date": "2026-07-14",
-                  "review_text": "After 2 years, this game is still plagued by bugs and glitches. There have been no meaningful QoL improvements. The only updates seem to be new cosmetics for the cash shop. It's nothing but a cash grab.",
-                  "truncated": false,
-                  "minutes_at_review": 13044
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "theme": "access",
-          "claims": [
-            {
-              "claim_id": "vet-c2d45e",
-              "claim": "Switching regions or transferring accounts can result in losing access to previously acquired cosmetics and items.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 1,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "232446974",
-                  "hours_at_review": 397.9,
-                  "voted_up": false,
-                  "date": "2026-08-09",
-                  "review_text": "too much grinding, nerfing of good systems that already worked, inability to change region without losing access to cosmetics and items...good game that was crippled much by incompetence.",
-                  "truncated": false,
-                  "minutes_at_review": 23871
-                },
-                {
-                  "recommendationid": "232310668",
-                  "hours_at_review": 2841.9,
-                  "voted_up": false,
-                  "date": "2026-08-08",
-                  "review_text": "Its hard to report and Issue here. Like Lost character after link to different platform.\nNo useful email, no devs to talk Just AI assistance.\n\nThis game is Good but the Customer service is 0/10.\n\nDont ever link your account to any platform, it will mess yours, and youll never see your Character again.\n\nDay 1 player, Day 1 Character lost. Steam has no support for Accounts like this, OH will always says ask Steam first. And not even reading their Email reports.\n\nWorst Customer service ever.  I wont recommend this game anymore.",
-                  "truncated": false,
-                  "minutes_at_review": 170514
-                },
-                {
-                  "recommendationid": "230414920",
-                  "hours_at_review": 112.1,
-                  "voted_up": true,
-                  "date": "2026-07-13",
-                  "review_text": "This game would be more better with Achievements , and the ability to transfer your bought items",
-                  "truncated": false,
-                  "minutes_at_review": 6725
+                  "date": "2026-10-31",
+                  "review_text": "The new scenario, Isles of the Abyss, has all the worst game mechanics you can think of all on a single map. It's not fun, it's an annoying slog. The rest of the game is now balanced around ridiculous min-max, flavour of the month weapon builds where you need specific blueprints with specific mods with specific buffs whilst having your character constantly jumping up and down like an idiot to maintain the buff whilst you kill stuff.",
+                  "truncated": false
                 }
               ]
             }
           ]
         }
       ],
+      "single_points": [
+        {
+          "point_id": "one-7c53ced9",
+          "text": "One reviewer says there are still key binds that cannot be changed.",
+          "theme": "difficulty",
+          "citation": {
+            "recommendationid": "239060736",
+            "hours_at_review": 152.7,
+            "minutes_at_review": 9164,
+            "voted_up": false,
+            "date": "2026-11-01",
+            "review_text": "So i re-downloaded the game to give it another try and there is still key binds that cannot be changed? WTF... I'm a rare breed and i don't use WASD so this game is still unplayable for me. E and F are not changeable, but why?\n\nAI Response\n\nThe game won’t let you.Once Human has a bunch of hard-locked keys/actions that cannot be rebound (or even cleared). When you try to assign a key that is reserved by one of those, you get exactly this error:Shortcut conflicts with the Change Print Right key (cannot be changed).“Change Print Right” is one of those protected/locked bindings (the name is almost certainly a bad translation of whatever the original Chinese label is). The game treats it as untouchable, so any key currently tied to it (or that it claims) is blocked from being used for anything else.This is a long-standing complaint. A lot of people run into the same wall with other locked actions (Deviation Control on E is the most infamous, but there are others). The rebind system is incomplete",
+            "truncated": false
+          }
+        }
+      ],
       "sourcing": {
         "level": "baseline",
         "triggers": [],
-        "cited_reviews": 11,
-        "cited_recommend": 7,
-        "divergence_p": 0.035,
+        "cited_reviews": 6,
+        "cited_recommend": 3,
+        "divergence_p": 0.0167,
         "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
       }
     }
   ],
   "footer": {
-    "pool_n": 1267,
-    "steam_total_reviews": 86852,
+    "pool_n": 1414,
+    "steam_total_reviews": 96230,
     "cohort_count": 4,
     "basis": "pre-quota pool swept at ingestion (a sample of Steam, not a census)"
-  },
-  "art": {
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2139460/c18b08a2f93dec32fcc5fa71bc2da44ee42de1f0/header.jpg?t=1786675226",
-    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2139460/71f8ca678f3eb4f9ac609603cefc02216cabcdb1/capsule_231x87.jpg?t=1786675226",
-    "grid": "https://cdn2.steamgriddb.com/grid/054308fd84875f427cc68960078067fa.png"
   }
 }

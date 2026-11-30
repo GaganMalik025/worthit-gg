@@ -1,51 +1,61 @@
 {
   "appid": "3354750",
   "game_name": "skate.",
-  "generated_at": "2026-08-12T10:35:32Z",
+  "generated_at": "2026-11-30T02:59:02Z",
+  "claims_verified": true,
+  "art": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3354750/79c5a87b61a396cc6e6b69e3a083727f175dea83/header.jpg?t=1781202372",
+    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3354750/29e9d8f346701c260386e70fb0b17f222ad1bd5c/capsule_231x87.jpg?t=1781202372",
+    "grid": "https://cdn2.steamgriddb.com/grid/ae5faa628a6b0ea7c4d6a322638184ce.png"
+  },
   "model": {
     "extraction": "gemini-3.5-flash-lite",
     "synthesis": "gemini-3.5-flash-lite"
   },
+  "cost": {
+    "model_calls": 12,
+    "basis": "gemini requests charged to this appid on this quota day, on the machine that generated it. equals this run's cost on a fresh CI runner; a same-day regeneration on a dev machine accumulates. pipeline diagnostic - never rendered."
+  },
   "verdict": {
     "word": "Wait",
-    "tagline": "Rough lines and heavy paywalls - check back later for a smoother ride.",
+    "tagline": "Smooth skateboarding hindered by heavy technical issues and aggressive monetization.",
     "for_you_if": [
-      "you want to skate with friends regardless of hurdles",
-      "you can look past missing franchise features"
+      "you want a sandbox skating experience",
+      "you enjoy community modding"
     ],
     "not_for_you_if": [
-      "you will not install a third-party launcher",
-      "you need stable performance without random crashes",
-      "you object to paywalled map areas"
+      "you need stable performance without crashes",
+      "you want to avoid mandatory online accounts",
+      "you object to microtransactions"
     ]
   },
   "split_bar": [
     {
       "bucket": "refund_window",
       "label": "<2h refund window",
-      "pool_n": 108,
-      "pct_positive": 28.7,
+      "pool_n": 100,
+      "pct_positive": 37.0,
       "muted": false
     },
     {
       "bucket": "early",
       "label": "2-20h",
-      "pool_n": 655,
-      "pct_positive": 73.0,
+      "pool_n": 642,
+      "pct_positive": 85.0,
       "muted": false
     },
     {
       "bucket": "mid",
       "label": "20-100h",
-      "pool_n": 388,
-      "pct_positive": 61.6,
+      "pool_n": 365,
+      "pct_positive": 83.6,
       "muted": false
     },
     {
       "bucket": "veteran",
       "label": "100h+",
-      "pool_n": 108,
-      "pct_positive": 62.0,
+      "pool_n": 93,
+      "pct_positive": 87.1,
       "muted": false
     }
   ],
@@ -54,50 +64,60 @@
       "flag_id": "cohort_divergence",
       "type": "segmentation",
       "direction": null,
-      "shape": "rise_then_fall",
-      "sentence": "Sentiment rises past the initial phase before leveling off as core content and monetization complaints settle in.",
+      "shape": "monotonic_increase",
+      "sentence": "Positive sentiment increases sharply after the initial playtime window before stabilizing.",
       "evidence": {
         "sequence": [
           {
             "cohort": "refund_window",
             "label": "under 2 hours",
-            "pct_positive": 28.7,
-            "pool_n": 108
+            "pct_positive": 37.0,
+            "pool_n": 100
           },
           {
             "cohort": "early",
             "label": "2-20 hours",
-            "pct_positive": 73.0,
-            "pool_n": 655
+            "pct_positive": 85.0,
+            "pool_n": 642
           },
           {
             "cohort": "mid",
             "label": "20-100 hours",
-            "pct_positive": 61.6,
-            "pool_n": 388
+            "pct_positive": 83.6,
+            "pool_n": 365
           },
           {
             "cohort": "veteran",
             "label": "over 100 hours",
-            "pct_positive": 62.0,
-            "pool_n": 108
+            "pct_positive": 87.1,
+            "pool_n": 93
           }
         ],
-        "shape": "rise_then_fall",
+        "shape": "monotonic_increase",
         "low_cohort": "refund_window",
         "low_cohort_label": "under 2 hours",
-        "low_pct_positive": 28.7,
-        "low_pool_n": 108,
-        "high_cohort": "early",
-        "high_cohort_label": "2-20 hours",
-        "high_pct_positive": 73.0,
-        "high_pool_n": 655,
-        "gap_pts": 44.3,
-        "peak_cohort": "early",
-        "peak_pct_positive": 73.0,
-        "post_peak_low_cohort": "mid",
-        "post_peak_low_pct_positive": 61.6,
-        "drop_after_peak_pts": 11.4
+        "low_pct_positive": 37.0,
+        "low_pool_n": 100,
+        "high_cohort": "veteran",
+        "high_cohort_label": "over 100 hours",
+        "high_pct_positive": 87.1,
+        "high_pool_n": 93,
+        "gap_pts": 50.1
+      }
+    },
+    {
+      "flag_id": "recency_shift",
+      "type": "recency",
+      "direction": "improved",
+      "shape": null,
+      "sentence": "Recent reviews show higher positivity compared to the historical lifetime average.",
+      "evidence": {
+        "recent_pool_pct_positive": 80.8,
+        "recent_pool_n": 1200,
+        "recent_window_days": 365,
+        "steam_lifetime_pct_positive": 64.6,
+        "steam_total_reviews": 63933,
+        "delta_pts": 16.2
       }
     }
   ],
@@ -106,279 +126,47 @@
       "bucket": "refund_window",
       "label": "<2h refund window",
       "hours_range": "under 2 hours",
-      "pool_n": 108,
-      "pct_positive": 28.7,
+      "pool_n": 100,
+      "pct_positive": 37.0,
       "muted": false,
       "n_note": null,
-      "summary": "Technical hurdles block entry with broken controller inputs, startup crashes, and mandatory account links, alongside early progression blocks and heavy monetization.",
+      "summary": "Early players face immediate roadblocks including input issues, forced account creation, anti-cheat barriers, and performance bugs.",
       "themes": [
-        {
-          "theme": "performance",
-          "claims": [
-            {
-              "claim_id": "ref-cd649a",
-              "claim": "The game encounters technical issues with controller inputs, including controls randomly switching between keyboard and gamepad or failing to detect controllers entirely.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 4
-              },
-              "citations": [
-                {
-                  "recommendationid": "232108329",
-                  "hours_at_review": 0.5,
-                  "voted_up": false,
-                  "date": "2026-08-05",
-                  "review_text": "Most my time on this game was done on Xbox i tried it on PC and the controls kept bouncing from keyboard to comptroller. I had unplug my mouse and keyboard to make it stop, which is why I didn't play much on steam. If you wanna play skate, just install skate 3 and have an amazing experience. EA is an awful company and wanted to roll out a grubby cash grab with no real skaters or good music. This game is just to grow the shareholders profits. The locked waypoints are awful and hand holding is overwhelming. No thank you 0 out of 10.",
-                  "truncated": false,
-                  "minutes_at_review": 32
-                },
-                {
-                  "recommendationid": "231703446",
-                  "hours_at_review": 1.6,
-                  "voted_up": false,
-                  "date": "2026-07-30",
-                  "review_text": "Tons of problems cant find friends but noti shows they come online the controller disconnects acting like im using keybaord and not detecting the controller lag in the menu im using a top of the line pc and it feels worse than using an xbox.. game would be dope but the devs are behind.... I want to love this game i really do..... Do not recommend......",
-                  "truncated": false,
-                  "minutes_at_review": 93
-                },
-                {
-                  "recommendationid": "231539616",
-                  "hours_at_review": 0.5,
-                  "voted_up": false,
-                  "date": "2026-07-28",
-                  "review_text": "Terrible game I tried playing using an xbox remote \ntutorial says use L and A to run up wall turns out its L and RB and then it says press Y to get on skateboard and I pressed everything and can't even get on the skateboard its a terribly broken game wait months or years till they fix these awful bugs its currently unplayable on PC",
-                  "truncated": false,
-                  "minutes_at_review": 28
-                },
-                {
-                  "recommendationid": "230006915",
-                  "hours_at_review": 0.3,
-                  "voted_up": false,
-                  "date": "2026-07-09",
-                  "review_text": "Terrible I can't even play with a controller",
-                  "truncated": false,
-                  "minutes_at_review": 20
-                }
-              ]
-            },
-            {
-              "claim_id": "ref-7e1e26",
-              "claim": "Reviewers experience the game freezing on startup or getting stuck on loading screens.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 4
-              },
-              "citations": [
-                {
-                  "recommendationid": "231553712",
-                  "hours_at_review": 0.8,
-                  "voted_up": false,
-                  "date": "2026-07-29",
-                  "review_text": "I've played for 47 minutes total, frozen 3 times already. EA is genuinely a death sentence to every game under its banner. That is all.",
-                  "truncated": false,
-                  "minutes_at_review": 47
-                },
-                {
-                  "recommendationid": "231121532",
-                  "hours_at_review": 1.4,
-                  "voted_up": false,
-                  "date": "2026-07-23",
-                  "review_text": "game crashes pc every other time it boots and when it finally does im forever stuck on a loading screen",
-                  "truncated": false,
-                  "minutes_at_review": 86
-                },
-                {
-                  "recommendationid": "230648909",
-                  "hours_at_review": 1.7,
-                  "voted_up": false,
-                  "date": "2026-07-17",
-                  "review_text": "horrible game, 9 out of 10 times the game just black screens on startup , yet the worst part is that i got an apparent soft lock inside the game on the purchasing product boxes \"quest\" and i still haven't found a fix to the issue. the old games are way better. Its myfault tho for thinking an EA game would work lol , dont waste your time on this garbage",
-                  "truncated": false,
-                  "minutes_at_review": 103
-                },
-                {
-                  "recommendationid": "229726760",
-                  "hours_at_review": 0.3,
-                  "voted_up": false,
-                  "date": "2026-07-05",
-                  "review_text": "FIX THIS PLAESE!!!!!!\nThis game refuses to start once you open the game, you hit start and it sits on the loading screen for an hour, if you close the game to re-open the game it freezes and have to force shutdown my pc.\nfix this soon because i'm sick of dealing with this.",
-                  "truncated": false,
-                  "minutes_at_review": 16
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "theme": "access",
-          "claims": [
-            {
-              "claim_id": "ref-879673",
-              "claim": "Reviewers report being blocked from playing by kernel-level anti-cheat software or third-party tool conflicts.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 4
-              },
-              "citations": [
-                {
-                  "recommendationid": "231747158",
-                  "hours_at_review": 0.8,
-                  "voted_up": false,
-                  "date": "2026-07-31",
-                  "review_text": "crashing 6950xt pc constantly, repairing the anticheat did bupkis, so long",
-                  "truncated": false,
-                  "minutes_at_review": 49
-                },
-                {
-                  "recommendationid": "231733629",
-                  "hours_at_review": 0.2,
-                  "voted_up": false,
-                  "date": "2026-07-31",
-                  "review_text": "Literally unplayable, no really it doesn't start because of this --> \"rewasd - discsoftltd (daemon tools)\" if you see this pop up, just uninstall, no matter what software you end task on connected to daemon tools, this will NEVER work\n\n(allowing comments because if you have any idea how to fix this, that'd be great)\n\nEdit: and yes i disabled all daemon drivers and any tasks to do with it on task manager, still getting error messages",
-                  "truncated": false,
-                  "minutes_at_review": 14
-                },
-                {
-                  "recommendationid": "231507625",
-                  "hours_at_review": 0.1,
-                  "voted_up": false,
-                  "date": "2026-07-28",
-                  "review_text": "Can't even play the game, a controller is required, but the Anti-cheat prevents you from using a virtual controller like DS4...you can't even play with a Keyboard and Mouse because they aren't supported, you can't go past the start screen without a controller.\nYou guys couldn't even be bothered to provide Keyboard and Mouse support if you're going to prevent people from using Virtual controllers. I don't even know how that constitutes as cheating....\nAnd then there's the Kernel level Anti-cheat that can only be uninstalled manually, just.....wow. I've got a lot to say about that, but, that's just really annoying",
-                  "truncated": false,
-                  "minutes_at_review": 6
-                },
-                {
-                  "recommendationid": "230261873",
-                  "hours_at_review": 0.2,
-                  "voted_up": false,
-                  "date": "2026-07-12",
-                  "review_text": "Not sure why EA has an anti cheat on this game as its single player it just blocks Linux for no good reason enable the damn thing already",
-                  "truncated": false,
-                  "minutes_at_review": 13
-                }
-              ]
-            },
-            {
-              "claim_id": "ref-501fda",
-              "claim": "The game requires an EA account to log in and play.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "230954948",
-                  "hours_at_review": 0.5,
-                  "voted_up": false,
-                  "date": "2026-07-21",
-                  "review_text": "Has Anti-Cheat. Must have EA account to log in. EA sucks and Skating is dead.",
-                  "truncated": false,
-                  "minutes_at_review": 28
-                },
-                {
-                  "recommendationid": "229425183",
-                  "hours_at_review": 0.1,
-                  "voted_up": false,
-                  "date": "2026-07-02",
-                  "review_text": "This game wont even let me in because EA makes you use the email that is linked to the steam account and i don't have access to that",
-                  "truncated": false,
-                  "minutes_at_review": 6
-                }
-              ]
-            },
-            {
-              "claim_id": "ref-07a20e",
-              "claim": "The game features an always-online connection where other players cannot be turned off.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "232427578",
-                  "hours_at_review": 0.7,
-                  "voted_up": false,
-                  "date": "2026-08-09",
-                  "review_text": "map is oversized, boring and flat. always online, can't turn off other players. runs absolutely terribly on my laptop, even on minimum; this computer has no problems running helldivers 2 or cyberpunk 2077, even if i have to turn down some settings, and it's kind of insane that emulating the ps3 to play skate 3 gives me a smoother experience than this, with the added benefit of good level design and being able to play without a bunch of nametags floating all over my screen",
-                  "truncated": false,
-                  "minutes_at_review": 43
-                },
-                {
-                  "recommendationid": "230251104",
-                  "hours_at_review": 0.8,
-                  "voted_up": false,
-                  "date": "2026-07-11",
-                  "review_text": "EA ruined skate, made this into a buggy, forced MMO crossplay that does nothing but make the game more difficult and buggy for everyone else. They took skate culture out of the game, and turned the story into a tutorial to explain to skaters what a skateboard is. Horrible, possibly the worst game I ever played and I loved Skate 3.",
-                  "truncated": false,
-                  "minutes_at_review": 45
-                }
-              ]
-            }
-          ]
-        },
         {
           "theme": "difficulty",
           "claims": [
             {
-              "claim_id": "ref-67ebc6",
-              "claim": "Reviewers encounter progression-blocking soft locks during the tutorial and introductory purchase quests.",
-              "citation_verdict": "negative",
+              "claim_id": "ref-5d27a6",
+              "claim": "Reviewers report that the game requires a controller to play and fails to accept inputs from certain controller software setups.",
+              "citation_verdict": "mixed",
               "citation_split": {
-                "positive": 0,
-                "negative": 4
+                "positive": 1,
+                "negative": 1
               },
               "citations": [
                 {
-                  "recommendationid": "230648909",
-                  "hours_at_review": 1.7,
-                  "voted_up": false,
-                  "date": "2026-07-17",
-                  "review_text": "horrible game, 9 out of 10 times the game just black screens on startup , yet the worst part is that i got an apparent soft lock inside the game on the purchasing product boxes \"quest\" and i still haven't found a fix to the issue. the old games are way better. Its myfault tho for thinking an EA game would work lol , dont waste your time on this garbage",
-                  "truncated": false,
-                  "minutes_at_review": 103
+                  "recommendationid": "240810028",
+                  "hours_at_review": 1.2,
+                  "minutes_at_review": 70,
+                  "voted_up": true,
+                  "date": "2026-11-22",
+                  "review_text": "I really like this game, the huge thing is that this game is absolutely free. For a free game, i'd say it's very entertaining and you do a lot of cool things in this game. It's very realistic as well. Sadly it requires you to have a controller, if you indeed have one, then i would recommend you to try it and have fun.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "230563580",
-                  "hours_at_review": 0.5,
+                  "recommendationid": "240053997",
+                  "hours_at_review": 0.3,
+                  "minutes_at_review": 16,
                   "voted_up": false,
-                  "date": "2026-07-15",
-                  "review_text": "It froze on the first store \"product pack\" screen when you make your first purchase (which was still part of the tutorial introducing the game to you) where it says \"processing purchase\" and never completed. I couldn't even continue skating in peace and had to quit the game. lol classic Electronic Arts.",
-                  "truncated": false,
-                  "minutes_at_review": 32
-                },
-                {
-                  "recommendationid": "229554901",
-                  "hours_at_review": 0.6,
-                  "voted_up": false,
-                  "date": "2026-07-04",
-                  "review_text": "Game froze on a blackscreen in the tutorial, alt-f4'ing kept bringing me to my character standing at a mission marker unable to move. Also the game would never open in fullscreen",
-                  "truncated": false,
-                  "minutes_at_review": 36
-                },
-                {
-                  "recommendationid": "229375087",
-                  "hours_at_review": 1.0,
-                  "voted_up": false,
-                  "date": "2026-07-02",
-                  "review_text": "15 minutes into game and already softlocked by a progression glitch. Dog water",
-                  "truncated": false,
-                  "minutes_at_review": 62
+                  "date": "2026-11-12",
+                  "review_text": "> install and try the new skate\n> it's free, so no loss if it sucks\n> \"This game only plays with a controller\"\n> Connect controller\n> \"EA Javelin will refuse to let this game run as long as VirtualController is active\"\n> Close virtual controller software\n> Game opens, a bit of waiting\n> Controller input not working\n> Gatekept out of game I can't play because I can't use my virtual controller software\n\nI feel that there should be certain exceptions to Steam's \"fifteen minutes before you can make a review\" rule for games like this. If a game does not work out of the box, without a big asterik, either the developer should disclose this, or they should properly support a basic feature. Javelin is a horrible anti-cheat that shuts down an alternative just because it could be used to macro.\n\nI wouldn't need to macro if it worked out of the box, would I? I wouldn't need to macro if this game worked in wireless like GTA V, would it? I wouldn't need to macro if Steam Input bypassed this problem, would i?\n\n\nWho the fuck keeps supporting and updating Javelin? It's a skating game, if you're going to block a virtual controller then at least incentivise me to not need one. Stop sticking this anti-cheat on games with half baked controller support, or better yet, fix your game!",
+                  "truncated": false
                 }
               ]
-            }
-          ]
-        },
-        {
-          "theme": "content",
-          "claims": [
+            },
             {
-              "claim_id": "ref-e357f3",
-              "claim": "Reviewers describe the open world as oversized, flat, and lacking in skateable terrain.",
+              "claim_id": "ref-e67461",
+              "claim": "Reviewers describe the tutorial as unskippable and excessively long.",
               "citation_verdict": "negative",
               "citation_split": {
                 "positive": 0,
@@ -386,22 +174,22 @@
               },
               "citations": [
                 {
-                  "recommendationid": "232427578",
-                  "hours_at_review": 0.7,
+                  "recommendationid": "240715004",
+                  "hours_at_review": 0.9,
+                  "minutes_at_review": 55,
                   "voted_up": false,
-                  "date": "2026-08-09",
-                  "review_text": "map is oversized, boring and flat. always online, can't turn off other players. runs absolutely terribly on my laptop, even on minimum; this computer has no problems running helldivers 2 or cyberpunk 2077, even if i have to turn down some settings, and it's kind of insane that emulating the ps3 to play skate 3 gives me a smoother experience than this, with the added benefit of good level design and being able to play without a bunch of nametags floating all over my screen",
-                  "truncated": false,
-                  "minutes_at_review": 43
+                  "date": "2026-11-21",
+                  "review_text": "Tutorial is over 1h for a sandbox game.. Selecting that you have played SKATE 3 means nothing apparently.\nCan't join a lobby with your friends.. \nL slop from EA again, I don't recommend this.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "227051380",
-                  "hours_at_review": 1.9,
+                  "recommendationid": "238207185",
+                  "hours_at_review": 0.6,
+                  "minutes_at_review": 38,
                   "voted_up": false,
-                  "date": "2026-06-02",
-                  "review_text": "This game has developed in such a weird way, and I haven't kept up with it because everytime I try to play this game I'm compelled to log off and play something else. \n\nPlaying the mini-games isn't fun, not only are they all repetitive, most of the time the assists & magnetisation make it impossible or really annoying to complete. They have fixed some of these missions issues, but the problem presists in the open world with rails and ledges. It's hard to get a flow in this game when the world is just not that skateable.\nAnother gripe I have is the bowls, quarter pipes, and vert ramps being so small. It's hard to skate on a lot of these structures, most of it doesn't even go well together. Why give me a pool to skate in and make the walls super shallow so I gain no speed? \nThere's a lot of different areas to explore and skate especially with climbing & whatnot, but moving around the map on the board and trying to just have fun along the way is so difficult. \n\nI don't think I'll be playing this game anytime soon again, not until I see genuine improvement in content given to the player rather than a price-tag to open up features that were included when you bought the game \"but we're moving to a free-to-play model\". No more subscriptions, no more battlepasses. I'm done with it.",
-                  "truncated": false,
-                  "minutes_at_review": 113
+                  "date": "2026-10-21",
+                  "review_text": "this game was amazing when i first played on xbox but i redownloaded on computer and the tutorial is 2 hours long and 99% of the stuff has 0 to do with the actual game. you cannot skip it either. i refuse to play through that bs. thanks for being a huge disappointment.",
+                  "truncated": false
                 }
               ]
             }
@@ -411,108 +199,199 @@
           "theme": "monetization",
           "claims": [
             {
-              "claim_id": "ref-6ff7b3",
-              "claim": "The game features a free-to-play model heavily reliant on microtransactions and paid cosmetics.",
+              "claim_id": "ref-4f460f",
+              "claim": "Reviewers note that the game features a large amount of microtransactions and paid cosmetics.",
               "citation_verdict": "negative",
               "citation_split": {
                 "positive": 0,
-                "negative": 4
+                "negative": 2
               },
               "citations": [
                 {
-                  "recommendationid": "231924197",
-                  "hours_at_review": 0.8,
+                  "recommendationid": "240570135",
+                  "hours_at_review": 0.1,
+                  "minutes_at_review": 8,
                   "voted_up": false,
-                  "date": "2026-08-02",
-                  "review_text": "corporate slop with no skateboarding culture. any skate game before this is generational compared to this. i would rather spend 60 bucks on a great skate 4 game with culture and a teen rating where you can actually get hurt instead of \na free to play game with tons of microtransactions and no actual brands with ANOTHER corporation in-game thats just ea trying to get an e for everyone age rating.",
-                  "truncated": false,
-                  "minutes_at_review": 47
+                  "date": "2026-11-19",
+                  "review_text": "it brings the bare minimum but as always EA just shits in your hands and makes a total slop. I have 30 hours on playstation and every 10 minutes I got reminded how bad the game really is. the cosmetics that 99% of which costs money are the only thing that is being taken care off. after 1 year literally nothing got better. the poor control scheme and poor control concistency is just as bad as it was +1 year ago. EA is just a slop machine as it was for the pat 10 years. this aslo goes for battlefield\nEDIT: every character is soulless and more annoying then anyhting else. and you are more likely to press the skip button more then actually skate. I really tried enjoying the game but cant. play any other skate game please",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "231781591",
-                  "hours_at_review": 1.8,
+                  "recommendationid": "238290045",
+                  "hours_at_review": 1.6,
+                  "minutes_at_review": 95,
                   "voted_up": false,
-                  "date": "2026-08-01",
-                  "review_text": "Garbage mobile game style monetization and a squeaky clean \"E for everyone\" style for a skateboarding game. Took them a YEAR to finally get a pro in the game and its mainly just his voice for the X-Games event that is sooo lackluster.",
-                  "truncated": false,
-                  "minutes_at_review": 107
-                },
-                {
-                  "recommendationid": "231275694",
-                  "hours_at_review": 1.8,
-                  "voted_up": false,
-                  "date": "2026-07-25",
-                  "review_text": "probably the worst skate game i've ever played. looks fun with lots of places to explore, none of them is fun, everything falls short pretty quickly. game is clunky, buggy and filled with micro transactions.",
-                  "truncated": false,
-                  "minutes_at_review": 105
-                },
-                {
-                  "recommendationid": "230446998",
-                  "hours_at_review": 1.2,
-                  "voted_up": false,
-                  "date": "2026-07-14",
-                  "review_text": "for any one who actually skates that wants to play this id say its not worth it, its a smear of what skate used to be and every actual brand is locked behind a pay wall, i shouldent have to pay 5 bucks so i can have a girl deck and i understand its free to pay but anyone with a sense of self worth would rather pay 60 bucks for a game with options compared to shilling out money just so your character can look like somthing youd wear (not even gonna talk about buggy controls bc its early acess so i get why feedback might be bad but the pay to dress part is what really needs to be adressed",
-                  "truncated": false,
-                  "minutes_at_review": 75
+                  "date": "2026-10-22",
+                  "review_text": "The cons certainly outweigh the pros! hhhhmmmmm where to start? \r\n\r\nThe game will quite literally ask you if you like skateboarding upon starting? what kind of game needs to ask you if you enjoy the subject the game is about? Its a skateboarding game for skateboarding hello?........ \r\n\r\nIf your returning from previous 'skate' titles youll be absolutey dumbfounded by the stupidity of everything within the game! E.G\r\n\r\n- Payed cosmetics? , Why is this allowed. Never happend before + plus very limited stock through skate equipment to clothing. $25 for a irrelavent isaac costume from deadsplace WOW! shoes minimum $7 \r\nits just a smack in the face! total items is prob 70 pieces all payed for \r\n(just to mention again! why am i paying real money for something that doesnt actually exist!) cmon guys use ya noggin!\r\n\r\n- Physics, if you can skate in real life, youll get aggravated very quicky! no realism, but also not to the point of 'session' not the same feeling as previous titles with included modes/options like 'Hardcore' but another factor that may help anger you is the very poor quality to details in movement, something as simple as pushing, popping tricks or pumping in ramps/vert!, trust me if you go up a quater pipe head on and kickturn youll understand exactly what im trying to say. I would aslo like to mention that the next example will tie in directly\r\n\r\n- Art style, This section is somewhat arguable? BUT for me its a hard NO! why do all the playermodels look like nintendo 'wii, mii\" characters, its a large downside for me, as it makes everything seem child like? not to mention all the squiggly lines and drawings in the u.i to look cute. Not being able to customise your playermodel facial features or body features is a complete downgraded. zero freedom in apperance is a no go in a skateboarding game!\r\n\r\n-Gameplay (online), Yes you can only play this game online! no other possible way apart from mods! \r\nwhy is this bad? if you do not have a good pc/system or fast int…",
+                  "truncated": true
                 }
               ]
             },
             {
-              "claim_id": "ref-1f2055",
-              "claim": "Reviewers report that the game includes microtransactions and paid cosmetics.",
-              "citation_verdict": "negative",
+              "claim_id": "ref-894c74",
+              "claim": "Reviewers state that map areas and gameplay content require payment.",
+              "citation_verdict": "mixed",
               "citation_split": {
-                "positive": 0,
-                "negative": 4
+                "positive": 1,
+                "negative": 1
               },
               "citations": [
                 {
-                  "recommendationid": "231924197",
+                  "recommendationid": "242440323",
+                  "hours_at_review": 1.6,
+                  "minutes_at_review": 96,
+                  "voted_up": true,
+                  "date": "2026-11-28",
+                  "review_text": "Gameplay is really good imo although the constant cutscenes sometimes can get pretty anoying.\nArt design is pretty meh and most of the cool stuff is not free and some maps also require payment which is an L. But I mean, what else do you expect from EA.\nMusic is good and pretty chills, what is really fucking annoying is that it constantly pauses and I have to unpause it constantly.\nRegardless of the downsides I really enjoy the game and would defenitely recommend it if you're looking for a game to boot up on a chill friday afternoon and just vibe, maybe its because its my first skating game but it genuenly spiked some interest into skating games for me.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "238906557",
+                  "hours_at_review": 1.1,
+                  "minutes_at_review": 67,
+                  "voted_up": false,
+                  "date": "2026-10-30",
+                  "review_text": "Only good thing is the gameplay.\nCan be fun if you look past the horrible art design and all the classic free to play microtransaction bullsh*t.\nAlso they promised they would not paywall gameplay content like maps and they already broke that promise even before the game left early access.",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "theme": "performance",
+          "claims": [
+            {
+              "claim_id": "ref-108d3b",
+              "claim": "Reviewers report lengthy load times when starting or playing the game.",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 0,
+                "negative": 2
+              },
+              "citations": [
+                {
+                  "recommendationid": "241001387",
+                  "hours_at_review": 1.9,
+                  "minutes_at_review": 114,
+                  "voted_up": false,
+                  "date": "2026-11-23",
+                  "review_text": "Game is ass. Takes way too fucking long to load.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240829256",
+                  "hours_at_review": 1.7,
+                  "minutes_at_review": 103,
+                  "voted_up": false,
+                  "date": "2026-11-23",
+                  "review_text": "my god, my not even two hours playing this game were pure torture.\n\nspent more time skipping dialogue from unlikeable and insufferable DEI hires with the most lazy voice acting I've ever heard, than actually skating.\n\nthe load times are insane for a game in 2026. the art style is so fucking jarring and inconsistent. it doesn't even FEEL remotely like a skate game. even for free I don't want this shit.\n",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "ref-6c967f",
+              "claim": "Reviewers describe the game as running in a slow motion state on PC.",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 0,
+                "negative": 2
+              },
+              "citations": [
+                {
+                  "recommendationid": "239798919",
+                  "hours_at_review": 1.1,
+                  "minutes_at_review": 63,
+                  "voted_up": false,
+                  "date": "2026-11-09",
+                  "review_text": "Game runs on slow motion, this isn't the matrix!",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "239238602",
                   "hours_at_review": 0.8,
+                  "minutes_at_review": 46,
                   "voted_up": false,
-                  "date": "2026-08-02",
-                  "review_text": "corporate slop with no skateboarding culture. any skate game before this is generational compared to this. i would rather spend 60 bucks on a great skate 4 game with culture and a teen rating where you can actually get hurt instead of \na free to play game with tons of microtransactions and no actual brands with ANOTHER corporation in-game thats just ea trying to get an e for everyone age rating.",
-                  "truncated": false,
-                  "minutes_at_review": 47
-                },
+                  "date": "2026-11-03",
+                  "review_text": "This game, on minimum, low, medium, high, ultra, and custom settings plays in what feels like a painful slow motion versus the console version. I'm pretty disappointed.",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "theme": "access",
+          "claims": [
+            {
+              "claim_id": "ref-4b4844",
+              "claim": "Reviewers note that the game requires users to create or sign into an EA account.",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 0,
+                "negative": 2
+              },
+              "citations": [
                 {
-                  "recommendationid": "231275694",
-                  "hours_at_review": 1.8,
-                  "voted_up": false,
-                  "date": "2026-07-25",
-                  "review_text": "probably the worst skate game i've ever played. looks fun with lots of places to explore, none of them is fun, everything falls short pretty quickly. game is clunky, buggy and filled with micro transactions.",
-                  "truncated": false,
-                  "minutes_at_review": 105
-                },
-                {
-                  "recommendationid": "230446998",
-                  "hours_at_review": 1.2,
-                  "voted_up": false,
-                  "date": "2026-07-14",
-                  "review_text": "for any one who actually skates that wants to play this id say its not worth it, its a smear of what skate used to be and every actual brand is locked behind a pay wall, i shouldent have to pay 5 bucks so i can have a girl deck and i understand its free to pay but anyone with a sense of self worth would rather pay 60 bucks for a game with options compared to shilling out money just so your character can look like somthing youd wear (not even gonna talk about buggy controls bc its early acess so i get why feedback might be bad but the pay to dress part is what really needs to be adressed",
-                  "truncated": false,
-                  "minutes_at_review": 75
-                },
-                {
-                  "recommendationid": "229518065",
+                  "recommendationid": "239923056",
                   "hours_at_review": 0.2,
+                  "minutes_at_review": 11,
                   "voted_up": false,
-                  "date": "2026-07-03",
-                  "review_text": "remember when we were told we would only pay for cosmetics. i defended this microTRANSaction farm but not anymore",
-                  "truncated": false,
-                  "minutes_at_review": 12
+                  "date": "2026-11-11",
+                  "review_text": "i have genuinly never played a game that has mad me so infureated as this game has first of if ur bored and u want a skating game go look some where else cause trust me this aint it you do NOT want to play this game if u have seen this game on something and thought it looks good sorry to say but you wont have a fun time on this bullshit cause guess what THIS FUCKING GAME IS MADE BY EA and if u dont know who they are consider your self lucky cause not only is it the worlds second greediest game company its also the worlds most famos horrible game company cause they cant even make a origanal thing all they want is money and well that really shows when you look at how much dlcs there are. if u do know EA then well you know how their games are so yeah stay away from this mess cause it is shit... if you are wondering what made me this pissed of given the fact its free and the fact i only have a few mins on it well its because it only took two things for me to for once ever make a genuin review of a game that has me actually crashing out and those two things are first off the game crashes 24/7 its a EA game get used to it secondly its a EA game so that means u need to create a account or sign into one which was when i lost it cause it took me 18 game crashes for me to finally figure out that i need to do that bullshit and i dont know about you but signing into EA is genuinly the most infureating thing literally ever as signing in to most things are and by the way we all know how EA servers are so i cant be bothered to go any further cause if its made by EA its not worth it the only good thing they have made in the past 19 years was spore but they compleatly abandoned that many many years ago so yea  in summary i hope you seeing this review made you realise that you should NOT ever get this game unless you want to have a bad time...",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "238243975",
+                  "hours_at_review": 0.1,
+                  "minutes_at_review": 7,
+                  "voted_up": false,
+                  "date": "2026-10-21",
+                  "review_text": "1 connect the gamepad or gtfo\n2 create ea account or gtfo\n3 combine steam and ea or grfo\n\ntoo much EA. GTFO to you better screw and delete this game if you not tolerate steam users and those who played THPS 1-2-3-4-5 all their life",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "ref-d322bf",
+              "claim": "Reviewers state that the game uses kernel-level anti-cheat software which blocks Linux compatibility and virtual controllers.",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 0,
+                "negative": 2
+              },
+              "citations": [
+                {
+                  "recommendationid": "240053997",
+                  "hours_at_review": 0.3,
+                  "minutes_at_review": 16,
+                  "voted_up": false,
+                  "date": "2026-11-12",
+                  "review_text": "> install and try the new skate\n> it's free, so no loss if it sucks\n> \"This game only plays with a controller\"\n> Connect controller\n> \"EA Javelin will refuse to let this game run as long as VirtualController is active\"\n> Close virtual controller software\n> Game opens, a bit of waiting\n> Controller input not working\n> Gatekept out of game I can't play because I can't use my virtual controller software\n\nI feel that there should be certain exceptions to Steam's \"fifteen minutes before you can make a review\" rule for games like this. If a game does not work out of the box, without a big asterik, either the developer should disclose this, or they should properly support a basic feature. Javelin is a horrible anti-cheat that shuts down an alternative just because it could be used to macro.\n\nI wouldn't need to macro if it worked out of the box, would I? I wouldn't need to macro if this game worked in wireless like GTA V, would it? I wouldn't need to macro if Steam Input bypassed this problem, would i?\n\n\nWho the fuck keeps supporting and updating Javelin? It's a skating game, if you're going to block a virtual controller then at least incentivise me to not need one. Stop sticking this anti-cheat on games with half baked controller support, or better yet, fix your game!",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "238975913",
+                  "hours_at_review": 0.8,
+                  "minutes_at_review": 45,
+                  "voted_up": false,
+                  "date": "2026-10-31",
+                  "review_text": "This game is a wonderful addition to the skate franchise, but it's extremely upsetting that it won't run on Linux. This game should NOT require KERNAL LEVEL ANTICHEAT to play a non-competitive skating game. It's way too overkill for this game, and a clear violation of user privacy and consumer rights. Just because you don't want to pay for server-side anticheat does NOT mean it should be forced onto the consumer. I expect much better.",
+                  "truncated": false
                 }
               ]
             }
           ]
         }
       ],
+      "single_points": [],
       "sourcing": {
         "level": "baseline",
         "triggers": [],
-        "cited_reviews": 25,
-        "cited_recommend": 0,
-        "divergence_p": 0.000212,
+        "cited_reviews": 15,
+        "cited_recommend": 2,
+        "divergence_p": 0.045,
         "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
       }
     },
@@ -520,93 +399,50 @@
       "bucket": "early",
       "label": "2-20h",
       "hours_range": "2-20 hours",
-      "pool_n": 655,
-      "pct_positive": 73.0,
+      "pool_n": 642,
+      "pct_positive": 85.0,
       "muted": false,
       "n_note": null,
-      "summary": "Players find footing despite aggressive monetization and locked content, though technical failures and required account logins remain.",
+      "summary": "Beyond the initial hurdles, players encounter a live service storefront design alongside recurring loading issues and technical bugs.",
       "themes": [
         {
-          "theme": "content",
+          "theme": "difficulty",
           "claims": [
             {
-              "claim_id": "ear-80b372",
-              "claim": "Reviewers report that parts of the game world and locations are locked behind paid passes or purchases.",
+              "claim_id": "ear-2add1c",
+              "claim": "Reviewers report that the tutorial is excessively long and focuses heavily on introducing missions and features.",
               "citation_verdict": "negative",
               "citation_split": {
-                "positive": 0,
-                "negative": 3
+                "positive": 1,
+                "negative": 2
               },
               "citations": [
                 {
-                  "recommendationid": "227082949",
-                  "hours_at_review": 2.7,
+                  "recommendationid": "242637177",
+                  "hours_at_review": 3.2,
+                  "minutes_at_review": 195,
                   "voted_up": false,
-                  "date": "2026-06-03",
-                  "review_text": "The controls are good. That's it.\n\nThere's no culture, no anything really. It's a plastic 'perfect' city, with insanely manufactured skate culture that couldn't be further away from the real. Also, remember that livestream a few years back where on the screen, in all caps, it said, \"NO MAP AREAS LOCKED BEHIND PAYWALL,\" yeah that's a lie. There are now TWO locations you have to buy (as of June 2026), and one of them is the damn tutorial island.\n\nReally wanted this franchise to make a comeback, but this game isn't it.",
-                  "truncated": false,
-                  "minutes_at_review": 163
+                  "date": "2026-11-29",
+                  "review_text": "It's a skate game and 50% of the tutorial seems dedicated to introducing you to premium features. Just get reSkate",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "227093831",
-                  "hours_at_review": 11.3,
+                  "recommendationid": "241747654",
+                  "hours_at_review": 2.8,
+                  "minutes_at_review": 167,
                   "voted_up": false,
-                  "date": "2026-06-03",
-                  "review_text": "Terrible game, 700 pop ups about the skate premium pass. cant play areas of the map without paying! wont remove the way point off my screen showing me the new paid area no matter what i do, and also dosent even show me where my next mission actually is because all the pop ups and locations are paid areas only! whatever fat blue haired lesbian thought that was a good idea obviously dosent even know what a skateboard is because they scared of wood!! Give me back coach franks this is the worst game in the skate series!!!!",
-                  "truncated": false,
-                  "minutes_at_review": 680
+                  "date": "2026-11-25",
+                  "review_text": "the only reson i dont like this game is because of the tutorial that takes 5 blillion years. Especially on why some of the stuff is so hard",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "227132167",
-                  "hours_at_review": 17.1,
-                  "voted_up": false,
-                  "date": "2026-06-04",
-                  "review_text": "What a depressing model for a game. A subscription-style pass for locations, loot boxes for gear. The controls are good and then literally everything else will make you sad.",
-                  "truncated": false,
-                  "minutes_at_review": 1027
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "theme": "access",
-          "claims": [
-            {
-              "claim_id": "ear-717184",
-              "claim": "Reviewers note that the game requires an EA account and is always online.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 3
-              },
-              "citations": [
-                {
-                  "recommendationid": "232528534",
-                  "hours_at_review": 17.8,
-                  "voted_up": false,
-                  "date": "2026-08-10",
-                  "review_text": "I played quite a good amount once it first released publicly (firstly via EA's app, then I moved to Steam) but burned myself out.\nIt worked quite well on my system at the time; good FPS and minimal crashes.\n\nI tried to get back into it around May / June 2026 and had issues with kernel-level anti cheat errors which I couldn't figure out how to resolve, so couldn't even launch the game.\n\nTried it again today (Aug 2026) and didn't even see a splash screen, it made my PC fully reboot with 0 warning.\n\nI am going to uninstall it now, which is a shame but it's a bit too broken to trust.\n\nI may try again in a year or two and update this review if I do have better results.",
-                  "truncated": false,
-                  "minutes_at_review": 1068
-                },
-                {
-                  "recommendationid": "225382246",
-                  "hours_at_review": 16.0,
-                  "voted_up": false,
-                  "date": "2026-05-13",
-                  "review_text": "Skate. feels like a soulless, oversaturated, microtransaction filled version of what made the original series special.\n\nTypical EA features:\n\n- Free to play\n- Online only\n- Requires a EA account to play\n- Cosmetic pop ups everywhere\n- Slow pointless levelling system designed to keep players ''entertained''\n\nMeanwhile Skate 3 a game over 15 years old! is still better in almost every aspect. gameplay, progression, atmosphere, creativity, soundtracks, charm, and overall design. It actually felt like a skateboarding game made by people who understood skate culture instead of a live service product.\n\nModern gaming somehow reached a point where booting up an emulator to play Skate 3 is more fun than playing a brand new entry in the series.\n\nThat says everything.",
-                  "truncated": false,
-                  "minutes_at_review": 958
-                },
-                {
-                  "recommendationid": "225944403",
-                  "hours_at_review": 13.6,
-                  "voted_up": false,
-                  "date": "2026-05-19",
-                  "review_text": "I really didn't mind the f2p it was the always online with stutter when over crowded which leads to smaller ollies and tricks, more bails and failing challenges. On top of that the game has been busted for a WHILE with UI bugs that makes it unplayable. It'd be nice if they fixed a major issue that seems to plague AMD gpus.",
-                  "truncated": false,
-                  "minutes_at_review": 814
+                  "recommendationid": "241578480",
+                  "hours_at_review": 3.5,
+                  "minutes_at_review": 210,
+                  "voted_up": true,
+                  "date": "2026-11-25",
+                  "review_text": "The fifteen hour tutorial in this game is a war crime. I want to visit horrible violence on Izzy and Shingo and Slappy. How many times do I need to learn how to climb a building? I just want to play the skating game with my kid because he likes it and you make me go through THIS\r\n\r\nRethink your lives, EA",
+                  "truncated": false
                 }
               ]
             }
@@ -616,58 +452,40 @@
           "theme": "monetization",
           "claims": [
             {
-              "claim_id": "ear-770b64",
-              "claim": "Reviewers state that the game features aggressive and overpriced microtransactions, including cosmetic loot boxes and multiple in-game currencies.",
-              "citation_verdict": "mixed",
+              "claim_id": "ear-45bab1",
+              "claim": "Reviewers note that the game features microtransactions, seasonal passes, and a live service storefront design.",
+              "citation_verdict": "negative",
               "citation_split": {
-                "positive": 2,
-                "negative": 3
+                "positive": 1,
+                "negative": 2
               },
               "citations": [
                 {
-                  "recommendationid": "232587342",
-                  "hours_at_review": 6.5,
-                  "voted_up": false,
-                  "date": "2026-08-11",
-                  "review_text": "$40.00 for cosmetic skins and 3-4 in game currencies (one of which you cannot get without paying. Typical EA), just play for free and don't give greedy EA your money",
-                  "truncated": false,
-                  "minutes_at_review": 393
-                },
-                {
-                  "recommendationid": "226649095",
-                  "hours_at_review": 2.4,
+                  "recommendationid": "242445245",
+                  "hours_at_review": 14.1,
+                  "minutes_at_review": 845,
                   "voted_up": true,
-                  "date": "2026-05-28",
-                  "review_text": "The game is getting review-bombed for microtransactions, but if you mute the narrator and play your own music, it's amazing. The classic controls are tighter than ever, and exploring the city for hidden street spots using the new parkour mechanics is incredibly rewarding. It's a free sandbox — ignore the store, drop a session marker, and just skate.",
-                  "truncated": false,
-                  "minutes_at_review": 146
+                  "date": "2026-11-28",
+                  "review_text": "This game is really fun. There are hours worth of mission quests and side missions. The only problem I'm facing right now is the infinite loading screen of death where sometimes when I return to waypoint, it just loads forever. There are also micro-transactions in this game which I'm not a huge fan of but it's EA so...\r\nComing from Skate 3, this game brought back some good memories and I'm happy my muscle memory still has all the tricks down. Love skate <3",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "226676085",
-                  "hours_at_review": 3.0,
-                  "voted_up": true,
-                  "date": "2026-05-29",
-                  "review_text": "It's a decent, fun little game. I didn't play much of Skate back in the day so I can't judge how faithful this one is to the old games. One negative though: the microtransactions are absolutely insane.",
-                  "truncated": false,
-                  "minutes_at_review": 178
-                },
-                {
-                  "recommendationid": "226079315",
-                  "hours_at_review": 10.6,
+                  "recommendationid": "241946571",
+                  "hours_at_review": 8.8,
+                  "minutes_at_review": 527,
                   "voted_up": false,
-                  "date": "2026-05-21",
-                  "review_text": "gameplay is fine and well did but everything else is just annoying. first of all that stupid robot chewing your ear everytime you hit a trick, and all cosmetic are overpriced lootboxes. you cant even buy what you want without spending real money. there is no skate culture, the npc's you interact with are just picture head face thing s with subtitles. truly ripped the fun of skate into a souless corperate husk of its former self",
-                  "truncated": false,
-                  "minutes_at_review": 635
+                  "date": "2026-11-26",
+                  "review_text": "Great skate engine trapped inside a soulless live service storefront, not worth your time.\n\nI've been waiting since Skate 3 for this game, and I was genuinely surprised by everything wrong with it once the initial honeymoon phase wore off...\n\nFull Circle nailed the core board feel, Flick It controls are responsive, animations are clean, and hitting street lines in San Vansterdam scratches an itch nothing else touches, yet everything wrapped around that core gameplay ruins the whole experience.\n\nIt feels like a sanitized corporate theme park stripped of authentic skate culture, launching into Early Access without a traditional single player career or classic modes like Hall of Meat.\n\nYou grind repetitive rotating challenges for drip fed currency while real skate brands and premium cosmetics sit behind paid bundles and seasonal passes, and the always online requirement means server instability or maintenance can kill your session right mid line.\n\nEA took a phenomenal physics foundation and strangled it with F2P bloat.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "225382246",
-                  "hours_at_review": 16.0,
+                  "recommendationid": "241313125",
+                  "hours_at_review": 4.0,
+                  "minutes_at_review": 239,
                   "voted_up": false,
-                  "date": "2026-05-13",
-                  "review_text": "Skate. feels like a soulless, oversaturated, microtransaction filled version of what made the original series special.\n\nTypical EA features:\n\n- Free to play\n- Online only\n- Requires a EA account to play\n- Cosmetic pop ups everywhere\n- Slow pointless levelling system designed to keep players ''entertained''\n\nMeanwhile Skate 3 a game over 15 years old! is still better in almost every aspect. gameplay, progression, atmosphere, creativity, soundtracks, charm, and overall design. It actually felt like a skateboarding game made by people who understood skate culture instead of a live service product.\n\nModern gaming somehow reached a point where booting up an emulator to play Skate 3 is more fun than playing a brand new entry in the series.\n\nThat says everything.",
-                  "truncated": false,
-                  "minutes_at_review": 958
+                  "date": "2026-11-24",
+                  "review_text": "This game lacks the soul of a skate game, skating culture. Skate 3 has the actual skate culture. The game is just money hungry and EA destroyed this potentiality.",
+                  "truncated": false
                 }
               ]
             }
@@ -677,52 +495,91 @@
           "theme": "performance",
           "claims": [
             {
-              "claim_id": "ear-696163",
-              "claim": "Reviewers experience technical problems upon launching the game, including infinite loading screens, black screens, and hard crashes.",
+              "claim_id": "ear-950347",
+              "claim": "Reviewers mention experiencing long loading times or infinite loading screens when trying to start or play the game.",
               "citation_verdict": "negative",
               "citation_split": {
-                "positive": 0,
-                "negative": 3
+                "positive": 1,
+                "negative": 2
               },
               "citations": [
                 {
-                  "recommendationid": "232528534",
-                  "hours_at_review": 17.8,
-                  "voted_up": false,
-                  "date": "2026-08-10",
-                  "review_text": "I played quite a good amount once it first released publicly (firstly via EA's app, then I moved to Steam) but burned myself out.\nIt worked quite well on my system at the time; good FPS and minimal crashes.\n\nI tried to get back into it around May / June 2026 and had issues with kernel-level anti cheat errors which I couldn't figure out how to resolve, so couldn't even launch the game.\n\nTried it again today (Aug 2026) and didn't even see a splash screen, it made my PC fully reboot with 0 warning.\n\nI am going to uninstall it now, which is a shame but it's a bit too broken to trust.\n\nI may try again in a year or two and update this review if I do have better results.",
-                  "truncated": false,
-                  "minutes_at_review": 1068
+                  "recommendationid": "242445245",
+                  "hours_at_review": 14.1,
+                  "minutes_at_review": 845,
+                  "voted_up": true,
+                  "date": "2026-11-28",
+                  "review_text": "This game is really fun. There are hours worth of mission quests and side missions. The only problem I'm facing right now is the infinite loading screen of death where sometimes when I return to waypoint, it just loads forever. There are also micro-transactions in this game which I'm not a huge fan of but it's EA so...\r\nComing from Skate 3, this game brought back some good memories and I'm happy my muscle memory still has all the tricks down. Love skate <3",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "228217404",
-                  "hours_at_review": 17.2,
+                  "recommendationid": "241581836",
+                  "hours_at_review": 4.8,
+                  "minutes_at_review": 287,
                   "voted_up": false,
-                  "date": "2026-06-17",
-                  "review_text": "I'm new to skate franchise and from a fresh perspective; i enjoy the controls to a point, but sometimes the game doesn't register the move i've done as being correct even though my input was correct, so some challenges become bricked. When it works, it feels great. Unfortunately there are glaring issues that are heavily affecting my review.\nThe infinite loading screens and black screens requiring an alt-f4 to solve: \n(Disclaimer, don't mess with your bios unless you know what you're doing) Following a not too far away bios/gpu update, there was an overclocking/compatibility issue that i noticed since a couple other heavy games were having crash to desktop issues including this game. Upon defaulting the overclock then re-engaging it (DOCP1), things were running fine (beside the occasional blackscreen/loading-screen-lock which i know is an optimization issue with this game because the other heavy games stopped having CTD issues after disabling and re-enabling the PCs overclock). It could also be the GPU 50 series or bios having stability issues after certain updates, but what's frustrating is how long these issues continue on after further updates. I'm not sure what limitations would exist for an incredibly wealthy company such as EA, but their track record isn't great so i'm not expecting any improvement. So the performance and aggressive microtransactions are the major deterrent for me continuing to enjoy this game.",
-                  "truncated": false,
-                  "minutes_at_review": 1034
+                  "date": "2026-11-25",
+                  "review_text": "takes way too fucking long to start i could take a shit and this game still would be loading",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "227332561",
-                  "hours_at_review": 2.0,
+                  "recommendationid": "241581801",
+                  "hours_at_review": 2.9,
+                  "minutes_at_review": 173,
                   "voted_up": false,
-                  "date": "2026-06-06",
-                  "review_text": "Edit: To fix the black screen startup error: Start the game but quickly click into your browser. Wait for the game to load before swapping over from the browser to the game. Ridiculous this hasn't been addressed by EA yet. I still get occasional crashes though and won't change to recommend until these technical issues are fixed.\n\nI played the game for roughly 20 minutes and the game ran fine and was fun. However, the second and all subsequent starts of the game load to an immediate black screen and hard crash my computer. It disables all inputs so alt-tab, ctrl-alt-delete, etc. don't work. Nothing on my controller allows me to regain access to the computer either and I have to do a hard reset.\n\nI have verified the files and it tells me they successfully check out. I then uninstalled and reinstalled the entire game to no avail. For reference, I have played hundred of games and never had this issue. Not sure how the game made it past QA testing.",
-                  "truncated": false,
-                  "minutes_at_review": 120
+                  "date": "2026-11-25",
+                  "review_text": "20 minutes in the loading screen and i couldn't even play the game.\nfuck ts",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "ear-6827a0",
+              "claim": "Reviewers report technical issues including game crashes, freezes, and bugs.",
+              "citation_verdict": "positive",
+              "citation_split": {
+                "positive": 2,
+                "negative": 1
+              },
+              "citations": [
+                {
+                  "recommendationid": "242625994",
+                  "hours_at_review": 13.3,
+                  "minutes_at_review": 798,
+                  "voted_up": true,
+                  "date": "2026-11-29",
+                  "review_text": "After my 13 hours playing, I feel I can confidently say, I really enjoy this game. It's not perfect, I've had a few minor bugs where it will crash or freeze but, for a game in early access it's pretty solid. Sometimes the algorithm for understanding if I'm trying to grind or wall ride is funky and makes some of the challenges a real pain but, that's part of the fun in a way. The one real complaint I have is the climbing. It's a neat concept and I genuinely like that you can go almost anywhere in world. But, when the game decides you can or cannot climb something is incredibly inconsistent and makes one of the missions (trust me, you'll know the one I mean when you get there) down right hellish. There are also *a lot* of missions which are pretty dry overall. But, they teach you the game in a relatively \"fun\" way. If, like me, you have a soft spot for this game from when you were younger or just enjoy arcade style skate games, this is a banger!",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "241897515",
+                  "hours_at_review": 11.2,
+                  "minutes_at_review": 670,
+                  "voted_up": true,
+                  "date": "2026-11-26",
+                  "review_text": "Fun skate game, having trouble with easy anticheat tho, one day the game just wouldn't open anymore :/",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "241878741",
+                  "hours_at_review": 11.0,
+                  "minutes_at_review": 661,
+                  "voted_up": false,
+                  "date": "2026-11-26",
+                  "review_text": "BECAUSE I CANNOT LAUCH MY GAME WITH OUT IT CRASHING AND NOT EVEN LETTING ME OPEN IT",
+                  "truncated": false
                 }
               ]
             }
           ]
         }
       ],
+      "single_points": [],
       "sourcing": {
         "level": "baseline",
         "triggers": [],
-        "cited_reviews": 12,
-        "cited_recommend": 2,
-        "divergence_p": 7.74e-05,
+        "cited_reviews": 11,
+        "cited_recommend": 4,
+        "divergence_p": 0.000322,
         "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
       }
     },
@@ -730,79 +587,115 @@
       "bucket": "mid",
       "label": "20-100h",
       "hours_range": "20-100 hours",
-      "pool_n": 388,
-      "pct_positive": 61.6,
+      "pool_n": 365,
+      "pct_positive": 83.6,
       "muted": false,
       "n_note": null,
-      "summary": "Long sessions reveal missing franchise staples and locked areas behind payment walls, alongside recurring technical bugs.",
+      "summary": "Deeper progression brings complaints about a repetitive world, high shop prices, and persistent loading glitches.",
       "themes": [
         {
-          "theme": "content",
+          "theme": "monetization",
           "claims": [
             {
-              "claim_id": "mid-8b3831",
-              "claim": "Reviewers note that the game is missing features from previous titles in the franchise, specifically mentioning the lack of a story mode, a hall of meat, pro skaters, and authentic skate culture.",
-              "citation_verdict": "negative",
+              "claim_id": "mid-a40202",
+              "claim": "Customization items and accessories in the shop require paid currency, and real money prices are considered high.",
+              "citation_verdict": "mixed",
               "citation_split": {
-                "positive": 0,
-                "negative": 5
+                "positive": 1,
+                "negative": 1
               },
               "citations": [
                 {
-                  "recommendationid": "232070155",
-                  "hours_at_review": 33.8,
+                  "recommendationid": "242695673",
+                  "hours_at_review": 23.1,
+                  "minutes_at_review": 1383,
                   "voted_up": false,
-                  "date": "2026-08-04",
-                  "review_text": "honestly one of the worst games ive ever played. Took all that made the first 3 skate games enjoyable and threw it in the trash. No story, no skate culture, everything hidden behind a microtransaction, the city feels unskateable, no hall of meat, and some garbage AI companion. Just give the people what they want and remake the original skate trilogy",
-                  "truncated": false,
-                  "minutes_at_review": 2027
+                  "date": "2026-11-30",
+                  "review_text": "This game is cool and all until you realize that when you go and save your replay's, most of them are sped up. At first when you save replay's it doesn't do that but then it starts to do it and you can't really go back and fix it either in game. Not to mention if you want certain accessories that you can buy in the shop, you have to obtain a currency that you pay money for and it's kind of an absurd amount, 5 dollars for basically something like a custom deck paint. I also came back a year after the release and the physics in this game still feel weird af sometimes, not much has changed. \r\n\r\nI still have to give a little bit of grace for this game since it's free but those are some of the things you're gonna have to keep in mind if you get into this game.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "225426674",
-                  "hours_at_review": 68.7,
-                  "voted_up": false,
-                  "date": "2026-05-13",
-                  "review_text": "this game has potential to be a good game, but EA had to get its grubby little hands on such a beloved franchise.\n\nPROS : movement and physics improved if not a little better compared to the last skate games\n\nCONS : No pro skaters in game (apparently zekyzek is \"pro\" enough to have his own challenges and event), no real customization for your character, too many bugs, too many challenges that dont make sense, \"community made parks\" dont look/feel finished, god awful events, no hall of meat, no death race, no s.k.a.t.e., boring cosmetics, \"good\" cosmetics behind battlepass, no offline play, annoying voices talking to you every 24/7 cause you landed a clean ollie, obstacles that lead you to nowhere, game is to focused on parkour and not enough attention into the main focus of the game SKATE, music that plays feels like going into a target or an H&M... etc. etc.\n\ni can go on for hours how disappointed i am with this game. i want to enjoy it so badly but whenever i get back on i get bored within 30mins of gameplay. there is nothing to do on this game. i fear this game will shut down within the next year or 2. typical EA killing games just to get a profit out of the players.",
-                  "truncated": false,
-                  "minutes_at_review": 4121
+                  "recommendationid": "240827309",
+                  "hours_at_review": 71.4,
+                  "minutes_at_review": 4284,
+                  "voted_up": true,
+                  "date": "2026-11-23",
+                  "review_text": "Skate...\n\nBefore this game was even announced I was really hoping that it would surpass just how good Skate 2 and Skate 3 were, but quickly I realized when the game released - that it was an actual horrible game filled with bugs to the point it was barely playable. I wanted to write a negative review for this game within the first week of it's release but I decided to quit the game for awhile and wait to give it a chance to progress forward a bit.\n\nWhen I came back I found that the game was way more polished than before and there were many various improvements on the graphics, performance and overall playability; it still has a few bugs but compared to before it feels like none.\n\nI decided to go for 100% game completion and that really brought out some major flaws about this game compared to the previous ones; and that it's just bland. \n\nIf you are looking to actually play a game for depth and character or accomplishment then do not play this game; it is way better just for random fun than an actual play. The characters are mostly bad and not memorable at all. The main missions are boring and extremely grindy and the side missions are the exact same. The actual in-game challenges are too easy or just impossible and repetitive with zero joy in completing them.\n\nIt feels like the reason to progress in this game is for cosmetics and even then most of the cosmetics are trash or just unwearable. That can of course be bypassed entirely by spending a ridiculous amount of real money for cosmetics, that also look like trash but still get bought? They also release another entire games worth of content and maps under season pass style tickets that you have to pay real money for - again. I get that it's a free game but the amount of greed that you can just feel is just terrible.\n\nOn a good note though the actual skating feels really nice and smooth, there is every skate trick you can think of and once you get better at the game you can take some joy in being able to do stuff th…",
+                  "truncated": true
+                }
+              ]
+            },
+            {
+              "claim_id": "mid-bbd70a",
+              "claim": "Reviewers state that the game features battle passes and microtransactions.",
+              "citation_verdict": "mixed",
+              "citation_split": {
+                "positive": 1,
+                "negative": 1
+              },
+              "citations": [
+                {
+                  "recommendationid": "242319793",
+                  "hours_at_review": 25.9,
+                  "minutes_at_review": 1555,
+                  "voted_up": true,
+                  "date": "2026-11-28",
+                  "review_text": "very fun game. I just wish EA would do more than add battlepasses and boatloads of microtransactions.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "226902644",
-                  "hours_at_review": 29.7,
+                  "recommendationid": "240646978",
+                  "hours_at_review": 57.3,
+                  "minutes_at_review": 3438,
                   "voted_up": false,
-                  "date": "2026-05-31",
-                  "review_text": "[h1]yikes.[/h1]\n[b]this game is what you get when you lobotomize skate culture of everything that makes it unique/distinct and inject the lifeless corpse with bland AI slop until the nipples go stiff.[/b]\n\nI know it isn't groundbreaking to say 'everything EA touches turns to ♥♥♥♥'.  But ladies & gentlemen, this is something special.  100% pure, lab-grade, crystalline-cringe; straight off the monocrystal.  You just can't GET this stuff anywhere else, folks!\n\n[list]\n[b]PROS[/b]\n[*] mechanically, its similar enough to the OG skate games that there is still *some* fun to be had (before you burn through the limited content and it starts recycling itself)\n[*] trick animations look decent\n[*] [b] you can mute the voice overs [/b]\n[/list]\n\n[list]\n[b]CONS[/b]\n[*] no representation of actual skaters or skate culture\n[*] aesthetic best described as 'AI-fortnite-slop' meets 'groomer-Zumiez-manager'\n[*] you thought we were getting Skate 4? [b]\"sir, this is a V-buck vending machine\"[/b]\n[*] terribly designed spots throughout the city; how is a city 'built by skaters' [i]this[/i] bad for skating?\n[*] the 'missions' are just endless condescending tutorials?\n[*] no hall of meat\n[*] everything is very clearly written by AI\n[*] paywalled location access\n[*] the audacity to put microtransactions in an UNFINISHED GAME\n[*] insanely intrusive kernel-level anti-cheat, but for why?\n[*] rampant bugs/glitches, constant hangups/crashes\n[/list]\n\nI could EASILY go on, but you get the idea.  [b] If this game was my introduction to skateboarding, I never would have touched a board.[/b] They tried to make it accessible to anyone, and made it unwanted by literally everyone.  I genuinely didn't know it was possible to portray skateboarding THIS lame, so I guess congrats on lowering the bar?\n\n[h1] FYI 95% of the articles/reviews glazing this game online were written by AI (probably EA putting those tokens to use themselves).  YUCK.  I'd ask for my money back but it's 2026 and I'm not gullible enough t…",
-                  "truncated": true,
-                  "minutes_at_review": 1784
-                },
-                {
-                  "recommendationid": "228211237",
-                  "hours_at_review": 82.8,
-                  "voted_up": false,
-                  "date": "2026-06-17",
-                  "review_text": "Such a step back...\n\nFirst of all let me say ♥♥♥♥ the match matching system. It's buggy AF, requires linking to an EA account which seems to break/conflict with other parts of the game's UI & MM... There is absolutely NO reason I should not be able to join my son's game when we are friends on EA & Steam, in the same house, & on the same network!!!\n\nHorrible annoying VO. Bring back actual pros! Let us auto-skip the cutscenes/replays of missions-such a waste of time...\n\nTerrible Assassin's Creed style climbing system. I want to SKATE!!! I DON'T WANT to spend 10 mins trying to the one specific part of a skyscraper that's actually climbable! Such a stupid ♥♥♥♥♥♥♥ idea...\n\nNeeds freestyle tricks, real skate brands (EMERICA, TOY MACHINE, ALIEN WORKSHOP, ECT), Hall of Meat, let me actually dress like a punk-where the ♥♥♥♥ are the mohawks/liberty spikes, non-natural hair colors, good tattoos, piercing options? Also why can I not be really fat?\n\nFIX THE RANDOM BLACK SCREENS!\n\nIf you are hard up for a new skateboarding game this is sadly the best new option. Skater XL still remains the best/natural feeling skateboarding game to date.\n\nZERO innovation here folks!!! Just a bunch of ♥♥♥♥♥♥ ideas mashed together in order to sell you fake skateboarding culture via microtransactions.",
-                  "truncated": false,
-                  "minutes_at_review": 4965
-                },
-                {
-                  "recommendationid": "228273544",
-                  "hours_at_review": 77.8,
-                  "voted_up": false,
-                  "date": "2026-06-18",
-                  "review_text": "it's fun for the first few days, but it becomes boring way too fast.\nCompared to the older skate games, this feels like a huge step back. No story, no memorable characters, and none of the street skateboarding atmosphere that made the original games so great.",
-                  "truncated": false,
-                  "minutes_at_review": 4665
+                  "date": "2026-11-20",
+                  "review_text": "Black screens, lag, micro transactions, clipping, random teleports, get launched off objects and overall boring game",
+                  "truncated": false
                 }
               ]
             }
           ]
         },
         {
-          "theme": "access",
+          "theme": "content",
           "claims": [
             {
-              "claim_id": "mid-b853b2",
-              "claim": "Reviewers state that the game lacks offline play and requires an always-online connection.",
+              "claim_id": "mid-70ca70",
+              "claim": "The game features a bland world lacking depth, memorable characters, and a proper career mode, with repetitive and grindy missions.",
+              "citation_verdict": "mixed",
+              "citation_split": {
+                "positive": 1,
+                "negative": 1
+              },
+              "citations": [
+                {
+                  "recommendationid": "241586695",
+                  "hours_at_review": 74.8,
+                  "minutes_at_review": 4491,
+                  "voted_up": false,
+                  "date": "2026-11-25",
+                  "review_text": "Just download reskate. This game is a joke for a skate game its a money grab with a shit map. No career or depth just a piece of shit compared to all the other skate games.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240827309",
+                  "hours_at_review": 71.4,
+                  "minutes_at_review": 4284,
+                  "voted_up": true,
+                  "date": "2026-11-23",
+                  "review_text": "Skate...\n\nBefore this game was even announced I was really hoping that it would surpass just how good Skate 2 and Skate 3 were, but quickly I realized when the game released - that it was an actual horrible game filled with bugs to the point it was barely playable. I wanted to write a negative review for this game within the first week of it's release but I decided to quit the game for awhile and wait to give it a chance to progress forward a bit.\n\nWhen I came back I found that the game was way more polished than before and there were many various improvements on the graphics, performance and overall playability; it still has a few bugs but compared to before it feels like none.\n\nI decided to go for 100% game completion and that really brought out some major flaws about this game compared to the previous ones; and that it's just bland. \n\nIf you are looking to actually play a game for depth and character or accomplishment then do not play this game; it is way better just for random fun than an actual play. The characters are mostly bad and not memorable at all. The main missions are boring and extremely grindy and the side missions are the exact same. The actual in-game challenges are too easy or just impossible and repetitive with zero joy in completing them.\n\nIt feels like the reason to progress in this game is for cosmetics and even then most of the cosmetics are trash or just unwearable. That can of course be bypassed entirely by spending a ridiculous amount of real money for cosmetics, that also look like trash but still get bought? They also release another entire games worth of content and maps under season pass style tickets that you have to pay real money for - again. I get that it's a free game but the amount of greed that you can just feel is just terrible.\n\nOn a good note though the actual skating feels really nice and smooth, there is every skate trick you can think of and once you get better at the game you can take some joy in being able to do stuff th…",
+                  "truncated": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "theme": "performance",
+          "claims": [
+            {
+              "claim_id": "mid-51d23e",
+              "claim": "The game experiences black screens, crashes into eternal loading screens, and random teleports.",
               "citation_verdict": "negative",
               "citation_split": {
                 "positive": 0,
@@ -810,138 +703,121 @@
               },
               "citations": [
                 {
-                  "recommendationid": "231864472",
-                  "hours_at_review": 30.3,
+                  "recommendationid": "240838163",
+                  "hours_at_review": 23.9,
+                  "minutes_at_review": 1436,
                   "voted_up": false,
-                  "date": "2026-08-02",
-                  "review_text": "mid, missing tricks from past games, always online so no solo sesh on anything, overall dissapointing. maybe after early access ends i will try again but at the moment i can only take like a few minutes of playing before i am like \"♥♥♥♥ this\"",
-                  "truncated": false,
-                  "minutes_at_review": 1816
+                  "date": "2026-11-23",
+                  "review_text": "Doesn't feel nice playing it. The skating can be great, but the amount of manupulative tactics amd dark patterns the developer uses is the reason for the thumbs down rating.\n\nI'm mainly playing coop with a friend. We go through challenges together or stay at a cool spot if we find one. There are 10/10 moments in there for sure.\nThe two new maps are great, especially SUMR Camp.\n\nBut here's whats really killing the joy:\n\nTechnical stuff\n- game crashes into an eternal loading screen after an hour of playtime\n- challenges are sometimes buggy. Not registering properly or failing to start in coop mode. Sometimes they get stuck\n- if one of us completes parts of a challenge, you lose the indicators to see how much of a given task you currently have (Grind 20m for example).\n\nDark pattern stuff:\n- cash shop implemented before the game runs stable (it's the only priority)\n- constant popups and sugarrush animations for everything\n- you sit on a ton of currency you can't spend without paying real money\n- the currency you really can spend is hard to come by and the shop for it is buried deep in the menu. You have to go through pages upon pages of cash-items to find them\n- non-cash items look bad\n\nGameplay stuff:\n- It's sometimes really weird when the game tries to help you. You want to go straight but it transfers you onto some kind of ledge or pipe you never intended. \n- sometimes you just crash\n- sometimes it draws you to every ledge and you get stuck in grind mode while a single rail standing free has to be hit with laser precision to not faceplant. Really infuriating\n\n\n\n",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "225426674",
-                  "hours_at_review": 68.7,
+                  "recommendationid": "240646978",
+                  "hours_at_review": 57.3,
+                  "minutes_at_review": 3438,
                   "voted_up": false,
-                  "date": "2026-05-13",
-                  "review_text": "this game has potential to be a good game, but EA had to get its grubby little hands on such a beloved franchise.\n\nPROS : movement and physics improved if not a little better compared to the last skate games\n\nCONS : No pro skaters in game (apparently zekyzek is \"pro\" enough to have his own challenges and event), no real customization for your character, too many bugs, too many challenges that dont make sense, \"community made parks\" dont look/feel finished, god awful events, no hall of meat, no death race, no s.k.a.t.e., boring cosmetics, \"good\" cosmetics behind battlepass, no offline play, annoying voices talking to you every 24/7 cause you landed a clean ollie, obstacles that lead you to nowhere, game is to focused on parkour and not enough attention into the main focus of the game SKATE, music that plays feels like going into a target or an H&M... etc. etc.\n\ni can go on for hours how disappointed i am with this game. i want to enjoy it so badly but whenever i get back on i get bored within 30mins of gameplay. there is nothing to do on this game. i fear this game will shut down within the next year or 2. typical EA killing games just to get a profit out of the players.",
-                  "truncated": false,
-                  "minutes_at_review": 4121
-                },
-                {
-                  "recommendationid": "226335365",
-                  "hours_at_review": 40.7,
-                  "voted_up": false,
-                  "date": "2026-05-24",
-                  "review_text": "Skate 3 was better\n\nThis *online only* release into the skate series is, Painfully boring. Challenge to challenge, I was beating most of them first try. Among devs removing most of the launch methods, they also added In-app purchases, Which wouldn't be too bad if it was like $5, Not $80 for a skin. \n\nThey released a free title, And it's a shameless cash grab attempt. I mean it is an EA game after all..\n\n3/10. Fun for the first bit, Then boring. Just play skate 3 instead.",
-                  "truncated": false,
-                  "minutes_at_review": 2442
+                  "date": "2026-11-20",
+                  "review_text": "Black screens, lag, micro transactions, clipping, random teleports, get launched off objects and overall boring game",
+                  "truncated": false
                 }
               ]
-            }
-          ]
-        },
-        {
-          "theme": "monetization",
-          "claims": [
+            },
             {
-              "claim_id": "mid-94e768",
-              "claim": "Reviewers describe the presence of multiple in-game currencies and a battle pass system that requires extra purchases to complete or access map areas.",
-              "citation_verdict": "negative",
+              "claim_id": "mid-593762",
+              "claim": "Reviewers report that the game suffers from various hitbox bugs and clipping issues.",
+              "citation_verdict": "mixed",
               "citation_split": {
                 "positive": 1,
-                "negative": 4
+                "negative": 1
               },
               "citations": [
                 {
-                  "recommendationid": "232232219",
-                  "hours_at_review": 28.1,
-                  "voted_up": false,
-                  "date": "2026-08-07",
-                  "review_text": "Unnecessary anti-cheat makes this otherwise fine game impossible to play on Steam Deck/Linux. Keyword *fine*, not good. As of writing, this game has FOUR in-game currencies and a battle-pass, none of which improve the game-play.",
-                  "truncated": false,
-                  "minutes_at_review": 1683
-                },
-                {
-                  "recommendationid": "232164319",
-                  "hours_at_review": 43.4,
-                  "voted_up": false,
-                  "date": "2026-08-06",
-                  "review_text": "I purchased this for the early access and out of good faith that the devs were going to keep up the spirit of the previous Skate games. I was incredibly wrong and when they released a battlepass for a skateboarding game I knew it was only downhill from there. I tried to give them the benefit of the doubt but when it finally released you couldn't fully complete the battlepass by playing the game/completing events/challenges you had to buy their in-game tickets/currency to buy your way through the rest of it. I never bothered to stick around long enough to find out if they backtracked that and decided to make it something you could complete without paying extra for it.",
-                  "truncated": false,
-                  "minutes_at_review": 2604
-                },
-                {
-                  "recommendationid": "231864836",
-                  "hours_at_review": 61.0,
+                  "recommendationid": "241858489",
+                  "hours_at_review": 21.2,
+                  "minutes_at_review": 1271,
                   "voted_up": true,
-                  "date": "2026-08-02",
-                  "review_text": "For a free to play game it offers a good free roaming experience. There are no tricks behind a paywall. There is a battlepass system that offers costmetics and earlier access to certain skate areas.  Those areas can be unlocked for 24 hours with ingame currency. There's a replay system that's solid for recording tricks and you can place obstacles on the ground to skate on. There are assignments you can do on the map to earn ingame currency, once is a challenge, twice is a repetition and trice is a drag. Once the novelty of these assigments runs out the game falls flat but that does not come once you've already invested many hours into this free-to-play game.",
-                  "truncated": false,
-                  "minutes_at_review": 3662
+                  "date": "2026-11-26",
+                  "review_text": "very fun, but there are A LOT of bugs with hitboxes etc..",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "231765229",
-                  "hours_at_review": 42.1,
+                  "recommendationid": "240646978",
+                  "hours_at_review": 57.3,
+                  "minutes_at_review": 3438,
                   "voted_up": false,
-                  "date": "2026-07-31",
-                  "review_text": "The only good map costs in-game currency to visit for 24 hours at a time LOL",
-                  "truncated": false,
-                  "minutes_at_review": 2525
-                },
-                {
-                  "recommendationid": "227457560",
-                  "hours_at_review": 67.7,
-                  "voted_up": false,
-                  "date": "2026-06-08",
-                  "review_text": "EA is very out of touch. \nEdit 6-22-26: I realized after writing this review, after a long work day I come home and find myself playing this corpo slop version of a game I put countless hours into. However, less enjoyable than the previous title, by all accounts, I accepted that I will probably be playing this mess of a game until there is another entry in the series. \n\nAt its core, Skate is a fun sandbox experience that is lacking in a lot of areas. the micro transaction side of things is pretty gross, but its an EA game so thats just part of the \"experience\". This Go Skate event was actually pretty solid, the rewards for participating in it were actually pretty ♥♥♥♥♥♥♥ and very forgettable. The basic unlocks of the game are also pretty bad, and there really hasn't been much added in terms of unlocking through non monetized means. The mission system, and the missions themselves are also just not fun, and are bugged the majority of the time. \n\nAlso a big problem for me is the \"Tix\" system, its currency for the battle pass that you earn in game, but can also purchase with real money. My problem is Tix have a lifespan, so right now i have 24000 tix, and theres nothing that really catches my eye in the battlepass. i have been playing the entire past week grinding, obtaining tix, for the next battlepass whenever it drops, to hopefully get something neat with my hard earned currency. Nope, not how it works, tix expire at the end of the season, but not only do they expire, they auto purchase all of the actual ♥♥♥♥♥♥♥ items in the battlepass that i purposefully am avoiding. i dont want your ugly sports themed garbage. i dont want your absolutely atrocious \"Golden Shoes\" (seriously who greenlit that ♥♥♥♥)? why cant devs look at the helldivers battlepass system as inspiration? i dont even play that game anymore but when i loaded it up the other day i had access to every pass they've released since it came out. if skate allowed us to use \"san van bucks\" to buy passes that hav…",
-                  "truncated": true,
-                  "minutes_at_review": 4062
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "theme": "performance",
-          "claims": [
-            {
-              "claim_id": "mid-8a3c33",
-              "claim": "Reviewers experience black screens and infinite loading bugs during gameplay.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "227845524",
-                  "hours_at_review": 36.4,
-                  "voted_up": false,
-                  "date": "2026-06-13",
-                  "review_text": "Played for around 36 hours, really enjoyed it. Finally convinced myself to buy some in game merch even. \n\nI could overlook the blank screen bug, I could overlook the infinite loading bug. All of a sudden at the start of season 4, all my progression to neighborhoods are 0 and I can't even buy product boxes anymore. \n\nTried to reinstall, verified files, and deleted local app data. Still the same. Such a shame. Uninstalled and will probably not hop back on.",
-                  "truncated": false,
-                  "minutes_at_review": 2184
-                },
-                {
-                  "recommendationid": "228211237",
-                  "hours_at_review": 82.8,
-                  "voted_up": false,
-                  "date": "2026-06-17",
-                  "review_text": "Such a step back...\n\nFirst of all let me say ♥♥♥♥ the match matching system. It's buggy AF, requires linking to an EA account which seems to break/conflict with other parts of the game's UI & MM... There is absolutely NO reason I should not be able to join my son's game when we are friends on EA & Steam, in the same house, & on the same network!!!\n\nHorrible annoying VO. Bring back actual pros! Let us auto-skip the cutscenes/replays of missions-such a waste of time...\n\nTerrible Assassin's Creed style climbing system. I want to SKATE!!! I DON'T WANT to spend 10 mins trying to the one specific part of a skyscraper that's actually climbable! Such a stupid ♥♥♥♥♥♥♥ idea...\n\nNeeds freestyle tricks, real skate brands (EMERICA, TOY MACHINE, ALIEN WORKSHOP, ECT), Hall of Meat, let me actually dress like a punk-where the ♥♥♥♥ are the mohawks/liberty spikes, non-natural hair colors, good tattoos, piercing options? Also why can I not be really fat?\n\nFIX THE RANDOM BLACK SCREENS!\n\nIf you are hard up for a new skateboarding game this is sadly the best new option. Skater XL still remains the best/natural feeling skateboarding game to date.\n\nZERO innovation here folks!!! Just a bunch of ♥♥♥♥♥♥ ideas mashed together in order to sell you fake skateboarding culture via microtransactions.",
-                  "truncated": false,
-                  "minutes_at_review": 4965
+                  "date": "2026-11-20",
+                  "review_text": "Black screens, lag, micro transactions, clipping, random teleports, get launched off objects and overall boring game",
+                  "truncated": false
                 }
               ]
             }
           ]
         }
       ],
+      "single_points": [
+        {
+          "point_id": "one-2eb87ad8",
+          "text": "One reviewer says the game sometimes tries to help you and transfers you onto a ledge or pipe you never intended, and the physics feel weird.",
+          "theme": "performance",
+          "citation": {
+            "recommendationid": "240838163",
+            "hours_at_review": 23.9,
+            "minutes_at_review": 1436,
+            "voted_up": false,
+            "date": "2026-11-23",
+            "review_text": "Doesn't feel nice playing it. The skating can be great, but the amount of manupulative tactics amd dark patterns the developer uses is the reason for the thumbs down rating.\n\nI'm mainly playing coop with a friend. We go through challenges together or stay at a cool spot if we find one. There are 10/10 moments in there for sure.\nThe two new maps are great, especially SUMR Camp.\n\nBut here's whats really killing the joy:\n\nTechnical stuff\n- game crashes into an eternal loading screen after an hour of playtime\n- challenges are sometimes buggy. Not registering properly or failing to start in coop mode. Sometimes they get stuck\n- if one of us completes parts of a challenge, you lose the indicators to see how much of a given task you currently have (Grind 20m for example).\n\nDark pattern stuff:\n- cash shop implemented before the game runs stable (it's the only priority)\n- constant popups and sugarrush animations for everything\n- you sit on a ton of currency you can't spend without paying real money\n- the currency you really can spend is hard to come by and the shop for it is buried deep in the menu. You have to go through pages upon pages of cash-items to find them\n- non-cash items look bad\n\nGameplay stuff:\n- It's sometimes really weird when the game tries to help you. You want to go straight but it transfers you onto some kind of ledge or pipe you never intended. \n- sometimes you just crash\n- sometimes it draws you to every ledge and you get stuck in grind mode while a single rail standing free has to be hit with laser precision to not faceplant. Really infuriating\n\n\n\n",
+            "truncated": false
+          }
+        },
+        {
+          "point_id": "one-12eedf97",
+          "text": "One reviewer wishes they had more real life brand merch in the game.",
+          "theme": "content",
+          "citation": {
+            "recommendationid": "242318980",
+            "hours_at_review": 26.9,
+            "minutes_at_review": 1611,
+            "voted_up": true,
+            "date": "2026-11-28",
+            "review_text": "It's actually pretty good. I played a lot of Skate 2 back in the day and it feels pretty much the same, just with current fashion. I wish they had more real life brand merch in the game though",
+            "truncated": false
+          }
+        },
+        {
+          "point_id": "one-26be85f6",
+          "text": "One reviewer says challenges are sometimes buggy, failing to register properly or start in co-op mode, and indicators disappear after completing parts of a challenge.",
+          "theme": "difficulty",
+          "citation": {
+            "recommendationid": "240838163",
+            "hours_at_review": 23.9,
+            "minutes_at_review": 1436,
+            "voted_up": false,
+            "date": "2026-11-23",
+            "review_text": "Doesn't feel nice playing it. The skating can be great, but the amount of manupulative tactics amd dark patterns the developer uses is the reason for the thumbs down rating.\n\nI'm mainly playing coop with a friend. We go through challenges together or stay at a cool spot if we find one. There are 10/10 moments in there for sure.\nThe two new maps are great, especially SUMR Camp.\n\nBut here's whats really killing the joy:\n\nTechnical stuff\n- game crashes into an eternal loading screen after an hour of playtime\n- challenges are sometimes buggy. Not registering properly or failing to start in coop mode. Sometimes they get stuck\n- if one of us completes parts of a challenge, you lose the indicators to see how much of a given task you currently have (Grind 20m for example).\n\nDark pattern stuff:\n- cash shop implemented before the game runs stable (it's the only priority)\n- constant popups and sugarrush animations for everything\n- you sit on a ton of currency you can't spend without paying real money\n- the currency you really can spend is hard to come by and the shop for it is buried deep in the menu. You have to go through pages upon pages of cash-items to find them\n- non-cash items look bad\n\nGameplay stuff:\n- It's sometimes really weird when the game tries to help you. You want to go straight but it transfers you onto some kind of ledge or pipe you never intended. \n- sometimes you just crash\n- sometimes it draws you to every ledge and you get stuck in grind mode while a single rail standing free has to be hit with laser precision to not faceplant. Really infuriating\n\n\n\n",
+            "truncated": false
+          }
+        },
+        {
+          "point_id": "one-51beb248",
+          "text": "One reviewer says the game takes a long time to load on a lower end device and requires a lot of memory.",
+          "theme": "performance",
+          "citation": {
+            "recommendationid": "240772598",
+            "hours_at_review": 49.5,
+            "minutes_at_review": 2973,
+            "voted_up": true,
+            "date": "2026-11-22",
+            "review_text": "fun but takes a long time to load on lower end device and requires a lot of memory",
+            "truncated": false
+          }
+        }
+      ],
       "sourcing": {
         "level": "baseline",
         "triggers": [],
-        "cited_reviews": 13,
-        "cited_recommend": 1,
-        "divergence_p": 8.63e-05,
+        "cited_reviews": 7,
+        "cited_recommend": 3,
+        "divergence_p": 0.0167,
         "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
       }
     },
@@ -949,115 +825,18 @@
       "bucket": "veteran",
       "label": "100h+",
       "hours_range": "over 100 hours",
-      "pool_n": 108,
-      "pct_positive": 62.0,
+      "pool_n": 93,
+      "pct_positive": 87.1,
       "muted": false,
       "n_note": null,
-      "summary": "Dedicated players grapple with missing legacy features, heavy monetization barriers, and software conflicts from anti-cheat systems.",
+      "summary": "Long-term players rely on community modding scenes while grappling with always-online requirements and update failures.",
       "themes": [
-        {
-          "theme": "performance",
-          "claims": [
-            {
-              "claim_id": "vet-dbccb3",
-              "claim": "Reviewers note that the EA Javelin anti-cheat causes software conflicts and hangs the game.",
-              "citation_verdict": "mixed",
-              "citation_split": {
-                "positive": 1,
-                "negative": 1
-              },
-              "citations": [
-                {
-                  "recommendationid": "232387180",
-                  "hours_at_review": 130.8,
-                  "voted_up": false,
-                  "date": "2026-08-08",
-                  "review_text": "awesome game, when it works, which is about 30% of the time, constantly hangs on the Javelin Anti Cheat, for a game with no cheats, its been in early access for years, and they gatekeep the newest content behind a paywall because ya know EA. during early access they were extremely slow to fix game breaking bugs that would freeze you in place in the campaign/tutorials like i said when it works it works great, but good luck with that.",
-                  "truncated": false,
-                  "minutes_at_review": 7845
-                },
-                {
-                  "recommendationid": "232021991",
-                  "hours_at_review": 347.9,
-                  "voted_up": true,
-                  "date": "2026-08-04",
-                  "review_text": "Great game that needs some improvements, but nowhere near as bad as some reviews make it out to be. The regular content drops make it a fun game to check back in on every so often. \n\nI'd say the worst thing about it is the EA Javelin anti-cheat that does not play nice with some programs (i.e. REwasd). I guess the other equally awful thing is the always online requirement (AKA this game will be literally unplayable whenever EA deems it unprofitable in the future).\n\nGive it a shot, though. It's free and super fun.",
-                  "truncated": false,
-                  "minutes_at_review": 20876
-                }
-              ]
-            },
-            {
-              "claim_id": "vet-1f05f9",
-              "claim": "Reviewers report that the game encounters crashing issues.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "229969759",
-                  "hours_at_review": 100.2,
-                  "voted_up": false,
-                  "date": "2026-07-08",
-                  "review_text": "This game is absolutely terrible i get kicked from the game every five minutes because of some dumb crash and when I go to check what the crash was for on the website nothing pops up this game is so bad when it comes to crashing and constantly kicking you out the graphic are decent and the over all gameplay is fun but just like holy on the crashing makes it unenjoyable in every bit, it honestly sucks.",
-                  "truncated": false,
-                  "minutes_at_review": 6012
-                },
-                {
-                  "recommendationid": "229309921",
-                  "hours_at_review": 148.4,
-                  "voted_up": false,
-                  "date": "2026-07-01",
-                  "review_text": "When it first came out it was pretty decent the bugs were there and i could play with the homies. I came back multiple times(pause), its buggy, it crashes computer, BUT WHEN IT WORKS.. you would have to let me know. The game was great with friends but if my pc isnt having an issue, theirs is. ill keep trying tho, FREE GAME BTW",
-                  "truncated": false,
-                  "minutes_at_review": 8902
-                }
-              ]
-            }
-          ]
-        },
         {
           "theme": "access",
           "claims": [
             {
-              "claim_id": "vet-72bbd9",
-              "claim": "Reviewers report that the game requires an always-online internet connection.",
-              "citation_verdict": "mixed",
-              "citation_split": {
-                "positive": 1,
-                "negative": 1
-              },
-              "citations": [
-                {
-                  "recommendationid": "232021991",
-                  "hours_at_review": 347.9,
-                  "voted_up": true,
-                  "date": "2026-08-04",
-                  "review_text": "Great game that needs some improvements, but nowhere near as bad as some reviews make it out to be. The regular content drops make it a fun game to check back in on every so often. \n\nI'd say the worst thing about it is the EA Javelin anti-cheat that does not play nice with some programs (i.e. REwasd). I guess the other equally awful thing is the always online requirement (AKA this game will be literally unplayable whenever EA deems it unprofitable in the future).\n\nGive it a shot, though. It's free and super fun.",
-                  "truncated": false,
-                  "minutes_at_review": 20876
-                },
-                {
-                  "recommendationid": "227899226",
-                  "hours_at_review": 104.7,
-                  "voted_up": false,
-                  "date": "2026-06-13",
-                  "review_text": "Overall the game is OK. Which is sad because this could be the best skate game ever but EA does not give a ♥♥♥♥ about the game, just about how much money you can spend on it.\n\nGameplay: the gameplay is EXTREMELY smooth and tricks feel so rewarding. That's IF they work... The issue is, 7/10 your character does the complete opposite of what you actually wanted them to do or they wipe out as they are doing it. Say you want to go for a grind, half the time your character doesn't even jump high enough and just slams in the side of the rail/wall (even with \"max ollie height\" maxed out and you force your stick upwards as hard as you can). Sometimes the character will go completely sideways and try to wall ride. I'd say when it comes to grinding, only about 1/5 of the time your character does what you actually want them to do. If you are just skating around and doing flip tricks, the game feels great. But more often that not, you spend more time asking yourself \"why the ♥♥♥♥ did my character do that\" rather than \"that was cool\". You can do the exact same thing 10 times and your character will do something different each of those times. Also, the fact that the game is online only... what the ♥♥♥♥. \n\nCustomization: Ass. There is no normal clothing. It's either baggy pants, leggings, crop-tops, or you are skating around as a piece of meat...\n\nThe Map: The map looks appealing but only about 1/3 of the map actually makes sense for skate boarding. Like there will be a rail that is perfect for a grind but for some reason there is a light pole or a ♥♥♥♥♥♥♥ fridge IN THE MIDDLE or at the END of the rail to where you can't really do any tricks on it... it makes absolutely no sense and it seems like they Devs focused more on \"graphics\" rather than actual \"playability\". There's ramps they go absolutely no where. There will be a random ramp on the edge of a building and when you ride it, it just throws you in to the side of a building. The skateparks, most of them don't \"flow\" just seem…",
-                  "truncated": true,
-                  "minutes_at_review": 6284
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "theme": "monetization",
-          "claims": [
-            {
-              "claim_id": "vet-e80d3e",
-              "claim": "Reviewers state that new map areas and content are locked behind paywalls or battle passes.",
+              "claim_id": "vet-bc0523",
+              "claim": "Reviewers note that the game features an always-online requirement with no offline mode.",
               "citation_verdict": "negative",
               "citation_split": {
                 "positive": 0,
@@ -1065,51 +844,22 @@
               },
               "citations": [
                 {
-                  "recommendationid": "232387180",
-                  "hours_at_review": 130.8,
+                  "recommendationid": "240325974",
+                  "hours_at_review": 133.8,
+                  "minutes_at_review": 8029,
                   "voted_up": false,
-                  "date": "2026-08-08",
-                  "review_text": "awesome game, when it works, which is about 30% of the time, constantly hangs on the Javelin Anti Cheat, for a game with no cheats, its been in early access for years, and they gatekeep the newest content behind a paywall because ya know EA. during early access they were extremely slow to fix game breaking bugs that would freeze you in place in the campaign/tutorials like i said when it works it works great, but good luck with that.",
-                  "truncated": false,
-                  "minutes_at_review": 7845
+                  "date": "2026-11-16",
+                  "review_text": "This game is shit and doesn't load half the time. No offline mode, physics barely let you stay on the board during simple street skating but I can fly 3000 feet in the air and land as long as there is a quarterpipe and I'm good. What the fuck EA?????",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "228132599",
-                  "hours_at_review": 136.4,
+                  "recommendationid": "238728882",
+                  "hours_at_review": 133.3,
+                  "minutes_at_review": 7997,
                   "voted_up": false,
-                  "date": "2026-06-16",
-                  "review_text": "I really want to recommend this game but after many greedy decisions I honestly cannot.\r\nWhy are you forcing players to purchase the battlepass to unlock new locations?\r\nYes I could wait to a month or two but thats not FUN. I play videogames to have fun.\r\nStop putting a paywall on fun things when its a free to play game.  \r\n\r\n",
-                  "truncated": false,
-                  "minutes_at_review": 8185
-                }
-              ]
-            },
-            {
-              "claim_id": "vet-4e472a",
-              "claim": "Reviewers note that the game features a store and charges for content or map access during early access.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "227116565",
-                  "hours_at_review": 122.1,
-                  "voted_up": false,
-                  "date": "2026-06-03",
-                  "review_text": "Despite having by far one of the best feeling skating gameplay, animations, and sound design of any skate game Ive played, EAs absolutely ♥♥♥♥♥♥♥ abysmal greed makes it genuinely difficult to enjoy. I would normally say \"oh just dont spend money and have fun playing the game!\", but with this companies repeated poor decisions being shoved in your face its actually disheartening to think about. Things are locked behind paywalls, in early access. We have entered season 4, of early access. DLC and battle passes, IN EARLY ACCESS. This game has some incredible bones, but it is dressed up as one of the most shameful moneygrabs I have ever seen.",
-                  "truncated": false,
-                  "minutes_at_review": 7328
-                },
-                {
-                  "recommendationid": "227124128",
-                  "hours_at_review": 253.7,
-                  "voted_up": false,
-                  "date": "2026-06-04",
-                  "review_text": "As a person with nearly 250 hours in this game I have to say I'm still disappointed. I've completed nearly everything including getting all the unlockable merch/ ramps and rails as well as having all achievements. And at this point I'm not sure of the continuous playability. I enjoy the physics of the game but the payed content stuff is getting extremely old. Also with the release of season 4, I now don't own The Isle of Grom, which I had to pay for the pass last season for, and now have to either buy the pass again or pay for 24 hour access with in-game points just to go back. This ain't it chief. Also you can't even play SKATE...",
-                  "truncated": false,
-                  "minutes_at_review": 15224
+                  "date": "2026-10-28",
+                  "review_text": "reskate - go get it. community free mod to make this offline plus other stuff. reskate. reskate. reskate. just found out about it, very excited!\n\n\noldreview - lots of fun. free. anticheat kernel level wtf are we doing here? i don't really fucking care right now, but it sure seems like overkill. oh always online is really disappointing, no reason someone shouldn't be able to paly this offline and just chill never mind this good review is a bad review.\n\ni'm still gonna play it.",
+                  "truncated": false
                 }
               ]
             }
@@ -1119,8 +869,69 @@
           "theme": "content",
           "claims": [
             {
-              "claim_id": "vet-3c2535",
-              "claim": "Reviewers describe missing features from past entries such as a single-player story campaign and professional skaters.",
+              "claim_id": "vet-6f1cde",
+              "claim": "Reviewers describe using a PC modding scene known as ReSkate to enhance realism and gameplay.",
+              "citation_verdict": "positive",
+              "citation_split": {
+                "positive": 4,
+                "negative": 1
+              },
+              "citations": [
+                {
+                  "recommendationid": "242539690",
+                  "hours_at_review": 184.0,
+                  "minutes_at_review": 11039,
+                  "voted_up": true,
+                  "date": "2026-11-29",
+                  "review_text": "Great skateboarding game.  Physics are done really well for this game.  Just a fun game to put on when you want to chill and have a good time.  There is a modding scene now for PC with this game called ReSkate and that takes this up a whole other level.  Still enjoy playing the base game.  Moved from SkaterXL to this and I find it hard going back to SkaterXL now.  Skate and ReSkate are the two kings at the time of reviewing this, imo.  Would recommend.  If you think after a few hours you like it, i'd suggest watching a video or two on dialing in your camera settings and such.  Enjoy",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240663572",
+                  "hours_at_review": 236.2,
+                  "minutes_at_review": 14172,
+                  "voted_up": true,
+                  "date": "2026-11-20",
+                  "review_text": "amazing also highly recommend reskate for ultra realism. DONT LEAK CONTENT AND RUIN IT FOR THE REST OF US!!!!!!!!!!!!!!!!",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "239931110",
+                  "hours_at_review": 116.2,
+                  "minutes_at_review": 6972,
+                  "voted_up": true,
+                  "date": "2026-11-11",
+                  "review_text": "It was a decent game at first before ReSkate but after became one of the better skating games there is.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "238807942",
+                  "hours_at_review": 124.8,
+                  "minutes_at_review": 7488,
+                  "voted_up": true,
+                  "date": "2026-10-29",
+                  "review_text": "get reskate if youre gonna get this",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "238728882",
+                  "hours_at_review": 133.3,
+                  "minutes_at_review": 7997,
+                  "voted_up": false,
+                  "date": "2026-10-28",
+                  "review_text": "reskate - go get it. community free mod to make this offline plus other stuff. reskate. reskate. reskate. just found out about it, very excited!\n\n\noldreview - lots of fun. free. anticheat kernel level wtf are we doing here? i don't really fucking care right now, but it sure seems like overkill. oh always online is really disappointing, no reason someone shouldn't be able to paly this offline and just chill never mind this good review is a bad review.\n\ni'm still gonna play it.",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "theme": "performance",
+          "claims": [
+            {
+              "claim_id": "vet-331508",
+              "claim": "Reviewers report that the game experiences performance issues such as failing to open after updates and causing registry failures.",
               "citation_verdict": "negative",
               "citation_split": {
                 "positive": 0,
@@ -1128,81 +939,43 @@
               },
               "citations": [
                 {
-                  "recommendationid": "230043005",
-                  "hours_at_review": 182.4,
+                  "recommendationid": "242446076",
+                  "hours_at_review": 136.9,
+                  "minutes_at_review": 8212,
                   "voted_up": false,
-                  "date": "2026-07-09",
-                  "review_text": "Don't bother if you're a fan of the series; this game is nothing but F2P microtransaction trash.\r\n\r\nIn another Halo: Infinite type debacle this game claimed F2P and Early Access as excuses for delivering an undercooked product that somehow has a fully functioning store before being \"content complete\". The braindead leaders at Full Circle and EA decided, in their infinite lack of wisdom, that it would be smart to release a Skate game with no single player story, no pro skaters, no handplants, no fingerflps, no darkslides, no meaningful competitive modes, ♥♥♥♥♥♥ janky footplants, a ♥♥♥♥♥♥ janky replay editor, and ♥♥♥♥♥♥♥ servers and performance optimization. \r\n\r\nThe game has been out for nearly a year and you still can't play SKATE in a skate game, there's still no story or pro skaters, and the store is still operating on a FOMO model. The physics and co-op WERE fun, but each progressively less inspired update also seems to break the game even more. \r\n\r\nBasically save yourself some time and skip this low effort slopfest.",
-                  "truncated": false,
-                  "minutes_at_review": 10944
+                  "date": "2026-11-28",
+                  "review_text": "Game refuses to open after recent update.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "229371535",
-                  "hours_at_review": 175.6,
+                  "recommendationid": "240606725",
+                  "hours_at_review": 128.8,
+                  "minutes_at_review": 7728,
                   "voted_up": false,
-                  "date": "2026-07-01",
-                  "review_text": "If u like realistic skating u can have a great time on this game, especially if u played skaterXL with mods, but if u are a fan of the skate series this will let u down, no story, repetitive missions and overall a pretty bad game.",
-                  "truncated": false,
-                  "minutes_at_review": 10533
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "theme": "difficulty",
-          "claims": [
-            {
-              "claim_id": "vet-d35199",
-              "claim": "Reviewers state that the tutorial cannot be skipped.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 2,
-                "negative": 0
-              },
-              "citations": [
-                {
-                  "recommendationid": "231831600",
-                  "hours_at_review": 116.5,
-                  "voted_up": true,
-                  "date": "2026-08-01",
-                  "review_text": "Very fun to explore and do your own thing, just one problem, i hate how you cant skip the tutorial.",
-                  "truncated": false,
-                  "minutes_at_review": 6987
-                },
-                {
-                  "recommendationid": "231757909",
-                  "hours_at_review": 377.0,
-                  "voted_up": true,
-                  "date": "2026-07-31",
-                  "review_text": "If you just want to skate its very fun. At launch it was pretty buggy and the game crashed a lot, but now its all fixed for the most part. I wish The Isle of grom didn't require rip chips to get in it everyday.  If you are new, at least get past the tutorial.",
-                  "truncated": false,
-                  "minutes_at_review": 22622
+                  "date": "2026-11-20",
+                  "review_text": "After 100% the game, it has caused two major registry failures, which resulted in having to reinstall all of windows, fresh installs...this is after hours of messing around trying to get my system to work again\n\nand yet again the 3rd time now\nabsolutely magled my pc to the pint where device manger doesnt even open....thanks alot ",
+                  "truncated": false
                 }
               ]
             }
           ]
         }
       ],
+      "single_points": [],
       "sourcing": {
         "level": "baseline",
         "triggers": [],
-        "cited_reviews": 12,
-        "cited_recommend": 3,
-        "divergence_p": 0.0104,
+        "cited_reviews": 8,
+        "cited_recommend": 4,
+        "divergence_p": 0.0126,
         "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
       }
     }
   ],
   "footer": {
-    "pool_n": 1259,
-    "steam_total_reviews": 60722,
+    "pool_n": 1200,
+    "steam_total_reviews": 63933,
     "cohort_count": 4,
     "basis": "pre-quota pool swept at ingestion (a sample of Steam, not a census)"
-  },
-  "art": {
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3354750/79c5a87b61a396cc6e6b69e3a083727f175dea83/header.jpg?t=1781202372",
-    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3354750/29e9d8f346701c260386e70fb0b17f222ad1bd5c/capsule_231x87.jpg?t=1781202372",
-    "grid": "https://cdn2.steamgriddb.com/grid/ae5faa628a6b0ea7c4d6a322638184ce.png"
   }
 }

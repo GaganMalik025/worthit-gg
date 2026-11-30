@@ -1,52 +1,62 @@
 {
   "appid": "1604030",
   "game_name": "V Rising",
-  "generated_at": "2026-08-13T09:22:27Z",
+  "generated_at": "2026-11-30T03:04:44Z",
+  "claims_verified": true,
+  "art": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1604030/be49834ab147ad22ba17005fb847c93917d18b97/header.jpg?t=1787038382",
+    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1604030/9b1b1d0c19ed80e9446c6a3ce37e9fdacf7f14c1/capsule_231x87.jpg?t=1787038382",
+    "grid": "https://cdn2.steamgriddb.com/grid/8119a28a1904ac5c009a2932ecf62614.jpg"
+  },
   "model": {
     "extraction": "gemini-3.5-flash-lite",
     "synthesis": "gemini-3.5-flash-lite"
   },
+  "cost": {
+    "model_calls": 9,
+    "basis": "gemini requests charged to this appid on this quota day, on the machine that generated it. equals this run's cost on a fresh CI runner; a same-day regeneration on a dev machine accumulates. pipeline diagnostic - never rendered."
+  },
   "verdict": {
     "word": "Wait",
-    "tagline": "Survival craft and gothic castle building through a vampire lens.",
+    "tagline": "Vampire survival with great building trapped behind heavy grinding.",
     "for_you_if": [
-      "you enjoy deep base building",
-      "you want fast fluid combat",
-      "you like fighting unique bosses"
+      "you enjoy methodical boss progression",
+      "you love detailed castle building",
+      "you can tweak server settings"
     ],
     "not_for_you_if": [
-      "you want a traditional story campaign",
-      "you dislike heavy resource grinding",
-      "you need stable server connections"
+      "you want relaxed inventory management for building",
+      "you play on aggressive or crowded PvP servers",
+      "you need stable online performance without rubber-banding"
     ]
   },
   "split_bar": [
     {
       "bucket": "refund_window",
       "label": "<2h refund window",
-      "pool_n": 34,
-      "pct_positive": 26.5,
-      "muted": false
+      "pool_n": 30,
+      "pct_positive": 33.3,
+      "muted": true
     },
     {
       "bucket": "early",
       "label": "2-20h",
-      "pool_n": 284,
-      "pct_positive": 79.9,
+      "pool_n": 251,
+      "pct_positive": 80.5,
       "muted": false
     },
     {
       "bucket": "mid",
       "label": "20-100h",
-      "pool_n": 554,
-      "pct_positive": 91.3,
+      "pool_n": 483,
+      "pct_positive": 87.4,
       "muted": false
     },
     {
       "bucket": "veteran",
       "label": "100h+",
-      "pool_n": 374,
-      "pct_positive": 92.2,
+      "pool_n": 437,
+      "pct_positive": 91.3,
       "muted": false
     }
   ],
@@ -56,44 +66,44 @@
       "type": "segmentation",
       "direction": null,
       "shape": "monotonic_increase",
-      "sentence": "Review sentiment shifts dramatically from negative initial impressions of mechanics and travel to positive evaluations among long-term players.",
+      "sentence": "Review scores climb steadily as players advance from early survival hurdles into later-game mechanics.",
       "evidence": {
         "sequence": [
           {
             "cohort": "refund_window",
             "label": "under 2 hours",
-            "pct_positive": 26.5,
-            "pool_n": 34
+            "pct_positive": 33.3,
+            "pool_n": 30
           },
           {
             "cohort": "early",
             "label": "2-20 hours",
-            "pct_positive": 79.9,
-            "pool_n": 284
+            "pct_positive": 80.5,
+            "pool_n": 251
           },
           {
             "cohort": "mid",
             "label": "20-100 hours",
-            "pct_positive": 91.3,
-            "pool_n": 554
+            "pct_positive": 87.4,
+            "pool_n": 483
           },
           {
             "cohort": "veteran",
             "label": "over 100 hours",
-            "pct_positive": 92.2,
-            "pool_n": 374
+            "pct_positive": 91.3,
+            "pool_n": 437
           }
         ],
         "shape": "monotonic_increase",
         "low_cohort": "refund_window",
         "low_cohort_label": "under 2 hours",
-        "low_pct_positive": 26.5,
-        "low_pool_n": 34,
+        "low_pct_positive": 33.3,
+        "low_pool_n": 30,
         "high_cohort": "veteran",
         "high_cohort_label": "over 100 hours",
-        "high_pct_positive": 92.2,
-        "high_pool_n": 374,
-        "gap_pts": 65.7
+        "high_pct_positive": 91.3,
+        "high_pool_n": 437,
+        "gap_pts": 58.0
       }
     }
   ],
@@ -102,240 +112,121 @@
       "bucket": "refund_window",
       "label": "<2h refund window",
       "hours_range": "under 2 hours",
-      "pool_n": 34,
-      "pct_positive": 26.5,
+      "pool_n": 30,
+      "pct_positive": 33.3,
+      "muted": true,
+      "n_note": "n=18 - too few reviews to call",
+      "summary": null,
+      "themes": [],
+      "single_points": [],
+      "sourcing": null
+    },
+    {
+      "bucket": "early",
+      "label": "2-20h",
+      "hours_range": "2-20 hours",
+      "pool_n": 251,
+      "pct_positive": 80.5,
       "muted": false,
       "n_note": null,
-      "summary": "Early players struggle with slow movement speed and a heavy resource gathering focus.",
+      "summary": "Early players struggle with strict boss progression gating, inventory limits during crafting, and daylight hazards.",
       "themes": [
         {
-          "theme": "content",
+          "theme": "difficulty",
           "claims": [
             {
-              "claim_id": "ref-cbb1cc",
-              "claim": "Reviewers describe the game as heavily focused on gathering resources and crafting rather than traditional action role-playing mechanics.",
+              "claim_id": "ear-51cec6",
+              "claim": "Progression is strictly linear and tied to hunting specific bosses to unlock essential crafting recipes and building blueprints.",
               "citation_verdict": "negative",
               "citation_split": {
                 "positive": 0,
-                "negative": 4
+                "negative": 6
               },
               "citations": [
                 {
-                  "recommendationid": "230833912",
-                  "hours_at_review": 1.7,
+                  "recommendationid": "240182271",
+                  "hours_at_review": 4.4,
+                  "minutes_at_review": 265,
                   "voted_up": false,
-                  "date": "2026-07-19",
-                  "review_text": "I thought this would be a traditional ARPG, a Diablo clone, if I'm being reductive. What I got instead was a crafting/survival game, with some ARPG elements sprinkled throughout. I found that many mechanics were poorly explained or not explained at all. From what I understand, many people enjoy having a Wiki page open on a second screen while gaming, but I am not one of them. My biggest takeaway from this game is that it wasn't for me!",
-                  "truncated": false,
-                  "minutes_at_review": 101
+                  "date": "2026-11-14",
+                  "review_text": "Not Recommended\r\n\r\nHonestly I went into V Rising expecting a true open world vampire sandbox with freedom to explore and immerse myself in a dark story instead it feels like a rigid checklist of chores\r\n\r\nThere is barely any real lore or narrative pulling you forward and the progression is way too linear because you cannot upgrade or craft anything meaningful unless you hunt down the exact boss tied to that recipe one after another\r\n\r\nThe whole game is literally just kill a boss build a machine kill the next boss build another machine and repeat endlessly even in online mode building just to defend against raids does not fix how dry and repetitive that loop is\r\n\r\nAs someone looking for actual freedom atmosphere and a real story it felt completely restrictive and boring ended up uninstalling it",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "225590568",
-                  "hours_at_review": 0.8,
+                  "recommendationid": "240044946",
+                  "hours_at_review": 13.1,
+                  "minutes_at_review": 783,
                   "voted_up": false,
-                  "date": "2026-05-15",
-                  "review_text": "This game seemed like  alot of fun judging from the store page videos, but when I got to play it that wasnt the case.\n\n You are a vampire that gather wood and rocks to make a sawmill and other things, not what I was looking for.",
-                  "truncated": false,
-                  "minutes_at_review": 51
+                  "date": "2026-11-12",
+                  "review_text": "This game seems like a chore. It is very linear with each progression locked behind a series of bosses.  Also, I was not able to find a way to fast forward time during the day to reach night. This was on single player mode, I understand why on multi player mode this would be difficult but I was playing solo. Breaks immersion and feels silly. The movement and fighting is also not very satisfying. You can't jump or roll or parry that I could see. There are much better crafting/base building games out there.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "225708349",
-                  "hours_at_review": 0.7,
+                  "recommendationid": "236769037",
+                  "hours_at_review": 3.8,
+                  "minutes_at_review": 229,
                   "voted_up": false,
-                  "date": "2026-05-16",
-                  "review_text": "it feels weird to hop into a game that's supposed to be about being a vampire growing in power and placing yourself above all the mortal cattle and the first thing you're doing is slowly, dully, repeatedly chipping away at trees and rocks to do typical video game crafting nonsense",
-                  "truncated": false,
-                  "minutes_at_review": 42
+                  "date": "2026-10-03",
+                  "review_text": "Don't let the review rating fool you this game is not this good and over 1/3 of players don't have achievements for the very beginning of the game. That's right 1/3 of players stop playing before getting out of the beginning area of the game, which I accomplished in less than an hour. Don't get me wrong this game is a great idea but it has really poor game design. The buildings, items and workstations are all stuck behind hunting specific characters to unlock them. How hunting an archer unlocks things like a crafting table to make leather is a path of logic (or lack thereof) that I don't possess. The entire gameplay is just being railroaded along a specific route otherwise you can't level up and building your vampire castle. The game is also not optimized. My computer is comfortably above the recommended specifications and I experience significant lag while playing. The character movements are lethargic and controllers are not fully integrated.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "225588069",
-                  "hours_at_review": 1.3,
+                  "recommendationid": "236736761",
+                  "hours_at_review": 17.2,
+                  "minutes_at_review": 1035,
                   "voted_up": false,
-                  "date": "2026-05-15",
-                  "review_text": "Short; Boring grindfest, no story other than intro 'cutscene' thought it'd be a drastically different game, not just a top down rust with a vampire aesthetic. \n\nLong; Had my eyes on this game for a while and tried during the current free weekend, I was severely disappointed, the game seems at conflict with itself.\nPrice is rather steep, for the quality especially, 35 USD for a lackluster game, along with 100 USD 'DLC' aka cosmetics. seems the focus is more on getting money than adding flushed out systems.\nIn terms of combat/gameplay it could have dealt with a better premise. it is strictly an online game, along with the fun 'play our game or you could lost progress' now with an option for even more progress lost! it plays like Diablo/PoE but with a less satisfying feel and even less scaling. no skills or levels, just a gear system that arguably doesn't matter.\nStory is very non-existent, it lives strictly in the opening, *spoilers* the story is rather short, vampires strong, human attack, vampires weak, you vampire, go beat up skeletons to escape.\n\n\nIf you enjoy grindfests you *Might* enjoy the game but I sincerely cannot recommend it as a fan of Vampires or video games themselves.",
-                  "truncated": false,
-                  "minutes_at_review": 78
+                  "date": "2026-10-02",
+                  "review_text": "Solo PVE experience is super bad. I tried, but it feels grind as hell, so I gave up after 15 hour.\n\n- You cant travel with items in inventory, I'm 100% sure not a single player enjoy this. Walk simulator. I think 1/4 of my play time is walking. You find a good prisoner on the other side of the map, good luck walking 10min.\n- You feel locked behind the next building, the next recipe, the next something that you need to progress. Many times you will have the materials you need, but not the building or the recipe.\n- You are super slow. Wolf is slow. Horse is slow. Bear is slow. It is slow to shape shift, it is slow to mount, it is slow to consume a potion, health regen is slow, everything is slow.\n- Instead of feeling powerful as the game progresses, it is a constant feeling that you are barely strong enough to progress.\n- Killing bosses missing a gear upgrade is very hard, most of them are pretty much impossible. They designed a track you have to follow to progress. Outside of it, there is no game.\n- I have seen the basic workbench that requires a advanced version in many games, but they take the concept to a whole new level.\n\nIt is a okay game overall. If you have the time, maybe worth it. Not for me tho.",
+                  "truncated": false
                 }
               ]
             },
             {
-              "claim_id": "ref-a5dcef",
-              "claim": "Reviewers report that movement speed is very slow and requires walking long distances across the map.",
+              "claim_id": "ear-db239a",
+              "claim": "Daylight mechanics inflict heavy damage and force players to avoid outdoor activities or combat during the day.",
               "citation_verdict": "negative",
               "citation_split": {
-                "positive": 0,
+                "positive": 1,
                 "negative": 2
               },
               "citations": [
                 {
-                  "recommendationid": "226232723",
-                  "hours_at_review": 1.7,
+                  "recommendationid": "239660648",
+                  "hours_at_review": 4.9,
+                  "minutes_at_review": 293,
                   "voted_up": false,
-                  "date": "2026-05-23",
-                  "review_text": "Cool concept, poor execution. \n\nThe movement speed is so slow for a map this size, I have to walk for nearly 5 minutes to get to my body in the starting zone, after dying repeatedly to a boss that, according to the game's quest system, I should be able to beat. The combat also felt pretty clunky.\n\nMy base despawned after the first time I played, my own fault but still frustrating. I got a housing plot in the starting area, but a spider twice my level kept spawning in it and killing me while I was just trying to build my base and progress.",
-                  "truncated": false,
-                  "minutes_at_review": 100
+                  "date": "2026-11-08",
+                  "review_text": "I really wanted this game to be more than what my experience felt like. I may try to revisit it and give it another chance, but it feels like I've been playing through hours of tutorialized gameplay. I dislike how closely the character progression is tied to the base progression. Sometimes I just want to go out and kill some enemies and feel powerful, but instead I am grinding for paper or whetsones, which really ruins the badass powerful vampire fantasy. \n\nBase building feels tedious and maybe this changes later in the game, but having to have all of my crafting materials in my inventory when base-building feels really clunky and unintuative. I thought building a material storage would fix that problem, nope still need to grab it in order to use it for building and in order to do most things to make my character more powerful involves upgrades at my base first. I feel like I constantly have 5 steps before I can get to do the thing I actually want to do. \n\nThe daylight makes playing the game really unenjoyable for early levels -- like I basically avoid doing anything since the sun damage is insane, forget even trying to engage enemies on top of dealing with that. \n\nCombat feels repetitive and lacking depth early on. I don't feel like the new spells are riveting enough to keep me wanting more. Casting feels like a chore because of the wind-up for everything. Trying to manage the camera angles and aim often feels clunky and frustrating rather than challenging. Enemy difficultly randomly ramps up without notice or indication, which isn't awful, but it feels again more like a clunky set up rather than something done to be intentionally challenging. \n\nOverall, it's unfortunate because I was really excited to try this game out, but I think I'll need to revisit it again sometime down the road and maybe if more updates get added that change any of the things I have been finding frustrating.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "225809934",
-                  "hours_at_review": 1.6,
+                  "recommendationid": "238266993",
+                  "hours_at_review": 3.3,
+                  "minutes_at_review": 199,
                   "voted_up": false,
-                  "date": "2026-05-18",
-                  "review_text": "A grindy survival and base builder game with vampire elements.\n\nWith some gameplay polish and more story content the game could be a lot better.\nNow it is neither bad nor good. Just so-so.\nGet it on sale in case you are vampire fan and wanna build your own castle while hunting around.\n\n+ + + Graphics are nice.\n+ + + Online version adds some life to the map. (But note there are not much server with people.)\n+ + + During daylight you must hide in shadows otherwise will burn to crisps. This adds some variety to the gameplay.\n\n- - - Combat sytem is not really good. Base attack spam with some dodge. Camera angles can trick you. Blood sucking animation is strange for me.\n- - - Too much grind required to progress.\n- - - Running is way too slow, horse riding is somewhat better.\n- - - No story at all apart from the intro video. Such a BIG MISSED OPPORTUNITY.",
-                  "truncated": false,
-                  "minutes_at_review": 97
-                }
-              ]
-            },
-            {
-              "claim_id": "ref-4f9c77",
-              "claim": "Reviewers report an absence of a substantive story outside of the introductory video.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "225809934",
-                  "hours_at_review": 1.6,
-                  "voted_up": false,
-                  "date": "2026-05-18",
-                  "review_text": "A grindy survival and base builder game with vampire elements.\n\nWith some gameplay polish and more story content the game could be a lot better.\nNow it is neither bad nor good. Just so-so.\nGet it on sale in case you are vampire fan and wanna build your own castle while hunting around.\n\n+ + + Graphics are nice.\n+ + + Online version adds some life to the map. (But note there are not much server with people.)\n+ + + During daylight you must hide in shadows otherwise will burn to crisps. This adds some variety to the gameplay.\n\n- - - Combat sytem is not really good. Base attack spam with some dodge. Camera angles can trick you. Blood sucking animation is strange for me.\n- - - Too much grind required to progress.\n- - - Running is way too slow, horse riding is somewhat better.\n- - - No story at all apart from the intro video. Such a BIG MISSED OPPORTUNITY.",
-                  "truncated": false,
-                  "minutes_at_review": 97
+                  "date": "2026-10-21",
+                  "review_text": "[h1]An uninspired, gear-gated action-adventure masquerading as a survival game[/h1]\n\n[b]V Rising[/b] has a fantastic gothic aesthetic and looks great on the surface, but the design philosophy underneath is incredibly flawed for solo players. \n\nThe entire game is balanced around multiplayer clan logistics. If you play it on default solo server settings, it quickly turns into a tedious, exhausting second job where your time is heavily taxed by artificial roadblocks—like mandatory 10-minute walks back to your castle simply because you have a pocket full of copper ore. \n\nThe real issue, however, becomes obvious when you use the game’s own advanced sliders to fix this grind. When you remove the artificial \"time taxes\" (like speeding up refinement rates and enabling teleportation with resources), the survival illusion completely vanishes. You quickly realize there are no real survival mechanics here at all. You can go wherever you want right from the start, and your only real environmental threat is just avoiding the sun. \n\nOnce you strip away the hours of mindless manual labor, the game falls completely flat:\n\n[list]\n[*] [b]The Combat is Hollow:[/b] Without the artificial gear gating, the combat loses all strategy. It quickly reveals itself to be an incredibly easy, repetitive action-adventure where boss fights are just basic stat checks. \n[*] [b]Chores as Progression:[/b] The progression isn't tied to skill or mechanical mastery; it is strictly gated behind chores. You are forced to hit rocks, wait on furnaces, and manage inventory just to unlock the arbitrary stat numbers needed to fight the next boss. \n[/list]\n\nIf you enjoy active, dynamic gameplay where your brains, reflexes, or logical strategy are constantly tested, [i]V Rising[/i] will bore you quickly. It doesn't ask for your intelligence—it just asks for your physical time. It is a well-made game, but beneath the gathering loops, there just isn't much actual game to play.\n",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "225588069",
-                  "hours_at_review": 1.3,
-                  "voted_up": false,
-                  "date": "2026-05-15",
-                  "review_text": "Short; Boring grindfest, no story other than intro 'cutscene' thought it'd be a drastically different game, not just a top down rust with a vampire aesthetic. \n\nLong; Had my eyes on this game for a while and tried during the current free weekend, I was severely disappointed, the game seems at conflict with itself.\nPrice is rather steep, for the quality especially, 35 USD for a lackluster game, along with 100 USD 'DLC' aka cosmetics. seems the focus is more on getting money than adding flushed out systems.\nIn terms of combat/gameplay it could have dealt with a better premise. it is strictly an online game, along with the fun 'play our game or you could lost progress' now with an option for even more progress lost! it plays like Diablo/PoE but with a less satisfying feel and even less scaling. no skills or levels, just a gear system that arguably doesn't matter.\nStory is very non-existent, it lives strictly in the opening, *spoilers* the story is rather short, vampires strong, human attack, vampires weak, you vampire, go beat up skeletons to escape.\n\n\nIf you enjoy grindfests you *Might* enjoy the game but I sincerely cannot recommend it as a fan of Vampires or video games themselves.",
-                  "truncated": false,
-                  "minutes_at_review": 78
-                }
-              ]
-            },
-            {
-              "claim_id": "ref-11ccf9",
-              "claim": "Reviewers note that character movement speed is slow and traveling across the map takes considerable time without a horse.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "226232723",
-                  "hours_at_review": 1.7,
-                  "voted_up": false,
-                  "date": "2026-05-23",
-                  "review_text": "Cool concept, poor execution. \n\nThe movement speed is so slow for a map this size, I have to walk for nearly 5 minutes to get to my body in the starting zone, after dying repeatedly to a boss that, according to the game's quest system, I should be able to beat. The combat also felt pretty clunky.\n\nMy base despawned after the first time I played, my own fault but still frustrating. I got a housing plot in the starting area, but a spider twice my level kept spawning in it and killing me while I was just trying to build my base and progress.",
-                  "truncated": false,
-                  "minutes_at_review": 100
-                },
-                {
-                  "recommendationid": "225809934",
-                  "hours_at_review": 1.6,
-                  "voted_up": false,
-                  "date": "2026-05-18",
-                  "review_text": "A grindy survival and base builder game with vampire elements.\n\nWith some gameplay polish and more story content the game could be a lot better.\nNow it is neither bad nor good. Just so-so.\nGet it on sale in case you are vampire fan and wanna build your own castle while hunting around.\n\n+ + + Graphics are nice.\n+ + + Online version adds some life to the map. (But note there are not much server with people.)\n+ + + During daylight you must hide in shadows otherwise will burn to crisps. This adds some variety to the gameplay.\n\n- - - Combat sytem is not really good. Base attack spam with some dodge. Camera angles can trick you. Blood sucking animation is strange for me.\n- - - Too much grind required to progress.\n- - - Running is way too slow, horse riding is somewhat better.\n- - - No story at all apart from the intro video. Such a BIG MISSED OPPORTUNITY.",
-                  "truncated": false,
-                  "minutes_at_review": 97
+                  "recommendationid": "237266143",
+                  "hours_at_review": 15.3,
+                  "minutes_at_review": 916,
+                  "voted_up": true,
+                  "date": "2026-10-09",
+                  "review_text": "[h1]V Rising[/h1]\n\nIs it a good game?\n\nYes, but it's slow. The first hour goes fast, but after a few hours of gameplay it gets slower and slower. The crafting part is solid. The game looks beautiful, with a large variety of enemies and environments. You can also set up your bases however you want, but the story progression is quite rigid. Sometimes the instructions the game gives you are basically \"figure out a way to build X\".\n\nLet's take an example, and let's assume that you're following the main story quests and you even know where you need to go. You need a blueprint for a building, so you go hunting. Your target is very far away. So you start traveling when the night arrives, but by the time you're there, it's already daytime. So you go spanking a tree or mining some stone for resources in the meantime because you can't fight in the sun, can you?\n\nThe night finally comes, and you go clear a camp. If you play solo, you only need to fight like 20 or more enemies and one boss. The boss is called Keely the Frost Archer. So you beat the boss, collect the loot and explore the camp. Lo and behold, daytime comes and the game respawns every enemy instantly, including the boss. So you get killed, and then you go back to pick up your stuff, navigate to a teleporter, but then it says you can't teleport because you're carrying \"certain items\". You need to go to the settings and disable the restrictions. And then you travel in wolf form, but you still might have to stop for a moment and squat in the shade for a while because it's daytime, for Christ's sake!\n\nThe combat can be a slog. Boss fights are usually unique and challenging, perhaps a bit frustrating. When you try to get to a boss, you need to clear a lot of enemies before you can even reach it, sometimes as many as 50. If your equipment level is roughly the same as the boss's, you might have to whack the boss with your best weapon for several minutes before it goes down. And when you're raiding a camp, you get hit wit…",
+                  "truncated": true
                 }
               ]
             }
           ]
         },
         {
-          "theme": "difficulty",
+          "theme": "content",
           "claims": [
             {
-              "claim_id": "ref-12d36d",
-              "claim": "Reviewers report that mechanics are poorly explained or lack proper tutorials, such as not knowing how to place floors.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "230833912",
-                  "hours_at_review": 1.7,
-                  "voted_up": false,
-                  "date": "2026-07-19",
-                  "review_text": "I thought this would be a traditional ARPG, a Diablo clone, if I'm being reductive. What I got instead was a crafting/survival game, with some ARPG elements sprinkled throughout. I found that many mechanics were poorly explained or not explained at all. From what I understand, many people enjoy having a Wiki page open on a second screen while gaming, but I am not one of them. My biggest takeaway from this game is that it wasn't for me!",
-                  "truncated": false,
-                  "minutes_at_review": 101
-                },
-                {
-                  "recommendationid": "225664098",
-                  "hours_at_review": 1.6,
-                  "voted_up": false,
-                  "date": "2026-05-16",
-                  "review_text": "Tried during the free weekend and got 90 mins out of it before I just gave up. \n\nI must have died about a dozen times before I even got around to build my castle, which I never even did cause I couldn't be bothered anymore and I couldn't find out how to place floors as the game doesn't tell you.\n\nThe sun WILL kill you, everything WILL kill you, usually within a few shots. - You get overwhelmed by enemies.. You MUST hide during daylight hours and you can't get drawn into fights as you will die, 100% of the time from sun exposure and enemies. \n\nThere's 7 hours of daylight which probably converts into about 5-8 mins of just literally standing in the shade, moving occasionally when the sun moves the shade.\n\nYou cannot pause the game either, big mistake by the devs there. - If you pause the game you will die from something finding you and attacking you, this is 2026 and you can't pause a game? - bollocks.\n\nThe difficulty is ridiculous, even on \"relaxed\" mode.\n\nDon't get me wrong, I do love a challenge, I play WARHAMMER 40k: Space Marine 2,  on the highest difficulty you can set it too. \n\nBut there's a MASSIVE difference between a \"Satisfying challenge\" or a \"Frustrating challenge\". - and V rising sits firmly in the \"Frustrating challenge\"\n\nSo I have to have a cool down on my abilities while my enemies don't? - I have to fight half a dozen enemies all at once, when I'm already weak as hell? - Dying all the time in, which is essentially the tutorial bit is infuriating. - at least, you know, let me build my castle at first before you send 100 people my way to try and kill me.\n\nI have to constantly maintain my castle or I lose it? - That seems about the only fair bit of the game so far.\n\nEvery time I die, I lose all my resources but I can go grab them back again but this means having to travel the map to get them every single time. - which means I have to fight the same enemies over and over and then hide again, over and over when the sun comes out.\n\nI do like the game thoug…",
-                  "truncated": true,
-                  "minutes_at_review": 98
-                }
-              ]
-            },
-            {
-              "claim_id": "ref-b8bf93",
-              "claim": "Reviewers report that the camera controls on a controller require holding down a trigger to freely rotate the view.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "229425235",
-                  "hours_at_review": 1.3,
-                  "voted_up": false,
-                  "date": "2026-07-02",
-                  "review_text": "I really wanted to enjoy V Rising because the game itself has a lot going for it. The visuals, combat, progression, and survival mechanics are all excellent. Unfortunately, the controller implementation completely overshadowed those strengths for me.\n\nMy biggest issue is the camera controls. The default controller scheme requires continuously holding L2 to freely rotate the camera. I don't mind isometric games at all, I actually enjoy them, but this is one of the most uncomfortable controller schemes I've experienced. Constantly holding a trigger while moving, fighting, dodging, and managing abilities quickly became frustrating and unnecessarily fatiguing.\n\nBefore deciding to leave this review, I spent a good amount of time trying to solve the problem with Steam Input. I tested custom configurations and community layouts, expecting to remap the controls into something that felt more natural. None of them achieved the result I was looking for. From my experience, the game's controller implementation limits what Steam Input can do with the camera controls, leaving the default behavior essentially unchanged.\n\nThis isn't a complaint from someone who gave up after a few minutes. I genuinely wanted to make the game work on controller and invested the time trying to fix what I considered its biggest flaw. Unfortunately, after exhausting every solution I could find, I came to the conclusion that this is simply how the controller support is designed.\n\nFor me, the camera controls were a major drawback that prevented me from enjoying an otherwise excellent game. If the developers ever add native options for more conventional camera controls or allow greater customization, I'd gladly revisit my recommendation.\n\nUntil then, I can't recommend V Rising based on my experience as a controller first player.",
-                  "truncated": false,
-                  "minutes_at_review": 80
-                },
-                {
-                  "recommendationid": "229105090",
-                  "hours_at_review": 1.3,
-                  "voted_up": false,
-                  "date": "2026-06-28",
-                  "review_text": "Camera angle is so bad, makes it unplayable.",
-                  "truncated": false,
-                  "minutes_at_review": 77
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "sourcing": {
-        "level": "baseline",
-        "triggers": [],
-        "cited_reviews": 9,
-        "cited_recommend": 0,
-        "divergence_p": 0.0626,
-        "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
-      }
-    },
-    {
-      "bucket": "early",
-      "label": "2-20h",
-      "hours_range": "2-20 hours",
-      "pool_n": 284,
-      "pct_positive": 79.9,
-      "muted": false,
-      "n_note": null,
-      "summary": "Players navigate punishing sunlight mechanics and restriction on teleporting items.",
-      "themes": [
-        {
-          "theme": "difficulty",
-          "claims": [
-            {
-              "claim_id": "ear-71b6af",
-              "claim": "Teleportation waypoints cannot be used while carrying certain items such as ores in the inventory, requiring players to walk across the map.",
+              "claim_id": "ear-a118ba",
+              "claim": "Base building and crafting require players to carry raw materials in their inventory rather than drawing from nearby storage containers.",
               "citation_verdict": "negative",
               "citation_split": {
                 "positive": 0,
@@ -343,388 +234,22 @@
               },
               "citations": [
                 {
-                  "recommendationid": "230826973",
-                  "hours_at_review": 7.7,
-                  "voted_up": false,
-                  "date": "2026-07-19",
-                  "review_text": "Starts off interesting but quickly devolves into a long, boring grindfest. \r\nDid you just grind for an hour to unlock a new item?\r\nCongrats! Now you have to grind to unlock the materials needed to craft your reward!\r\nDid you gather a bunch of materials? Sorry, but you can't teleport now. You'll have to backtrack across the entire map every time you go out. \r\n\r\nI'm baffled as to how this game has positive reviews.\r\nYou mf's must not have jobs or something.",
-                  "truncated": false,
-                  "minutes_at_review": 461
-                },
-                {
-                  "recommendationid": "230293761",
-                  "hours_at_review": 11.7,
-                  "voted_up": false,
-                  "date": "2026-07-12",
-                  "review_text": "What starts as something that looks to be very fun devolves into a frustration filled grind. Waypoints/Teleports that become inaccessible the second you're holding inventory, Waiting 5 minutes to grind bricks to put a single wall up when you need at least 20 to fit. The entire experience just becomes more frustration dealing with a near instakill daytime mechanic. More trouble than its worth to where I wish I'd gotten a refund rather than trying to power through what I thought was a rough spot and ended up just being the gameplay loop.",
-                  "truncated": false,
-                  "minutes_at_review": 699
-                },
-                {
-                  "recommendationid": "225867662",
-                  "hours_at_review": 13.3,
-                  "voted_up": false,
-                  "date": "2026-05-18",
-                  "review_text": "Hello gamer friends,\n\nI played the game for free on Solo because that is my preferred play style. V Rising does not have a traditional story mode. While it features some lore and character biographies, the game is primarily a sandbox survival RPG where players create their own story through gameplay choices and interactions with NPCs. There are no main quests or significant narrative-driven storylines, but we can engage with other players online if that is something anyone here reading is interested in.\nI liked some of the features like jumping from ledges, transforming into animals and even some of the skills that were almost similar to a necromancer. Besides the jumping from ledges function, there was no fun way to traverse the map in a convenient way. Slow movement/running, no legit fast travel unless you basically drop all important items from your inventory first. Also, Tracking was strange because some targets would be trackable while two never allowed me to track them even after selecting the target and it giving the impression I was tracking the target. (Maybe a bug?)\nNow me personally, I was hoping there was a story mode that allowed me to understand my character's background and maybe give meaningful tasks that contributed to understanding my characters reasoning for becoming a vampire, contribute to the overall story along with gaining permanent unique NPCs as I progressed the story but this was not the case. Nothing gave me a sense of motivation or fulfillment for any of the randomness of various tasks in-game. The main point of the of the game was to track targets, defeat targets, consume targets. While I knocked out mostly all the ACTs before the free play availability was over, I gave up on chasing down targets and focused on building my castle. This part was the most fun, especially after dominating and turning NPCs into minions. I spent so many hours building the perfect castle that I no longer cared to venture further to uncharted areas on the map.…",
-                  "truncated": true,
-                  "minutes_at_review": 796
-                }
-              ]
-            },
-            {
-              "claim_id": "ear-57d1e2",
-              "claim": "The sun mechanic damages or kills the player during daytime, forcing players to hide in shadows or inside bases.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 1,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "231121225",
-                  "hours_at_review": 4.8,
-                  "voted_up": false,
-                  "date": "2026-07-23",
-                  "review_text": "V Rising has got to be the most boring vampire game ever made. You get to play the world's slowest vampire who is weaker than a malnourished child, killing endlessly respawning MOBA minions patrolling a randomly generated world map with a generic primary attack for scraps of trash used to build a castle and upgrade gear. Except everything is maxed out in the first hour and the rest of the upgrades seem to be locked behind bosses that you have to somehow kill with your anemic excuse of a vampire who can't run, roll, dodge, or even block attacks, except for dash and parry spells that are both on a cooldown. The character is so slow you can't even get out of area of effect attacks unless you have the dash spell primed. As a result, fights turn into slow, deliberate slogs of perfectly timed attacks and parries, while manually rotating the camera to keep the character and the boss in view. Sure, you can keep grinding to unlock more spells and abilities, making the character faster and stronger, but to what end?  So you can grind some more? The game is just fundamentally not fun to play. Oh, and you can't even sleep through the day, so half the time you are crouched in the shadow of a tree somewhere, waiting for the sun to go down so you can keep going. Sounds fun, doesn't it?",
-                  "truncated": false,
-                  "minutes_at_review": 288
-                },
-                {
-                  "recommendationid": "230293761",
-                  "hours_at_review": 11.7,
-                  "voted_up": false,
-                  "date": "2026-07-12",
-                  "review_text": "What starts as something that looks to be very fun devolves into a frustration filled grind. Waypoints/Teleports that become inaccessible the second you're holding inventory, Waiting 5 minutes to grind bricks to put a single wall up when you need at least 20 to fit. The entire experience just becomes more frustration dealing with a near instakill daytime mechanic. More trouble than its worth to where I wish I'd gotten a refund rather than trying to power through what I thought was a rough spot and ended up just being the gameplay loop.",
-                  "truncated": false,
-                  "minutes_at_review": 699
-                },
-                {
-                  "recommendationid": "230569325",
-                  "hours_at_review": 5.0,
-                  "voted_up": true,
-                  "date": "2026-07-15",
-                  "review_text": "Wonderful cute game :) you get to make your vampire castle and feel really cool\r\nCareful of the sun tho :P nasty sunlight burns you",
-                  "truncated": false,
-                  "minutes_at_review": 298
-                }
-              ]
-            },
-            {
-              "claim_id": "ear-24ce5f",
-              "claim": "Reviewers note that the game features a sunlight mechanic where exposure to the sun causes damage or death, requiring players to seek shadows or wait for daytime to pass.",
-              "citation_verdict": "mixed",
-              "citation_split": {
-                "positive": 2,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "232238003",
-                  "hours_at_review": 11.3,
-                  "voted_up": true,
-                  "date": "2026-08-07",
-                  "review_text": "The building and crafting systems are fun, and I thought the sun mechanic was flavorful, if not a little irritating to play around. But it was an interesting way to make me think about routing and time management. And the powers are fun to use.",
-                  "truncated": false,
-                  "minutes_at_review": 679
-                },
-                {
-                  "recommendationid": "231121225",
-                  "hours_at_review": 4.8,
-                  "voted_up": false,
-                  "date": "2026-07-23",
-                  "review_text": "V Rising has got to be the most boring vampire game ever made. You get to play the world's slowest vampire who is weaker than a malnourished child, killing endlessly respawning MOBA minions patrolling a randomly generated world map with a generic primary attack for scraps of trash used to build a castle and upgrade gear. Except everything is maxed out in the first hour and the rest of the upgrades seem to be locked behind bosses that you have to somehow kill with your anemic excuse of a vampire who can't run, roll, dodge, or even block attacks, except for dash and parry spells that are both on a cooldown. The character is so slow you can't even get out of area of effect attacks unless you have the dash spell primed. As a result, fights turn into slow, deliberate slogs of perfectly timed attacks and parries, while manually rotating the camera to keep the character and the boss in view. Sure, you can keep grinding to unlock more spells and abilities, making the character faster and stronger, but to what end?  So you can grind some more? The game is just fundamentally not fun to play. Oh, and you can't even sleep through the day, so half the time you are crouched in the shadow of a tree somewhere, waiting for the sun to go down so you can keep going. Sounds fun, doesn't it?",
-                  "truncated": false,
-                  "minutes_at_review": 288
-                },
-                {
-                  "recommendationid": "230293761",
-                  "hours_at_review": 11.7,
-                  "voted_up": false,
-                  "date": "2026-07-12",
-                  "review_text": "What starts as something that looks to be very fun devolves into a frustration filled grind. Waypoints/Teleports that become inaccessible the second you're holding inventory, Waiting 5 minutes to grind bricks to put a single wall up when you need at least 20 to fit. The entire experience just becomes more frustration dealing with a near instakill daytime mechanic. More trouble than its worth to where I wish I'd gotten a refund rather than trying to power through what I thought was a rough spot and ended up just being the gameplay loop.",
-                  "truncated": false,
-                  "minutes_at_review": 699
-                },
-                {
-                  "recommendationid": "230569325",
-                  "hours_at_review": 5.0,
-                  "voted_up": true,
-                  "date": "2026-07-15",
-                  "review_text": "Wonderful cute game :) you get to make your vampire castle and feel really cool\r\nCareful of the sun tho :P nasty sunlight burns you",
-                  "truncated": false,
-                  "minutes_at_review": 298
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "theme": "content",
-          "claims": [
-            {
-              "claim_id": "ear-81b225",
-              "claim": "Reviewers report that the game lacks a traditional story mode, featuring no main quests or narrative-driven storylines, and instead relies on sandbox survival progression.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "225867662",
-                  "hours_at_review": 13.3,
-                  "voted_up": false,
-                  "date": "2026-05-18",
-                  "review_text": "Hello gamer friends,\n\nI played the game for free on Solo because that is my preferred play style. V Rising does not have a traditional story mode. While it features some lore and character biographies, the game is primarily a sandbox survival RPG where players create their own story through gameplay choices and interactions with NPCs. There are no main quests or significant narrative-driven storylines, but we can engage with other players online if that is something anyone here reading is interested in.\nI liked some of the features like jumping from ledges, transforming into animals and even some of the skills that were almost similar to a necromancer. Besides the jumping from ledges function, there was no fun way to traverse the map in a convenient way. Slow movement/running, no legit fast travel unless you basically drop all important items from your inventory first. Also, Tracking was strange because some targets would be trackable while two never allowed me to track them even after selecting the target and it giving the impression I was tracking the target. (Maybe a bug?)\nNow me personally, I was hoping there was a story mode that allowed me to understand my character's background and maybe give meaningful tasks that contributed to understanding my characters reasoning for becoming a vampire, contribute to the overall story along with gaining permanent unique NPCs as I progressed the story but this was not the case. Nothing gave me a sense of motivation or fulfillment for any of the randomness of various tasks in-game. The main point of the of the game was to track targets, defeat targets, consume targets. While I knocked out mostly all the ACTs before the free play availability was over, I gave up on chasing down targets and focused on building my castle. This part was the most fun, especially after dominating and turning NPCs into minions. I spent so many hours building the perfect castle that I no longer cared to venture further to uncharted areas on the map.…",
-                  "truncated": true,
-                  "minutes_at_review": 796
-                },
-                {
-                  "recommendationid": "225581577",
+                  "recommendationid": "239660648",
                   "hours_at_review": 4.9,
+                  "minutes_at_review": 293,
                   "voted_up": false,
-                  "date": "2026-05-15",
-                  "review_text": "Not recommended to play solo from what i tried.. Could be more fun on a server, but i hate the pvp aspect of it so never tried it. Everything is just too slow to be exciting, no story to push you further only a checklist of chores to do.",
-                  "truncated": false,
-                  "minutes_at_review": 294
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "sourcing": {
-        "level": "baseline",
-        "triggers": [],
-        "cited_reviews": 7,
-        "cited_recommend": 2,
-        "divergence_p": 0.00478,
-        "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
-      }
-    },
-    {
-      "bucket": "mid",
-      "label": "20-100h",
-      "hours_range": "20-100 hours",
-      "pool_n": 554,
-      "pct_positive": 91.3,
-      "muted": false,
-      "n_note": null,
-      "summary": "Mid-game brings castle building alongside severe progression grinds and server instability.",
-      "themes": [
-        {
-          "theme": "content",
-          "claims": [
-            {
-              "claim_id": "mid-6b6062",
-              "claim": "Reviewers note that the game features engaging, gothic-themed visuals and castle building.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 2,
-                "negative": 0
-              },
-              "citations": [
-                {
-                  "recommendationid": "231323241",
-                  "hours_at_review": 49.0,
-                  "voted_up": true,
-                  "date": "2026-07-26",
-                  "review_text": "[b]🏰  I Became Vampire King!! 🏰 [/b]\r\n\r\nV Rising perfectly captures the atmosphere of a dark, gothic, vampire-infested world. From gorgeous art direction to distinct zone color palettes, the visual design is stunning. It is essentially a compact, Diablo-style action RPG mixed with phenomenal base building.\r\n\r\nDynamic Progression: \r\nNo traditional levels or XP. Progression is tied directly to boss kills, forcing you to master mechanics rather than over-level by grinding.\r\n\r\nAwesome Castle Customization:\r\nBase building is surprisingly addictive. The gorgeous artwork naturally motivates you to pause your journey, remodel, and spend hours designing a fancy vampire estate.\r\n\r\nFlexible Difficulty Sliders: While the raw item grind can be tedious, developer-provided resource drop sliders let you skip the farming and save time so you can enjoy the other activities.\r\n\r\nChallenging Boss Design: \r\nBoss encounters are tough, creative, and mechanically deep. Some acts act as real skill checks, requiring tactical re-specing and community build guides to crack.\r\n\r\nSlow Traversal: \r\nEarly-game foot travel feels sluggish. Horses feel unlocked a bit too late, and the game-changing Bat Form arrives at the absolute endgame.\r\n\r\nLinear Structure:\r\nBecause everything unlocks via specific bosses, the game progression can feel a bit linear and limited. You dont have much choice here. You follow the predefined path.\r\n\r\nVague Story:\r\nThe lore is barely there. A few Elden Ring-style NPCs with cryptic dialogue would have made the world feel much more impactful.\r\n\r\n[b] Summary: 8/10 [b/]\r\nIf you are on the fence, wishlist it and wait for a sale. Snagging this for $15–$20 is an absolute bargain for a long weekend of gaming. Highly recommended!",
-                  "truncated": false,
-                  "minutes_at_review": 2937
+                  "date": "2026-11-08",
+                  "review_text": "I really wanted this game to be more than what my experience felt like. I may try to revisit it and give it another chance, but it feels like I've been playing through hours of tutorialized gameplay. I dislike how closely the character progression is tied to the base progression. Sometimes I just want to go out and kill some enemies and feel powerful, but instead I am grinding for paper or whetsones, which really ruins the badass powerful vampire fantasy. \n\nBase building feels tedious and maybe this changes later in the game, but having to have all of my crafting materials in my inventory when base-building feels really clunky and unintuative. I thought building a material storage would fix that problem, nope still need to grab it in order to use it for building and in order to do most things to make my character more powerful involves upgrades at my base first. I feel like I constantly have 5 steps before I can get to do the thing I actually want to do. \n\nThe daylight makes playing the game really unenjoyable for early levels -- like I basically avoid doing anything since the sun damage is insane, forget even trying to engage enemies on top of dealing with that. \n\nCombat feels repetitive and lacking depth early on. I don't feel like the new spells are riveting enough to keep me wanting more. Casting feels like a chore because of the wind-up for everything. Trying to manage the camera angles and aim often feels clunky and frustrating rather than challenging. Enemy difficultly randomly ramps up without notice or indication, which isn't awful, but it feels again more like a clunky set up rather than something done to be intentionally challenging. \n\nOverall, it's unfortunate because I was really excited to try this game out, but I think I'll need to revisit it again sometime down the road and maybe if more updates get added that change any of the things I have been finding frustrating.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "225823595",
-                  "hours_at_review": 85.6,
-                  "voted_up": true,
-                  "date": "2026-05-18",
-                  "review_text": "Everything in this game feels good, the battle mechanics, the bossing, the management, the survival & the vibes. It's really cool being a vampire, avoiding the sun & all. LOVE the Victorian gothic themes.",
-                  "truncated": false,
-                  "minutes_at_review": 5138
-                }
-              ]
-            },
-            {
-              "claim_id": "mid-472856",
-              "claim": "Reviewers note that the game features a music box for the castle and includes the Castlevania song Bloody Tears from the DLC.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 2,
-                "negative": 0
-              },
-              "citations": [
-                {
-                  "recommendationid": "231310416",
-                  "hours_at_review": 44.8,
-                  "voted_up": true,
-                  "date": "2026-07-25",
-                  "review_text": "TL;DR Good music (love the music box for the castle), nice graphics, fun combat, stupid and annoying death mechanic (lose inventory), customisable solo PvE server creation, cheat commands that can make it more fun for some. Overall, a pretty good game.\n\nJust beat the game a little while ago, without any of the cool DLC decorations /sadface. so, yeah. I played on a customised solo PvE server on super easy-ish because it was fun for me. I've always thought having to run back to where you died to get your dropped inventory is an incredibly stupid mechanic, but, thankfully, this game has cheat commands that made the game fun for me. I played with invulnerability on, which obviously makes things easier since you don't have to worry about dying (you can lose your blood, though), but the fights still take time and strategy (if you want to try to avoid stuns and all that) so it's not like it was a mindless cakewalk. Being able to Ctrl+Shift+click to teleport is awesome and I teleported myself into some weird places several times (one where I actual vanished, and so did everything on my quickbars, after I accidentally teleported into a tree outside my castle); other times, I teleported right next to a V Blood, tracked and otherwise, by happy accident.\n\nThe music for the base game is pretty cool and I had them all on shuffle inside my castle (love that they have a music box for us). The graphics are pretty good and the base game castle decorations are nice. The combat has limited skills/animations, but I thought it was fun. The thrones and soul shard storage being too tall for one floor sucks, would be nice if that could have been updated when they added more floors to castles (maybe make each floor taller). I didn't know about this and my castle wasn't built to accommodate them so they're shoved in a corner where I guess I didn't build out the second floor balcony.  I'm sure I have more to say, but this is already too long so, bye.\n\nI claimed the key from a giveaway in 2023 …",
-                  "truncated": true,
-                  "minutes_at_review": 2686
-                },
-                {
-                  "recommendationid": "231099968",
-                  "hours_at_review": 38.9,
-                  "voted_up": true,
-                  "date": "2026-07-23",
-                  "review_text": "This game is super fun, especially in co-op with friends. The combat is difficult enough (currently playing on the hardest difficulty) to be challenging and fun. The number of unique enemy units is perfect to keep you from learning a few move sets and then beating everything.\r\n\r\nThe base building is entertaining. I love seeing what I can make with each castle upgrade.\r\n\r\nThe music in the game is very good, especially the Castlevania song, Bloody Tears, from the DLC. I listen to that on repeat.\r\n\r\nThe atmosphere, ambience, and environment of the game is well-thought out. It's a beautiful game.\r\n\r\nHighly recommended.\r\n",
-                  "truncated": false,
-                  "minutes_at_review": 2335
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "theme": "difficulty",
-          "claims": [
-            {
-              "claim_id": "mid-a62bb4",
-              "claim": "Reviewers describe the progression as strictly tied to defeating bosses rather than traditional leveling.",
-              "citation_verdict": "mixed",
-              "citation_split": {
-                "positive": 1,
-                "negative": 1
-              },
-              "citations": [
-                {
-                  "recommendationid": "232326364",
-                  "hours_at_review": 60.8,
+                  "recommendationid": "236923068",
+                  "hours_at_review": 5.8,
+                  "minutes_at_review": 349,
                   "voted_up": false,
-                  "date": "2026-08-08",
-                  "review_text": "Game starts out great, but quickly becomes a MASSIVE grindfest as you get towards the end.\n\n+ combat is fun\n+ cool builds\n+ all abilities useful\n\n+/- No levels by themselves. You level by crafting better armor. Think Monster hunter.\n+/- Game is a boss run.\n\n- Grind fest\n- No story whatsoever.\n- Game can be played solo but it's definitely meant for more than 1 player.\n- Durability. Why do devs add durability to armor and weapons and everything else. Get rid of it, or give us an option to disable it. When you die to a boss, you take a big durability hit. Once your armor/weapon breaks, you drop in level (see below). Dropping in level in this game is HUGE. It's bad if it's mid-boss fight.\n- Towards the endgame, armor breaks, and the materials to fix it are what create all the grinding you have to do to repair your gear. Very annoying.\n- The sun is an interesting concept, but it's absolutely stupid to put in a game like this. And you cannot turn it off. Best you can do is turn down its timer. The sun itself will make or break an entire fight. I do not understand why devs didn't give us the option to just disable it entirely. Playing on the hardest difficulty makes this so much more annoying.\n \nI get the positive reviews. I want to recommend it. But I can't because of these annoying things that should've been dumped when the game was in early access. If these things ever get fixed and I get notified, I will change my review to a thumbs up without hesitation, as the bosses are very fun and unique to fight, albeit, some very annoying to fight too. This can be overlooked. The other issues cannot.",
-                  "truncated": false,
-                  "minutes_at_review": 3649
-                },
-                {
-                  "recommendationid": "231323241",
-                  "hours_at_review": 49.0,
-                  "voted_up": true,
-                  "date": "2026-07-26",
-                  "review_text": "[b]🏰  I Became Vampire King!! 🏰 [/b]\r\n\r\nV Rising perfectly captures the atmosphere of a dark, gothic, vampire-infested world. From gorgeous art direction to distinct zone color palettes, the visual design is stunning. It is essentially a compact, Diablo-style action RPG mixed with phenomenal base building.\r\n\r\nDynamic Progression: \r\nNo traditional levels or XP. Progression is tied directly to boss kills, forcing you to master mechanics rather than over-level by grinding.\r\n\r\nAwesome Castle Customization:\r\nBase building is surprisingly addictive. The gorgeous artwork naturally motivates you to pause your journey, remodel, and spend hours designing a fancy vampire estate.\r\n\r\nFlexible Difficulty Sliders: While the raw item grind can be tedious, developer-provided resource drop sliders let you skip the farming and save time so you can enjoy the other activities.\r\n\r\nChallenging Boss Design: \r\nBoss encounters are tough, creative, and mechanically deep. Some acts act as real skill checks, requiring tactical re-specing and community build guides to crack.\r\n\r\nSlow Traversal: \r\nEarly-game foot travel feels sluggish. Horses feel unlocked a bit too late, and the game-changing Bat Form arrives at the absolute endgame.\r\n\r\nLinear Structure:\r\nBecause everything unlocks via specific bosses, the game progression can feel a bit linear and limited. You dont have much choice here. You follow the predefined path.\r\n\r\nVague Story:\r\nThe lore is barely there. A few Elden Ring-style NPCs with cryptic dialogue would have made the world feel much more impactful.\r\n\r\n[b] Summary: 8/10 [b/]\r\nIf you are on the fence, wishlist it and wait for a sale. Snagging this for $15–$20 is an absolute bargain for a long weekend of gaming. Highly recommended!",
-                  "truncated": false,
-                  "minutes_at_review": 2937
-                }
-              ]
-            },
-            {
-              "claim_id": "mid-100a7f",
-              "claim": "Reviewers state that the game gets heavily grindy during the later stages of progression.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "232326364",
-                  "hours_at_review": 60.8,
-                  "voted_up": false,
-                  "date": "2026-08-08",
-                  "review_text": "Game starts out great, but quickly becomes a MASSIVE grindfest as you get towards the end.\n\n+ combat is fun\n+ cool builds\n+ all abilities useful\n\n+/- No levels by themselves. You level by crafting better armor. Think Monster hunter.\n+/- Game is a boss run.\n\n- Grind fest\n- No story whatsoever.\n- Game can be played solo but it's definitely meant for more than 1 player.\n- Durability. Why do devs add durability to armor and weapons and everything else. Get rid of it, or give us an option to disable it. When you die to a boss, you take a big durability hit. Once your armor/weapon breaks, you drop in level (see below). Dropping in level in this game is HUGE. It's bad if it's mid-boss fight.\n- Towards the endgame, armor breaks, and the materials to fix it are what create all the grinding you have to do to repair your gear. Very annoying.\n- The sun is an interesting concept, but it's absolutely stupid to put in a game like this. And you cannot turn it off. Best you can do is turn down its timer. The sun itself will make or break an entire fight. I do not understand why devs didn't give us the option to just disable it entirely. Playing on the hardest difficulty makes this so much more annoying.\n \nI get the positive reviews. I want to recommend it. But I can't because of these annoying things that should've been dumped when the game was in early access. If these things ever get fixed and I get notified, I will change my review to a thumbs up without hesitation, as the bosses are very fun and unique to fight, albeit, some very annoying to fight too. This can be overlooked. The other issues cannot.",
-                  "truncated": false,
-                  "minutes_at_review": 3649
-                },
-                {
-                  "recommendationid": "231797923",
-                  "hours_at_review": 76.0,
-                  "voted_up": false,
-                  "date": "2026-08-01",
-                  "review_text": "V Rising is sort of a finished game. As in, there is sort of progression with sort of endgame with sort of gameplay loop. Up to Gear Level 85ish the game is very solid but then transforms into an utter slog of farming Rifts, rolling secondary bonuses on gems, rolling secondary attributes on legendary weapons. Rift farming feels genuinely soulless, like farming in MMO but without all the things making it fun. Luckily, there are means to modify droprates/vendor prices within in-game settings, but as a game creator, your line of defense should never be \"there is a button to skip the part that isn't fun\".\n\nAnd mentioning soulless mechanics – servants. They provide no meaningful value to the experience. You catch them, give them gear, and then send them on literal mobile game expeditions. You can’t assign them any meaningful activity. They can’t patrol regions. You can’t take them as your combat companions. You can’t even encounter them in places where you send them to. Half of Vampire appeal is being able to mind control people and create thralls, yet the mechanic is basically non-existent outside of underbaked resource generator. \n\nSpeaking of dominating people, the other use is keeping prisoners in cages to extract blood from them. For as essential to endgame as “100% Bloods” are, getting them is pain in the back. You either encounter them naturally or play Corrupted Fish minigame where you throw anywhere from one to a few dozens of fish at your prison and see it roll random outcomes until eventually you get 100% Blood. Yet another needless grindy part. Once again, \"you can just turn off the part that isn't fun\" shouldn't be a line of defense for game designers.\n\nThe game itself is made with being PVP experience in mind. All the skills, cooldowns, and movement are balanced around players duking it out. Those of you who are familiar with isometric action games may get a heart attack hearing that the base cooldown of dash is 8 seconds. The game tries to compensate for t…",
-                  "truncated": true,
-                  "minutes_at_review": 4559
-                }
-              ]
-            },
-            {
-              "claim_id": "mid-d7c884",
-              "claim": "Playing on private co-op servers requires managing real-world time gating mechanisms, such as long crafting or conversion timers.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 2,
-                "negative": 0
-              },
-              "citations": [
-                {
-                  "recommendationid": "232143713",
-                  "hours_at_review": 40.6,
-                  "voted_up": true,
-                  "date": "2026-08-05",
-                  "review_text": "I really loved the vampire theme in V Rising. Watching your humble starting base slowly evolve into a massive, grand vampire castle is incredibly satisfying, and the boss rush-style progression is highly engaging. However, playing on a private server with just friends brings up a huge issue: the real-world time mechanics. Processes like converting human servants take actual hours to complete. Even if you tweak the custom server settings to minimize these timers, it still takes way too long for a private server that isn't running 24/7. It's a great game, but this real-time gating really hurts the private co-op experience.",
-                  "truncated": false,
-                  "minutes_at_review": 2439
-                },
-                {
-                  "recommendationid": "232634215",
-                  "hours_at_review": 26.8,
-                  "voted_up": true,
-                  "date": "2026-08-12",
-                  "review_text": "Really fun for online co-op, it feels pretty balanced but there are things we miss out on or don't utilize because we aren't doing PvP. I could definitely see how some of the mechanics might make playing on an online server without daily login pretty difficult, and potentially frustrating (castle heart blood drain, for example). So, I do recommend this game, but specifically for a co-op group with friends. I cannot speak for the other gameplay styles.",
-                  "truncated": false,
-                  "minutes_at_review": 1609
-                }
-              ]
-            },
-            {
-              "claim_id": "mid-64a10e",
-              "claim": "Players lose a significant portion of their equipped gear durability upon dying to bosses, which impacts character level and requires repair materials.",
-              "citation_verdict": "mixed",
-              "citation_split": {
-                "positive": 1,
-                "negative": 1
-              },
-              "citations": [
-                {
-                  "recommendationid": "232326364",
-                  "hours_at_review": 60.8,
-                  "voted_up": false,
-                  "date": "2026-08-08",
-                  "review_text": "Game starts out great, but quickly becomes a MASSIVE grindfest as you get towards the end.\n\n+ combat is fun\n+ cool builds\n+ all abilities useful\n\n+/- No levels by themselves. You level by crafting better armor. Think Monster hunter.\n+/- Game is a boss run.\n\n- Grind fest\n- No story whatsoever.\n- Game can be played solo but it's definitely meant for more than 1 player.\n- Durability. Why do devs add durability to armor and weapons and everything else. Get rid of it, or give us an option to disable it. When you die to a boss, you take a big durability hit. Once your armor/weapon breaks, you drop in level (see below). Dropping in level in this game is HUGE. It's bad if it's mid-boss fight.\n- Towards the endgame, armor breaks, and the materials to fix it are what create all the grinding you have to do to repair your gear. Very annoying.\n- The sun is an interesting concept, but it's absolutely stupid to put in a game like this. And you cannot turn it off. Best you can do is turn down its timer. The sun itself will make or break an entire fight. I do not understand why devs didn't give us the option to just disable it entirely. Playing on the hardest difficulty makes this so much more annoying.\n \nI get the positive reviews. I want to recommend it. But I can't because of these annoying things that should've been dumped when the game was in early access. If these things ever get fixed and I get notified, I will change my review to a thumbs up without hesitation, as the bosses are very fun and unique to fight, albeit, some very annoying to fight too. This can be overlooked. The other issues cannot.",
-                  "truncated": false,
-                  "minutes_at_review": 3649
-                },
-                {
-                  "recommendationid": "231310416",
-                  "hours_at_review": 44.8,
-                  "voted_up": true,
-                  "date": "2026-07-25",
-                  "review_text": "TL;DR Good music (love the music box for the castle), nice graphics, fun combat, stupid and annoying death mechanic (lose inventory), customisable solo PvE server creation, cheat commands that can make it more fun for some. Overall, a pretty good game.\n\nJust beat the game a little while ago, without any of the cool DLC decorations /sadface. so, yeah. I played on a customised solo PvE server on super easy-ish because it was fun for me. I've always thought having to run back to where you died to get your dropped inventory is an incredibly stupid mechanic, but, thankfully, this game has cheat commands that made the game fun for me. I played with invulnerability on, which obviously makes things easier since you don't have to worry about dying (you can lose your blood, though), but the fights still take time and strategy (if you want to try to avoid stuns and all that) so it's not like it was a mindless cakewalk. Being able to Ctrl+Shift+click to teleport is awesome and I teleported myself into some weird places several times (one where I actual vanished, and so did everything on my quickbars, after I accidentally teleported into a tree outside my castle); other times, I teleported right next to a V Blood, tracked and otherwise, by happy accident.\n\nThe music for the base game is pretty cool and I had them all on shuffle inside my castle (love that they have a music box for us). The graphics are pretty good and the base game castle decorations are nice. The combat has limited skills/animations, but I thought it was fun. The thrones and soul shard storage being too tall for one floor sucks, would be nice if that could have been updated when they added more floors to castles (maybe make each floor taller). I didn't know about this and my castle wasn't built to accommodate them so they're shoved in a corner where I guess I didn't build out the second floor balcony.  I'm sure I have more to say, but this is already too long so, bye.\n\nI claimed the key from a giveaway in 2023 …",
-                  "truncated": true,
-                  "minutes_at_review": 2686
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "theme": "access",
-          "claims": [
-            {
-              "claim_id": "mid-c69065",
-              "claim": "Reviewers mention that the game lacks an official server support or offline solo save structure that does not require an active connection.",
-              "citation_verdict": "mixed",
-              "citation_split": {
-                "positive": 1,
-                "negative": 1
-              },
-              "citations": [
-                {
-                  "recommendationid": "232543348",
-                  "hours_at_review": 86.6,
-                  "voted_up": false,
-                  "date": "2026-08-10",
-                  "review_text": "Every aspect of this game is at least good. I especially love music. However, I can't recommend this game for it has a gigantic IF for me- server connection. Some will think that i have thrash internet. Well I have never complained in any multiplayer game (Terraria, LoL, Overwatch, Minecraft, GTA V etc.) about stability and ping but in V Rising I unfortunetly have. \n\nFirst time i launched the game there was a server's region to choose, i did chose mine. Then I started playing SOLO. Guess what, I have had lags. I launched the game in LAN mode- still lags. Game is really enjoyable so i played but the more I progressed and enemies became more difficult the more frustrated I was. Imagine fighting boss when you barely lost any health, then one lag starts for 2-6 seconds, alert on screen says u lost connection to server then lag passes just for you to find that you are dead. And those 2-6 sec lags happens at least once every 10 sec of gameplay or so. Then you fight this boss again and again and you wait for a fight when u have lags as short as possible just to defeat it by luck and repetition, not by skill. Insufferable experience.\n\nIt is beyond me that in 2026 a game that has dedicated payed servers can't run a solo offline save for a player. There is no reason for connection anyways if i don't use any community related function. Aside offline solo \"servers\", why game with various server regions has such problems with stable connection in Europe. We are not speaking about some distant, remote place so how come!?",
-                  "truncated": false,
-                  "minutes_at_review": 5195
-                },
-                {
-                  "recommendationid": "231820678",
-                  "hours_at_review": 33.0,
-                  "voted_up": true,
-                  "date": "2026-08-01",
-                  "review_text": "its fun but why is there no official server support?",
-                  "truncated": false,
-                  "minutes_at_review": 1982
+                  "date": "2026-10-04",
+                  "review_text": "extremely high potential because of the art style and general feel/gameplay, but there are some downsides: multiplayer's pretty dead and devs abandoned the game(on maintenance mode), it lacks basic QoL features that exist in many games of the same genre and make the game feel very bad to play(one example is items in nearby chests don't count as in your inventory), and also the story feels not engaging for a single player experience, like it was an afterthought in development. \nSo overall i wouldn't recommend although maybe i would give it another shot in the future for the art style/feel",
+                  "truncated": false
                 }
               ]
             }
@@ -734,237 +259,137 @@
           "theme": "performance",
           "claims": [
             {
-              "claim_id": "mid-f97e56",
-              "claim": "Reviewers report encountering severe server connection instability and lag spikes during multiplayer sessions.",
-              "citation_verdict": "mixed",
+              "claim_id": "ear-ce676b",
+              "claim": "Network performance issues and rubber-banding occur during online play, affecting both multiplayer and solo sessions.",
+              "citation_verdict": "negative",
               "citation_split": {
-                "positive": 1,
-                "negative": 1
+                "positive": 0,
+                "negative": 2
               },
               "citations": [
                 {
-                  "recommendationid": "232543348",
-                  "hours_at_review": 86.6,
+                  "recommendationid": "239712301",
+                  "hours_at_review": 2.2,
+                  "minutes_at_review": 130,
                   "voted_up": false,
-                  "date": "2026-08-10",
-                  "review_text": "Every aspect of this game is at least good. I especially love music. However, I can't recommend this game for it has a gigantic IF for me- server connection. Some will think that i have thrash internet. Well I have never complained in any multiplayer game (Terraria, LoL, Overwatch, Minecraft, GTA V etc.) about stability and ping but in V Rising I unfortunetly have. \n\nFirst time i launched the game there was a server's region to choose, i did chose mine. Then I started playing SOLO. Guess what, I have had lags. I launched the game in LAN mode- still lags. Game is really enjoyable so i played but the more I progressed and enemies became more difficult the more frustrated I was. Imagine fighting boss when you barely lost any health, then one lag starts for 2-6 seconds, alert on screen says u lost connection to server then lag passes just for you to find that you are dead. And those 2-6 sec lags happens at least once every 10 sec of gameplay or so. Then you fight this boss again and again and you wait for a fight when u have lags as short as possible just to defeat it by luck and repetition, not by skill. Insufferable experience.\n\nIt is beyond me that in 2026 a game that has dedicated payed servers can't run a solo offline save for a player. There is no reason for connection anyways if i don't use any community related function. Aside offline solo \"servers\", why game with various server regions has such problems with stable connection in Europe. We are not speaking about some distant, remote place so how come!?",
-                  "truncated": false,
-                  "minutes_at_review": 5195
+                  "date": "2026-11-08",
+                  "review_text": "The initial gameplay was genuinely enjoyable, and I was having a great time. Unfortunately, the game appears to suffer from severe network-related issues depending on your region and proximity to its servers. If you don't live near one of their server locations, the experience can quickly turn into an unplayable rubber-banding mess.\n\nI tried virtually every suggested fix I could find on Reddit, including various console commands and network adjustments. I even created and hosted my own local server in an attempt to resolve the issue. Initially, it appeared to have worked, but the rubber-banding eventually returned.\n\nTo be clear, I experienced absolutely no performance issues. The game ran perfectly fine in terms of FPS and overall system performance. The problem was entirely related to rubber-banding and network behaviour, making even basic gameplay incredibly frustrating.\n\nIt's a shame because the core gameplay is genuinely fun, but none of that matters when the game becomes practically unplayable due to constant rubber-banding. Until these issues are properly addressed, I simply cannot recommend it.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "231246106",
-                  "hours_at_review": 81.7,
-                  "voted_up": true,
-                  "date": "2026-07-25",
-                  "review_text": "Great game. It is unapologetically vampire, edgy, gothic and more. - starts off quite slow as all survival games do but this game evolves to be a very fun ARPG style game. \n\nThe building is great and though a little clunky at times, you are given a wide array of decoration pieces and aesthetics you may follow. You are also encouraged to create rooms which I quite liked.\n\nI recommend playing on Brutal if you only intend to play through once as bosses gain new, challenging mechanics. I also suggest to adjust loot gain and crafting speed accordingly based on your player count. You do not want to sit at standard 1x rules when you are playing with one other person.\n\nDifficulty is a little all over the place in terms of boss design, but I think overall from a PvE, low player count perspective they are mostly fun. \n\nIt is very frustrating (naturally so) on ping but we still managed to clear it moderately easily, struggling only on a couple of bosses. \n\nOverall great stuff, just needs some minor tweaking from the host based on your player count.",
-                  "truncated": false,
-                  "minutes_at_review": 4900
+                  "recommendationid": "236454334",
+                  "hours_at_review": 17.9,
+                  "minutes_at_review": 1072,
+                  "voted_up": false,
+                  "date": "2026-09-29",
+                  "review_text": "What is the purpose of making this game online-only?!\n\nI'm trying to play a single player run, and am lagging?! Like, what madness is this?\n\nPlease, for the love of all that is unholy- let people play the game alone. I shouldn't have to worry about lagging and getting hit from invisible enemies or rubberbanding when playing solo.\n\nAlso, filling out a form and accepting terms and conditions Every. Single. Time. you boot up the game is some seriously bad design. Most single-dev indie games can remember your settings and don't make you read the terms and conditions on every single bootup. Get a single dev on your team to turn off their internet and try to boot this game up to play- and have them customise the settings then relaunch.\n\nIt's not even an early access game anymore...",
+                  "truncated": false
                 }
               ]
             }
           ]
         }
       ],
+      "single_points": [
+        {
+          "point_id": "one-c8425943",
+          "text": "One reviewer says the game suffers from severe network-related issues and an unplayable rubber-banding mess if you don't live near one of their server locations.",
+          "theme": "performance",
+          "citation": {
+            "recommendationid": "239712301",
+            "hours_at_review": 2.2,
+            "minutes_at_review": 130,
+            "voted_up": false,
+            "date": "2026-11-08",
+            "review_text": "The initial gameplay was genuinely enjoyable, and I was having a great time. Unfortunately, the game appears to suffer from severe network-related issues depending on your region and proximity to its servers. If you don't live near one of their server locations, the experience can quickly turn into an unplayable rubber-banding mess.\n\nI tried virtually every suggested fix I could find on Reddit, including various console commands and network adjustments. I even created and hosted my own local server in an attempt to resolve the issue. Initially, it appeared to have worked, but the rubber-banding eventually returned.\n\nTo be clear, I experienced absolutely no performance issues. The game ran perfectly fine in terms of FPS and overall system performance. The problem was entirely related to rubber-banding and network behaviour, making even basic gameplay incredibly frustrating.\n\nIt's a shame because the core gameplay is genuinely fun, but none of that matters when the game becomes practically unplayable due to constant rubber-banding. Until these issues are properly addressed, I simply cannot recommend it.",
+            "truncated": false
+          }
+        },
+        {
+          "point_id": "one-23116f46",
+          "text": "One reviewer says you cannot teleport because you are carrying certain items.",
+          "theme": "difficulty",
+          "citation": {
+            "recommendationid": "237266143",
+            "hours_at_review": 15.3,
+            "minutes_at_review": 916,
+            "voted_up": true,
+            "date": "2026-10-09",
+            "review_text": "[h1]V Rising[/h1]\n\nIs it a good game?\n\nYes, but it's slow. The first hour goes fast, but after a few hours of gameplay it gets slower and slower. The crafting part is solid. The game looks beautiful, with a large variety of enemies and environments. You can also set up your bases however you want, but the story progression is quite rigid. Sometimes the instructions the game gives you are basically \"figure out a way to build X\".\n\nLet's take an example, and let's assume that you're following the main story quests and you even know where you need to go. You need a blueprint for a building, so you go hunting. Your target is very far away. So you start traveling when the night arrives, but by the time you're there, it's already daytime. So you go spanking a tree or mining some stone for resources in the meantime because you can't fight in the sun, can you?\n\nThe night finally comes, and you go clear a camp. If you play solo, you only need to fight like 20 or more enemies and one boss. The boss is called Keely the Frost Archer. So you beat the boss, collect the loot and explore the camp. Lo and behold, daytime comes and the game respawns every enemy instantly, including the boss. So you get killed, and then you go back to pick up your stuff, navigate to a teleporter, but then it says you can't teleport because you're carrying \"certain items\". You need to go to the settings and disable the restrictions. And then you travel in wolf form, but you still might have to stop for a moment and squat in the shade for a while because it's daytime, for Christ's sake!\n\nThe combat can be a slog. Boss fights are usually unique and challenging, perhaps a bit frustrating. When you try to get to a boss, you need to clear a lot of enemies before you can even reach it, sometimes as many as 50. If your equipment level is roughly the same as the boss's, you might have to whack the boss with your best weapon for several minutes before it goes down. And when you're raiding a camp, you get hit wit…",
+            "truncated": true
+          }
+        },
+        {
+          "point_id": "one-de4c9a7c",
+          "text": "One reviewer asks what the purpose is of making this game online-only when trying to play a single player run.",
+          "theme": "access",
+          "citation": {
+            "recommendationid": "236454334",
+            "hours_at_review": 17.9,
+            "minutes_at_review": 1072,
+            "voted_up": false,
+            "date": "2026-09-29",
+            "review_text": "What is the purpose of making this game online-only?!\n\nI'm trying to play a single player run, and am lagging?! Like, what madness is this?\n\nPlease, for the love of all that is unholy- let people play the game alone. I shouldn't have to worry about lagging and getting hit from invisible enemies or rubberbanding when playing solo.\n\nAlso, filling out a form and accepting terms and conditions Every. Single. Time. you boot up the game is some seriously bad design. Most single-dev indie games can remember your settings and don't make you read the terms and conditions on every single bootup. Get a single dev on your team to turn off their internet and try to boot this game up to play- and have them customise the settings then relaunch.\n\nIt's not even an early access game anymore...",
+            "truncated": false
+          }
+        }
+      ],
       "sourcing": {
-        "level": "baseline",
-        "triggers": [],
-        "cited_reviews": 11,
-        "cited_recommend": 8,
-        "divergence_p": 0.0639,
+        "level": "escalated",
+        "triggers": [
+          "divergent"
+        ],
+        "cited_reviews": 10,
+        "cited_recommend": 1,
+        "divergence_p": 3.36e-06,
         "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
       }
     },
     {
-      "bucket": "veteran",
-      "label": "100h+",
-      "hours_range": "over 100 hours",
-      "pool_n": 374,
-      "pct_positive": 92.2,
+      "bucket": "mid",
+      "label": "20-100h",
+      "hours_range": "20-100 hours",
+      "pool_n": 483,
+      "pct_positive": 87.4,
       "muted": false,
       "n_note": null,
-      "summary": "Long-term players praise the combat system and castle management despite grind elements.",
+      "summary": "Mid-game explorers praise the castle building and Steam Deck performance, though resource gathering and map congestion remain hurdles.",
       "themes": [
-        {
-          "theme": "difficulty",
-          "claims": [
-            {
-              "claim_id": "vet-c5d974",
-              "claim": "Reviewers describe the resource gathering as grindy, though adjustable via in-game settings.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 4,
-                "negative": 0
-              },
-              "citations": [
-                {
-                  "recommendationid": "232444694",
-                  "hours_at_review": 108.2,
-                  "voted_up": true,
-                  "date": "2026-08-09",
-                  "review_text": "Combat is a lot of fun, and I like the base building. Although the resource gathering is grindy as hell but I think you can adjust it. You can definitely tell this is leaning towards a multiplayer PvPvE type of game (still a lot of fun solo)",
-                  "truncated": false,
-                  "minutes_at_review": 6489
-                },
-                {
-                  "recommendationid": "232419650",
-                  "hours_at_review": 140.3,
-                  "voted_up": true,
-                  "date": "2026-08-09",
-                  "review_text": "An amazing game but somewhat grindy. However, there are in game settings that help alleviate the grind.",
-                  "truncated": false,
-                  "minutes_at_review": 8416
-                },
-                {
-                  "recommendationid": "232385382",
-                  "hours_at_review": 138.7,
-                  "voted_up": true,
-                  "date": "2026-08-08",
-                  "review_text": "just a fun progressive game where you rp as a vampire. i'd recommend jimmying the settings though to make farming abit quicker and nicer. give yourself more minions if you don't expect to play in large stints.",
-                  "truncated": false,
-                  "minutes_at_review": 8320
-                },
-                {
-                  "recommendationid": "232021379",
-                  "hours_at_review": 165.2,
-                  "voted_up": true,
-                  "date": "2026-08-04",
-                  "review_text": "[b] Change the settings to fit around your playstyle. [/b] There is no need for a casual playthrough to have long crafting times or for items to restrict teleporting if its going to negatively affect your experience. PVP servers can use these to force player interaction and keep risk involved. \r\n\r\nBored of grinding resources? Increase the resource yield.\r\nTired of waiting for [spoiler] Rift Incursions? [/spoiler] Increase the frequency and decrease the wait.\r\nTired of spending all of your time avoiding the sun? Tweak the day/night cycle times.\r\n[b] Spend your time enjoying the game. [/b]\r\n\r\nThe combat is unique to quite a few of the boss & crafting based progression games I have played and it scratches the itch juggling both defensive and offensive abilities and strategies. Multiplayer elevates this allowing for harder and easier fights depending on your teams experience level & brutal difficulty adds so much depth to the boss fights with new mechanics forcing you to use everything at your disposal.\r\n\r\nThe base building and crafting gives a ton of freedom but it also has its flaws. As you play you will continue to unlock more ways of crafting and upgrades to your current crafting stations changing their sizes and shapes requiring constant reorganization. If you build a multi-level base or need to move your base prepare for difficulty. With it being a fairly grind intensive game you will probably get the most enjoyment out of building your ideal base the first time, with subsequent playthroughs feeling more tiresome.\r\n\r\nOverall I'd highly recommend it to anyone who is interested (especially for the combat!), but multiplayer is much more enjoyable. There's a TON to explore and even more to do and its much more manageable with at least one other person.",
-                  "truncated": false,
-                  "minutes_at_review": 9914
-                }
-              ]
-            },
-            {
-              "claim_id": "vet-cae828",
-              "claim": "Reviewers report that boss fights feature unique mechanics, particularly on higher or brutal difficulty settings.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 4,
-                "negative": 0
-              },
-              "citations": [
-                {
-                  "recommendationid": "232021379",
-                  "hours_at_review": 165.2,
-                  "voted_up": true,
-                  "date": "2026-08-04",
-                  "review_text": "[b] Change the settings to fit around your playstyle. [/b] There is no need for a casual playthrough to have long crafting times or for items to restrict teleporting if its going to negatively affect your experience. PVP servers can use these to force player interaction and keep risk involved. \r\n\r\nBored of grinding resources? Increase the resource yield.\r\nTired of waiting for [spoiler] Rift Incursions? [/spoiler] Increase the frequency and decrease the wait.\r\nTired of spending all of your time avoiding the sun? Tweak the day/night cycle times.\r\n[b] Spend your time enjoying the game. [/b]\r\n\r\nThe combat is unique to quite a few of the boss & crafting based progression games I have played and it scratches the itch juggling both defensive and offensive abilities and strategies. Multiplayer elevates this allowing for harder and easier fights depending on your teams experience level & brutal difficulty adds so much depth to the boss fights with new mechanics forcing you to use everything at your disposal.\r\n\r\nThe base building and crafting gives a ton of freedom but it also has its flaws. As you play you will continue to unlock more ways of crafting and upgrades to your current crafting stations changing their sizes and shapes requiring constant reorganization. If you build a multi-level base or need to move your base prepare for difficulty. With it being a fairly grind intensive game you will probably get the most enjoyment out of building your ideal base the first time, with subsequent playthroughs feeling more tiresome.\r\n\r\nOverall I'd highly recommend it to anyone who is interested (especially for the combat!), but multiplayer is much more enjoyable. There's a TON to explore and even more to do and its much more manageable with at least one other person.",
-                  "truncated": false,
-                  "minutes_at_review": 9914
-                },
-                {
-                  "recommendationid": "232002885",
-                  "hours_at_review": 434.8,
-                  "voted_up": true,
-                  "date": "2026-08-03",
-                  "review_text": "Well polished. Satisfying progression. You have the freedom to make many unique character builds. Fun and engaging castle management. One of the best building systems I've ever played. Bosses have new/additional game mechanics on higher difficulties. This will forever be in the list of my all-time top games.",
-                  "truncated": false,
-                  "minutes_at_review": 26087
-                },
-                {
-                  "recommendationid": "231327410",
-                  "hours_at_review": 116.4,
-                  "voted_up": true,
-                  "date": "2026-07-26",
-                  "review_text": "I was not expecting to be into this game and I could not be more pleasantly surprised. This game was an excellent all around gaming experience. Good balanced progression with interesting boss mechanics all the way through. It also wrapped up very nicely as a complete game. Fantastic multiplayer aspects with or without pvp. And it was also stunningly beautiful. Absolutely loved the castle building and decorating. The lore was interesting and it had easter eggs. The boss fights were very challenging, immersive and sometimes hilarious. It was challenging but not too punishing, but also adjustable in the settings if you wanted more difficulty. I really couldn't recommend it enough.",
-                  "truncated": false,
-                  "minutes_at_review": 6984
-                },
-                {
-                  "recommendationid": "231260361",
-                  "hours_at_review": 100.7,
-                  "voted_up": true,
-                  "date": "2026-07-25",
-                  "review_text": "If you love base building and the fantasy of being a full‑power, night‑dwelling vampire, V Rising absolutely delivers. The progression system is one of the best parts of the game — no boring XP grind, no endless leveling treadmill. You get stronger by earning better gear, hunting bosses, drinking their V‑blood, and unlocking new powers and crafting stations. It feels clean, rewarding, and genuinely addictive.\r\n\r\nThe castle building is top‑tier. Your base doesn’t just look cool — it feels like a real extension of your vampiric identity. Every upgrade, every new room, every servant you command adds to that sense of rising power.\r\n\r\nCombat is fast, stylish, and surprisingly deep. The world is atmospheric and fun to explore. And the loop of hunt → craft → upgrade → dominate stays satisfying for a long time.\r\n\r\nMy only real wish is more content. The foundation is so strong that the game practically begs for more regions, bosses, spells, and castle pieces. It’s already great — it could be legendary with more updates.",
-                  "truncated": false,
-                  "minutes_at_review": 6042
-                }
-              ]
-            }
-          ]
-        },
         {
           "theme": "content",
           "claims": [
             {
-              "claim_id": "vet-747658",
-              "claim": "Reviewers note that the game features base building and castle management systems.",
-              "citation_verdict": "positive",
+              "claim_id": "mid-46bcbc",
+              "claim": "Reviewers report that the map is too small for PvP, leading to dead PvP servers and bases being found too quickly.",
+              "citation_verdict": "negative",
               "citation_split": {
-                "positive": 4,
-                "negative": 0
+                "positive": 0,
+                "negative": 2
               },
               "citations": [
                 {
-                  "recommendationid": "232444694",
-                  "hours_at_review": 108.2,
-                  "voted_up": true,
-                  "date": "2026-08-09",
-                  "review_text": "Combat is a lot of fun, and I like the base building. Although the resource gathering is grindy as hell but I think you can adjust it. You can definitely tell this is leaning towards a multiplayer PvPvE type of game (still a lot of fun solo)",
-                  "truncated": false,
-                  "minutes_at_review": 6489
+                  "recommendationid": "242591848",
+                  "hours_at_review": 50.1,
+                  "minutes_at_review": 3009,
+                  "voted_up": false,
+                  "date": "2026-11-29",
+                  "review_text": "I played this game with my dad a long time ago, and it was a great time, building a base together and fighting enemies and bosses. But my biggest problem with the game is that the replayability is horrible. Once you complete a single run of this game, every run feels the same afterwards, since it's the same bosses, giving the same powers, in the same areas, being defeated by the same weapons and skills. And don't even get me started on the hardest difficulty. Beating the final boss on Brutal is like finding a needle in a haystack. It's not going to happen. I also didn't enjoy how you get levels from getting gear instead of just leveling up normally. The only upside to that is that it prevented grinding. And then there's the PvP. It's just dead. The map is too small for it and the combat in this game feels somewhat limited. Although there's a lot of spells and weapons, it just doesn't work out. All in all, don't buy it.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "232320320",
-                  "hours_at_review": 171.4,
-                  "voted_up": true,
-                  "date": "2026-08-08",
-                  "review_text": "super fun co-op game, brutal difficulty is well... brutal\r\ngame was really difficult for myself and my buddies but i'm not 600apm starcraft/LoL player\r\n\r\nbeautiful game w fun bosses and combat and a really fun and engaging building and blood/prison management\r\n\r\nnever played pvp as it looked crazy on yt but had fun w pve\r\n\r\nkinda sucks the devs build the game so heavily for pvp and balance all the abilities, weapons, armor etc for pvp :(\r\n\r\n8/10",
-                  "truncated": false,
-                  "minutes_at_review": 10284
-                },
-                {
-                  "recommendationid": "231340909",
-                  "hours_at_review": 149.1,
-                  "voted_up": true,
-                  "date": "2026-07-26",
-                  "review_text": "I originally picked up V Rising because the idea of combining survival mechanics with Hack and Slash combat sounded interesting, and it turned out to be one of the biggest positive surprises I've had in the genre. I played most of it solo, but I also spent a good amount of time in co-op with a friend. Both ways of playing are enjoyable, although the experience feels slightly different depending on whether you're building your vampire empire alone or with someone else.\n\nThe combat is easily one of the game's strongest aspects. It has a fast pace, responsive controls, and a wide variety of weapons, spells, and abilities that encourage experimenting with different playstyles. Boss fights are particularly enjoyable. Every V Blood boss introduces unique mechanics and rewards you with new powers, recipes, or crafting stations, making progression feel meaningful instead of simply increasing your numbers.\n\nThe survival mechanics never felt overwhelming to me. You still need to gather resources, refine materials, and manage your equipment, but the game keeps introducing new tools and upgrades that make the grind feel rewarding. Rather than surviving just for the sake of surviving, you're constantly working toward expanding your vampire castle and unlocking new technologies.\n\nCastle building deserves special praise. It's surprisingly deep and gives you a lot of freedom to create a home that not only looks good but also serves practical purposes. Organizing crafting stations, decorating rooms, and gradually transforming a small fortress into a massive vampire castle became one of my favorite parts of the game.\n\nExploration is also handled very well. Every new region introduces stronger enemies, different resources, and increasingly difficult bosses. Because progression is tied to defeating specific enemies, exploring the world always has a purpose. I rarely felt like I was wandering around without a goal.\n\nAnother thing I really appreciated was the value for money. I bought th…",
-                  "truncated": true,
-                  "minutes_at_review": 8943
-                },
-                {
-                  "recommendationid": "231260361",
-                  "hours_at_review": 100.7,
-                  "voted_up": true,
-                  "date": "2026-07-25",
-                  "review_text": "If you love base building and the fantasy of being a full‑power, night‑dwelling vampire, V Rising absolutely delivers. The progression system is one of the best parts of the game — no boring XP grind, no endless leveling treadmill. You get stronger by earning better gear, hunting bosses, drinking their V‑blood, and unlocking new powers and crafting stations. It feels clean, rewarding, and genuinely addictive.\r\n\r\nThe castle building is top‑tier. Your base doesn’t just look cool — it feels like a real extension of your vampiric identity. Every upgrade, every new room, every servant you command adds to that sense of rising power.\r\n\r\nCombat is fast, stylish, and surprisingly deep. The world is atmospheric and fun to explore. And the loop of hunt → craft → upgrade → dominate stays satisfying for a long time.\r\n\r\nMy only real wish is more content. The foundation is so strong that the game practically begs for more regions, bosses, spells, and castle pieces. It’s already great — it could be legendary with more updates.",
-                  "truncated": false,
-                  "minutes_at_review": 6042
+                  "recommendationid": "242104357",
+                  "hours_at_review": 84.8,
+                  "minutes_at_review": 5091,
+                  "voted_up": false,
+                  "date": "2026-11-27",
+                  "review_text": "This game has good aspects, and horrible aspects. But the most unforgivable and a reason not to play this or support the developers is so much of the game is unfinished towards the end. Dracula is the most underwhelming Dracula in gaming history, for some reason the composer for the music was half asleep or dead. With the epicness of going to the DMV while on six hours of sleep. Even the model looks terrible, then you go to the wiki and see the concept art for Dracula and wonder why they went for the Dracula who looks like all his wives left him for another man. The music being terrible trend is common, which is a red flag this is a vampire game. The one type of game that should have a bone shakenly good soundtrack is a vampire game, we're talking about a game that takes influences from all kinds of vampire media like Castlevania or Hellsing Ultimate. \n\nThere is also a ton of features for this game based around Pvp but Pvp is deader than Dracula's T count. This can lead to annoyances where there is balances or features that are redundant that get in the way of pve gameplay or entire systems based around grinding. Why? Because they were banking on a very popular PvP base like Diablo III but the problem is the map isn't big enough for that. You could find a low level player's base probably in a few minutes tops with how few base locations there are. The game also railroads you into using specific builds with specific weapons which is annoying, I prefer ranged but most of the ranged options didn't use my primary magic affinity and seemingly certain magic types weren't given love like frost. Frost legitimately feels like the unwanted child compared to the others. The RNG aspect is also annoying, its not like diablo where you can find a decent weapon killing an enemy its fixed drops with some randomness so its flat out a waste of time in co-op or singleplayer.\n\nOverall, it needed more time in the oven and they were quick to stop updating it and focus on the next project.…",
+                  "truncated": true
                 }
               ]
             },
             {
-              "claim_id": "vet-86b144",
-              "claim": "Reviewers report that the game world features factions that actively fight each other.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 2,
-                "negative": 0
-              },
-              "citations": [
-                {
-                  "recommendationid": "231324255",
-                  "hours_at_review": 184.9,
-                  "voted_up": true,
-                  "date": "2026-07-26",
-                  "review_text": "the best survival game in its genre, the game really surprised me there is a lot to do, the map is huge, there are too many factions that fight each other, there are lots of bosses to beat, most of them have mechanics that need to be countered or prepared for, there are a lot of weapons to choose from with different abilities, you can build your base wherever you want, there are a lot of decoration pieces to choose from, lots of slaves to catch, super good game for its price, i recommend it. 10/10",
-                  "truncated": false,
-                  "minutes_at_review": 11097
-                },
-                {
-                  "recommendationid": "226005846",
-                  "hours_at_review": 100.6,
-                  "voted_up": true,
-                  "date": "2026-05-20",
-                  "review_text": "Favorite survivalcraft game.\r\nI love the world so much. Most of the time whenever I play these kinds of games, the world feels so empty or dead but populated solely for the player. \r\nI love how villagers can either freeze in fear or try to square up against you.\r\nI love how patrols of opposing factions other than your own will fight each other in the streets.\r\nI love how you can find workers tinkering with lightning harvester towers.\r\nVery minor stuff but they added so much life into a world and I hope other games see this and do the same.\r\n\r\nCombat is so fun. Top down but camera can be somewhat-freely moved. I've put several hours into games like Diablo, Final Fantasy XIV, and Lost Ark, and this games grabs those and makes a survivalcraft out of them. As a melee player, I went back and forth between blood, unholy, and static, then ended up going full-on blood for the theming. \r\nBoss fights are so much fun! My only advise is to google on how to increase their HP pools, so that you don't kill them as fast. Or just play on Brutal difficulty! There's a few settings you can't tweak in game but can via their json files.\r\n\r\nBuilds are fun, you can mix or match. I've avoided searching meta guides like I usually do when it comes to action games, so I can't say I have mathematical experience on testing builds, but it's really nice to be able to mix and match builds and still do well. I've beaten the final boss with pure blood build, hybrid blood/necro, and hybrid blood/static. (I just really love builds that match the blood theme). It's definitely harder as a melee but it's not impossible!\r\n\r\nCastle.......my beloved. Tile based (like huge tiles, not 1x1 size that you might be used to) and the games' machines/facilities push you to try and make separate rooms for different kinds of facilities to get bonuses like faster craft rates and cheaper craft costs. You can make several floors and mid to late game ish the game gives you in-castle teleporters so that you can get to your …",
-                  "truncated": true,
-                  "minutes_at_review": 6037
-                }
-              ]
-            },
-            {
-              "claim_id": "vet-acb38b",
-              "claim": "Reviewers describe the combat system as fast and fluid.",
+              "claim_id": "mid-8cc7e0",
+              "claim": "Reviewers highlight that castle building allows for multi-floor placement, workstation elevation boosts, and detailed decoration.",
               "citation_verdict": "positive",
               "citation_split": {
                 "positive": 3,
@@ -972,56 +397,399 @@
               },
               "citations": [
                 {
-                  "recommendationid": "231744157",
-                  "hours_at_review": 138.9,
+                  "recommendationid": "241543464",
+                  "hours_at_review": 63.1,
+                  "minutes_at_review": 3785,
                   "voted_up": true,
-                  "date": "2026-07-31",
-                  "review_text": "Vampires PvP, and a beautifully made combat system so smooth it goes down your throat like water. \r\n\r\nYou want it and you know it. If you're strong enough that is :)",
-                  "truncated": false,
-                  "minutes_at_review": 8337
+                  "date": "2026-11-24",
+                  "review_text": "This game has scratched an itch in my brain that I didn't think could ever be satisfied. \r\nThe base building in this game is perfection. I cant help but sink multiple hours into meticulously arranging and decorating my castle until every little detail is just right. I swear, sometimes i spend more time perfecting my base than actually hunting V bloods.\r\nPlay it with your friends and you can all cuss at your screens while you play on brutal and question your life choices, and get absolutely humbled by some of these bosses. \r\n10/10 game. \r\n",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "230718698",
-                  "hours_at_review": 196.2,
+                  "recommendationid": "238970707",
+                  "hours_at_review": 63.7,
+                  "minutes_at_review": 3820,
                   "voted_up": true,
-                  "date": "2026-07-17",
-                  "review_text": "Probably one of the most well rounded games i have ever played. It features fluid combat, and rewards combos as well as accuracy. The solo exp is also fun good boss battles, base optimization, farming, and exploration. For me though the pvp alone is the attraction. Not only does it feature pvp but its in world not another que or lobby the same server you grind for resources etc. just like Rust the game also features a raid mechanic that is so well thought out perfect for anyone that itches for blood and glory. The farming can get a little tedious but highly rewarding and with servers that limit groups it can be balanced for the race of higher tech on wipe day. 100/10 always will be installed. \n\n\n\n",
-                  "truncated": false,
-                  "minutes_at_review": 11771
+                  "date": "2026-10-31",
+                  "review_text": "At times the progression may suck a bit (this may be due to me mainly playing on brutal). but otherwise most of the bosses provide a fair challenge for the reward they give. One cool thing is how certain bosses fight other bosses, making the world feel more alive. There is also some heavy rng in lategame with trying to get specific drops with certain modifiers to go with your build, but no survival game is complete without grinding. Also the combat in this game is amazing, with there being plenty of melee and ranged options to fit whatever your playstyle is (I personally enjoy daggers). Also basebuilding is done really well with practically infinite elevation and floors boosting workstations. Final review: 94/100",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "theme": "difficulty",
+          "claims": [
+            {
+              "claim_id": "mid-94dee6",
+              "claim": "Reviewers experience heavy grinding for resources unless server settings and multipliers are adjusted.",
+              "citation_verdict": "positive",
+              "citation_split": {
+                "positive": 2,
+                "negative": 1
+              },
+              "citations": [
+                {
+                  "recommendationid": "240758888",
+                  "hours_at_review": 39.2,
+                  "minutes_at_review": 2352,
+                  "voted_up": false,
+                  "date": "2026-11-22",
+                  "review_text": "Review after finishing the game in 2026, which took about 30 hours.  Its getting a mixed review from me.  \r\n\r\n[h2] What's to like [/h2]\r\nThe game does a good job of making you feel like a struggling vampire trying to get by in the world.  You'll learn new forms, drink some blood, and make a castle.  You can even have thralls!\r\n\r\nThe power systems for the player have a lot of options for making your own build.\r\n\r\nThey put a lot of thought and effort into the world and how its arranged and it shows.  \r\n\r\nYou can customize settings on your own server.  Those server setting do not affect achievements.\r\n\r\n[h2] What's not to like [/h2]\r\nThis game feels like it was made to be multiplayer.  I am playing single player and I did not appreciate that.\r\n\r\nThe game will be very, very grindy if you do not not tweak the server settings to take a lot of that out.\r\n\r\nA lot of combat is centered around skillshots.  You'll have to position a circle or aim a line for your attack manually, and the actual shot will take a second to come out.  That feels good with mouse and keyboard controls, but it feels bad with controller controls.  I played with controller and it definitely influenced my opinions.  The game feels clunky with a controller.\r\n\r\nThere isn't really a story.  You just gather materials and craft until you can kill Dracula.\r\n\r\n[h2] Conclusions [/h2]\r\nBuy it on sale if you have friends who also want to play it.  Otherwise crafting is done better imo in No Man's Sky.  There are a lot of good games out now that function as a vampire sim, Blood of Dawnwalker is  a good recent one.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "230882703",
-                  "hours_at_review": 155.9,
+                  "recommendationid": "239874666",
+                  "hours_at_review": 35.0,
+                  "minutes_at_review": 2098,
                   "voted_up": true,
-                  "date": "2026-07-20",
-                  "review_text": "[h1]V Rising: A Gothic Masterpiece of Survival and Action Combat[/h1]\n\n[i]V Rising is a phenomenal achievement in the survival genre, masterfully blending top-down action-RPG combat with deep base building and vampire lore. Developed by Stunlock Studios, this game successfully avoids the typical survival pitfalls by making you feel like a powerful predator reclaiming your empire, rather than just another weakling trying to stay alive. With its fluid mechanics, rich atmosphere, and highly rewarding progression, it stands as an absolute must-play for fans of both survival games and action RPGs alike.[/i]\n\n[h2]🧛 The Vampire Power Fantasy and Atmosphere[/h2]\nThe atmosphere in V Rising is brilliantly dark and gothic. From the sun-dappled forests to the grim, foggy farmlands and cursed woods, the world feels incredibly alive and dangerous. What makes the game truly stand out is how it forces you to adapt to being a vampire: the sun is your absolute enemy, and navigating the shadows during the daytime turns simple travel into a tense, thrilling puzzle. The visual style is crisp and stylized, perfectly capturing the moody, blood-soaked aesthetic of a dark fantasy realm.\n\n[h2]⚔️ Combat and Blood Types[/h2]\nCombat is heavily inspired by Stunlock's previous arena-shooter pedigree, meaning it is fast, fluid, and completely skill-based. Utilizing a mix of directional skill-shots, dashes, and weapon abilities, every encounter feels incredibly engaging. The \"Blood Type\" system is a stroke of pure genius. Feeding on different targets—like a rogue, a brute, or a worker—grants you unique, dynamic buffs based on the quality of their blood. This turns hunting into a strategic choice, as you actively scout for the perfect prey to boost your specific playstyle.\n\n[h2]🏰 Castle Building and Raiding[/h2]\nThe base-building mechanic is exceptionally rewarding. Instead of just throwing together a simple wooden shack, you erect a massive, multi-floor gothic castle complete with grand pillars, bl…",
-                  "truncated": true,
-                  "minutes_at_review": 9353
+                  "date": "2026-11-10",
+                  "review_text": "8/10 - Solo Experience\n\nOne of the better survival games out there, but the gameplay loop can get repetitive: gather resources, hunt bosses, and gather even more resources. Fortunately, you can customize the game settings, including loot drops and resource-gathering multipliers, to make the grind more enjoyable and less tedious.\n\nThe combat is similar to League, so it's not too difficult to get the hang of. Boss fights can be challenging, but they're manageable and satisfying once you learn their mechanics.\n\nOverall, I'd recommend this game if you're a fan of survival games. Definitely worth giving it a try if its on sale!",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "238427323",
+                  "hours_at_review": 99.8,
+                  "minutes_at_review": 5985,
+                  "voted_up": true,
+                  "date": "2026-10-24",
+                  "review_text": "Game is amazing if you turn the resource drop percent all the way up. And drop the shop prices to minimum. Without those two settings, it is WAY too grindy. When playing Brutal I don't want to farm Stygian shards for 4 hours just to have a chance at one of the legendary weapons. It's silly.\n\nGame is also primarily balanced for PvP, which is fine, but the PvP is so tryhardy I refuse to play on PvP servers",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "mid-43ccf5",
+              "claim": "Reviewers report that progression and technology trees are gated behind defeating specific bosses.",
+              "citation_verdict": "positive",
+              "citation_split": {
+                "positive": 3,
+                "negative": 1
+              },
+              "citations": [
+                {
+                  "recommendationid": "240743499",
+                  "hours_at_review": 68.0,
+                  "minutes_at_review": 4082,
+                  "voted_up": true,
+                  "date": "2026-11-21",
+                  "review_text": "I'm recommending this game conditionally. I truly enjoyed the first 40 or so hours of play. I do take my time, so I was still in the starting region. The mechanics are good and the world is engaging. Lot's of spells and augmentations to choose from, although they unlock over time. The building aspect is not as extensive as other, similar games, but at least the results look cool and I enjoy returning to my castle. \r\n\r\nThe reason I am recommending this game conditionally is because of the way level progression works.  You level up in two ways. First, you improve your gear. That gives you a gear score which is the relative strength you have against mobs of a similar level. The second way isn't true levelling, but it affects every aspect of progression. Every technology is gated behind a boss and the technologies are necessary in order to improve your gear score and offensive/defensive capabilities, as well as available spells. The issue is that some of the bosses are fairly tough and if you can't beat them, you're stuck. And when there's nothing left to do (I have everything maxed out and just need to kill one boss to progress), all you have the option of is to fight that boss over and over again with no ability to gain any advantage that might help you as you can't get better equipment (higher gear score) until you beat him. Very frustrating and makes the game one dimensional at certain points.\r\n\r\nThere's also a blood mechanic that has to do with buffs gained from drinking different types of blood from different levels of NPCs. This is also frustrating because you have to hunt endlessly for the right type/strength to give you the meaningful buffs you need for tough fights. And there's no guarantee of where to find the blood types in the strength you need. It's literally just run around the map and hope you run into the right NPC. Once you drink the desired blood, you then have a limited amount of time to use it before your natural vampire thirst and occasional healin…",
+                  "truncated": true
+                },
+                {
+                  "recommendationid": "238823977",
+                  "hours_at_review": 81.0,
+                  "minutes_at_review": 4857,
+                  "voted_up": true,
+                  "date": "2026-10-29",
+                  "review_text": "Pretty fun game all around, I like that you have to complete boss fights to learn new crafting things to get higher in the game.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "238723287",
+                  "hours_at_review": 79.3,
+                  "minutes_at_review": 4759,
+                  "voted_up": false,
+                  "date": "2026-10-28",
+                  "review_text": "My first playthough was fine, and the downsides were workable.  When the server I was playing on unexpectedly wiped I decided to try again and found the level gating and grind intolerable. The buffs and nerfs for level differences are just terrible game design, and all too common in these \"survival rogue lites\".  Everything needing refinement and the means to refine being locked behind boss fights, where you could beat them very easily if only you could refine the materials they let you refine - that's just lazy design.  It does kinda guarutee you never go back to a previous area, but has that ever been a problem in any game?\r\n\r\nIt's alright, you can play it if you want, but your time is likely better spent elsewhere on any other game where the combat is fun, the resource gathering and refining isn't super annoying, and the challenges aren't lazy.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "238686395",
+                  "hours_at_review": 40.9,
+                  "minutes_at_review": 2456,
+                  "voted_up": true,
+                  "date": "2026-10-27",
+                  "review_text": "A solidly entertaining action RPG! I thought it would be the base-building that gave it that special sauce, and it is cool and unusual to be doing that from an isometric ARPG POV instead of the usual first person survival game, but there's a bunch of really clever systems working together here: the way the bosses gate the tech tree, the way the type of blood you feed on effectively gives you aspects of that NPC's class, the day/night cycle and the effects of sunlight.\r\n\r\nFWIW, I'm playing totally solo and I don't feel like I'm missing out on anything without taking part in PVP or co-op.",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "mid-1b7270",
+              "claim": "Reviewers note that resource gathering and crafting can feel excessively grindy or tedious without adjusting server settings.",
+              "citation_verdict": "mixed",
+              "citation_split": {
+                "positive": 2,
+                "negative": 3
+              },
+              "citations": [
+                {
+                  "recommendationid": "240758888",
+                  "hours_at_review": 39.2,
+                  "minutes_at_review": 2352,
+                  "voted_up": false,
+                  "date": "2026-11-22",
+                  "review_text": "Review after finishing the game in 2026, which took about 30 hours.  Its getting a mixed review from me.  \r\n\r\n[h2] What's to like [/h2]\r\nThe game does a good job of making you feel like a struggling vampire trying to get by in the world.  You'll learn new forms, drink some blood, and make a castle.  You can even have thralls!\r\n\r\nThe power systems for the player have a lot of options for making your own build.\r\n\r\nThey put a lot of thought and effort into the world and how its arranged and it shows.  \r\n\r\nYou can customize settings on your own server.  Those server setting do not affect achievements.\r\n\r\n[h2] What's not to like [/h2]\r\nThis game feels like it was made to be multiplayer.  I am playing single player and I did not appreciate that.\r\n\r\nThe game will be very, very grindy if you do not not tweak the server settings to take a lot of that out.\r\n\r\nA lot of combat is centered around skillshots.  You'll have to position a circle or aim a line for your attack manually, and the actual shot will take a second to come out.  That feels good with mouse and keyboard controls, but it feels bad with controller controls.  I played with controller and it definitely influenced my opinions.  The game feels clunky with a controller.\r\n\r\nThere isn't really a story.  You just gather materials and craft until you can kill Dracula.\r\n\r\n[h2] Conclusions [/h2]\r\nBuy it on sale if you have friends who also want to play it.  Otherwise crafting is done better imo in No Man's Sky.  There are a lot of good games out now that function as a vampire sim, Blood of Dawnwalker is  a good recent one.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240602406",
+                  "hours_at_review": 48.6,
+                  "minutes_at_review": 2914,
+                  "voted_up": true,
+                  "date": "2026-11-19",
+                  "review_text": "[h1] What is this game? [/h1]\nV Rising is a solo/mmorpg with a strong emphasis on boss hunting and upgrading your equipment to take on harder bosses. You play as a vampire who builds their castle, drinks the blood of Dracula's descendants, and eventually aims to defeat lord Dracula himself.\n\n[h2] Price/replay value [/h2]\nHorrible - Bad - Decent - Good - [u] Amazing [/u]\n\n[h2] Achievement hunting [/h2]\nAlmost all story related - a few exceptions can be rng based but nothing bad.\n(Brutal mode is a requirement to get everything in a single run.)\n\n[h2] Pros/cons [/h2]\n[b] Pros [/b]\n[list]\n[*]Tons of bosses and gear\n[*]Really good OST and graphics\n[*]Solid PvP/co op\n[/list]\n\n[b] Cons [/b]\n[list]\n[*]Crafting can take really long without timer changes\n[*]Some resources are very grindy\n[/list]\n\n[h2] Overall opinion [/h2]\nMy first playthrough was with a bunch of friends on Brutal mode and whilst arguably a bad decision for a new player, it was really fun. There's a great emphasis on helping your teammates as bosses scale per player and brutal mode keeps them difficult enough to not be a cake walk even with minmaxed gear. \nThe castle building was fun and decorations are plentiful to choose out of. Due to how crafting works you're also rewarded for making proper crafting rooms for everything which puts a lot more weight on how well you design your castle. \nOverall I really enjoyed most aspects of the game and I'll definitely play through it again at some point.\n\n[h2] tldr; [/h2]\nVampire go brrrr.\n\n[h2] Should you buy it? [/h2]\nLike MMO combat? Then definitely.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "238723287",
+                  "hours_at_review": 79.3,
+                  "minutes_at_review": 4759,
+                  "voted_up": false,
+                  "date": "2026-10-28",
+                  "review_text": "My first playthough was fine, and the downsides were workable.  When the server I was playing on unexpectedly wiped I decided to try again and found the level gating and grind intolerable. The buffs and nerfs for level differences are just terrible game design, and all too common in these \"survival rogue lites\".  Everything needing refinement and the means to refine being locked behind boss fights, where you could beat them very easily if only you could refine the materials they let you refine - that's just lazy design.  It does kinda guarutee you never go back to a previous area, but has that ever been a problem in any game?\r\n\r\nIt's alright, you can play it if you want, but your time is likely better spent elsewhere on any other game where the combat is fun, the resource gathering and refining isn't super annoying, and the challenges aren't lazy.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "238427323",
+                  "hours_at_review": 99.8,
+                  "minutes_at_review": 5985,
+                  "voted_up": true,
+                  "date": "2026-10-24",
+                  "review_text": "Game is amazing if you turn the resource drop percent all the way up. And drop the shop prices to minimum. Without those two settings, it is WAY too grindy. When playing Brutal I don't want to farm Stygian shards for 4 hours just to have a chance at one of the legendary weapons. It's silly.\n\nGame is also primarily balanced for PvP, which is fine, but the PvP is so tryhardy I refuse to play on PvP servers",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "theme": "performance",
+          "claims": [
+            {
+              "claim_id": "mid-613d56",
+              "claim": "Reviewers describe the game running well and performing brilliantly on the Steam Deck.",
+              "citation_verdict": "positive",
+              "citation_split": {
+                "positive": 3,
+                "negative": 0
+              },
+              "citations": [
+                {
+                  "recommendationid": "240454235",
+                  "hours_at_review": 49.6,
+                  "minutes_at_review": 2974,
+                  "voted_up": true,
+                  "date": "2026-11-17",
+                  "review_text": "bit of a grind but brilliant non the less, i love playing this on the steam deck it runs brilliant",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "239444404",
+                  "hours_at_review": 33.9,
+                  "minutes_at_review": 2032,
+                  "voted_up": true,
+                  "date": "2026-11-05",
+                  "review_text": "Great game on both the Steamdeck and PC. If you like Diablo and survivalcraft games, this game is for you.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "238433664",
+                  "hours_at_review": 79.3,
+                  "minutes_at_review": 4756,
+                  "voted_up": true,
+                  "date": "2026-10-24",
+                  "review_text": "Amazing game. Runs good on Steam Deck.\n\nA bit slow at first and you need to \"find your way in\" so to speak, but we had a BLAST playing through the whole game in two player coop. We only played for ourselves, so we never experienced how the PVP part or playing with other player factions feels like.\nGives ample opportunity for different builds and playstyles and the world feels quite alive and fun to traverse.",
+                  "truncated": false
                 }
               ]
             }
           ]
         }
       ],
+      "single_points": [
+        {
+          "point_id": "one-b1783ee1",
+          "text": "One reviewer reports horrendous rubberbanding in single player linked to save compression.",
+          "theme": "performance",
+          "citation": {
+            "recommendationid": "238818390",
+            "hours_at_review": 47.8,
+            "minutes_at_review": 2866,
+            "voted_up": false,
+            "date": "2026-10-29",
+            "review_text": "Horrendous rubberbanding in single player. As far as i've read online and started to figure out its becouse they added save compression.  It completely breaks the game and causes unrelenting rubberbanding making the game completeley unplayable.  Sometimes it just goes away for a session and i get to actually play the game and have fun. But often it just has the rubberbanding baked into your singleplayer save.  \nand its not the performance, I run on around 125 fps on average. none of my specs hit over 50% usage.",
+            "truncated": false
+          }
+        },
+        {
+          "point_id": "one-c03c00ad",
+          "text": "One reviewer notes that crafting and servant tasks are timed for active online servers, making them feel too long in single-player or co-op.",
+          "theme": "difficulty",
+          "citation": {
+            "recommendationid": "240342817",
+            "hours_at_review": 63.4,
+            "minutes_at_review": 3803,
+            "voted_up": true,
+            "date": "2026-11-16",
+            "review_text": "For those hesitant to try out, I think that this game adds a fun little mix between Diablo and a base-building game. I suck at diablo and had a friend help carry me a bit through certain boss fights.. but we beat the game on brutal difficulty. I felt like some of the boss fights were ridiculously and unfairly scaled on the brutal difficulty, but we beat it nonetheless and proved it was possible to win. \n\nOne gripe I had with the game: this game was built as an MMO-online experience, and as a coop player... these elements blocked us from having fun a few times. The fact that these developers made a coop/single-player mode and did not keep the fact that these MMO-elements would very negatively affect the non-MMO players is a tad-bit disappointing. Nonetheless, with custom setting sliders we were able to fix majority of those issues... but not all. For those confused what I mean, just as an example: Crafting and servant tasks are set to time limits meant to be ran on active servers. Some items took hours or even DAYS to craft. Sure thats fair for balancing on a PVPVE 24/7 online server, but on a singleplayer/coop experience.. cmon. Even with the tuning, some things still took a bit too long and halted gameplay at times. Games like Conan Exiles were able to fight an issue like this before, and while I will give stunlock studios props for keeping this in mind, some settings were specifically ignored.\n\nAnyways, I am fairly dissapointed to hear that Vrising will not be getting a sequel. I do think there could have been more to build upon with this formula.",
+            "truncated": false
+          }
+        }
+      ],
       "sourcing": {
         "level": "baseline",
         "triggers": [],
-        "cited_reviews": 14,
-        "cited_recommend": 14,
-        "divergence_p": 1.0,
+        "cited_reviews": 15,
+        "cited_recommend": 11,
+        "divergence_p": 0.11,
+        "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
+      }
+    },
+    {
+      "bucket": "veteran",
+      "label": "100h+",
+      "hours_range": "over 100 hours",
+      "pool_n": 437,
+      "pct_positive": 91.3,
+      "muted": false,
+      "n_note": null,
+      "summary": "Veterans highlight deep progression and adjustable world settings alongside persistent building friction and PvP griefing concerns.",
+      "themes": [
+        {
+          "theme": "content",
+          "claims": [
+            {
+              "claim_id": "vet-a09359",
+              "claim": "Reviewers report that PvP servers lack protection against griefers and late-game players hunting down new players, with some noting limited server alternatives on hard mode.",
+              "citation_verdict": "mixed",
+              "citation_split": {
+                "positive": 1,
+                "negative": 1
+              },
+              "citations": [
+                {
+                  "recommendationid": "242657885",
+                  "hours_at_review": 297.4,
+                  "minutes_at_review": 17843,
+                  "voted_up": false,
+                  "date": "2026-11-29",
+                  "review_text": "a game with PvP option but no protection against griefers, late game players raiding and hunting down new players with no option to defend yourself. also only one populated server in hard mode so you dont even have any alternative server to play",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "239445747",
+                  "hours_at_review": 434.3,
+                  "minutes_at_review": 26057,
+                  "voted_up": true,
+                  "date": "2026-11-05",
+                  "review_text": "Game is awesome, but there are some annoying parts in multiplayer.\r\n\r\nI think the PvP servers would be better if we could opt-in or opt-out of PvP instead of non-stop PvP with siege times on weekends. Not cool when a higher level guy is camping an area and doesn't let you progress. Or when sweatlords who have spent hundreds of hours on arena servers decide to go to a regular PvP server that's not even brutal difficulty. Also not cool that every fucking weekened non-stop you'd have to protect your castle. What if like every 4th weekend you'd actually have a life? You can choose between losing all your progress or skipping the life event. Amazing.\r\n\r\nAs for PvE, that's too preventive. You can't even have a charity chest, because people can't access your chests. Not even the ones you intentionally place outside your walls. They also can't access your knowledge buildings so you could share knowledge. Nope. You have to trust them and get into the same clan so you give access to EVERYTHING. That's quite dumb :/\r\n\r\nIf they could fix these, it would be perfect. But apparently they won't improve this game anymore.",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "vet-e079ef",
+              "claim": "Reviewers mention frustration with specific castle building mechanics, specifically noting that disassembling stairs and foundations can be difficult and confusing.",
+              "citation_verdict": "positive",
+              "citation_split": {
+                "positive": 2,
+                "negative": 0
+              },
+              "citations": [
+                {
+                  "recommendationid": "241531912",
+                  "hours_at_review": 128.7,
+                  "minutes_at_review": 7720,
+                  "voted_up": true,
+                  "date": "2026-11-24",
+                  "review_text": "I've played exclusively solo and eventually gave up playing as I struggled to beat one of the last bosses.  I could have lowered difficulty to help but didn't want to.  Having said that, this is one of the best vampire games I've played and one of the most fun diablo-like (ish) games I've played in a long time.  The Castle building is fun, although a bit frustrating due to how stairs and foundations work, making it difficult and confusing to teardown and rebuild at times.  Even so, I had a lot of fun with the combat and exploration as well as the castle building.  At some point will have to dive in and jump on a server for some PVP.  Will definitely revisit at some point one way or another.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "239974147",
+                  "hours_at_review": 154.7,
+                  "minutes_at_review": 9279,
+                  "voted_up": true,
+                  "date": "2026-11-11",
+                  "review_text": "This is a grindy game... by default. One of the game's best qualities is that it lets you fully customize just how grindy you want it to be without disabling achievements.\r\nOther than that, combat's stellar, atmosphere is unforgettable, music is enthralling (though I do wish there were more boss themes), and building is satisfying (EXCEPT FOR DISASSEMBLING STAIRS F!@# YOU FOR THAT)\r\nCan't wait for the next game!",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "theme": "difficulty",
+          "claims": [
+            {
+              "claim_id": "vet-4e048d",
+              "claim": "Reviewers describe the game as heavily focused on a boss-progression system where defeating bosses unlocks new crafting recipes, equipment, and powers.",
+              "citation_verdict": "positive",
+              "citation_split": {
+                "positive": 2,
+                "negative": 0
+              },
+              "citations": [
+                {
+                  "recommendationid": "242518607",
+                  "hours_at_review": 302.3,
+                  "minutes_at_review": 18138,
+                  "voted_up": true,
+                  "date": "2026-11-29",
+                  "review_text": "Sometimes, lifes grants us an unexpected surprise.\nI had never heard of this game, nor had any intention of buying and playing it.\nI was buying another game, and could get it at a discount if bundled, so I randomly selected Vrising; i generally like RPG games, even though I never had any interest in rogue like gameplay.\nAnd oh boy, what a surprise that was.\nI probably finished the game and all achievements around the 100 hours mark, but I just can't stop playing it.\nAfter I did one playthrough solo, I am continuing to play on an online PVE server, and I don't intend to stop anytimes soon; it is that GOOD!\n\nYou are a vampire; you start very weak, frail, you need to kill creatures and harvest resources to build your castle and craft your equipment. Grinding was never an issue in this game, it is relatively easy to get what you need. The game is based on a boss-fight system, where you need to defeat a lot of bosses, each in increasing difficulty, to unlock special buildings or equipments or powers.\nThe final boss is of course Dracula.\nEach boss fight is different and interesting, and some require certain strategies or weapons or spells to be won without struggling. Playing on normal can be challenging enough, but playing on Brutal will be, Brutal. However, there can be no greater excitment than beating Dracula on Brutal. Words cannot describe the epic fight that will occur. Not to forget the bosses Adam and Megara, remember these names :)\n\nI enjoyed my online playthrough a LOT more than the solo one; there are literally very very little downsides to playing online PVE. It is always fun to help other players and be helped when needed.\nOf course, I read some reviews of players saying they lost their castle after a long time of inactivity; I mean, yes; this is an online server, and the map is shared with dozens of players; one cannot disappear for more than two weeks, wasting a building spot that other players can benefit from. You basically need to fill blood in your cas…",
+                  "truncated": true
+                },
+                {
+                  "recommendationid": "239356602",
+                  "hours_at_review": 118.3,
+                  "minutes_at_review": 7099,
+                  "voted_up": true,
+                  "date": "2026-11-04",
+                  "review_text": "V Rising is an incredibly fun survival game with a great mix of exploration, crafting, base building, and combat. The vampire theme gives it a unique identity, and the world does a great job of making you feel like you're building your own vampire empire from nothing.\n\nOne of my favorite aspects is the progression. Hunting down powerful enemies to unlock new abilities, gear, and crafting recipes gives you a constant reason to explore and improve your character. Combat is also a highlight, with plenty of abilities and weapon choices that let you experiment with different playstyles.\n\nBuilding and customizing your castle is another big part of the experience. Starting with a basic base and gradually turning it into an elaborate vampire stronghold is extremely satisfying.\n\nThere's a lot to discover, plenty of bosses to hunt, and a rewarding gameplay loop that makes it easy to lose track of time. Whether you're playing solo or with others, there's a ton of enjoyment to be had. Definitely worth playing if you enjoy survival games with meaningful progression and base building.",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "vet-f549ea",
+              "claim": "Reviewers note that the game includes adjustable world settings that allow players to customize resource gathering rates and crafting timers.",
+              "citation_verdict": "positive",
+              "citation_split": {
+                "positive": 2,
+                "negative": 0
+              },
+              "citations": [
+                {
+                  "recommendationid": "242271737",
+                  "hours_at_review": 113.1,
+                  "minutes_at_review": 6786,
+                  "voted_up": true,
+                  "date": "2026-11-27",
+                  "review_text": "I played this entirely solo, and despite clearly being built up around a multiplayer experience it was also a very solid solo experience. For a sort of survival sandbox I found that the combat was actually very fun and satisfying, along with bosses that were genuinely fairly difficult on the first experience but mostly fair with actual mechanics to work around. The final boss was especially an unexpectedly difficult wall, but it felt great to slowly learn the actual tells and figuring out an actual \"build\" of gear and spells for the fight. I only played on normal mode, there's also a \"Brutal\" mode that increases the difficulty without just making everything spongey and making you brittle which I'll probably play through in the future just because normal was already this much fun. The experience is very customizable, I personally boosted a lot of the resource rates around halfway through to compensate for being a solo world and skip the tedium of slow resource collection grind and waiting on crafting timers since I believe the default balance seems to have been made with the expectation that you'd be playing with other people who would be doing gathering as well. It was also quite nice that the resource gathering minions use your computer clock instead of game time since they take 2-16 hours per gathering run which means you can set them overnight and boot up the game in the morning to collect their resources in something you can even treat like a resource bonus \"daily login\" if you don't have time to actually play that day.\n\nThe base building might be one of my favourite if not outright my favourite integration of base building in any game. They figured out a way to make building a nice base something you actually want to do by making it rewarding through rooms giving slightly better speeds and resource costs for the crafting stations. It discourages \"lawn basing\" by rewarding thoughtful base building and doesn't make it an inconvenience thanks to the simplicity of …",
+                  "truncated": true
+                },
+                {
+                  "recommendationid": "240602854",
+                  "hours_at_review": 251.1,
+                  "minutes_at_review": 15063,
+                  "voted_up": true,
+                  "date": "2026-11-20",
+                  "review_text": "Really cool survival game, it can get grindy as hell but you can at least edit world settings to make things more manageable, especially if you're like me and you played it in its entirety solo. Because otherwise you're probably going to be spending most of your playthrough running around hunting resources that won't last for very long, and standing around in your castle waiting for things to craft, often times having to jump between several crafting stations for materials that get refined like two or three different times before they're useful for progression-relevant gear. But again, that can be mostly fixed with some world setting tweaks.\r\nIf you have the patience, it's alright, the music and visuals are nice and I personally like to just look at my castle for a while every now and then, which the game does have some overall solid construction/decorations.\r\nI don't have any experience with the multiplayer yet, but it's definitely a game designed with it in mind, especially the late game combat and areas.\r\nI wish the devs would do more with the game, but they likely won't unfortunately. For as long as I've been playing, a majority of the dev updates since then have been either irrelevant to the actual game or just shouldn't warrant an entire announcement on Steam.\r\nOverall, if you wanna be an evil vampire overlord and torment the local settlements, take prisoners to mix their blood into wines, convert random people into your unliving servants, and want to eat rats, then this is the game.",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "single_points": [],
+      "sourcing": {
+        "level": "baseline",
+        "triggers": [],
+        "cited_reviews": 8,
+        "cited_recommend": 7,
+        "divergence_p": 0.517,
         "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
       }
     }
   ],
   "footer": {
-    "pool_n": 1246,
-    "steam_total_reviews": 66644,
-    "cohort_count": 4,
+    "pool_n": 1201,
+    "steam_total_reviews": 67517,
+    "cohort_count": 3,
     "basis": "pre-quota pool swept at ingestion (a sample of Steam, not a census)"
-  },
-  "art": {
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1604030/be49834ab147ad22ba17005fb847c93917d18b97/header.jpg?t=1787038382",
-    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1604030/9b1b1d0c19ed80e9446c6a3ce37e9fdacf7f14c1/capsule_231x87.jpg?t=1787038382",
-    "grid": "https://cdn2.steamgriddb.com/grid/8119a28a1904ac5c009a2932ecf62614.jpg"
   }
 }

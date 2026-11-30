@@ -1,167 +1,256 @@
 {
   "appid": "1326470",
   "game_name": "Sons Of The Forest",
-  "generated_at": "2026-08-12T10:22:12Z",
+  "generated_at": "2026-11-30T02:45:47Z",
+  "claims_verified": true,
+  "art": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1326470/header.jpg?t=1708624856",
+    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1326470/capsule_231x87.jpg?t=1708624856",
+    "grid": "https://cdn2.steamgriddb.com/grid/d21b30aa7a6743b1f729295b9ac4af1d.png"
+  },
   "model": {
     "extraction": "gemini-3.5-flash-lite",
     "synthesis": "gemini-3.5-flash-lite"
   },
+  "cost": {
+    "model_calls": 13,
+    "basis": "gemini requests charged to this appid on this quota day, on the machine that generated it. equals this run's cost on a fresh CI runner; a same-day regeneration on a dev machine accumulates. pipeline diagnostic - never rendered."
+  },
   "verdict": {
     "word": "Buy",
-    "tagline": "Deep survival crafting and tense exploration outweigh the rough edges.",
+    "tagline": "Survival built on deep crafting, rough performance, and brutal early fights.",
     "for_you_if": [
-      "you want extensive creative freedom for base building",
-      "you enjoy tense atmosphere during cave descents"
+      "you enjoy deep base building systems",
+      "you appreciate helpful companion characters",
+      "you want long-term survival crafting depth"
     ],
     "not_for_you_if": [
-      "you need stable frame rates on release hardware",
-      "you require a fully explained narrative ending",
-      "you expect clear guidance for survival systems"
+      "you experience constant crashes on launch",
+      "you want a clear and finished story ending",
+      "you are frustrated by aggressive early enemy swarms"
     ]
   },
   "split_bar": [
     {
       "bucket": "refund_window",
       "label": "<2h refund window",
-      "pool_n": 28,
-      "pct_positive": 60.7,
-      "muted": true
+      "pool_n": 33,
+      "pct_positive": 69.7,
+      "muted": false
     },
     {
       "bucket": "early",
       "label": "2-20h",
-      "pool_n": 431,
-      "pct_positive": 87.2,
+      "pool_n": 465,
+      "pct_positive": 86.7,
       "muted": false
     },
     {
       "bucket": "mid",
       "label": "20-100h",
-      "pool_n": 683,
-      "pct_positive": 90.0,
+      "pool_n": 607,
+      "pct_positive": 93.7,
       "muted": false
     },
     {
       "bucket": "veteran",
       "label": "100h+",
-      "pool_n": 75,
-      "pct_positive": 93.3,
+      "pool_n": 95,
+      "pct_positive": 95.8,
       "muted": false
     }
   ],
-  "distortion_flags": [],
+  "distortion_flags": [
+    {
+      "flag_id": "cohort_divergence",
+      "type": "segmentation",
+      "direction": null,
+      "shape": "monotonic_increase",
+      "sentence": "Review sentiment grows increasingly positive as playtime increases from the initial refund window.",
+      "evidence": {
+        "sequence": [
+          {
+            "cohort": "refund_window",
+            "label": "under 2 hours",
+            "pct_positive": 69.7,
+            "pool_n": 33
+          },
+          {
+            "cohort": "early",
+            "label": "2-20 hours",
+            "pct_positive": 86.7,
+            "pool_n": 465
+          },
+          {
+            "cohort": "mid",
+            "label": "20-100 hours",
+            "pct_positive": 93.7,
+            "pool_n": 607
+          },
+          {
+            "cohort": "veteran",
+            "label": "over 100 hours",
+            "pct_positive": 95.8,
+            "pool_n": 95
+          }
+        ],
+        "shape": "monotonic_increase",
+        "low_cohort": "refund_window",
+        "low_cohort_label": "under 2 hours",
+        "low_pct_positive": 69.7,
+        "low_pool_n": 33,
+        "high_cohort": "veteran",
+        "high_cohort_label": "over 100 hours",
+        "high_pct_positive": 95.8,
+        "high_pool_n": 95,
+        "gap_pts": 26.1
+      }
+    }
+  ],
   "cohorts": [
     {
       "bucket": "refund_window",
       "label": "<2h refund window",
       "hours_range": "under 2 hours",
-      "pool_n": 28,
-      "pct_positive": 60.7,
-      "muted": true,
-      "n_note": "n=18 - too few reviews to call",
-      "summary": null,
-      "themes": []
-    },
-    {
-      "bucket": "early",
-      "label": "2-20h",
-      "hours_range": "2-20 hours",
-      "pool_n": 431,
-      "pct_positive": 87.2,
+      "pool_n": 33,
+      "pct_positive": 69.7,
       "muted": false,
       "n_note": null,
-      "summary": "Reviewers encounter performance drops, rough building tools, and an ambiguous narrative.",
+      "summary": "Early testers struggle with persistent crashes and freezing during basic survival actions.",
       "themes": [
         {
           "theme": "performance",
           "claims": [
             {
-              "claim_id": "ear-1b3a6b",
-              "claim": "Reviewers describe the game as prone to performance issues, citing low frame rates and the need for powerful hardware, alongside freezing and crashing problems.",
+              "claim_id": "ref-ad9482",
+              "claim": "Reviewers experience constant crashes and freezing during gameplay, specifically when performing actions like cutting down trees or attacking.",
               "citation_verdict": "negative",
               "citation_split": {
-                "positive": 1,
+                "positive": 0,
                 "negative": 2
               },
               "citations": [
                 {
-                  "recommendationid": "232546067",
-                  "hours_at_review": 17.2,
-                  "voted_up": true,
-                  "date": "2026-08-11",
-                  "review_text": "I'll start with the negatives so it doesn't seem like I don't like this game. The voice acting is terrible, and the story, while starting out good kinda goes off the rails near the end. This is also prevalent in the ending. Performance wise, this game is terrible as you need a supercomputer to even hope to get a steady 60 fps and like the first game its quite janky even if it is running at a steady framerate. That being said, the graphics are amazing and gameplay and sound design are both great. The monsters and atmosphere are perfectly designed, these two in conjunction making for a genuinely scary game. I definitely recommend.",
-                  "truncated": false,
-                  "minutes_at_review": 1032
+                  "recommendationid": "239652883",
+                  "hours_at_review": 0.7,
+                  "minutes_at_review": 44,
+                  "voted_up": false,
+                  "date": "2026-11-07",
+                  "review_text": "Constant crashes with 7900 xtx. AMD drivers just die (Reinstalled everything, nothing helps). Refunded.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "231854185",
-                  "hours_at_review": 3.6,
+                  "recommendationid": "238860922",
+                  "hours_at_review": 0.3,
+                  "minutes_at_review": 18,
                   "voted_up": false,
-                  "date": "2026-08-01",
-                  "review_text": "Freezes up before I can even set a basecamp up. I tried reinstalling it. I tried putting graphics to lowest setting. I tried reaching out to support. So even though I actually love the new upgrades and would love to play it i just cant",
-                  "truncated": false,
-                  "minutes_at_review": 218
-                },
-                {
-                  "recommendationid": "230176100",
-                  "hours_at_review": 13.8,
-                  "voted_up": false,
-                  "date": "2026-07-11",
-                  "review_text": "Unoptimized piece of ♥♥♥♥. I played this game with my GF and despite the fact that I have way above the recommended specs, I would still crash or occasionally lag while playing the game (I was the one hosting if that matters). In my opinion, the game itself is also just objectively worse than the first game. The lore doesn't really get expanded on, and the story is pretty mid anyways. The gameplay is the main issue we both had with this game. The game throws a bunch of erratic, enemies that move at mach ♥♥♥♥ at you that don't recieve any stun from being hit, this makes the early game especially a nightmare, as you don't have any armor and are low on meds. So the early game is absolutely miserable where you die constantly because the bow isn't an option because it's way harder to aim than the first game and the enemies move way too fast for it to be of any use anyways. The second-to-final boss also sucked, it just being an upscaled bullet sponge enemy. Endnight really got lazy making this game and put all their budget on the graphics.",
-                  "truncated": false,
-                  "minutes_at_review": 826
+                  "date": "2026-10-29",
+                  "review_text": "Sadly I wouldn't know if this game was good or bad, merely for the fact that I cannot play past about five minutes after the intro cut scenes. Due to the fact that whenever I try to cut down a tree attack something the game freezes and then crashes. Nd I did every one of the troubleshooting options that I was able to look up and find and still the game would crash.",
+                  "truncated": false
                 }
               ]
             }
           ]
-        },
+        }
+      ],
+      "single_points": [],
+      "sourcing": {
+        "level": "escalated",
+        "triggers": [
+          "thin"
+        ],
+        "cited_reviews": 2,
+        "cited_recommend": 0,
+        "divergence_p": 0.0918,
+        "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
+      }
+    },
+    {
+      "bucket": "early",
+      "label": "2-20h",
+      "hours_range": "2-20 hours",
+      "pool_n": 465,
+      "pct_positive": 86.7,
+      "muted": false,
+      "n_note": null,
+      "summary": "Players meet helpful companions but face overwhelming early enemies and an unfinished story.",
+      "themes": [
         {
           "theme": "content",
           "claims": [
             {
-              "claim_id": "ear-02653c",
-              "claim": "Reviewers report that the story and ending are unsatisfying, confusing, or lack sufficient lore explanation.",
-              "citation_verdict": "mixed",
+              "claim_id": "ear-67c637",
+              "claim": "Reviewers report that the story feels hollow, unfinished, or all over the place towards the ending.",
+              "citation_verdict": "positive",
               "citation_split": {
                 "positive": 2,
-                "negative": 2
+                "negative": 1
               },
               "citations": [
                 {
-                  "recommendationid": "232546067",
-                  "hours_at_review": 17.2,
-                  "voted_up": true,
-                  "date": "2026-08-11",
-                  "review_text": "I'll start with the negatives so it doesn't seem like I don't like this game. The voice acting is terrible, and the story, while starting out good kinda goes off the rails near the end. This is also prevalent in the ending. Performance wise, this game is terrible as you need a supercomputer to even hope to get a steady 60 fps and like the first game its quite janky even if it is running at a steady framerate. That being said, the graphics are amazing and gameplay and sound design are both great. The monsters and atmosphere are perfectly designed, these two in conjunction making for a genuinely scary game. I definitely recommend.",
-                  "truncated": false,
-                  "minutes_at_review": 1032
-                },
-                {
-                  "recommendationid": "232457494",
-                  "hours_at_review": 17.0,
+                  "recommendationid": "242493678",
+                  "hours_at_review": 7.2,
+                  "minutes_at_review": 431,
                   "voted_up": false,
-                  "date": "2026-08-09",
-                  "review_text": "No idea why people think this game is so good. It has some entertainment value but I would be hard-pressed to call it good. The story didn't really make any sense to me as a casual player and the gameplay felt pretty clunky. There's virtually no reason to go through the tedium of building a base beyond something very basic and all the vehicles are pretty much pointless due to the existence of the foldable glider. I didn't find the ending very satisfying either. For a supposed horror game it isn't really all that scary—the bat jumpscares don't get any better with repetition. Having your teammates die just the moment you find them every single time becomes a pretty major immersion-breaker, same with helicopters leaving every single time just as you find them. I don't think this game really has any redeemable qualities. It's entertaining but not good.",
-                  "truncated": false,
-                  "minutes_at_review": 1022
+                  "date": "2026-11-28",
+                  "review_text": "story is so hollow and feels unfinished. Feels like they missed the mark here, prefer the first game if i am being honest. The devs could of done a lot better but chose not to. 4/10 for me.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "232005158",
-                  "hours_at_review": 14.0,
+                  "recommendationid": "242155848",
+                  "hours_at_review": 18.1,
+                  "minutes_at_review": 1088,
                   "voted_up": true,
-                  "date": "2026-08-03",
-                  "review_text": "The sequel to a great first game. Extremely disappointed with the ending. The lore insufficiencies in the first game were expected to be taken care of in this game. They were not. Also very disappointed with the endgame fight. The progression being very slow in the first game was fixed here with computer chips and gps or some ♥♥♥♥ every bunker lead to another. Also the minimap was necessary. I still stand by what I said about the lore and the ending. There is some serious work that the studio needs to do about the third game. A huge explanation and better/final ending is expected of the third game.",
-                  "truncated": false,
-                  "minutes_at_review": 841
+                  "date": "2026-11-27",
+                  "review_text": "Played through the whole thing co-op with a friend and had a blast. The game looks really good, especially the seasons changing and the lighting in the woods, and the building system is honestly one of the most satisfying parts—just chopping down trees and piecing a base together piece by piece feels great. Having Kelvin around to haul logs while we were busy building or fighting off cannibals was a lifesaver, even if his AI does some pretty dumb stuff occasionally.\nExploring the caves together is where the game really shines. Going down there with barely any light, hearing mutants around the corner, and panicking with your friend is a great time. Combat feels solid once you start finding better gear and weapons, though the early game can be a bit rough if you get swarmed.\n\nOnly real complaints are that the map is huge and can feel a bit empty in some areas when you're just running from one bunker to another, and the story gets pretty weird and feels a bit all over the place toward the ending. Still, as a co-op survival experience, it's super fun and definitely worth playing through with a buddy.\n",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "231941475",
-                  "hours_at_review": 19.7,
-                  "voted_up": false,
-                  "date": "2026-08-03",
-                  "review_text": "its very conveluted tedius and the ending just suck would not recommend.",
-                  "truncated": false,
-                  "minutes_at_review": 1183
+                  "recommendationid": "240815907",
+                  "hours_at_review": 11.0,
+                  "minutes_at_review": 662,
+                  "voted_up": true,
+                  "date": "2026-11-22",
+                  "review_text": "Another very fun multiplayer game, Sons of The Forest was pretty good.\n\nI think that if you took everything from my review of the first game and put it here, I would have no complaints, all of my pros and cons would stay the same, but here, just a little more on the extreme ends. \n\nFor example, the gameplay. I thought that the base-building mechanics, the combat, the survival aspects and such were all really fun in the first game (really all of the gameplay was solid there) but here it is just so far improved, it is just night and day with the differences. So I still enjoy the gameplay of these games, this one is just so much better in actually every regard I think. If you loved the first for its gameplay, I see really no reason not to play this one.\nWhen it comes to story, I thought that the story was bad in the first, but in very much a \"fun-bad\" way. Here I just thought it was bad lol. I'm not even sure where the difference lies between the two, both kind of took each other as seriously as the other, it just falls flat here for me. So each of there stories were mid, this ones story is just worse than the other in my eyes.\n\nWhere I can agree on for both games though is that I would never play them solo, which is where the multiplayer becomes the saving grace. I think that these are absolutely best experienced with others if you can, as the multiplayer experience here was a blast, just like the first.\n\nCan you expect the same content from the first? Yes. Is it more polished? Very much so. Is the story still kinda ass? Yeah, and not in the same way as the first. From purely a multiplayer perspective, absolutely pick this up, but solo? Ehhhhh...I'll let you decide. \n\n7/10. Not going to lie though, the actual [i]forest[/i] here is so pretty, they did an excellent job making it look so good.",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "ear-40c936",
+              "claim": "Reviewers state that the game features companion characters such as Kelvin, who helps gather resources, and Virginia.",
+              "citation_verdict": "positive",
+              "citation_split": {
+                "positive": 3,
+                "negative": 0
+              },
+              "citations": [
+                {
+                  "recommendationid": "242155848",
+                  "hours_at_review": 18.1,
+                  "minutes_at_review": 1088,
+                  "voted_up": true,
+                  "date": "2026-11-27",
+                  "review_text": "Played through the whole thing co-op with a friend and had a blast. The game looks really good, especially the seasons changing and the lighting in the woods, and the building system is honestly one of the most satisfying parts—just chopping down trees and piecing a base together piece by piece feels great. Having Kelvin around to haul logs while we were busy building or fighting off cannibals was a lifesaver, even if his AI does some pretty dumb stuff occasionally.\nExploring the caves together is where the game really shines. Going down there with barely any light, hearing mutants around the corner, and panicking with your friend is a great time. Combat feels solid once you start finding better gear and weapons, though the early game can be a bit rough if you get swarmed.\n\nOnly real complaints are that the map is huge and can feel a bit empty in some areas when you're just running from one bunker to another, and the story gets pretty weird and feels a bit all over the place toward the ending. Still, as a co-op survival experience, it's super fun and definitely worth playing through with a buddy.\n",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240790579",
+                  "hours_at_review": 13.9,
+                  "minutes_at_review": 837,
+                  "voted_up": true,
+                  "date": "2026-11-22",
+                  "review_text": "Overall, I really enjoy this game. The atmosphere, the base building and the defending all come together really well, and the core gameplay loop of collecting resources, surviving, exploring, defending your base and taking in the views is very enjoyable.\r\n\r\nAtmosphere and setting - 10\r\nbuilding a base on a cliff edge with amazing views. Being able to choose a spot like that and make it your fort which you later defend is a great feeling.\r\n\r\nBase building: 7/10\r\nBuilding is fun but still a bit janky\r\n\r\nCompanions 7/10\r\nHaving a resource collector in Kelvin is a really good idea, and he's genuinely useful. Virginia is the opposite. She's kindof meh, and honestly the game would be better without her imo.\r\n\r\nWhat's missing\r\nSome mechanics are still lacking. There are no tides, and you can't melt snow for water. These feel like obvious features for this setting so it's surprising they aren't there.\r\n\r\nTLDR\r\nThe gameplay is amazing and the core loop is very enjoyable. Base building has some jank, Virginia adds nothing, and a few basic survival mechanics are missing. Even so, it's easy to recommend for survival game.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240373690",
+                  "hours_at_review": 11.5,
+                  "minutes_at_review": 688,
+                  "voted_up": true,
+                  "date": "2026-11-16",
+                  "review_text": "10/10 Would recommend.\n\nNothing builds character quite like spending 6 hours building a beautiful cabin, carefully placing every log and decorating the place like you're planning to retire there, only for a naked man with a skin condition to show up and beat the living hell out of it. Meanwhile, Kelvin is standing 2 feet away staring at a tree like he's trying to remember his childhood, occasionally needing more supervision than an actual toddler. There's also this random three-legged woman who keeps showing up, looking at me like I'm the biggest threat on the island, and running away before I can even say hello. The cannibals have apparently declared a personal war against my real estate business, and I'm beginning to suspect I'm the actual villain here. Haven't slept properly in days, haven't had a peaceful moment since arriving, but at least the cabin looks nice.\n\nFive stars. Would crash another helicopter.",
+                  "truncated": false
                 }
               ]
             }
@@ -171,8 +260,8 @@
           "theme": "difficulty",
           "claims": [
             {
-              "claim_id": "ear-087044",
-              "claim": "Reviewers find the building and crafting systems clunky or difficult to use, specifically noting problems with roof work, lack of ladders, and inconsistent mechanics.",
+              "claim_id": "ear-db5a7d",
+              "claim": "Reviewers describe enemy encounters as aggressive and overwhelming during the early stages, noting that enemies can repeatedly spawn and swarm the player.",
               "citation_verdict": "negative",
               "citation_split": {
                 "positive": 1,
@@ -180,43 +269,78 @@
               },
               "citations": [
                 {
-                  "recommendationid": "232092177",
-                  "hours_at_review": 11.3,
-                  "voted_up": false,
-                  "date": "2026-08-05",
-                  "review_text": "The game is poorly balanced. The build system is *almost* enjoyable, if not for the CONSTANT assaults by cannibals hell bent on undoing all your work. And also the lack of ladders. Positioning yourself for doing work on roofs is awful.",
-                  "truncated": false,
-                  "minutes_at_review": 679
-                },
-                {
-                  "recommendationid": "230316279",
-                  "hours_at_review": 16.1,
-                  "voted_up": false,
-                  "date": "2026-07-12",
-                  "review_text": "The gameplay is clunky as hell. The inventory system is nice at first for immersion, but becomes annoying to deal with. The story is straight-up not good. I didn't really see a point in building a base either, we built one and never returned, because you have to get around the whole island to progress, there is no reason to return anyway, as you have everything in the invertory anyway. The system for building is good, but it's just pointless to build anything other than immersion. The driving is pretty bad too.\n\nThe lack of an autosave feature is also frustrating. I don't wanna be building tents everywhere just in case the game crashes.",
-                  "truncated": false,
-                  "minutes_at_review": 969
-                },
-                {
-                  "recommendationid": "231920280",
-                  "hours_at_review": 3.9,
+                  "recommendationid": "242155848",
+                  "hours_at_review": 18.1,
+                  "minutes_at_review": 1088,
                   "voted_up": true,
-                  "date": "2026-08-02",
-                  "review_text": "The game is, so far, very interesting, but to be honest i do not like the new building mechanic.\r\nI find it to be very clunky and inconsistent at times and i am not even going to get started on Kelvin.\r\nOther than that i am enjoying the game and it stays loyal to what The Forest had to offer, it's the same style, same gameplay (almost) as the first game.\r\nI would recommend it if you likes The Forest.",
-                  "truncated": false,
-                  "minutes_at_review": 236
+                  "date": "2026-11-27",
+                  "review_text": "Played through the whole thing co-op with a friend and had a blast. The game looks really good, especially the seasons changing and the lighting in the woods, and the building system is honestly one of the most satisfying parts—just chopping down trees and piecing a base together piece by piece feels great. Having Kelvin around to haul logs while we were busy building or fighting off cannibals was a lifesaver, even if his AI does some pretty dumb stuff occasionally.\nExploring the caves together is where the game really shines. Going down there with barely any light, hearing mutants around the corner, and panicking with your friend is a great time. Combat feels solid once you start finding better gear and weapons, though the early game can be a bit rough if you get swarmed.\n\nOnly real complaints are that the map is huge and can feel a bit empty in some areas when you're just running from one bunker to another, and the story gets pretty weird and feels a bit all over the place toward the ending. Still, as a co-op survival experience, it's super fun and definitely worth playing through with a buddy.\n",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240530232",
+                  "hours_at_review": 8.4,
+                  "minutes_at_review": 506,
+                  "voted_up": false,
+                  "date": "2026-11-18",
+                  "review_text": "A starving pregnant woman beat me with 3 swings of her bare hands. While she did so I was repeatedly stabbing her in the chest. I had stabbed her 8 times when i died and she barely flinched.\r\n\r\nThese broken enemies non stop spawn around you making literally anything you try to do impossible.\r\n\r\nThe game just becomes and endless slog of trying to progress while jungle people spawn around you.\r\n\r\nHuge waste of time and i have no idea how this game got so many good reviews? Steam reviews burned me again.",
+                  "truncated": false
                 }
               ]
             }
           ]
         }
       ],
+      "single_points": [
+        {
+          "point_id": "one-9d4b6503",
+          "text": "One reviewer notes that the map is huge and can feel a bit empty in some areas when you're just running from one bunker to another.",
+          "theme": "content",
+          "citation": {
+            "recommendationid": "242155848",
+            "hours_at_review": 18.1,
+            "minutes_at_review": 1088,
+            "voted_up": true,
+            "date": "2026-11-27",
+            "review_text": "Played through the whole thing co-op with a friend and had a blast. The game looks really good, especially the seasons changing and the lighting in the woods, and the building system is honestly one of the most satisfying parts—just chopping down trees and piecing a base together piece by piece feels great. Having Kelvin around to haul logs while we were busy building or fighting off cannibals was a lifesaver, even if his AI does some pretty dumb stuff occasionally.\nExploring the caves together is where the game really shines. Going down there with barely any light, hearing mutants around the corner, and panicking with your friend is a great time. Combat feels solid once you start finding better gear and weapons, though the early game can be a bit rough if you get swarmed.\n\nOnly real complaints are that the map is huge and can feel a bit empty in some areas when you're just running from one bunker to another, and the story gets pretty weird and feels a bit all over the place toward the ending. Still, as a co-op survival experience, it's super fun and definitely worth playing through with a buddy.\n",
+            "truncated": false
+          }
+        },
+        {
+          "point_id": "one-c3cd710d",
+          "text": "One reviewer states that some mechanics are still lacking, such as no tides and not being able to melt snow for water.",
+          "theme": "content",
+          "citation": {
+            "recommendationid": "240790579",
+            "hours_at_review": 13.9,
+            "minutes_at_review": 837,
+            "voted_up": true,
+            "date": "2026-11-22",
+            "review_text": "Overall, I really enjoy this game. The atmosphere, the base building and the defending all come together really well, and the core gameplay loop of collecting resources, surviving, exploring, defending your base and taking in the views is very enjoyable.\r\n\r\nAtmosphere and setting - 10\r\nbuilding a base on a cliff edge with amazing views. Being able to choose a spot like that and make it your fort which you later defend is a great feeling.\r\n\r\nBase building: 7/10\r\nBuilding is fun but still a bit janky\r\n\r\nCompanions 7/10\r\nHaving a resource collector in Kelvin is a really good idea, and he's genuinely useful. Virginia is the opposite. She's kindof meh, and honestly the game would be better without her imo.\r\n\r\nWhat's missing\r\nSome mechanics are still lacking. There are no tides, and you can't melt snow for water. These feel like obvious features for this setting so it's surprising they aren't there.\r\n\r\nTLDR\r\nThe gameplay is amazing and the core loop is very enjoyable. Base building has some jank, Virginia adds nothing, and a few basic survival mechanics are missing. Even so, it's easy to recommend for survival game.",
+            "truncated": false
+          }
+        },
+        {
+          "point_id": "one-ffc2b3bf",
+          "text": "One reviewer reports that the game crashed when opening the inventory, swinging the axe, or crafting.",
+          "theme": "performance",
+          "citation": {
+            "recommendationid": "240781383",
+            "hours_at_review": 8.9,
+            "minutes_at_review": 532,
+            "voted_up": false,
+            "date": "2026-11-22",
+            "review_text": "crashed the game when i open inventory swing the axe or craft not worth the money",
+            "truncated": false
+          }
+        }
+      ],
       "sourcing": {
         "level": "baseline",
         "triggers": [],
-        "cited_reviews": 9,
-        "cited_recommend": 3,
-        "divergence_p": 0.000261,
+        "cited_reviews": 6,
+        "cited_recommend": 4,
+        "divergence_p": 0.184,
         "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
       }
     },
@@ -224,97 +348,97 @@
       "bucket": "mid",
       "label": "20-100h",
       "hours_range": "20-100 hours",
-      "pool_n": 683,
-      "pct_positive": 90.0,
+      "pool_n": 607,
+      "pct_positive": 93.7,
       "muted": false,
       "n_note": null,
-      "summary": "Players report technical instability, underwhelming boss encounters, and opaque upgrade mechanics.",
+      "summary": "Explorers praise the detailed building freedom while noting technical stutters and confusing cutscenes.",
       "themes": [
         {
           "theme": "content",
           "claims": [
             {
-              "claim_id": "mid-6cbd07",
-              "claim": "Reviewers report that the final boss encounter is disappointing and underwhelming.",
+              "claim_id": "mid-1d4f42",
+              "claim": "Reviewers note that the story and cutscenes are confusing, hard to follow, or lack clear direction.",
               "citation_verdict": "positive",
               "citation_split": {
-                "positive": 2,
-                "negative": 1
+                "positive": 4,
+                "negative": 0
               },
               "citations": [
                 {
-                  "recommendationid": "232616517",
-                  "hours_at_review": 49.1,
+                  "recommendationid": "242374045",
+                  "hours_at_review": 23.9,
+                  "minutes_at_review": 1431,
                   "voted_up": true,
-                  "date": "2026-08-11",
-                  "review_text": "it runs ok\r\nBosses kinda suck\r\nStory is ok\r\ngameplay good but some things feel like they were forgotten and not complete",
-                  "truncated": false,
-                  "minutes_at_review": 2945
+                  "date": "2026-11-28",
+                  "review_text": "sons of the forest more like sons of the caves\nthe story and cutscenes were so horrible but at least i had fun playing it with my boyfriend",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "232494257",
-                  "hours_at_review": 32.6,
+                  "recommendationid": "242243328",
+                  "hours_at_review": 66.2,
+                  "minutes_at_review": 3973,
                   "voted_up": true,
-                  "date": "2026-08-10",
-                  "review_text": "i liked the forest and tis game but the end boss is trashy and disappointing although it was pretty fun to play",
-                  "truncated": false,
-                  "minutes_at_review": 1954
+                  "date": "2026-11-27",
+                  "review_text": "I think this game is one of the most visually beautiful survival games I have ever played. \nSome of the most fun I’ve had out of playing games has been from this game. It’s scary and funny. It can either be a relaxing experience or a challenge to survive. And again, it just looks so pretty. \nThe only thing I have to gripe is that the story is confusing, but IMO, I think that everything else the game has to offer carries it more.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "232455572",
-                  "hours_at_review": 33.9,
-                  "voted_up": false,
-                  "date": "2026-08-09",
-                  "review_text": "I never leave reviews, but we just wrapped up this game and... wow. Had fun along the way, to be fair, but I'm never revisiting this clunky mess unlike the first game.\r\n\r\nSurvival was trivial after the first day. Combat was easy if using ranged options, impossible if going melee only later on. Base building was fun enough, but ultimately unnecessary for any sort of progress since MREs/sodas were so plentiful. Item locations were random/nonsensical, IE the compound bow and crossbow. The mutants were gross, which was a big plus, but the final boss was a complete joke.\r\n\r\nThe ending was HORRIBLE and didn't seem like there was any reasonable buildup to it. No moral dilemma, no capstone idea or anything... Sorta felt like Star Wars sequels. What the hell was that, who the hell are you, why should I care (I don't), and oh okay I guess we're done. The decision to stay or leave the island in the first game was one that actually mattered: sacrifice someone else to save your son, or commit to staying on the island so no one else would suffer. This one? Nah, stay so you can keep the collectible and base build, or leave so you can get tf out of there. \r\n\r\nAlso knocking up Virginia was really, really, really weird. Do better Endnight.",
-                  "truncated": false,
-                  "minutes_at_review": 2035
+                  "recommendationid": "241935013",
+                  "hours_at_review": 24.3,
+                  "minutes_at_review": 1460,
+                  "voted_up": true,
+                  "date": "2026-11-26",
+                  "review_text": "Has a compelling gameplay loop and a beautiful environment. Enemies seem realistic and think intelligently(ish). A strong critique is that the story seems to be all over the place, chasing two rabbits and catching neither. On the whole, still a net positive review.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240731982",
+                  "hours_at_review": 41.3,
+                  "minutes_at_review": 2476,
+                  "voted_up": true,
+                  "date": "2026-11-21",
+                  "review_text": "basically enhances on everything that the first game has to offer and more the only thing i didnt like is the every action has animation which slow down the pace and lack of directions during story other than that id give it 7/10",
+                  "truncated": false
                 }
               ]
             },
             {
-              "claim_id": "mid-9079f6",
-              "claim": "Reviewers describe the story and ending as weak, lacking explanation, and unsatisfying.",
-              "citation_verdict": "mixed",
+              "claim_id": "mid-19708f",
+              "claim": "Reviewers describe the building system as detailed, fluid, and offering significant freedom for base design.",
+              "citation_verdict": "positive",
               "citation_split": {
-                "positive": 2,
-                "negative": 2
+                "positive": 3,
+                "negative": 0
               },
               "citations": [
                 {
-                  "recommendationid": "232455572",
-                  "hours_at_review": 33.9,
-                  "voted_up": false,
-                  "date": "2026-08-09",
-                  "review_text": "I never leave reviews, but we just wrapped up this game and... wow. Had fun along the way, to be fair, but I'm never revisiting this clunky mess unlike the first game.\r\n\r\nSurvival was trivial after the first day. Combat was easy if using ranged options, impossible if going melee only later on. Base building was fun enough, but ultimately unnecessary for any sort of progress since MREs/sodas were so plentiful. Item locations were random/nonsensical, IE the compound bow and crossbow. The mutants were gross, which was a big plus, but the final boss was a complete joke.\r\n\r\nThe ending was HORRIBLE and didn't seem like there was any reasonable buildup to it. No moral dilemma, no capstone idea or anything... Sorta felt like Star Wars sequels. What the hell was that, who the hell are you, why should I care (I don't), and oh okay I guess we're done. The decision to stay or leave the island in the first game was one that actually mattered: sacrifice someone else to save your son, or commit to staying on the island so no one else would suffer. This one? Nah, stay so you can keep the collectible and base build, or leave so you can get tf out of there. \r\n\r\nAlso knocking up Virginia was really, really, really weird. Do better Endnight.",
-                  "truncated": false,
-                  "minutes_at_review": 2035
-                },
-                {
-                  "recommendationid": "232317449",
-                  "hours_at_review": 21.1,
-                  "voted_up": false,
-                  "date": "2026-08-08",
-                  "review_text": "This game was a complete waste of time. There was a giant build up with a very weak ending. DO NOT WASTE YOUR TIME..",
-                  "truncated": false,
-                  "minutes_at_review": 1268
-                },
-                {
-                  "recommendationid": "232173739",
-                  "hours_at_review": 38.6,
+                  "recommendationid": "242501340",
+                  "hours_at_review": 83.0,
+                  "minutes_at_review": 4983,
                   "voted_up": true,
-                  "date": "2026-08-06",
-                  "review_text": "While probably one of the best survival games I've ever played in regards to gameplay, mechanics, and multiplayer. the story was pretty weak, though if I wanted a masterpiece of a story, I'd play anything but a survival game (not saying a survival game shouldn't have a good story of course). my main issue with the game however, is the lack of content, the game doesn't last very long, and the end game is pretty stale. despite these issues though, I still heavily enjoyed the game, and I can't wait for the third game.",
-                  "truncated": false,
-                  "minutes_at_review": 2316
+                  "date": "2026-11-28",
+                  "review_text": "👍 Recomendado\r\n\r\nEste juego supone un salto importante respecto a la primera entrega. La jugabilidad se siente más pulida y la construcción es mucho más fluida, aunque algunas mecánicas tienen una curva de aprendizaje algo más pronunciada.\r\n\r\nLa ambientación está muy bien lograda, especialmente en las cuevas, que consiguen transmitir una gran sensación de exploración y tensión. Además, la dificultad está bastante bien equilibrada en relación con las armas y armaduras disponibles, por lo que la progresión resulta satisfactoria sin llegar a ser frustrante.\r\n\r\nEl sistema de loot está muy bien implementado y el espacio de almacenamiento del personaje se siente justo, obligándote a gestionar recursos sin convertirse en una molestia.\r\n\r\nLa historia también merece una mención especial. Desde las primeras horas consigue enganchar gracias al misterio y la intriga sobre lo ocurrido en la isla, dándote motivos para seguir explorando y descubriendo más detalles.\r\n\r\nEn definitiva, es un título que recomiendo tanto para quienes prefieren jugar en solitario como para quienes buscan disfrutar la experiencia junto a amigos.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "232104035",
-                  "hours_at_review": 33.0,
+                  "recommendationid": "240947407",
+                  "hours_at_review": 51.7,
+                  "minutes_at_review": 3100,
                   "voted_up": true,
-                  "date": "2026-08-05",
-                  "review_text": "The gameplay is amazing a little less scary then the last game but still fun and the building is great along with having npc helpers BUT\nthe ending was genuinely ASS with little explanation and who tf were we even playing as \"fight demons\" whats is that even suppost to mean a connection to the mutants or just something they threw in for fun",
-                  "truncated": false,
-                  "minutes_at_review": 1979
+                  "date": "2026-11-23",
+                  "review_text": "One of the best survival horror i have ever play. It has the best building mechanic where you have so much control of how you want your base to be build while make it quite realistic and not a chore to do. The atmosphere is amazing a mix of relax sightseeing in a remote getaway with bodily horror, advance technological human experiment and tribalism. A quite improvement from the first game as they fixed a lot of complain like traversal, enemy AI, resource gathering & managements...Excellent with friends also",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240698497",
+                  "hours_at_review": 54.4,
+                  "minutes_at_review": 3262,
+                  "voted_up": true,
+                  "date": "2026-11-21",
+                  "review_text": "Sons Of The Forest is an incredibly fun survival game, especially when playing with friends. Exploring the island, building your own base and trying to survive against all the different enemies makes every session feel pretty unique. The atmosphere is amazing and the world has so much to discover, which makes exploring really enjoyable. I also really like the building system and how much freedom it gives you to create your own base. I'd definitely recommend giving it a try, especially if you enjoy survival games and playing with friends.",
+                  "truncated": false
                 }
               ]
             }
@@ -324,89 +448,110 @@
           "theme": "performance",
           "claims": [
             {
-              "claim_id": "mid-646f5a",
-              "claim": "Reviewers note that the game suffers from bugs and a lack of polish.",
-              "citation_verdict": "negative",
+              "claim_id": "mid-dd02be",
+              "claim": "Reviewers note that the game experiences lag and stutters during play.",
+              "citation_verdict": "positive",
               "citation_split": {
-                "positive": 0,
-                "negative": 2
+                "positive": 2,
+                "negative": 0
               },
               "citations": [
                 {
-                  "recommendationid": "232526146",
-                  "hours_at_review": 79.7,
-                  "voted_up": false,
-                  "date": "2026-08-10",
-                  "review_text": "Yes I've played it a fair bit. And yes it has strong points. But 3 years after release and it is riddled with bugs, lacks polish, and shows all the signs of a company just doing a 1.0 cash grab and getting the f outta dodge. I don't care if it's an indie studio - they've made an estimated 250 mil. That's more than enough to spend an extra 6 months polishing things up proper or even hiring a studio to do it. Shame on the devs.",
-                  "truncated": false,
-                  "minutes_at_review": 4779
+                  "recommendationid": "241043910",
+                  "hours_at_review": 92.0,
+                  "minutes_at_review": 5523,
+                  "voted_up": true,
+                  "date": "2026-11-23",
+                  "review_text": "Definitely one of the best survival games out there, no matter how many times I replay it with friends or alone the mechanics and abundance of unique features always keep me invested and entertained.\n\nThe story isn't amazing but it's enjoyable enough and everything else about the game exceeded expectations. Another thing I will say is that the saving system is pretty tedious and definitely frustrated me on my first play through.\n\nHowever, It's an all around a great survival horror experience, not to mention the graphics are beautiful. That being said I did experience lag and stutters semi-frequently, but that's to be expected considering my computer's specs. 8.5/10.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "232161058",
-                  "hours_at_review": 41.6,
-                  "voted_up": false,
-                  "date": "2026-08-06",
-                  "review_text": "I loved the first one, it was far to be perfect and a lot of mistakes, pretty annoying building and craft system, but the story was pretty nice, condensed and hard to lost yourself to continue.\nThis one is weirdly exactly the same thing, scaled by 10 in size and features, but with the same unfinished and unpolished gameplay, worse game design, the achievement to make the worse caves' level design ever and a story written by a kid that make absolutely no sense.\n\nI don't even know if the devs couldn't be bother to finish it or they ran out of money at this point, the foundation are great, it's missing everything else.\n\nI'm pretty sure people that left good review for that game never finished it, they had fun for the first 5-10hrs, then gave up, but the product as the whole is very bad, especially compared to The Forest that was very good.",
-                  "truncated": false,
-                  "minutes_at_review": 2494
+                  "recommendationid": "240669036",
+                  "hours_at_review": 43.6,
+                  "minutes_at_review": 2616,
+                  "voted_up": true,
+                  "date": "2026-11-20",
+                  "review_text": "Really nice game. The only thing I don't like is that it eats 8 GB of RAM storage, and if you have 16 of GB RAM storage, sometimes you will feel a little stressed because you are gonna be worried for saving the game, because sometimes the pc will just kill the game from itself. But thats normal, because the game is massive and it has a lot of details. Overall, wonderful experience. Just have to yourself at least 16 GB of RAM storage so you can actually play the game.",
+                  "truncated": false
                 }
               ]
-            },
+            }
+          ]
+        }
+      ],
+      "single_points": [
+        {
+          "point_id": "one-e03f54e7",
+          "text": "One reviewer says they like how you don't have to destroy structures to adjust or replace them.",
+          "theme": "content",
+          "citation": {
+            "recommendationid": "242470854",
+            "hours_at_review": 26.4,
+            "minutes_at_review": 1585,
+            "voted_up": true,
+            "date": "2026-11-28",
+            "review_text": "I had completed The Forest a few weeks prior. Had so much fun that I just had to get the sequel. So far very impressed by the game especially how you don't have to destroy structures to adjust or replace them. Haven't explored the caves yet but judging by what I've seen so far it's safe to assume that it'll be a lot scarier than the first one.",
+            "truncated": false
+          }
+        }
+      ],
+      "sourcing": {
+        "level": "baseline",
+        "triggers": [],
+        "cited_reviews": 9,
+        "cited_recommend": 9,
+        "divergence_p": 1.0,
+        "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
+      }
+    },
+    {
+      "bucket": "veteran",
+      "label": "100h+",
+      "hours_range": "over 100 hours",
+      "pool_n": 95,
+      "pct_positive": 95.8,
+      "muted": false,
+      "n_note": null,
+      "summary": "Long-term players manage heavy base construction demands alongside performance drops at high settings.",
+      "themes": [
+        {
+          "theme": "performance",
+          "claims": [
             {
-              "claim_id": "mid-bfb458",
-              "claim": "Reviewers experience crashes either on startup or in the menu.",
-              "citation_verdict": "negative",
+              "claim_id": "vet-440521",
+              "claim": "Reviewers report performance drops and low frame rates when playing at high resolutions or with heavy base building.",
+              "citation_verdict": "positive",
               "citation_split": {
-                "positive": 0,
-                "negative": 2
+                "positive": 3,
+                "negative": 0
               },
               "citations": [
                 {
-                  "recommendationid": "232304637",
-                  "hours_at_review": 45.8,
-                  "voted_up": false,
-                  "date": "2026-08-07",
-                  "review_text": "THIS GAME KEEP CRASHING IN THE MENU!",
-                  "truncated": false,
-                  "minutes_at_review": 2748
+                  "recommendationid": "240095943",
+                  "hours_at_review": 108.4,
+                  "minutes_at_review": 6504,
+                  "voted_up": true,
+                  "date": "2026-11-13",
+                  "review_text": "[h2]Огляд Sons Of The Forest (108 годин у коопі та платина)[/h2]\n\nНаграв 108 годин, закрив гру на 100% досягнень і скажу прямо - брати її варто заради компанії. Самому мені тут було б нудно, а от у кооперативі з друзями виживання миттєво перетворюється на суцільний угар.\n\n[list]\n[*][b]Будівництво та симулятор лісоруба.[/b] Складати все вручну з колод - топ і дуже затяжно. Але в компанії це іноді перетворюється на другу роботу, коли друг змушує будувати величезну вежу чисто під сонячні панелі, а потім ще й склад на додачу. Через такі проєкти ліс навпроти бази стабільно стояв лисий, бо вирубали все під нуль.\n[*][b]Печери та атмосфера.[/b] Порівняно з першою частиною ([i]The Forest[/i]) печери концептуально не сильно змінилися, хоча певні покращення є. Проте загальна атмосфера виросла на голову за рахунок сучасної графіки та крутого звуку - лазити по темних бункерах стало значно приємніше й напруженіше.\n[*][b]Сюжет.[/b] Як для виживача, історія цілком класна і тримає інтерес до фіналу. Жодного разу не пошкодував, що купив гру.\n[*][b]Баги та оптимізація.[/b] За 108 годин дрібні баги траплялися, але нічого критичного. При проходженні сюжету у Full HD гра тримала стабільні 80 FPS, а коли пізніше повернувся на 2K-моніторі, помітив просадки до 40 кадрів (що логічно через вищу роздільну здатність і купу забудов).\n[/list]\n\n[b]Вердикт:[/b] Ідеальна пісочниця для вечорів із друзями, яка затягує настільки, що не помічаєш, як вибиваєш платину.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "232633148",
-                  "hours_at_review": 80.0,
-                  "voted_up": false,
-                  "date": "2026-08-12",
-                  "review_text": "crashes on startup for no reason after I've already played for 80 hours.",
-                  "truncated": false,
-                  "minutes_at_review": 4802
-                }
-              ]
-            },
-            {
-              "claim_id": "mid-2fdada",
-              "claim": "Reviewers describe experiencing technical issues including crashes at the game menu.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "232304637",
-                  "hours_at_review": 45.8,
-                  "voted_up": false,
-                  "date": "2026-08-07",
-                  "review_text": "THIS GAME KEEP CRASHING IN THE MENU!",
-                  "truncated": false,
-                  "minutes_at_review": 2748
+                  "recommendationid": "239694998",
+                  "hours_at_review": 164.0,
+                  "minutes_at_review": 9840,
+                  "voted_up": true,
+                  "date": "2026-11-08",
+                  "review_text": "Peak game, runs fine for me unless I blow up a whole building and it has to render like a billion logs, which is pretty normal. Story is a bit confusing, but if you are playing with friends on a server it has the potential of a friendgroup minecraft server",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "232633148",
-                  "hours_at_review": 80.0,
-                  "voted_up": false,
-                  "date": "2026-08-12",
-                  "review_text": "crashes on startup for no reason after I've already played for 80 hours.",
-                  "truncated": false,
-                  "minutes_at_review": 4802
+                  "recommendationid": "238994535",
+                  "hours_at_review": 112.7,
+                  "minutes_at_review": 6761,
+                  "voted_up": true,
+                  "date": "2026-10-31",
+                  "review_text": "Its fun, but still a buggy mess that is massively heavy on resouces.\n\nWith the last update on OCTOBER 2025, I see Endnight games as a pump and dump company and refuse to support them again.\n\nSome of the many issues:\n\nNPC clipping building parts\nNPC's constantly not path finding\nNPC's getting stuck\nBuilding positioning logic is a hit and miss\nCan hardly reach 100fps with a 5090 on nearly max quality\nPoor optimization\n\nAt this point I'd opt for AI slop, atleast they roll out fixes regularly.\n\nId recommend the playthrough, but expect issues.\n\n\n",
+                  "truncated": false
                 }
               ]
             }
@@ -416,120 +561,8 @@
           "theme": "difficulty",
           "claims": [
             {
-              "claim_id": "mid-655a2c",
-              "claim": "Reviewers state that weapon upgrades only increase damage for melee weapons, which is not communicated to the player.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 2,
-                "negative": 0
-              },
-              "citations": [
-                {
-                  "recommendationid": "232523383",
-                  "hours_at_review": 38.0,
-                  "voted_up": true,
-                  "date": "2026-08-10",
-                  "review_text": "This game is actually so fun. 100% the most realistic survival game ive played, and top 2 favorite, its interchangable with ark ascended. One think i dont really like is how when you upgrade weapons, only melee weapons get an upgrade in damage, and the game doesnt tell you that, so you waste ammo and solafite on the weapon just for a golden look. The game doesnt explain things very well sometimes, like the key at the end of the game. The shotgun feels amazing to use and very satisfying. I played it with my friend for my first playthrough, and i had to play it by myself again. The caves are extremely scary the first time you go in. The game is very quiet and makes you feel like your being watched almost all the time, because at any moment, you could be ambushed by canabals or mutants. I have a pretty good pc, but the game still runs very well on max graphics. Overall the game is very good.",
-                  "truncated": false,
-                  "minutes_at_review": 2281
-                },
-                {
-                  "recommendationid": "230336184",
-                  "hours_at_review": 22.9,
-                  "voted_up": true,
-                  "date": "2026-07-12",
-                  "review_text": "More of the same from the first game. The last part of the game requiring you to go back to base and upgrade armor killed the progression. Decent game with friends.",
-                  "truncated": false,
-                  "minutes_at_review": 1377
-                }
-              ]
-            },
-            {
-              "claim_id": "mid-78d20b",
-              "claim": "Reviewers report that weapon upgrades do not increase damage for ranged weapons, only providing a cosmetic golden appearance.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 2,
-                "negative": 0
-              },
-              "citations": [
-                {
-                  "recommendationid": "232523383",
-                  "hours_at_review": 38.0,
-                  "voted_up": true,
-                  "date": "2026-08-10",
-                  "review_text": "This game is actually so fun. 100% the most realistic survival game ive played, and top 2 favorite, its interchangable with ark ascended. One think i dont really like is how when you upgrade weapons, only melee weapons get an upgrade in damage, and the game doesnt tell you that, so you waste ammo and solafite on the weapon just for a golden look. The game doesnt explain things very well sometimes, like the key at the end of the game. The shotgun feels amazing to use and very satisfying. I played it with my friend for my first playthrough, and i had to play it by myself again. The caves are extremely scary the first time you go in. The game is very quiet and makes you feel like your being watched almost all the time, because at any moment, you could be ambushed by canabals or mutants. I have a pretty good pc, but the game still runs very well on max graphics. Overall the game is very good.",
-                  "truncated": false,
-                  "minutes_at_review": 2281
-                },
-                {
-                  "recommendationid": "232442560",
-                  "hours_at_review": 30.2,
-                  "voted_up": true,
-                  "date": "2026-08-09",
-                  "review_text": "this game was INSANELY amazing, the building, the crafting the survival mechanic is awesome, tho more detailed player stats like the forest wouldve been nicer. \r\n\r\ncombat is decent, melee combat is good, but the guns are weak that feels like we are shooting bb guns. (i upgraded ALL GUNS to gold) also for someone being chased by an HOARD of giant ass mutants, we reload guns at the speed slower than my grandma XD. (i thought we was supposed to be a \"demon hunter\" as our tattoo states)\r\n\r\ngraphics and performance is also fine, tho i did have some stutters at the luxery bunker. \r\n\r\nas for story, i do appreciate the changes from EA, just wish certain things such as spaceships and craftable artifacts was explained a bit better. \r\n\r\noverall its one of the best survival horror games imo.",
-                  "truncated": false,
-                  "minutes_at_review": 1814
-                }
-              ]
-            },
-            {
-              "claim_id": "mid-f8df47",
-              "claim": "Reviewers report that the crafting and survival systems lack in-game explanations or journals to guide players through objectives.",
-              "citation_verdict": "mixed",
-              "citation_split": {
-                "positive": 1,
-                "negative": 1
-              },
-              "citations": [
-                {
-                  "recommendationid": "232523383",
-                  "hours_at_review": 38.0,
-                  "voted_up": true,
-                  "date": "2026-08-10",
-                  "review_text": "This game is actually so fun. 100% the most realistic survival game ive played, and top 2 favorite, its interchangable with ark ascended. One think i dont really like is how when you upgrade weapons, only melee weapons get an upgrade in damage, and the game doesnt tell you that, so you waste ammo and solafite on the weapon just for a golden look. The game doesnt explain things very well sometimes, like the key at the end of the game. The shotgun feels amazing to use and very satisfying. I played it with my friend for my first playthrough, and i had to play it by myself again. The caves are extremely scary the first time you go in. The game is very quiet and makes you feel like your being watched almost all the time, because at any moment, you could be ambushed by canabals or mutants. I have a pretty good pc, but the game still runs very well on max graphics. Overall the game is very good.",
-                  "truncated": false,
-                  "minutes_at_review": 2281
-                },
-                {
-                  "recommendationid": "232400970",
-                  "hours_at_review": 38.6,
-                  "voted_up": false,
-                  "date": "2026-08-09",
-                  "review_text": "This game has the absolute worst progression scaling I've ever seen in a game. I can get a perfectly functioning handgun faster than I can get to the first cave with an item that doesn't require another item to reach.\n\nThe new crafting system isnt explained in any way, your given a vague task of finding the pufftons and nothing else with no journal to log findings or objectives.\nThe cannibals agro on you way earlier and theres perfectly functioning golf carts around the map making exploration and landmarks redundant.\nThe map cannot be expanded and gives you no clues on where to go other than 4 purple markers with  useless supplies.\nCrafting is also nerfed artificially requiring more resources that have been made rare, but starts you off with an axe and a knife.\n\nVisually the game is great, but the plasma lighter makes rain look ♥♥♥♥♥♥ up and the purple color makes seeing even harder so its better to just not use it.\n\nIf you die, it will instantly spawn you at the nearest cannibal camp where you need to grab your ♥♥♥♥ and get a weapon out quick enough before they kill you and force you to load your last save, or you accidently press restart thinking it will do just that only to be taken to the intro of a new game where you need to skip all the cutscenes just to load back to the main menu and go to your save file.\n\n\nThe forest was so ♥♥♥♥♥♥♥ good, I dont know how they ♥♥♥♥♥♥ this up so badly.",
-                  "truncated": false,
-                  "minutes_at_review": 2315
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "sourcing": {
-        "level": "baseline",
-        "triggers": [],
-        "cited_reviews": 14,
-        "cited_recommend": 7,
-        "divergence_p": 0.000181,
-        "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
-      }
-    },
-    {
-      "bucket": "veteran",
-      "label": "100h+",
-      "hours_range": "over 100 hours",
-      "pool_n": 75,
-      "pct_positive": 93.3,
-      "muted": false,
-      "n_note": null,
-      "summary": "Long-term players praise deep base customization and immersive atmosphere despite narrative shortcomings.",
-      "themes": [
-        {
-          "theme": "content",
-          "claims": [
-            {
-              "claim_id": "vet-56ca9d",
-              "claim": "Reviewers note that the building and structure customization is improved and provides extensive creative freedom for base design.",
+              "claim_id": "vet-ddecd9",
+              "claim": "Reviewers state that resource gathering and manual log cutting for base building take a significant amount of effort and time.",
               "citation_verdict": "positive",
               "citation_split": {
                 "positive": 4,
@@ -537,217 +570,90 @@
               },
               "citations": [
                 {
-                  "recommendationid": "232115468",
-                  "hours_at_review": 130.9,
+                  "recommendationid": "240719046",
+                  "hours_at_review": 162.7,
+                  "minutes_at_review": 9761,
                   "voted_up": true,
-                  "date": "2026-08-05",
-                  "review_text": "I love how customisable the building and structures have become. They have basically taken everything I loved about The Forest and improved on it all!",
-                  "truncated": false,
-                  "minutes_at_review": 7857
+                  "date": "2026-11-21",
+                  "review_text": "I spent way too many hours in Sons of the Forest telling myself \"just one more quick supply run\" before it suddenly turned into midnight. If you liked the first game—or you just enjoy survival games where you actually have to work for what you build—it’s an easy recommendation, even with its rough spots.\n\nWhat pulled me in right away was the island itself. You start off in thick, pretty woods near the coast, and before long you're dealing with changing seasons, freezing cold, and snow piling up while you're still trying to figure out where the next meal is coming from. Winter hits especially hard when you haven't stocked up properly; suddenly a normal walk for sticks feels risky. Going underground is where the game really gets under your skin, though. Dropping into dark caves with barely enough light to see what's breathing in front of you, only to stumble into creepy, half-abandoned bunkers, never really gets old.\n\nBuilding in this game feels genuinely hands-on instead of just clicking presets from a menu. Cutting down trees, dragging logs where you want them, sharpening defenses around your camp—it takes effort, sometimes a lot of it, which makes your base feel like yours when night falls and things start testing your perimeter. Having Kelvin around to haul logs and help with basic chores is a lifesaver when you're playing solo, and Virginia growing from skittish to actually watching your back with a gun is a nice touch. Early on you're scrambling with spears, bows, and traps against aggressive cannibals and weird mutants, and later when you get guns and better gear, clearing out tight spaces feels tense in a whole different way.\n\nIt isn't spotless, though. The story is pretty loose and mysterious, so if you want a tight, fast-paced plot pushed in front of you every ten minutes, parts of the middle stretch can feel slow. And the AI companions still have their moments where they stare at a rock or take the weirdest route possible to bring you a log.\n\nStill, I'd giv…",
+                  "truncated": true
                 },
                 {
-                  "recommendationid": "231614149",
-                  "hours_at_review": 341.9,
+                  "recommendationid": "240095943",
+                  "hours_at_review": 108.4,
+                  "minutes_at_review": 6504,
                   "voted_up": true,
-                  "date": "2026-07-29",
-                  "review_text": "I like that this game still manages to surprise me. Even after hundreds of hours, I'm constantly discovering new mechanics, interactions, or little details I never knew existed.\r\n\r\nThe building system is where the game really shines. There's so much room for creativity that I'll often spend an entire evening experimenting with new designs instead of making any \"progress.\" Building stops feeling like a necessity for survival and becomes its own game.\r\n\r\nWhat I appreciate most is that there isn't any pressure to rush the story. You can spend hours—or even days—exploring, hunting, gathering resources, expanding your base, or simply enjoying the island before touching the main plot. The game lets you set your own pace, and that freedom makes the world feel far more believable than survival games that constantly push you toward the next objective.\r\n\r\nThe island feels like a place to inhabit rather than a checklist to complete, and that's why I keep coming back.\r\n\r\n10/10 \r\n\r\nOne of the best base-building/survival games you can buy and buy again to gift a friend.\r\n<3",
-                  "truncated": false,
-                  "minutes_at_review": 20515
+                  "date": "2026-11-13",
+                  "review_text": "[h2]Огляд Sons Of The Forest (108 годин у коопі та платина)[/h2]\n\nНаграв 108 годин, закрив гру на 100% досягнень і скажу прямо - брати її варто заради компанії. Самому мені тут було б нудно, а от у кооперативі з друзями виживання миттєво перетворюється на суцільний угар.\n\n[list]\n[*][b]Будівництво та симулятор лісоруба.[/b] Складати все вручну з колод - топ і дуже затяжно. Але в компанії це іноді перетворюється на другу роботу, коли друг змушує будувати величезну вежу чисто під сонячні панелі, а потім ще й склад на додачу. Через такі проєкти ліс навпроти бази стабільно стояв лисий, бо вирубали все під нуль.\n[*][b]Печери та атмосфера.[/b] Порівняно з першою частиною ([i]The Forest[/i]) печери концептуально не сильно змінилися, хоча певні покращення є. Проте загальна атмосфера виросла на голову за рахунок сучасної графіки та крутого звуку - лазити по темних бункерах стало значно приємніше й напруженіше.\n[*][b]Сюжет.[/b] Як для виживача, історія цілком класна і тримає інтерес до фіналу. Жодного разу не пошкодував, що купив гру.\n[*][b]Баги та оптимізація.[/b] За 108 годин дрібні баги траплялися, але нічого критичного. При проходженні сюжету у Full HD гра тримала стабільні 80 FPS, а коли пізніше повернувся на 2K-моніторі, помітив просадки до 40 кадрів (що логічно через вищу роздільну здатність і купу забудов).\n[/list]\n\n[b]Вердикт:[/b] Ідеальна пісочниця для вечорів із друзями, яка затягує настільки, що не помічаєш, як вибиваєш платину.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "231022487",
-                  "hours_at_review": 311.8,
+                  "recommendationid": "239458326",
+                  "hours_at_review": 233.2,
+                  "minutes_at_review": 13992,
                   "voted_up": true,
-                  "date": "2026-07-22",
-                  "review_text": "My Sons of the Forest Review (as a SOTF Nerd)\n\nGameplay: 9/10\nThis game has improved a lot compared to the previous one (The Forest). So many mechanics received upgrades. The combat feels much smoother thanks to the dismemberment system, not to mention the unique building system, which is probably the coolest I've ever seen in a game.\n\nStory: 6/10\nThe story isn't one of the game's strongest points. There are still so many unanswered questions and a few plot holes. I still enjoy it despite those issues, and I think a future game could expand on the lore and fix many of these problems.\n\nGraphics: 10/10\nBruh... this is easily the most beautiful game in my Steam library. There's not much else to say, it just looks absolutely stunning.\n\nAudio: 8/10\nI don't usually pay much attention to audio in the games I play, but Sons of the Forest has some really immersive ambient sounds. The only reason I'm giving it an 8 is because the proximity voice chat is buns.\n\nPerformance: 8/10\nI'm not exactly sure how well optimized Sons of the Forest is, but I have friends who were able to play it at a solid framerate even with weaker PCs. I think performance depends a lot on how you manage your graphics settings, because there are many options that don't make a noticeable visual difference but can significantly lower your FPS.\n\nWorld Design: 7/10\nDon't get me wrong, the island is beautiful, and the cannibal villages are cool. But after around, let's say, 100 hours, the world starts to feel... empty? In The Forest, the map was much smaller, so the developers could put more attention into details, create more unique villages, and make each location feel memorable. In Sons of the Forest, many villages and camps feel repetitive, and a huge part of the map is just forest (obviously). I still like it, but I wish there were more interesting landmarks and structures to discover.\n\nAnother thing I preferred in the first game was how all the caves were connected in some way. In Sons of the Forest, mo…",
-                  "truncated": true,
-                  "minutes_at_review": 18708
+                  "date": "2026-11-05",
+                  "review_text": "Got this game on a discount and out of planned 30hours I squeezed 233 hours.. The building is fun even if lengthy but feels satysfaying once base is done. Enemy mechanics were one of my favourite in all games I played. The check of aggresion and fear mixed with their behavior, attacks and repuation always made for an interesting fights. Forest and caves along with monster designs are absolutely stunning even if years passed since this game came out. The only downside is that the exploration comes to an end at some point and I wish I could keep going. The games iconic artifact item comes completed too late in my opinion since there is no real reason to stay on island beyond just keeping on building and harrasing locals. On top of that I feel like some bunkers could use a bit more dangerous enemies and I wish Timmy didn't fully steal some of the cutscene moments that could become an actual combat. \r\n\r\nOverall I had a hell of a good time and I wish to erase my memory of it so I can have a go at it again.\r\n\r\nScore: 1000 logs/10.\r\nConclusion: We are the monsters.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "230285671",
-                  "hours_at_review": 128.9,
+                  "recommendationid": "238711617",
+                  "hours_at_review": 277.7,
+                  "minutes_at_review": 16661,
                   "voted_up": true,
-                  "date": "2026-07-12",
-                  "review_text": "Sons of the Forest takes everything that made The Forest great and improves on it. The graphics are incredible, the atmosphere is tense, and exploring the island always feels rewarding. The changing seasons and weather make survival more immersive, while the improved building system gives you much more freedom to create unique bases. While the game has improved considerably since launch, occasional bugs and AI quirks can still disrupt immersion. Several mechanics could have been expanded with future updates. Unfortunately, the developers have moved on, leaving the game in a state that feels complete enough to play, but not complete enough to reach its full potential Rating: 4/5 cat bells 🔔🔔🔔🔔\n\n(I entered forest. Smelled many trees. Good place for nap... until screaming hairless apes chased me. Very rude. Human servant built cozy base. Approved. Then forgot to close door. Cannibals came inside. Disapproved. Plenty of fish to steal. Many squirrels to watch. Strange three-legged human gave snacks. She may stay.)\n",
-                  "truncated": false,
-                  "minutes_at_review": 7735
-                }
-              ]
-            },
-            {
-              "claim_id": "vet-579a2c",
-              "claim": "Reviewers describe the story as lacking, boring, or having plot holes and unanswered questions.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 2,
-                "negative": 1
-              },
-              "citations": [
-                {
-                  "recommendationid": "231597186",
-                  "hours_at_review": 111.4,
-                  "voted_up": false,
-                  "date": "2026-07-29",
-                  "review_text": "The game is somewhat fun, bringing many new features, but is also lacking many features seen in the first game? Take for example, setting weapons on fire with cloth, such a simple feature that is just missing. The building system is very interesting and enjoyable... when it works that is. It is very messy and often requires utilizing glitches and/or \"bargaining\" with the building system to make anything more complex than a box shaped shed. The friendly AIs are a disappointment, with them being incredibly simple and more often than not just a burden instead of help. The story is just horrible, not to mention boring. I really hate the sci-fi direction they took towards the mid to late game and the one they´re continuing with to the third game. The map is too large for its own good, with the only option of transport that doesn´t make me want to altf4 is the glider. The game feels unfinished and placeholder-y, despite it being a full release and seemingly finished with content drops or even just bug patches.",
-                  "truncated": false,
-                  "minutes_at_review": 6685
-                },
-                {
-                  "recommendationid": "231022487",
-                  "hours_at_review": 311.8,
-                  "voted_up": true,
-                  "date": "2026-07-22",
-                  "review_text": "My Sons of the Forest Review (as a SOTF Nerd)\n\nGameplay: 9/10\nThis game has improved a lot compared to the previous one (The Forest). So many mechanics received upgrades. The combat feels much smoother thanks to the dismemberment system, not to mention the unique building system, which is probably the coolest I've ever seen in a game.\n\nStory: 6/10\nThe story isn't one of the game's strongest points. There are still so many unanswered questions and a few plot holes. I still enjoy it despite those issues, and I think a future game could expand on the lore and fix many of these problems.\n\nGraphics: 10/10\nBruh... this is easily the most beautiful game in my Steam library. There's not much else to say, it just looks absolutely stunning.\n\nAudio: 8/10\nI don't usually pay much attention to audio in the games I play, but Sons of the Forest has some really immersive ambient sounds. The only reason I'm giving it an 8 is because the proximity voice chat is buns.\n\nPerformance: 8/10\nI'm not exactly sure how well optimized Sons of the Forest is, but I have friends who were able to play it at a solid framerate even with weaker PCs. I think performance depends a lot on how you manage your graphics settings, because there are many options that don't make a noticeable visual difference but can significantly lower your FPS.\n\nWorld Design: 7/10\nDon't get me wrong, the island is beautiful, and the cannibal villages are cool. But after around, let's say, 100 hours, the world starts to feel... empty? In The Forest, the map was much smaller, so the developers could put more attention into details, create more unique villages, and make each location feel memorable. In Sons of the Forest, many villages and camps feel repetitive, and a huge part of the map is just forest (obviously). I still like it, but I wish there were more interesting landmarks and structures to discover.\n\nAnother thing I preferred in the first game was how all the caves were connected in some way. In Sons of the Forest, mo…",
-                  "truncated": true,
-                  "minutes_at_review": 18708
-                },
-                {
-                  "recommendationid": "230540839",
-                  "hours_at_review": 127.3,
-                  "voted_up": true,
-                  "date": "2026-07-15",
-                  "review_text": "the story might not be that great but the survival aspect is honestly better then most games and that's why i love this game",
-                  "truncated": false,
-                  "minutes_at_review": 7637
-                }
-              ]
-            },
-            {
-              "claim_id": "vet-be6255",
-              "claim": "Reviewers report that the building system offers extensive customization and creative freedom.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 3,
-                "negative": 0
-              },
-              "citations": [
-                {
-                  "recommendationid": "232115468",
-                  "hours_at_review": 130.9,
-                  "voted_up": true,
-                  "date": "2026-08-05",
-                  "review_text": "I love how customisable the building and structures have become. They have basically taken everything I loved about The Forest and improved on it all!",
-                  "truncated": false,
-                  "minutes_at_review": 7857
-                },
-                {
-                  "recommendationid": "231614149",
-                  "hours_at_review": 341.9,
-                  "voted_up": true,
-                  "date": "2026-07-29",
-                  "review_text": "I like that this game still manages to surprise me. Even after hundreds of hours, I'm constantly discovering new mechanics, interactions, or little details I never knew existed.\r\n\r\nThe building system is where the game really shines. There's so much room for creativity that I'll often spend an entire evening experimenting with new designs instead of making any \"progress.\" Building stops feeling like a necessity for survival and becomes its own game.\r\n\r\nWhat I appreciate most is that there isn't any pressure to rush the story. You can spend hours—or even days—exploring, hunting, gathering resources, expanding your base, or simply enjoying the island before touching the main plot. The game lets you set your own pace, and that freedom makes the world feel far more believable than survival games that constantly push you toward the next objective.\r\n\r\nThe island feels like a place to inhabit rather than a checklist to complete, and that's why I keep coming back.\r\n\r\n10/10 \r\n\r\nOne of the best base-building/survival games you can buy and buy again to gift a friend.\r\n<3",
-                  "truncated": false,
-                  "minutes_at_review": 20515
-                },
-                {
-                  "recommendationid": "230285671",
-                  "hours_at_review": 128.9,
-                  "voted_up": true,
-                  "date": "2026-07-12",
-                  "review_text": "Sons of the Forest takes everything that made The Forest great and improves on it. The graphics are incredible, the atmosphere is tense, and exploring the island always feels rewarding. The changing seasons and weather make survival more immersive, while the improved building system gives you much more freedom to create unique bases. While the game has improved considerably since launch, occasional bugs and AI quirks can still disrupt immersion. Several mechanics could have been expanded with future updates. Unfortunately, the developers have moved on, leaving the game in a state that feels complete enough to play, but not complete enough to reach its full potential Rating: 4/5 cat bells 🔔🔔🔔🔔\n\n(I entered forest. Smelled many trees. Good place for nap... until screaming hairless apes chased me. Very rude. Human servant built cozy base. Approved. Then forgot to close door. Cannibals came inside. Disapproved. Plenty of fish to steal. Many squirrels to watch. Strange three-legged human gave snacks. She may stay.)\n",
-                  "truncated": false,
-                  "minutes_at_review": 7735
-                }
-              ]
-            },
-            {
-              "claim_id": "vet-a4ae0a",
-              "claim": "Reviewers describe the atmosphere as tense and immersive, particularly during nighttime exploration and cave descents.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 3,
-                "negative": 0
-              },
-              "citations": [
-                {
-                  "recommendationid": "231611359",
-                  "hours_at_review": 123.3,
-                  "voted_up": true,
-                  "date": "2026-07-29",
-                  "review_text": "🩸 THE SAGA OF RINO THE VIKING: SONS OF THE FOREST 🩸\r\n\r\nI arrived on the island in a helicopter with a trained team, modern equipment and a clear mission.\r\n\r\nSeveral minutes later, the helicopter was in pieces, most of the team was missing and I was standing in the wilderness beside a confused man named Kelvin.\r\n\r\nIt was not the expedition we had planned.\r\n\r\nSons of the Forest drops you into a beautiful island that immediately begins trying to kill you. Dense forests hide hostile tribes. Peaceful beaches conceal evidence that something has gone terribly wrong. Beneath the ground, dark caves descend into places where flashlights, ammunition and courage all seem to run out at the same time.\r\n\r\nAfter 123 hours, the game’s greatest strength remains its atmosphere.\r\n\r\nThe island can feel strangely peaceful during the day. You gather supplies, cut timber, build shelter and watch the seasons transform the landscape around you. Then night falls, something moves between the trees and every sound beyond the fire becomes a possible warning.\r\n\r\nExploration constantly creates tension. Abandoned camps, underground facilities and cave entrances promise valuable equipment, but discovering what waits inside usually requires descending into darkness with limited resources and no guarantee that the return journey will be easy.\r\n\r\nThe caves are where Sons of the Forest becomes true survival horror.\r\n\r\nNarrow passages restrict movement. Batteries begin to fade. Ammunition becomes precious. Shapes crawl through the darkness, and the confidence you carried underground gradually disappears with every unexplained sound.\r\n\r\nBuilding provides a welcome contrast to the horror. The flexible construction system allows you to create anything from a crude shelter to an enormous fortified settlement. Placing individual logs can be slower than using a traditional blueprint system, but it also makes every wall, tower and defensive barrier feel like something you genuinely constructed.\r\n\r\nUnfortunately…",
-                  "truncated": true,
-                  "minutes_at_review": 7401
-                },
-                {
-                  "recommendationid": "230840503",
-                  "hours_at_review": 149.8,
-                  "voted_up": true,
-                  "date": "2026-07-19",
-                  "review_text": "Actually was surprised with how much I genuinely enjoyed this game. It's very immersive especially if you crank up the difficulty. The level of paranoia is insane. It puts in that surviaval mode where you are checking over your shoulder very minute as it always feels like someone or something is stalking/watching you from the trees. It feels like I am playing the show LOST. I give this game a fat 9/10 as it can be a little confusing when it comes to understading how to progress in the story. Other than that fantastic game, went in thinking it was gonna be very generic but it blew me away. Good job!",
-                  "truncated": false,
-                  "minutes_at_review": 8990
-                },
-                {
-                  "recommendationid": "230285671",
-                  "hours_at_review": 128.9,
-                  "voted_up": true,
-                  "date": "2026-07-12",
-                  "review_text": "Sons of the Forest takes everything that made The Forest great and improves on it. The graphics are incredible, the atmosphere is tense, and exploring the island always feels rewarding. The changing seasons and weather make survival more immersive, while the improved building system gives you much more freedom to create unique bases. While the game has improved considerably since launch, occasional bugs and AI quirks can still disrupt immersion. Several mechanics could have been expanded with future updates. Unfortunately, the developers have moved on, leaving the game in a state that feels complete enough to play, but not complete enough to reach its full potential Rating: 4/5 cat bells 🔔🔔🔔🔔\n\n(I entered forest. Smelled many trees. Good place for nap... until screaming hairless apes chased me. Very rude. Human servant built cozy base. Approved. Then forgot to close door. Cannibals came inside. Disapproved. Plenty of fish to steal. Many squirrels to watch. Strange three-legged human gave snacks. She may stay.)\n",
-                  "truncated": false,
-                  "minutes_at_review": 7735
-                }
-              ]
-            },
-            {
-              "claim_id": "vet-779759",
-              "claim": "Reviewers report that the building system is flexible and detailed, allowing players to spend extensive time experimenting with complex designs and structures.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 3,
-                "negative": 0
-              },
-              "citations": [
-                {
-                  "recommendationid": "232115468",
-                  "hours_at_review": 130.9,
-                  "voted_up": true,
-                  "date": "2026-08-05",
-                  "review_text": "I love how customisable the building and structures have become. They have basically taken everything I loved about The Forest and improved on it all!",
-                  "truncated": false,
-                  "minutes_at_review": 7857
-                },
-                {
-                  "recommendationid": "231614149",
-                  "hours_at_review": 341.9,
-                  "voted_up": true,
-                  "date": "2026-07-29",
-                  "review_text": "I like that this game still manages to surprise me. Even after hundreds of hours, I'm constantly discovering new mechanics, interactions, or little details I never knew existed.\r\n\r\nThe building system is where the game really shines. There's so much room for creativity that I'll often spend an entire evening experimenting with new designs instead of making any \"progress.\" Building stops feeling like a necessity for survival and becomes its own game.\r\n\r\nWhat I appreciate most is that there isn't any pressure to rush the story. You can spend hours—or even days—exploring, hunting, gathering resources, expanding your base, or simply enjoying the island before touching the main plot. The game lets you set your own pace, and that freedom makes the world feel far more believable than survival games that constantly push you toward the next objective.\r\n\r\nThe island feels like a place to inhabit rather than a checklist to complete, and that's why I keep coming back.\r\n\r\n10/10 \r\n\r\nOne of the best base-building/survival games you can buy and buy again to gift a friend.\r\n<3",
-                  "truncated": false,
-                  "minutes_at_review": 20515
-                },
-                {
-                  "recommendationid": "231022487",
-                  "hours_at_review": 311.8,
-                  "voted_up": true,
-                  "date": "2026-07-22",
-                  "review_text": "My Sons of the Forest Review (as a SOTF Nerd)\n\nGameplay: 9/10\nThis game has improved a lot compared to the previous one (The Forest). So many mechanics received upgrades. The combat feels much smoother thanks to the dismemberment system, not to mention the unique building system, which is probably the coolest I've ever seen in a game.\n\nStory: 6/10\nThe story isn't one of the game's strongest points. There are still so many unanswered questions and a few plot holes. I still enjoy it despite those issues, and I think a future game could expand on the lore and fix many of these problems.\n\nGraphics: 10/10\nBruh... this is easily the most beautiful game in my Steam library. There's not much else to say, it just looks absolutely stunning.\n\nAudio: 8/10\nI don't usually pay much attention to audio in the games I play, but Sons of the Forest has some really immersive ambient sounds. The only reason I'm giving it an 8 is because the proximity voice chat is buns.\n\nPerformance: 8/10\nI'm not exactly sure how well optimized Sons of the Forest is, but I have friends who were able to play it at a solid framerate even with weaker PCs. I think performance depends a lot on how you manage your graphics settings, because there are many options that don't make a noticeable visual difference but can significantly lower your FPS.\n\nWorld Design: 7/10\nDon't get me wrong, the island is beautiful, and the cannibal villages are cool. But after around, let's say, 100 hours, the world starts to feel... empty? In The Forest, the map was much smaller, so the developers could put more attention into details, create more unique villages, and make each location feel memorable. In Sons of the Forest, many villages and camps feel repetitive, and a huge part of the map is just forest (obviously). I still like it, but I wish there were more interesting landmarks and structures to discover.\n\nAnother thing I preferred in the first game was how all the caves were connected in some way. In Sons of the Forest, mo…",
-                  "truncated": true,
-                  "minutes_at_review": 18708
+                  "date": "2026-10-27",
+                  "review_text": "🟢 Better horror than its predecessor\n🟢 Incredibly fun and satisfying building mechanics\n🟢 Beautiful visuals\n🟢 Interesting story implications for the franchise\n🟢 Over time scaling difficulty, making longer runs of the game more interesting\n🟢 Some funny mechanics sprinkled in that add potential for multiplayer humor\n🔴 Resource gathering and building is much slower and more tedious than in the previous game\n🔴 Most of the game's content is instantly available. Experiencing things too fast can make the game feel bland\n🔴 Game has some frustrating bugs, especially with building\n🔴 The game feels a bit unfinished in some areas due to its shorter development",
+                  "truncated": false
                 }
               ]
             }
           ]
         }
       ],
+      "single_points": [
+        {
+          "point_id": "one-77f38a3f",
+          "text": "One reviewer says that saves can fail to record progress, causing hours of lost gameplay that cannot be recovered.",
+          "theme": "performance",
+          "citation": {
+            "recommendationid": "240652766",
+            "hours_at_review": 155.3,
+            "minutes_at_review": 9317,
+            "voted_up": false,
+            "date": "2026-11-20",
+            "review_text": "great game but you'll love and enjoy it even more when your +100 hour save suddenly rolls back and doesn't save your progress even though it says so, and apparently this has been an issue since the first game which was never fixed, so every time you save your game, it might not even actually save anything, causing several hours of lost progress that you can't recover through backup files nor steam sync CAUSE NOTHING WAS SAVED TO BEGIN WITH. Ty endnight games very cool. I love playing russian roulette with my game progress.",
+            "truncated": false
+          }
+        },
+        {
+          "point_id": "one-b7814a0b",
+          "text": "One reviewer says that NPCs clip into building parts, fail at pathfinding, and get stuck.",
+          "theme": "performance",
+          "citation": {
+            "recommendationid": "238994535",
+            "hours_at_review": 112.7,
+            "minutes_at_review": 6761,
+            "voted_up": true,
+            "date": "2026-10-31",
+            "review_text": "Its fun, but still a buggy mess that is massively heavy on resouces.\n\nWith the last update on OCTOBER 2025, I see Endnight games as a pump and dump company and refuse to support them again.\n\nSome of the many issues:\n\nNPC clipping building parts\nNPC's constantly not path finding\nNPC's getting stuck\nBuilding positioning logic is a hit and miss\nCan hardly reach 100fps with a 5090 on nearly max quality\nPoor optimization\n\nAt this point I'd opt for AI slop, atleast they roll out fixes regularly.\n\nId recommend the playthrough, but expect issues.\n\n\n",
+            "truncated": false
+          }
+        }
+      ],
       "sourcing": {
         "level": "baseline",
         "triggers": [],
-        "cited_reviews": 8,
-        "cited_recommend": 7,
-        "divergence_p": 0.426,
+        "cited_reviews": 6,
+        "cited_recommend": 6,
+        "divergence_p": 1.0,
         "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
       }
     }
   ],
   "footer": {
-    "pool_n": 1217,
-    "steam_total_reviews": 132822,
-    "cohort_count": 3,
+    "pool_n": 1200,
+    "steam_total_reviews": 135803,
+    "cohort_count": 4,
     "basis": "pre-quota pool swept at ingestion (a sample of Steam, not a census)"
-  },
-  "art": {
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1326470/header.jpg?t=1708624856",
-    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1326470/capsule_231x87.jpg?t=1708624856",
-    "grid": "https://cdn2.steamgriddb.com/grid/d21b30aa7a6743b1f729295b9ac4af1d.png"
   }
 }

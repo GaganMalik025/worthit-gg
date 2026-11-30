@@ -2677,3 +2677,30 @@ surviving cached responses (BACKLOG 2026-11-25).
 
 The stored error text held its redaction: there are 0 key-shaped tokens and 0 `.env` values in
 `data/batch_state.json`.
+
+## 2026-11-30 — Catalog refresh, night 7: 39 of 39 titles regenerated, 0 failures
+
+**QR-4 — Content safety: PASS (launch gate, invariant 8)**
+
+| | |
+|---|---|
+| Automated gate | **26,273 citations across 543 verdicts, 0 failures**, exit 0. Raw: `evals/qr4-2026-11-30.txt` |
+| Manual audit | `evals/audit-4.4-2026-11-30.md`, seed 20261130, 10 verdicts, 20 citations, **read by the coding agent on the owner's instruction, not by the owner**, full review text. No NSFW, slur or hate-speech text. All 10 verdict words recomputed from the split bars agree. Four are within 1 point of a threshold: Borderlands 2 89.1, DOOM Eternal 89.7, ASTRONEER 90.0, SMITE 63.7. |
+| Search index | rebuilt, 0 of 543 verdict appids missing by set membership. Genre sections rebuilt: 509 in a section, 36 via fallback, 34 in none. |
+
+`pipeline/run_batch_logged.sh --refresh`, log `evals/batch-2026-11-30.txt`, **`EXIT_RC=0`**.
+
+| | |
+|---|---|
+| Ran / published | 39 / **39** |
+| Stage failures | **0** |
+| Night 6's failures | all 8 retried and published. Cached stages made them cheap: 1 call each for the 4 that had failed at verdict, 2 for PEAK, 6–7 for the 3 that had failed at extract |
+| Refused at the budget | 360 at 0 calls, none recorded |
+| Model calls | **377**, mean 9.7. The run summary and the ledger `batch_used` 377 agree |
+| Budget | 23 of 400 left. Live reserve untouched |
+| Over TITLE_RESERVE 18 | 0 titles (max 16, Hearts of Iron IV) |
+| Verdicts on the 39 | Buy 21 / Wait 16 / Skip 2 → **Buy 23 / Wait 14 / Skip 2**. Phasmophobia and Where Winds Meet moved Wait → Buy |
+| Claims on the 39 | 630 → **468**, plus 88 one-reviewer points |
+| Refresh progress | **177 of 538** non-seed titles verified, 360 to go, Far Cry 5 terminal |
+
+The stored error text in `data/batch_state.json` held its redaction: there are 0 key-shaped tokens and 0 `.env` values.

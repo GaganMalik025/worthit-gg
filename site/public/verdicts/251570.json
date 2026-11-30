@@ -1,106 +1,260 @@
 {
   "appid": "251570",
   "game_name": "7 Days to Die",
-  "generated_at": "2026-08-12T10:19:04Z",
+  "generated_at": "2026-11-30T02:40:36Z",
+  "claims_verified": true,
+  "art": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/251570/header.jpg?t=1785351975",
+    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/251570/capsule_231x87.jpg?t=1785351975",
+    "grid": "https://cdn2.steamgriddb.com/grid/9aeeadc118ff7a6797e7b28f39e8d4d1.png"
+  },
   "model": {
     "extraction": "gemini-3.5-flash-lite",
     "synthesis": "gemini-3.5-flash-lite"
   },
+  "cost": {
+    "model_calls": 9,
+    "basis": "gemini requests charged to this appid on this quota day, on the machine that generated it. equals this run's cost on a fresh CI runner; a same-day regeneration on a dev machine accumulates. pipeline diagnostic - never rendered."
+  },
   "verdict": {
     "word": "Wait",
-    "tagline": "Endless survival crafting burdened by performance jank and steep pricing.",
+    "tagline": "Endless survival crafting buried under rough mechanics and clumsy progression systems.",
     "for_you_if": [
-      "you enjoy deep open world survival crafting",
-      "you can overlook rough performance and jank"
+      "you enjoy deep base building",
+      "you tolerate survival grinds",
+      "you like exploring apocalyptic worlds"
     ],
     "not_for_you_if": [
-      "you want smooth frame rates on release hardware",
-      "you expect a polished progression system",
-      "you object to the current price point"
+      "you need smooth melee combat",
+      "you dislike book based progression",
+      "you want polished interfaces"
     ]
   },
   "split_bar": [
     {
       "bucket": "refund_window",
       "label": "<2h refund window",
-      "pool_n": 22,
-      "pct_positive": 13.6,
+      "pool_n": 31,
+      "pct_positive": 32.3,
       "muted": true
     },
     {
       "bucket": "early",
       "label": "2-20h",
-      "pool_n": 194,
-      "pct_positive": 84.0,
+      "pool_n": 147,
+      "pct_positive": 75.5,
       "muted": false
     },
     {
       "bucket": "mid",
       "label": "20-100h",
-      "pool_n": 318,
-      "pct_positive": 83.6,
+      "pool_n": 283,
+      "pct_positive": 83.4,
       "muted": false
     },
     {
       "bucket": "veteran",
       "label": "100h+",
-      "pool_n": 666,
-      "pct_positive": 85.9,
+      "pool_n": 739,
+      "pct_positive": 80.0,
       "muted": false
     }
   ],
-  "distortion_flags": [],
+  "distortion_flags": [
+    {
+      "flag_id": "cohort_divergence",
+      "type": "segmentation",
+      "direction": null,
+      "shape": "rise_then_fall",
+      "sentence": "Player sentiment rises sharply after the initial hours before stabilizing among long-term survivors.",
+      "evidence": {
+        "sequence": [
+          {
+            "cohort": "refund_window",
+            "label": "under 2 hours",
+            "pct_positive": 32.3,
+            "pool_n": 31
+          },
+          {
+            "cohort": "early",
+            "label": "2-20 hours",
+            "pct_positive": 75.5,
+            "pool_n": 147
+          },
+          {
+            "cohort": "mid",
+            "label": "20-100 hours",
+            "pct_positive": 83.4,
+            "pool_n": 283
+          },
+          {
+            "cohort": "veteran",
+            "label": "over 100 hours",
+            "pct_positive": 80.0,
+            "pool_n": 739
+          }
+        ],
+        "shape": "rise_then_fall",
+        "low_cohort": "refund_window",
+        "low_cohort_label": "under 2 hours",
+        "low_pct_positive": 32.3,
+        "low_pool_n": 31,
+        "high_cohort": "mid",
+        "high_cohort_label": "20-100 hours",
+        "high_pct_positive": 83.4,
+        "high_pool_n": 283,
+        "gap_pts": 51.1,
+        "peak_cohort": "mid",
+        "peak_pct_positive": 83.4,
+        "post_peak_low_cohort": "veteran",
+        "post_peak_low_pct_positive": 80.0,
+        "drop_after_peak_pts": 3.4
+      }
+    }
+  ],
   "cohorts": [
     {
       "bucket": "refund_window",
       "label": "<2h refund window",
       "hours_range": "under 2 hours",
-      "pool_n": 22,
-      "pct_positive": 13.6,
+      "pool_n": 31,
+      "pct_positive": 32.3,
       "muted": true,
-      "n_note": "n=16 - too few reviews to call",
+      "n_note": "n=19 - too few reviews to call",
       "summary": null,
-      "themes": []
+      "themes": [],
+      "single_points": [],
+      "sourcing": null
     },
     {
       "bucket": "early",
       "label": "2-20h",
       "hours_range": "2-20 hours",
-      "pool_n": 194,
-      "pct_positive": 84.0,
+      "pool_n": 147,
+      "pct_positive": 75.5,
       "muted": false,
       "n_note": null,
-      "summary": "New players encounter a steep learning curve and lack of cloud saves while questioning the price tag.",
+      "summary": "Early players highlight clumsy user interfaces, performance stutter, rough melee combat, awkward progression tied to reading magazines, and frustrating zombie spawn placement.",
       "themes": [
         {
           "theme": "content",
           "claims": [
             {
-              "claim_id": "ear-4653c8",
-              "claim": "Reviewers highlight the singleplayer mode's lack of a cloud save feature.",
-              "citation_verdict": "positive",
+              "claim_id": "ear-528417",
+              "claim": "Reviewers describe the user interface as poorly designed, resembling plain HTML buttons or mobile games.",
+              "citation_verdict": "negative",
               "citation_split": {
-                "positive": 2,
-                "negative": 0
+                "positive": 0,
+                "negative": 3
               },
               "citations": [
                 {
-                  "recommendationid": "227844839",
-                  "hours_at_review": 8.1,
-                  "voted_up": true,
-                  "date": "2026-06-13",
-                  "review_text": "Im totaly LOVE in with that game. <3\n\nMy ONLY & BIGGEST issue with the game, it's HAVENT cloud save feature to singleplayer... :(",
-                  "truncated": false,
-                  "minutes_at_review": 486
+                  "recommendationid": "242429063",
+                  "hours_at_review": 3.1,
+                  "minutes_at_review": 184,
+                  "voted_up": false,
+                  "date": "2026-11-28",
+                  "review_text": "needs a huge overhaul, UI looks like plain html buttons and its conduzing\ngame doesnt look that good enough to stutter on my older GPU but still perfectly working\n\ngo play dying light 1 and 2\ntheyre not survival but still are wayy better than whatever this is",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "227255832",
-                  "hours_at_review": 14.2,
+                  "recommendationid": "240747498",
+                  "hours_at_review": 4.9,
+                  "minutes_at_review": 296,
+                  "voted_up": false,
+                  "date": "2026-11-22",
+                  "review_text": "this game looks like a mobile game and plays like one too",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240508169",
+                  "hours_at_review": 5.4,
+                  "minutes_at_review": 326,
+                  "voted_up": false,
+                  "date": "2026-11-18",
+                  "review_text": "how did you manage to not hire a single guy to design a legit UI for you, millions of copies sold, 44 euro for the game and the UI looks like a 5 year old made it on roblox. this game has been in development for over 10 years. embarrassing",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "ear-60d10f",
+              "claim": "Zombies spawn in close proximity or directly inside player bases and built areas.",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 0,
+                "negative": 2
+              },
+              "citations": [
+                {
+                  "recommendationid": "239364812",
+                  "hours_at_review": 14.8,
+                  "minutes_at_review": 885,
+                  "voted_up": false,
+                  "date": "2026-11-04",
+                  "review_text": "zombies will literally spawn out of thin air and gank you before you can react because of stupid scripted pois",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "238545722",
+                  "hours_at_review": 19.8,
+                  "minutes_at_review": 1188,
+                  "voted_up": false,
+                  "date": "2026-10-25",
+                  "review_text": "This is a tricky one to review. The game offers a lot in terms of customisation, base building and exploration BUT....\n\nCan't stand default progression. Books and Magazines to level up skills ? Why? It would make more sense to have those books unlock new craftable stuff but don't link it to progression. \nOn top of the RNG levelling the game is GRINDY. The default values are bad. Real bad. From character progression to the items you can loot it takes WAY too much time. It does not feel rewarding, it feels like a second job. Luckily there are \"server\" options that can help with that. \n\nDon't like iffy hitboxes with melee ( Playing 3rd Person view ). One time I hit other time I miss. All while zombies can easily hit me back because there is no block or shield option. \n\nThe game actually doesn't have much to offer. You start with wood then stone, after that we get scrap metal, iron and steel. That's it. Building side it offers a LOT of variety ( in terms of block styles and shapes ! ) but there isn't much to craft aside from few recipes with the gathered loot. Scooter, Motorbike, 4x4 Jeep and a Gyrocopter. No Guns on the cars no spikes to ram zombies with feels underwhelming for a zombie apocalypse. \n\nZombie spawns can be literally inside your base! Once you leave the base area and run back I had seen zombies literally spawn in my \"protected\" base. Which is pretty bad. \n\nZombie variety is not that great and there isn't really any zombies that are unique. Dogs, birds, animal zombies, humans and some glowing / explosive zombies are what you will see mostly. There is no huge tanky zombies, jokeys that pull you from the team or stalkers... missed opportunity. \n\nUltimately its a fun game but temper your expectations. Can't recommend at full price",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "theme": "performance",
+          "claims": [
+            {
+              "claim_id": "ear-7f796d",
+              "claim": "Performance issues include frequent stuttering, lag, and game crashes during longer play sessions.",
+              "citation_verdict": "mixed",
+              "citation_split": {
+                "positive": 2,
+                "negative": 2
+              },
+              "citations": [
+                {
+                  "recommendationid": "242260228",
+                  "hours_at_review": 3.4,
+                  "minutes_at_review": 204,
                   "voted_up": true,
-                  "date": "2026-06-05",
-                  "review_text": "Not as bad as i thought it'd be, but singleplayer would probs be hell",
-                  "truncated": false,
-                  "minutes_at_review": 853
+                  "date": "2026-11-27",
+                  "review_text": "7 Days to Die is what happens when a game promises “the ultimate zombie survival experience” and then delivers 200 hours of pure misery mixed with broken promises. The building system is a joke. You spend hours carefully constructing a base only for the game to laugh in your face when the horde phase arrives and somehow every single zombie develops perfect pathfinding through your “impenetrable” walls. Expect to watch your carefully placed blocks get deleted by physics glitches, invisible hitboxes, or just pure spite. The combat feels like swinging a wet noodle at the undead. Melee is janky, guns are either useless or overpowered depending on the patch, and the zombies have the intelligence of a brick until they suddenly don’t and teleport through your defenses. The famous “7 days” cycle just means you get to experience the same frustrating, laggy, poorly balanced horde night over and over until you question your life choices. Performance is a dumpster fire. Expect constant stuttering, rubber-banding, inventory lag, and the game periodically forgetting how to load chunks. Multiplayer is even worse — desync, griefing, and friends rage-quitting mid-session are the real endgame. The progression system is a slog. Loot is either completely worthless or so overpowered it breaks the game. Skills and perks feel like busywork. The map is massive but empty and repetitive. Crafting is tedious. Vehicles are clunky. And every “major update” somehow manages to break three old things while fixing one. I’ve played games that were abandoned in early access that felt more complete and polished than this. The developers have been milking the “it’s still in Alpha” excuse for years while charging full price for a janky, frustrating mess that actively disrespects your time. Save yourself the headache. There are better zombie games, better survival games, and better ways to waste your weekend. This one just isn’t it. I fucking love it, 10/10 would play this game for the first time over an…",
+                  "truncated": true
+                },
+                {
+                  "recommendationid": "240965736",
+                  "hours_at_review": 3.7,
+                  "minutes_at_review": 220,
+                  "voted_up": false,
+                  "date": "2026-11-23",
+                  "review_text": "eventhough my pc may be old and cheap nowadays, theres still no reason for it to be this fucking laggy and skippy even if im playing on the literal lowest graphics settings on a 10+ year old game, this game gets no actual proper updates, no actual new stuff and no replayability after day 40 something",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "239044468",
+                  "hours_at_review": 18.4,
+                  "minutes_at_review": 1104,
+                  "voted_up": true,
+                  "date": "2026-10-31",
+                  "review_text": "Was enjoying it. Got to day 5 and then it just constantly crashed and became unplayable. Maybe another day.\n\nEDIT: Only crashes if I go AFK or play for more than a couple of hours in one go.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "239133800",
+                  "hours_at_review": 3.2,
+                  "minutes_at_review": 191,
+                  "voted_up": false,
+                  "date": "2026-11-01",
+                  "review_text": "Absolute dumpster fire. Cyberpunk at launch ran better than this thing does currently. Optimize your game correctly please.",
+                  "truncated": false
                 }
               ]
             }
@@ -110,42 +264,8 @@
           "theme": "difficulty",
           "claims": [
             {
-              "claim_id": "ear-8bdc4d",
-              "claim": "Reviewers mention a steep learning curve and find certain mechanics or paths forward confusing for new players.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 2,
-                "negative": 0
-              },
-              "citations": [
-                {
-                  "recommendationid": "227684675",
-                  "hours_at_review": 17.9,
-                  "voted_up": true,
-                  "date": "2026-06-11",
-                  "review_text": "There is a fairly steep learning curve, unless you've played other resource-gathering/ base building games.  That being said, I'm kind of a moron, but I still figured things out, and ended up really enjoying the game.. (or at least, I kept coming back, day after day).  Overall, alot of fun.",
-                  "truncated": false,
-                  "minutes_at_review": 1075
-                },
-                {
-                  "recommendationid": "227448755",
-                  "hours_at_review": 9.2,
-                  "voted_up": true,
-                  "date": "2026-06-07",
-                  "review_text": "7 Days to Die has got me HOOKED! I've played lots of Survival and Zombie games, but this one has so much going for it: Great design, graphics, characters, sense of tension, danger, and accomplishment, intense fighting, great building and crafting options, tons of varied strategy, exploration, and the gift of retaining all your spoils and regaining health after being killed! Sometimes the path forward or details like Repair are confusing, but experimenting or searching works it all out. Bravo, developers. A game to love by people who love gaming!",
-                  "truncated": false,
-                  "minutes_at_review": 551
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "theme": "monetization",
-          "claims": [
-            {
-              "claim_id": "ear-94d69e",
-              "claim": "Reviewers state that the game is too expensive at its current price point and suggest waiting for a discount.",
+              "claim_id": "ear-c885da",
+              "claim": "Melee combat lacks blocking or dodging mechanics and features inconsistent hitboxes.",
               "citation_verdict": "negative",
               "citation_split": {
                 "positive": 1,
@@ -153,43 +273,93 @@
               },
               "citations": [
                 {
-                  "recommendationid": "228250208",
-                  "hours_at_review": 3.0,
-                  "voted_up": true,
-                  "date": "2026-06-18",
-                  "review_text": "good but expensive i would wait for a discount",
-                  "truncated": false,
-                  "minutes_at_review": 180
-                },
-                {
-                  "recommendationid": "227280131",
+                  "recommendationid": "242260228",
                   "hours_at_review": 3.4,
-                  "voted_up": false,
-                  "date": "2026-06-06",
-                  "review_text": "At 45 bucks.... nah. I wanted to play with my friend but i got this game when it was dirt cheap. No clue why it's so expensive now. Mostly for the mods I saw on Youtube. The general game is like a 15 dollar quality.",
-                  "truncated": false,
-                  "minutes_at_review": 202
+                  "minutes_at_review": 204,
+                  "voted_up": true,
+                  "date": "2026-11-27",
+                  "review_text": "7 Days to Die is what happens when a game promises “the ultimate zombie survival experience” and then delivers 200 hours of pure misery mixed with broken promises. The building system is a joke. You spend hours carefully constructing a base only for the game to laugh in your face when the horde phase arrives and somehow every single zombie develops perfect pathfinding through your “impenetrable” walls. Expect to watch your carefully placed blocks get deleted by physics glitches, invisible hitboxes, or just pure spite. The combat feels like swinging a wet noodle at the undead. Melee is janky, guns are either useless or overpowered depending on the patch, and the zombies have the intelligence of a brick until they suddenly don’t and teleport through your defenses. The famous “7 days” cycle just means you get to experience the same frustrating, laggy, poorly balanced horde night over and over until you question your life choices. Performance is a dumpster fire. Expect constant stuttering, rubber-banding, inventory lag, and the game periodically forgetting how to load chunks. Multiplayer is even worse — desync, griefing, and friends rage-quitting mid-session are the real endgame. The progression system is a slog. Loot is either completely worthless or so overpowered it breaks the game. Skills and perks feel like busywork. The map is massive but empty and repetitive. Crafting is tedious. Vehicles are clunky. And every “major update” somehow manages to break three old things while fixing one. I’ve played games that were abandoned in early access that felt more complete and polished than this. The developers have been milking the “it’s still in Alpha” excuse for years while charging full price for a janky, frustrating mess that actively disrespects your time. Save yourself the headache. There are better zombie games, better survival games, and better ways to waste your weekend. This one just isn’t it. I fucking love it, 10/10 would play this game for the first time over an…",
+                  "truncated": true
                 },
                 {
-                  "recommendationid": "227122922",
-                  "hours_at_review": 5.0,
+                  "recommendationid": "239024600",
+                  "hours_at_review": 9.2,
+                  "minutes_at_review": 550,
                   "voted_up": false,
-                  "date": "2026-06-03",
-                  "review_text": "How am I supposed to get my friends to buy this game when it's a janky zombie game thats years old priced at 45$ and looks like hotdog water. This is not worth 45$. Lower the game back down to like 10 - 15$ where it should be and people will come back. I used to be a big fan of this game and its development but it's like the pot of greed spawned in the Fun Pimpz office and robbed them of all logic. Weird game designs, story telling so bad the fans have to come up with ideas, mods that outclass the game designers by people who dont even get paid... Everywhere you turn there is something apparent. Lazy and greedy devs doing near the bare minimum just to keep people buying instead of actually listening to fans. I hope something changes",
-                  "truncated": false,
-                  "minutes_at_review": 297
+                  "date": "2026-10-31",
+                  "review_text": "I played this game back when it was in alpha and I had high hopes for it. But now that I’ve bought the full version, I’m horrified to see what it has turned into. The gameplay has barely changed, and some useful mechanics from the alpha version have been removed.\r\n- Crafting system. Essentially, they’ve made it overly complicated. Recipes that could easily be executed in real life without any specialized knowledge have been made unnecessarily difficult to access here. It’s simply impossible to level up your character’s crafting skills without reading magazines. Since when do you need to read a magazine article just to boil some meat?\r\n- Combat system. It was bad at the alpha and nothing really changed. You have to constantly keep an eye on your stamina, weapons break all the time, and there are no blocking or dodging mechanics whatsoever. It’s just the basic \"hit and run\" tactic—in 2026!!!\r\nThe game tries to appear cool, or even hardcore, but everything falls apart due to clunky combat mechanics, constant grinding, and the struggle to find food. Seriously, you can’t just use any old metal can to boil water; you absolutely have to smelt, buy, or find a specific metal pot. It’s an overly linear crafting system that leaves no room for common sense.\r\n- The only thing worth praising is the building system. The block-based mechanics and the graphics create a beautiful landscape. Ever since the Alpha version, I could spend hours building my fortification, only to then defend my base against hordes of zombies during the Blood Moon.\r\n- Character editor. It exists, but only for the sake of appearances. It’s practically empty—just a few face types and hairstyles, and that’s it. Any other \"cosmetics\" must be purchased with real money.\r\n- Online features and paid content. What’s most disappointing is when a game is released in a half-baked state, only for an online mode—riddled with endless grinding—to be tacked on later, followed by begging players to spend money on skins. The …",
+                  "truncated": true
+                },
+                {
+                  "recommendationid": "238545722",
+                  "hours_at_review": 19.8,
+                  "minutes_at_review": 1188,
+                  "voted_up": false,
+                  "date": "2026-10-25",
+                  "review_text": "This is a tricky one to review. The game offers a lot in terms of customisation, base building and exploration BUT....\n\nCan't stand default progression. Books and Magazines to level up skills ? Why? It would make more sense to have those books unlock new craftable stuff but don't link it to progression. \nOn top of the RNG levelling the game is GRINDY. The default values are bad. Real bad. From character progression to the items you can loot it takes WAY too much time. It does not feel rewarding, it feels like a second job. Luckily there are \"server\" options that can help with that. \n\nDon't like iffy hitboxes with melee ( Playing 3rd Person view ). One time I hit other time I miss. All while zombies can easily hit me back because there is no block or shield option. \n\nThe game actually doesn't have much to offer. You start with wood then stone, after that we get scrap metal, iron and steel. That's it. Building side it offers a LOT of variety ( in terms of block styles and shapes ! ) but there isn't much to craft aside from few recipes with the gathered loot. Scooter, Motorbike, 4x4 Jeep and a Gyrocopter. No Guns on the cars no spikes to ram zombies with feels underwhelming for a zombie apocalypse. \n\nZombie spawns can be literally inside your base! Once you leave the base area and run back I had seen zombies literally spawn in my \"protected\" base. Which is pretty bad. \n\nZombie variety is not that great and there isn't really any zombies that are unique. Dogs, birds, animal zombies, humans and some glowing / explosive zombies are what you will see mostly. There is no huge tanky zombies, jokeys that pull you from the team or stalkers... missed opportunity. \n\nUltimately its a fun game but temper your expectations. Can't recommend at full price",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "ear-e434ee",
+              "claim": "Character progression and crafting are tied to reading magazines or books rather than direct skill use.",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 0,
+                "negative": 4
+              },
+              "citations": [
+                {
+                  "recommendationid": "239346855",
+                  "hours_at_review": 18.0,
+                  "minutes_at_review": 1082,
+                  "voted_up": false,
+                  "date": "2026-11-04",
+                  "review_text": "The devs constantly hate on the community and have been actively trying to dictate how players can play for years, clothing was dumbed down so they could resell it as cosmetics, survival was tuned down to not really mater, zombies are architects designed to destroy your base rather than be mindless rotting enemies (i can literally remember making a maze with campfires on the ground to funnel zombies into kill boxes), they would rather blame the players for their mistakes than listen to the community and avoid them to begin with. jars used to be craftable, you could fill them up at any water source and boil it in a pot and when you drink it you kept the jar but they felt that was too easy so they decided to make dew collectors then decided that was too easy as well and made it so they produce \"heat\" which attracts screamers and spawns zombies. we used to have a progression system of skills that as you used the skill or spent points you could get perks but now you have books. they removed smell only to add it back and make it worse while calling it a new idea. raw meat used to add smell which would attract zombies near you, another feature they randomly decided to remove then years later added it back and now eating vegetables will make you smell good to zombies, who also love dysentery for some reason. gutted classes that didn't matter like stealth since your always known on hoard night. and since it was originally announced over 10 years ago we still DON'T have bandits! but no its the players faults for not liking linear progression changes to a sandbox game, having core mechanics removed on whims when they want to copy some other game, or have biome restrictions to funnel players into a progression system. i remember spawning in the snow and rummaging though loot to franticly find clothing that would increase my insolation as I'm dealing with zombies and hypothermia or the inverse for the desert but nope now you always spawn in the forest and you need to drink a sm…",
+                  "truncated": true
+                },
+                {
+                  "recommendationid": "239125661",
+                  "hours_at_review": 2.9,
+                  "minutes_at_review": 171,
+                  "voted_up": false,
+                  "date": "2026-11-01",
+                  "review_text": "Tried it with a buddy. Super janky, confusing as hell, unplayably laggy due to the server we were on, we think. We couldn't really figure out how we were supposed to play together, so we went looking at the server browser and tried different ones with the lowest pings possible. First ones were straight up too laggy to play in. Finally we settled on one that wasn't too egregious. Using the book for everything was awkward. Fighting zombies felt clunky. Nothing really felt good to do. I attribute most of that to the ~100ms ping server we were on. If there is a way to play this with just friends, they should really make it more clear.\n\nAs we approached the 2 hour mark, we both agreed this was a dud for us and refunded it. Blows my mind that this game has positive reviews. Surely we must have been doing things wrong, but I'm not about to spend time finding out again.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "239024600",
+                  "hours_at_review": 9.2,
+                  "minutes_at_review": 550,
+                  "voted_up": false,
+                  "date": "2026-10-31",
+                  "review_text": "I played this game back when it was in alpha and I had high hopes for it. But now that I’ve bought the full version, I’m horrified to see what it has turned into. The gameplay has barely changed, and some useful mechanics from the alpha version have been removed.\r\n- Crafting system. Essentially, they’ve made it overly complicated. Recipes that could easily be executed in real life without any specialized knowledge have been made unnecessarily difficult to access here. It’s simply impossible to level up your character’s crafting skills without reading magazines. Since when do you need to read a magazine article just to boil some meat?\r\n- Combat system. It was bad at the alpha and nothing really changed. You have to constantly keep an eye on your stamina, weapons break all the time, and there are no blocking or dodging mechanics whatsoever. It’s just the basic \"hit and run\" tactic—in 2026!!!\r\nThe game tries to appear cool, or even hardcore, but everything falls apart due to clunky combat mechanics, constant grinding, and the struggle to find food. Seriously, you can’t just use any old metal can to boil water; you absolutely have to smelt, buy, or find a specific metal pot. It’s an overly linear crafting system that leaves no room for common sense.\r\n- The only thing worth praising is the building system. The block-based mechanics and the graphics create a beautiful landscape. Ever since the Alpha version, I could spend hours building my fortification, only to then defend my base against hordes of zombies during the Blood Moon.\r\n- Character editor. It exists, but only for the sake of appearances. It’s practically empty—just a few face types and hairstyles, and that’s it. Any other \"cosmetics\" must be purchased with real money.\r\n- Online features and paid content. What’s most disappointing is when a game is released in a half-baked state, only for an online mode—riddled with endless grinding—to be tacked on later, followed by begging players to spend money on skins. The …",
+                  "truncated": true
+                },
+                {
+                  "recommendationid": "238545722",
+                  "hours_at_review": 19.8,
+                  "minutes_at_review": 1188,
+                  "voted_up": false,
+                  "date": "2026-10-25",
+                  "review_text": "This is a tricky one to review. The game offers a lot in terms of customisation, base building and exploration BUT....\n\nCan't stand default progression. Books and Magazines to level up skills ? Why? It would make more sense to have those books unlock new craftable stuff but don't link it to progression. \nOn top of the RNG levelling the game is GRINDY. The default values are bad. Real bad. From character progression to the items you can loot it takes WAY too much time. It does not feel rewarding, it feels like a second job. Luckily there are \"server\" options that can help with that. \n\nDon't like iffy hitboxes with melee ( Playing 3rd Person view ). One time I hit other time I miss. All while zombies can easily hit me back because there is no block or shield option. \n\nThe game actually doesn't have much to offer. You start with wood then stone, after that we get scrap metal, iron and steel. That's it. Building side it offers a LOT of variety ( in terms of block styles and shapes ! ) but there isn't much to craft aside from few recipes with the gathered loot. Scooter, Motorbike, 4x4 Jeep and a Gyrocopter. No Guns on the cars no spikes to ram zombies with feels underwhelming for a zombie apocalypse. \n\nZombie spawns can be literally inside your base! Once you leave the base area and run back I had seen zombies literally spawn in my \"protected\" base. Which is pretty bad. \n\nZombie variety is not that great and there isn't really any zombies that are unique. Dogs, birds, animal zombies, humans and some glowing / explosive zombies are what you will see mostly. There is no huge tanky zombies, jokeys that pull you from the team or stalkers... missed opportunity. \n\nUltimately its a fun game but temper your expectations. Can't recommend at full price",
+                  "truncated": false
                 }
               ]
             }
           ]
         }
       ],
+      "single_points": [],
       "sourcing": {
-        "level": "baseline",
-        "triggers": [],
-        "cited_reviews": 7,
-        "cited_recommend": 5,
-        "divergence_p": 0.311,
+        "level": "escalated",
+        "triggers": [
+          "divergent"
+        ],
+        "cited_reviews": 12,
+        "cited_recommend": 2,
+        "divergence_p": 3.11e-05,
         "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
       }
     },
@@ -197,237 +367,80 @@
       "bucket": "mid",
       "label": "20-100h",
       "hours_range": "20-100 hours",
-      "pool_n": 318,
-      "pct_positive": 83.6,
+      "pool_n": 283,
+      "pct_positive": 83.4,
       "muted": false,
       "n_note": null,
-      "summary": "Players battle technical performance issues and repetitive progression tied to random book drops while objecting to the cost.",
+      "summary": "Mid-tier players note that unlocking crafting capabilities relies heavily on finding and reading books or magazines.",
       "themes": [
-        {
-          "theme": "performance",
-          "claims": [
-            {
-              "claim_id": "mid-22c83d",
-              "claim": "Reviewers describe experiencing severe technical performance issues including frame rate drops that strain hardware and crashes.",
-              "citation_verdict": "mixed",
-              "citation_split": {
-                "positive": 1,
-                "negative": 1
-              },
-              "citations": [
-                {
-                  "recommendationid": "228537891",
-                  "hours_at_review": 84.9,
-                  "voted_up": true,
-                  "date": "2026-06-22",
-                  "review_text": "7 frames to kill my gpu and 7 days to build a maxed out underground base just for it to be destroyed like a sand castle.\n\nNote: did anyone else get that notification that said \"I'm leaving you and taking the kids i hate you i hate you i hate you\"? Funniest thing I've ever seen 😂😂😂😂",
-                  "truncated": false,
-                  "minutes_at_review": 5094
-                },
-                {
-                  "recommendationid": "227761917",
-                  "hours_at_review": 23.3,
-                  "voted_up": false,
-                  "date": "2026-06-12",
-                  "review_text": "The Good:\r\n\r\nWhat can I say about 7 Days to Die.  The game itself is quite good and offers plenty in the way to keep you busy and entertained, providing you like zombie shooters.  Almost everything in the game can be destroyed for resources, to build your base and level up your character, the map from what I have seen of the game is quite large, and there are different biomes to explore, the traders in the game offer missions and rewards for completing those said missions, some of which can be quite fun, the graphics aren't going to win any awards, but you have to take into consideration, the amount of CPU and GPU processing power it takes to run the voxel based engine 7 Days to Die is built on.  The music score can be atmospheric when it decides to play, and the controls and combat system are what you would expect from a game like this.\r\n\r\nThe Bad\r\n\r\nOut of all the games I own, over 300 at this point on various platforms and have ever played, I have never come across a game as badly optimised as this one.  In my first three hours of play, the game crashed over 60 times.  I have spent more time going online and researching different graphic settings, how best to optimise the graphics to keep crashes limited, I have a modern powerhouse of a PC and the game struggled in places.  I finally had to write a value to the registry for the TDR and set it to 10, which did work and stopped the crashes, but oh no, it wasn't over, the game decided it wouldn't connect to Epic online services, and wouldn't even let me play offline, I had to completely remove the game from my system and the registry, everywhere I found it on the computer.  I reinstalled, and it decided to work.  Great finally I am going to get to play the dam thing, then it decided it didn't like my save game file, and just like that 23 hours of game play lost.  So I cannot recommend this game, it is the buggiest mess I have ever owned, and the devs should be throughly ashamed of themselves for ever releasing it li…",
-                  "truncated": true,
-                  "minutes_at_review": 1397
-                }
-              ]
-            },
-            {
-              "claim_id": "mid-2a029d",
-              "claim": "Reviewers experience performance issues, frame drops, and crashes linked to the game engine.",
-              "citation_verdict": "mixed",
-              "citation_split": {
-                "positive": 1,
-                "negative": 1
-              },
-              "citations": [
-                {
-                  "recommendationid": "228537891",
-                  "hours_at_review": 84.9,
-                  "voted_up": true,
-                  "date": "2026-06-22",
-                  "review_text": "7 frames to kill my gpu and 7 days to build a maxed out underground base just for it to be destroyed like a sand castle.\n\nNote: did anyone else get that notification that said \"I'm leaving you and taking the kids i hate you i hate you i hate you\"? Funniest thing I've ever seen 😂😂😂😂",
-                  "truncated": false,
-                  "minutes_at_review": 5094
-                },
-                {
-                  "recommendationid": "227761917",
-                  "hours_at_review": 23.3,
-                  "voted_up": false,
-                  "date": "2026-06-12",
-                  "review_text": "The Good:\r\n\r\nWhat can I say about 7 Days to Die.  The game itself is quite good and offers plenty in the way to keep you busy and entertained, providing you like zombie shooters.  Almost everything in the game can be destroyed for resources, to build your base and level up your character, the map from what I have seen of the game is quite large, and there are different biomes to explore, the traders in the game offer missions and rewards for completing those said missions, some of which can be quite fun, the graphics aren't going to win any awards, but you have to take into consideration, the amount of CPU and GPU processing power it takes to run the voxel based engine 7 Days to Die is built on.  The music score can be atmospheric when it decides to play, and the controls and combat system are what you would expect from a game like this.\r\n\r\nThe Bad\r\n\r\nOut of all the games I own, over 300 at this point on various platforms and have ever played, I have never come across a game as badly optimised as this one.  In my first three hours of play, the game crashed over 60 times.  I have spent more time going online and researching different graphic settings, how best to optimise the graphics to keep crashes limited, I have a modern powerhouse of a PC and the game struggled in places.  I finally had to write a value to the registry for the TDR and set it to 10, which did work and stopped the crashes, but oh no, it wasn't over, the game decided it wouldn't connect to Epic online services, and wouldn't even let me play offline, I had to completely remove the game from my system and the registry, everywhere I found it on the computer.  I reinstalled, and it decided to work.  Great finally I am going to get to play the dam thing, then it decided it didn't like my save game file, and just like that 23 hours of game play lost.  So I cannot recommend this game, it is the buggiest mess I have ever owned, and the devs should be throughly ashamed of themselves for ever releasing it li…",
-                  "truncated": true,
-                  "minutes_at_review": 1397
-                }
-              ]
-            }
-          ]
-        },
         {
           "theme": "difficulty",
           "claims": [
             {
-              "claim_id": "mid-0b084c",
-              "claim": "Reviewers note that character progression and crafting are tied to finding or buying random books and recipes through RNG.",
-              "citation_verdict": "negative",
+              "claim_id": "mid-d3009c",
+              "claim": "Reviewers report that progression and unlocking crafting capabilities rely on finding and reading books or magazines.",
+              "citation_verdict": "positive",
               "citation_split": {
-                "positive": 0,
-                "negative": 2
+                "positive": 2,
+                "negative": 1
               },
               "citations": [
                 {
-                  "recommendationid": "227871941",
-                  "hours_at_review": 25.4,
-                  "voted_up": false,
-                  "date": "2026-06-13",
-                  "review_text": "This game has what is possibly one of the worst gameplay loops to ever exist. The progression system being tied to random ass books that you have to buy/find through RNG completely ruins a potentially amazing game.",
-                  "truncated": false,
-                  "minutes_at_review": 1521
+                  "recommendationid": "242496671",
+                  "hours_at_review": 54.4,
+                  "minutes_at_review": 3264,
+                  "voted_up": true,
+                  "date": "2026-11-28",
+                  "review_text": "It is a great game for what it is. I haven't tried modded which is what a lot of the player base plays. The gameplay if very simple. My only real compliant is the crafting leveling system. In order to improve you need to get magazines and while I have only begun playing on PC a few weeks ago I used to play on Xbox One and I prefered the original system over this.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "228492716",
-                  "hours_at_review": 60.3,
+                  "recommendationid": "242249915",
+                  "hours_at_review": 52.1,
+                  "minutes_at_review": 3129,
                   "voted_up": false,
-                  "date": "2026-06-21",
-                  "review_text": "followed this since 2015 \nyou butchered it\neverything has turned into grind and no reward \nthere's no actual point for scavenging just random paper and cloth fragments till you get bored tf out \nwent to the hospital looking for an antibiotic and found like 2 bandages with 50 zombies, struggled for 3 hours to realize its just easier to slime my own character \nthe buildings have improved since then its a bit scarier than before since zombies stay asleep unless they are triggered from close but still if you know that your reward is gonna be needed like 100 times, would you really  spend one hour clearing a big area just for a small advancement ?\nWhen you don't have enough content it only damages your base users to milk everything out of them to keep them in the game back then i gave it a good 2 week playthrough, now it got as soon as i started to see the changes \nno end game no sense in doing random boring quests. Doing \"clear area, dig ground and search, search area\" doesn't really ring \"interesting\" to me \nnot gonna mention how you stopped your modders from fixing what you broke \n\nprobably no one said it to you guys but yes you lost to DayZ time to wrap it up",
-                  "truncated": false,
-                  "minutes_at_review": 3620
-                }
-              ]
-            },
-            {
-              "claim_id": "mid-4ba1d5",
-              "claim": "Reviewers report that progression relies heavily on repeating fetch or kill quests and grinding for resources.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "228492716",
-                  "hours_at_review": 60.3,
-                  "voted_up": false,
-                  "date": "2026-06-21",
-                  "review_text": "followed this since 2015 \nyou butchered it\neverything has turned into grind and no reward \nthere's no actual point for scavenging just random paper and cloth fragments till you get bored tf out \nwent to the hospital looking for an antibiotic and found like 2 bandages with 50 zombies, struggled for 3 hours to realize its just easier to slime my own character \nthe buildings have improved since then its a bit scarier than before since zombies stay asleep unless they are triggered from close but still if you know that your reward is gonna be needed like 100 times, would you really  spend one hour clearing a big area just for a small advancement ?\nWhen you don't have enough content it only damages your base users to milk everything out of them to keep them in the game back then i gave it a good 2 week playthrough, now it got as soon as i started to see the changes \nno end game no sense in doing random boring quests. Doing \"clear area, dig ground and search, search area\" doesn't really ring \"interesting\" to me \nnot gonna mention how you stopped your modders from fixing what you broke \n\nprobably no one said it to you guys but yes you lost to DayZ time to wrap it up",
-                  "truncated": false,
-                  "minutes_at_review": 3620
+                  "date": "2026-11-27",
+                  "review_text": "The game is very fun to play. I specially like the books unlock system. However the zombies keep getting stronger and stronger, their number increases more and more. The game is not meant to be beaten. Not to mention without books and magzines, you can't craft anything. So not only are you limited but they are going to keep getting stronger. Even Tier 2 quests keeps getting difficult due zombies themselves increasing. You are supposed to use gun but that just trigger whole lot of zombies to spawn. Eventually you just get outrun and then you can't even move. But the most frustating is that stupid stamina.\r\nThe defult skills point don't work due to their being so mant thinks to spent in. At least they should add something such that more you used it the better your ingame skills become for that particular skill set.\r\nBut I would still say try at least once then decide.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "228059500",
-                  "hours_at_review": 27.1,
-                  "voted_up": false,
-                  "date": "2026-06-15",
-                  "review_text": "Probably the best case of needing a \"Maybe\" recommend option. It is barely worth 1/3 the asking price.\nThe game was way better several years ago when it was a sandbox with no half baked RPG elements and \"traders\".\nCome back after like 5 years to try it and instead of being an awesome sandbox where you can do whatever you want, it's super grindy and progression is basically locked behind doing basic fetch/kill quests over and over. Though I do like that most locations are named now.\nIt's still a really fun game, but man, it could be way better and IT USED TO BE way better.",
-                  "truncated": false,
-                  "minutes_at_review": 1623
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "theme": "monetization",
-          "claims": [
-            {
-              "claim_id": "mid-1eaf93",
-              "claim": "Reviewers criticize the current $45 price point as too expensive and not worth the cost compared to its earlier, lower price.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "228249581",
-                  "hours_at_review": 60.8,
-                  "voted_up": false,
-                  "date": "2026-06-18",
-                  "review_text": "I got this game during early access for under $20. The game is not worth the $45 price point LMAO.",
-                  "truncated": false,
-                  "minutes_at_review": 3649
-                },
-                {
-                  "recommendationid": "227673798",
-                  "hours_at_review": 82.3,
-                  "voted_up": false,
-                  "date": "2026-06-10",
-                  "review_text": "Down dooting to show my disapproval of the current $45 price tag. This game is fun but not worth that in the slightest. Devs aren't worth it, exploration, building, jankiness - all of this is appealing at $20. But at $45, the game should take itself a bit more serious which this one does not.\n\nFun, but go buy it on G2A or wait for a sale where it is AT MOST $25.",
-                  "truncated": false,
-                  "minutes_at_review": 4937
-                }
-              ]
-            },
-            {
-              "claim_id": "mid-9fe645",
-              "claim": "Reviewers object to the current price point of the game, considering it too expensive for what is offered.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "228249581",
-                  "hours_at_review": 60.8,
-                  "voted_up": false,
-                  "date": "2026-06-18",
-                  "review_text": "I got this game during early access for under $20. The game is not worth the $45 price point LMAO.",
-                  "truncated": false,
-                  "minutes_at_review": 3649
-                },
-                {
-                  "recommendationid": "227673798",
-                  "hours_at_review": 82.3,
-                  "voted_up": false,
-                  "date": "2026-06-10",
-                  "review_text": "Down dooting to show my disapproval of the current $45 price tag. This game is fun but not worth that in the slightest. Devs aren't worth it, exploration, building, jankiness - all of this is appealing at $20. But at $45, the game should take itself a bit more serious which this one does not.\n\nFun, but go buy it on G2A or wait for a sale where it is AT MOST $25.",
-                  "truncated": false,
-                  "minutes_at_review": 4937
-                }
-              ]
-            },
-            {
-              "claim_id": "mid-8822bc",
-              "claim": "Reviewers complain about the high price point relative to the quality or age of the game.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "228249581",
-                  "hours_at_review": 60.8,
-                  "voted_up": false,
-                  "date": "2026-06-18",
-                  "review_text": "I got this game during early access for under $20. The game is not worth the $45 price point LMAO.",
-                  "truncated": false,
-                  "minutes_at_review": 3649
-                },
-                {
-                  "recommendationid": "227673798",
-                  "hours_at_review": 82.3,
-                  "voted_up": false,
-                  "date": "2026-06-10",
-                  "review_text": "Down dooting to show my disapproval of the current $45 price tag. This game is fun but not worth that in the slightest. Devs aren't worth it, exploration, building, jankiness - all of this is appealing at $20. But at $45, the game should take itself a bit more serious which this one does not.\n\nFun, but go buy it on G2A or wait for a sale where it is AT MOST $25.",
-                  "truncated": false,
-                  "minutes_at_review": 4937
+                  "recommendationid": "240493544",
+                  "hours_at_review": 36.2,
+                  "minutes_at_review": 2175,
+                  "voted_up": true,
+                  "date": "2026-11-18",
+                  "review_text": "If you're just looking to have some fun, kill zombies, and build a base, I definitely recommend this game. It's great and has plenty of interesting features.\n\nHowever, if you're looking for a survival game you can really immerse yourself in, you should look elsewhere. \n\nThe game has a huge number of bugs. During my 40 hours of gameplay, I had to restart the game several times because I got stuck on a quest or because the inventory and crafting systems simply stopped working.\n\nWhat's even worse than the bugs, though, is the game mechanics and zombie behavior. Building a base is practically pointless. Even if you completely surround it with defenses, zombies will simply dig their way underneath using the shortest route. This forces you to build completely illogical and unrealistic structures just to avoid constantly repairing everything.\n\nThe looting system is also poorly designed. You can find 150 pieces of iron inside a paper box the size of a shoebox, or feathers in a kitchen cabinet. If you try to find a specific resource in a logical location (for example, going to a restaurant to look for food), you'll find random stash.\n\nThe skill system, where you unlock abilities by reading magazines, doesn't make much sense either. You can craft seeds from the fruit of one plant almost from the beginning of the game, but for some reason, you can't do the same with another plant.\n\nBy the time you reach around level 30, the quest system starts to lose its appeal. It's basically the same repetitive loop throughout the entire game.",
+                  "truncated": false
                 }
               ]
             }
           ]
         }
       ],
+      "single_points": [
+        {
+          "point_id": "one-e493f766",
+          "text": "One reviewer says the game is very fun and modder friendly with super easy installation.",
+          "theme": "content",
+          "citation": {
+            "recommendationid": "242544856",
+            "hours_at_review": 83.0,
+            "minutes_at_review": 4978,
+            "voted_up": true,
+            "date": "2026-11-29",
+            "review_text": "very fun and modder friendly and super east to install them. The game is very modular and fun on it's own.",
+            "truncated": false
+          }
+        }
+      ],
       "sourcing": {
-        "level": "baseline",
-        "triggers": [],
-        "cited_reviews": 7,
-        "cited_recommend": 1,
-        "divergence_p": 0.000117,
+        "level": "escalated",
+        "triggers": [
+          "thin"
+        ],
+        "cited_reviews": 3,
+        "cited_recommend": 2,
+        "divergence_p": 0.42,
         "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
       }
     },
@@ -435,88 +448,59 @@
       "bucket": "veteran",
       "label": "100h+",
       "hours_range": "over 100 hours",
-      "pool_n": 666,
-      "pct_positive": 85.9,
+      "pool_n": 739,
+      "pct_positive": 80.0,
       "muted": false,
       "n_note": null,
-      "summary": "Longtime survivors note clunky controls, shifting progression systems, and optimization issues alongside complaints about the price.",
+      "summary": "Veterans point out microtransactions for armour skins, a steep learning curve without a full tutorial, grindy resource gathering, and artificial intelligence generated art icons.",
       "themes": [
         {
           "theme": "monetization",
           "claims": [
             {
-              "claim_id": "vet-f36fb5",
-              "claim": "Reviewers state that the current price tag of $45 is too high for a game that has been in development for many years.",
+              "claim_id": "vet-c726b6",
+              "claim": "Reviewers point out that the game features microtransactions and paid armour set skins.",
               "citation_verdict": "positive",
               "citation_split": {
-                "positive": 2,
-                "negative": 1
+                "positive": 4,
+                "negative": 0
               },
               "citations": [
                 {
-                  "recommendationid": "228668760",
-                  "hours_at_review": 1653.5,
+                  "recommendationid": "242684402",
+                  "hours_at_review": 831.4,
+                  "minutes_at_review": 49883,
                   "voted_up": true,
-                  "date": "2026-06-23",
-                  "review_text": "I have almost 1700 hours in this game and been playing it off and on for +-10 years. I love it and will always be my go to. TFP thank you for brining us a game worth while. That being said, development has been extremely slow over the years and at the current price tag of $45 I cannot justify telling others to purchase. $45 is a rip off. Wait for a sale if you want it that badly.",
-                  "truncated": false,
-                  "minutes_at_review": 99212
+                  "date": "2026-11-29",
+                  "review_text": "Is one of the best zombie survival games out there. I still find myself circling back around to 7 days throughout the years and its always getting better. Admittedly the state of the game was better before Behavior Interactive acquired them but the updates were slower. Interactive has allowed the Fun Pimps to put out more content and updates albeit they had to add some things like paid armor set skins to appease investors and such. I think the game is still good though and am looking forward to the next big update and bandits.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "228619582",
-                  "hours_at_review": 695.0,
-                  "voted_up": false,
-                  "date": "2026-06-23",
-                  "review_text": "Good game but im not going to recommend based on the insane price tag.  This game is 13-14 YEARS old.  It has been plagued by performance issues for multiplayer even up till the present date. I have some 600 hours on this game. It is fun, especially so with friends, but $45? Nope.  Go buy Ark survival evolved on sale for dirt cheap, or valheim, or the amazing Palworld (massive updates). There are way better survival games at bargain prices.  Seriously, who came up with this price tag?  \n\nInstead  of pumping out crappy DLCs, how about optimizing the game for multiplayer and adding QOL features that the modding community has carried on their backs all these years? How about lowering the price a little for a game that is 13 years old and has been held up by early supporters?",
-                  "truncated": false,
-                  "minutes_at_review": 41697
+                  "recommendationid": "242412228",
+                  "hours_at_review": 338.3,
+                  "minutes_at_review": 20299,
+                  "voted_up": true,
+                  "date": "2026-11-28",
+                  "review_text": "i love this game. microtransactions are bad.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "228304425",
-                  "hours_at_review": 1546.8,
+                  "recommendationid": "242240366",
+                  "hours_at_review": 343.0,
+                  "minutes_at_review": 20579,
                   "voted_up": true,
-                  "date": "2026-06-19",
-                  "review_text": "Really fun game. As you can tell, I've got lots of hours. I like the customization of the game as well. My only issue is after over a decade in Alpha, they're now working on it, which is great news, but slow going with any updates and trying to charge $45 for a game that's not changed much since the last Alpha. Some of the changes don't make any sense either like the random storms. It offers no benefit and I just have sit inside a building while watching YouTube on my phone until it passes. I had to turn it off. Thankfully I can. Just saying, the game is worth around $20 to $25 for sure, but at $45, they are really reaching there.",
-                  "truncated": false,
-                  "minutes_at_review": 92808
-                }
-              ]
-            },
-            {
-              "claim_id": "vet-7b6ef7",
-              "claim": "Reviewers report that the current price tag of forty-five dollars is too high and not justified for the game.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 2,
-                "negative": 1
-              },
-              "citations": [
-                {
-                  "recommendationid": "228668760",
-                  "hours_at_review": 1653.5,
-                  "voted_up": true,
-                  "date": "2026-06-23",
-                  "review_text": "I have almost 1700 hours in this game and been playing it off and on for +-10 years. I love it and will always be my go to. TFP thank you for brining us a game worth while. That being said, development has been extremely slow over the years and at the current price tag of $45 I cannot justify telling others to purchase. $45 is a rip off. Wait for a sale if you want it that badly.",
-                  "truncated": false,
-                  "minutes_at_review": 99212
+                  "date": "2026-11-27",
+                  "review_text": "A zombie survival game with such potential... I just wished they invested more time in the 'game' and less in making 20 different ''skins''.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "228619582",
-                  "hours_at_review": 695.0,
-                  "voted_up": false,
-                  "date": "2026-06-23",
-                  "review_text": "Good game but im not going to recommend based on the insane price tag.  This game is 13-14 YEARS old.  It has been plagued by performance issues for multiplayer even up till the present date. I have some 600 hours on this game. It is fun, especially so with friends, but $45? Nope.  Go buy Ark survival evolved on sale for dirt cheap, or valheim, or the amazing Palworld (massive updates). There are way better survival games at bargain prices.  Seriously, who came up with this price tag?  \n\nInstead  of pumping out crappy DLCs, how about optimizing the game for multiplayer and adding QOL features that the modding community has carried on their backs all these years? How about lowering the price a little for a game that is 13 years old and has been held up by early supporters?",
-                  "truncated": false,
-                  "minutes_at_review": 41697
-                },
-                {
-                  "recommendationid": "228304425",
-                  "hours_at_review": 1546.8,
+                  "recommendationid": "242140411",
+                  "hours_at_review": 208.3,
+                  "minutes_at_review": 12499,
                   "voted_up": true,
-                  "date": "2026-06-19",
-                  "review_text": "Really fun game. As you can tell, I've got lots of hours. I like the customization of the game as well. My only issue is after over a decade in Alpha, they're now working on it, which is great news, but slow going with any updates and trying to charge $45 for a game that's not changed much since the last Alpha. Some of the changes don't make any sense either like the random storms. It offers no benefit and I just have sit inside a building while watching YouTube on my phone until it passes. I had to turn it off. Thankfully I can. Just saying, the game is worth around $20 to $25 for sure, but at $45, they are really reaching there.",
-                  "truncated": false,
-                  "minutes_at_review": 92808
+                  "date": "2026-11-27",
+                  "review_text": "Great game! Tho I don't see the point of the skins and prices for them?? Rather work on improving the game. Otherwise this slaps.",
+                  "truncated": false
                 }
               ]
             }
@@ -526,8 +510,8 @@
           "theme": "difficulty",
           "claims": [
             {
-              "claim_id": "vet-56b9c3",
-              "claim": "Reviewers describe the combat, movement, and general controls as feeling clunky and awkward.",
+              "claim_id": "vet-2e58da",
+              "claim": "Reviewers describe the learning curve as steep, requiring trial and error without a fully explanatory tutorial.",
               "citation_verdict": "positive",
               "citation_split": {
                 "positive": 2,
@@ -535,98 +519,51 @@
               },
               "citations": [
                 {
-                  "recommendationid": "228602432",
-                  "hours_at_review": 106.0,
+                  "recommendationid": "242321147",
+                  "hours_at_review": 208.2,
+                  "minutes_at_review": 12493,
                   "voted_up": true,
-                  "date": "2026-06-22",
-                  "review_text": "Ridiculously fun. Tons and tons of stuff to do. Aesthetically pretty nice looking and unique too. Combat and movement and sort of everything feels clunky and awkward but strangely satisfying at the same time, in just the right sort of balance that makes it endearing but occasionally frustrating. I think that the lighting isn't the best though. It looks kind of washed out, and even with the darkness turned down quite a bit it's still easy to see in the middle of the night, or in a dark building with the lights completely out. I get that we don't want like, Skyrim ENB where you can't see anything, but I want that experience of walking around a building in the dark and feeling really kind of helpless. The horror aspect of it all could be brought up a good bit, I guess.",
-                  "truncated": false,
-                  "minutes_at_review": 6357
+                  "date": "2026-11-28",
+                  "review_text": "I personally really love this game, and originally played it on the PlayStation before switching over to PC when it stopped being updated on there. Essentially, I enjoyed it enough to own 2 copies of it. (This game was gifted to me on steam, but if it wasn't, I 100% still would've bought it myself) \n\nYou'll like this game if: \n-You enjoy endless survival games\n-You like sandbox games\n-You like FPS games\n-You like games that can be heavily customized to the level of difficulty/ease you desire\n-You enjoy zombies in any way\n-You enjoy being thrown headfirst into games, and learning as you go\n-You like games that raise your adrenaline\n\nYou won't like this game if:\n-You don't like gore/are squeamish\n-You don't like getting an occasional scare\n-You don't like games with slow progression\n-You don't like games that don't have a clear storyline/ending\n-You like having a clear tutorial with everything you need to know being told to you\n(This game has a small tutorial, but you have to discover a lot of things yourself. There's a lot of trial and error)\n-You don't like swearing (Looking at you Trader Rekt)\n\nSimilar games to this that I have personally played would be, Minecraft and Terraria. With both games being sandbox survival games that can be played endlessly. The main difference between this game and Minecraft and Terraria, is that there are bosses and technical endings in Minecraft and Terraria, but this game does not have that. I have not played The Forest, but from what I have seen of it, I believe it is similar? From my understanding, the main difference is that The Forest has a storyline that you follow, and 7 Days to Die doesn't. (Pls let me know if this comparison is a bad one) \n\nThis game is a lot of fun to play with friends, or to mess around with alone. Though imo, it is much more fun with friends.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "228538547",
-                  "hours_at_review": 1498.5,
+                  "recommendationid": "242030398",
+                  "hours_at_review": 182.7,
+                  "minutes_at_review": 10960,
                   "voted_up": true,
-                  "date": "2026-06-22",
-                  "review_text": "1498 hours in, and I can confidently say 7 Days to Die is one of the most addictive survival games I’ve ever played.\n\nWhat keeps me coming back is the perfect mix of base building, looting, crafting, and that constant tension of the blood moon hordes. Few games capture that feeling of “just one more day” like this one does. Whether you’re reinforcing your base at the last second or scavenging a POI that goes sideways fast, it never really gets old.\n\nThe full release feels like the most complete version of the game so far. The visuals are cleaner, progression is more structured, and there’s a lot more polish compared to earlier builds. It still has its quirks here and there, but honestly, that’s part of the charm at this point.\n\nIt’s also one of the best co-op survival experiences out there. Playing with friends turns every horde night into chaos in the best way possible.\n\nIf you enjoy survival games with depth, creativity, and a bit of jank that somehow makes it better, this is absolutely worth your time.\n\n1498 hours later… and I’m still not done.",
-                  "truncated": false,
-                  "minutes_at_review": 89908
+                  "date": "2026-11-26",
+                  "review_text": "I enjoy it. It has minor issues and bugs. The learning curve is quite steep and if you're not playing with a group, I highly recommend turning the zombies down a bit. The whole blood moon premise every 7 days is a bit daunting at first. There are many ways to build your base to take out the zombies. However if you don't know those tricks you're gonna die, if not the first week, then the second. The game ramps up continuously every week. It definitely becomes a struggle.\r\n\r\nHowever, if you prefer to play as a zombie survival game, turn off blood moon in the world settings and it's actually rather relaxing, every house has zombies, loot, secrets, hidden caches, and quests to complete. Always something to do.",
+                  "truncated": false
                 }
               ]
             },
             {
-              "claim_id": "vet-c48614",
-              "claim": "Reviewers state that character progression and skill advancement depend heavily on finding books and magazines through random looting.",
+              "claim_id": "vet-f05136",
+              "claim": "Reviewers report that progression can feel grindy, particularly when gathering resources or upgrading base materials.",
               "citation_verdict": "positive",
               "citation_split": {
                 "positive": 2,
-                "negative": 1
+                "negative": 0
               },
               "citations": [
                 {
-                  "recommendationid": "228354696",
-                  "hours_at_review": 408.0,
+                  "recommendationid": "242494981",
+                  "hours_at_review": 317.4,
+                  "minutes_at_review": 19041,
                   "voted_up": true,
-                  "date": "2026-06-19",
-                  "review_text": "RECOMMENDED BUT NOT AT THIS PRICE\n\nI've been playing since the alpha days, which means I've experienced nearly the entire lifespan of the game. It's easily one of my favorite survival-crafting games, and there's a lot here to enjoy. However, it's hard to ignore some of the long-standing issues that have persisted for years.\n\nMy biggest frustration is the direction the developers have taken with certain design choices and their apparent lack of responsiveness to community feedback. There are problems that players have been asking to have addressed since alpha, yet many of them remain unresolved.\n\nThe UI is another major weakness. For a game that has been in development for this long, it feels outdated and lacks the level of customization that many players expect from a modern survival game.\n\nFinally, the progression system centered around finding books and magazines feels like a step backward. Having so much of your character's advancement tied to random loot drops can make progression feel more dependent on luck than on actual gameplay and effort.\n",
-                  "truncated": false,
-                  "minutes_at_review": 24480
+                  "date": "2026-11-28",
+                  "review_text": "A fantastic survival game with plenty of room to grow!\n\n7 Days to Die is an incredibly fun and addictive survival game that keeps you coming back for more. The combination of crafting, base building, exploration, and zombie survival makes every playthrough feel unique. There's nothing quite like spending days preparing your defenses, gathering resources, and upgrading your base, only to face the terrifying Blood Moon every seven days.\n\nThe developers have clearly put a lot of work into improving the game, and the updates and progression over time have made it a much better experience. However, it's not without its flaws. Some bugs, occasional performance issues, repetitive quests, and certain mechanics could still use some polishing. Progression can also feel a little grindy at times.\n\nDespite these drawbacks, the game offers tons of freedom, satisfying progression, and countless hours of entertainment, especially when playing with friends. I'm excited to see what future updates bring. Definitely worth playing if you enjoy survival games. Highly recommended!",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "228292010",
-                  "hours_at_review": 782.8,
-                  "voted_up": false,
-                  "date": "2026-06-18",
-                  "review_text": "782 hours played.\n\nI've been with this game since its early Early Access days, and that's exactly why this review hurts to write.\n\nThe biggest problem is that the game has gradually abandoned what made it unique in the first place.\n\nThe new skill progression system based on finding and reading books makes absolutely no sense. Instead of learning through experience, practice, or survival, your character becomes stronger because they happened to find the correct piece of literature. It feels artificial, gamey, and completely disconnected from the world.\n\nAt the same time, traders have become the center of the entire gameplay loop. Sure, giving them quests sounds useful on paper, but now you're constantly running errands just to unlock progression. Survival, resource management, inventory decisions, and the feeling of struggling through a hostile post-apocalyptic wasteland have all been pushed into the background.\n\nWhat used to be a survival sandbox now feels like a chain of mandatory tasks.\n\nOne of the things I loved most about the older versions was the freedom. You could go almost anywhere from the beginning. Some areas were more dangerous, some required better equipment or preparation, but the world was open to you. The game trusted you to make your own decisions.\n\nNow entire portions of content are locked behind masks, reputation requirements, unlock chains, and quest progression. Instead of exploring because you're curious, you're exploring because the game has finally granted you permission.\n\nThe result is a much more restrictive and arcade-like experience.\n\nEvery update seems to add another layer of artificial progression while removing the sense of freedom, danger, and discovery that originally made the game special.\n\nMaybe new players won't notice the difference. But after 782 hours, having watched the game evolve from its earliest versions, I can honestly say that I find it less engaging, less immersive, and significantly less enjoyable than it used to be.\n\n…",
-                  "truncated": true,
-                  "minutes_at_review": 46968
-                },
-                {
-                  "recommendationid": "228236970",
-                  "hours_at_review": 120.2,
+                  "recommendationid": "241910044",
+                  "hours_at_review": 235.0,
+                  "minutes_at_review": 14101,
                   "voted_up": true,
-                  "date": "2026-06-18",
-                  "review_text": "My general observations are the game has a somewhat steep learning curve that rewards long term commitment; it can be punishing early on but higher player levels are a lot of fun to play. Enjoyable gameplay loop that offers a lot of customization to suite your desired experience. The survival-horror aspect is fairly well done, with a larger emphasis on the survival aspect. World has enough of a backdrop and lore to provide a small narrative foundation, but leaves plenty of room to role play a bit and integrate yourself into the world; and in my opinion this is all best experienced when playing with friends. \n\nThe greatest example of this is how leveling up solo vs in a group plays out... Playing solo, the magazine and book system is entirely convoluted, and general skills are far to broad to level up in an enjoyable fashion. If you level up skills to build vehicles, you forgo skills dedicated to cooking, or tool crafting, etc. You're constantly selling yourself short, by design and not of your own fault. Enemy scaling is tied not only to leveling up, but also by how long you exist in the game world. So you can get to end game difficulty, and will still be missing very important skills which can make it a real struggle. \n\nThe game innately reinforces building an individual class, which makes much more sense when playing with a group. You can delegate which magazines and books go to certain classes amongst your group. You are now able to focus in on specific skills pertinent to your class, while your crew focuses on others, so that overall no one is missing out on other equally important skills. One is the chef, one is the mechanic, one is the engineer, etc. Going about the game as a group just feels like the intended way to play, and would prove to be true because it's much more fun to do so.",
-                  "truncated": false,
-                  "minutes_at_review": 7212
-                }
-              ]
-            },
-            {
-              "claim_id": "vet-1c0a1f",
-              "claim": "Reviewers mention that character progression is tied to finding and reading books and magazines rather than direct experience.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 2,
-                "negative": 1
-              },
-              "citations": [
-                {
-                  "recommendationid": "228354696",
-                  "hours_at_review": 408.0,
-                  "voted_up": true,
-                  "date": "2026-06-19",
-                  "review_text": "RECOMMENDED BUT NOT AT THIS PRICE\n\nI've been playing since the alpha days, which means I've experienced nearly the entire lifespan of the game. It's easily one of my favorite survival-crafting games, and there's a lot here to enjoy. However, it's hard to ignore some of the long-standing issues that have persisted for years.\n\nMy biggest frustration is the direction the developers have taken with certain design choices and their apparent lack of responsiveness to community feedback. There are problems that players have been asking to have addressed since alpha, yet many of them remain unresolved.\n\nThe UI is another major weakness. For a game that has been in development for this long, it feels outdated and lacks the level of customization that many players expect from a modern survival game.\n\nFinally, the progression system centered around finding books and magazines feels like a step backward. Having so much of your character's advancement tied to random loot drops can make progression feel more dependent on luck than on actual gameplay and effort.\n",
-                  "truncated": false,
-                  "minutes_at_review": 24480
-                },
-                {
-                  "recommendationid": "228292010",
-                  "hours_at_review": 782.8,
-                  "voted_up": false,
-                  "date": "2026-06-18",
-                  "review_text": "782 hours played.\n\nI've been with this game since its early Early Access days, and that's exactly why this review hurts to write.\n\nThe biggest problem is that the game has gradually abandoned what made it unique in the first place.\n\nThe new skill progression system based on finding and reading books makes absolutely no sense. Instead of learning through experience, practice, or survival, your character becomes stronger because they happened to find the correct piece of literature. It feels artificial, gamey, and completely disconnected from the world.\n\nAt the same time, traders have become the center of the entire gameplay loop. Sure, giving them quests sounds useful on paper, but now you're constantly running errands just to unlock progression. Survival, resource management, inventory decisions, and the feeling of struggling through a hostile post-apocalyptic wasteland have all been pushed into the background.\n\nWhat used to be a survival sandbox now feels like a chain of mandatory tasks.\n\nOne of the things I loved most about the older versions was the freedom. You could go almost anywhere from the beginning. Some areas were more dangerous, some required better equipment or preparation, but the world was open to you. The game trusted you to make your own decisions.\n\nNow entire portions of content are locked behind masks, reputation requirements, unlock chains, and quest progression. Instead of exploring because you're curious, you're exploring because the game has finally granted you permission.\n\nThe result is a much more restrictive and arcade-like experience.\n\nEvery update seems to add another layer of artificial progression while removing the sense of freedom, danger, and discovery that originally made the game special.\n\nMaybe new players won't notice the difference. But after 782 hours, having watched the game evolve from its earliest versions, I can honestly say that I find it less engaging, less immersive, and significantly less enjoyable than it used to be.\n\n…",
-                  "truncated": true,
-                  "minutes_at_review": 46968
-                },
-                {
-                  "recommendationid": "228236970",
-                  "hours_at_review": 120.2,
-                  "voted_up": true,
-                  "date": "2026-06-18",
-                  "review_text": "My general observations are the game has a somewhat steep learning curve that rewards long term commitment; it can be punishing early on but higher player levels are a lot of fun to play. Enjoyable gameplay loop that offers a lot of customization to suite your desired experience. The survival-horror aspect is fairly well done, with a larger emphasis on the survival aspect. World has enough of a backdrop and lore to provide a small narrative foundation, but leaves plenty of room to role play a bit and integrate yourself into the world; and in my opinion this is all best experienced when playing with friends. \n\nThe greatest example of this is how leveling up solo vs in a group plays out... Playing solo, the magazine and book system is entirely convoluted, and general skills are far to broad to level up in an enjoyable fashion. If you level up skills to build vehicles, you forgo skills dedicated to cooking, or tool crafting, etc. You're constantly selling yourself short, by design and not of your own fault. Enemy scaling is tied not only to leveling up, but also by how long you exist in the game world. So you can get to end game difficulty, and will still be missing very important skills which can make it a real struggle. \n\nThe game innately reinforces building an individual class, which makes much more sense when playing with a group. You can delegate which magazines and books go to certain classes amongst your group. You are now able to focus in on specific skills pertinent to your class, while your crew focuses on others, so that overall no one is missing out on other equally important skills. One is the chef, one is the mechanic, one is the engineer, etc. Going about the game as a group just feels like the intended way to play, and would prove to be true because it's much more fun to do so.",
-                  "truncated": false,
-                  "minutes_at_review": 7212
+                  "date": "2026-11-26",
+                  "review_text": "This game is the gold standard for zombie survival games to me. It honestly makes my top 5 of all open world survival crafting games. It's a smooth gameplay experience with very beginner friendly learning curves for all the systems. Building is snappy, if a LITTLE bit grindy at the final material upgrades. As it should be in my opinion. There is challenge to be had if you want it with all the ways you can edit and modify your personal gameplay experience. If this game LOOKED as good as something like Conan Exiles or Arc, it would be contending for GOAT status in it's genre IMO.",
+                  "truncated": false
                 }
               ]
             }
@@ -636,108 +573,67 @@
           "theme": "content",
           "claims": [
             {
-              "claim_id": "vet-d0d952",
-              "claim": "Reviewers report that updates over the years have removed items, altered core mechanics, and shifted the progression system to rely on finding books and magazines.",
+              "claim_id": "vet-65886d",
+              "claim": "Reviewers point out the presence of artificial intelligence generated icons or art within the game.",
               "citation_verdict": "negative",
               "citation_split": {
-                "positive": 1,
+                "positive": 0,
                 "negative": 2
               },
               "citations": [
                 {
-                  "recommendationid": "228354696",
-                  "hours_at_review": 408.0,
-                  "voted_up": true,
-                  "date": "2026-06-19",
-                  "review_text": "RECOMMENDED BUT NOT AT THIS PRICE\n\nI've been playing since the alpha days, which means I've experienced nearly the entire lifespan of the game. It's easily one of my favorite survival-crafting games, and there's a lot here to enjoy. However, it's hard to ignore some of the long-standing issues that have persisted for years.\n\nMy biggest frustration is the direction the developers have taken with certain design choices and their apparent lack of responsiveness to community feedback. There are problems that players have been asking to have addressed since alpha, yet many of them remain unresolved.\n\nThe UI is another major weakness. For a game that has been in development for this long, it feels outdated and lacks the level of customization that many players expect from a modern survival game.\n\nFinally, the progression system centered around finding books and magazines feels like a step backward. Having so much of your character's advancement tied to random loot drops can make progression feel more dependent on luck than on actual gameplay and effort.\n",
-                  "truncated": false,
-                  "minutes_at_review": 24480
-                },
-                {
-                  "recommendationid": "228292010",
-                  "hours_at_review": 782.8,
+                  "recommendationid": "242286138",
+                  "hours_at_review": 177.1,
+                  "minutes_at_review": 10623,
                   "voted_up": false,
-                  "date": "2026-06-18",
-                  "review_text": "782 hours played.\n\nI've been with this game since its early Early Access days, and that's exactly why this review hurts to write.\n\nThe biggest problem is that the game has gradually abandoned what made it unique in the first place.\n\nThe new skill progression system based on finding and reading books makes absolutely no sense. Instead of learning through experience, practice, or survival, your character becomes stronger because they happened to find the correct piece of literature. It feels artificial, gamey, and completely disconnected from the world.\n\nAt the same time, traders have become the center of the entire gameplay loop. Sure, giving them quests sounds useful on paper, but now you're constantly running errands just to unlock progression. Survival, resource management, inventory decisions, and the feeling of struggling through a hostile post-apocalyptic wasteland have all been pushed into the background.\n\nWhat used to be a survival sandbox now feels like a chain of mandatory tasks.\n\nOne of the things I loved most about the older versions was the freedom. You could go almost anywhere from the beginning. Some areas were more dangerous, some required better equipment or preparation, but the world was open to you. The game trusted you to make your own decisions.\n\nNow entire portions of content are locked behind masks, reputation requirements, unlock chains, and quest progression. Instead of exploring because you're curious, you're exploring because the game has finally granted you permission.\n\nThe result is a much more restrictive and arcade-like experience.\n\nEvery update seems to add another layer of artificial progression while removing the sense of freedom, danger, and discovery that originally made the game special.\n\nMaybe new players won't notice the difference. But after 782 hours, having watched the game evolve from its earliest versions, I can honestly say that I find it less engaging, less immersive, and significantly less enjoyable than it used to be.\n\n…",
-                  "truncated": true,
-                  "minutes_at_review": 46968
+                  "date": "2026-11-28",
+                  "review_text": "ai slop, multi-million dollar company can't afford to hire artists or at the very least use stock images. Every update is literally a 50/50 of being unplayable or being half-decent at best. Only really play for the nostalgia but would heavily deter new players from even touching this game.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "228481975",
-                  "hours_at_review": 829.3,
+                  "recommendationid": "242125943",
+                  "hours_at_review": 222.3,
+                  "minutes_at_review": 13336,
                   "voted_up": false,
-                  "date": "2026-06-21",
-                  "review_text": "besides the bugs, besides the everlasting feud between modders and the developers, and besides the endless unwanted game breaking updates that prevent us from keeping our work, and besides the removal of items we want and addition of crap. yeah it is ok. play fallout 4 that has a more stable game play......yeah I went there, bethesda has you beat guy, not a good look.",
-                  "truncated": false,
-                  "minutes_at_review": 49760
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "theme": "performance",
-          "claims": [
-            {
-              "claim_id": "vet-607f49",
-              "claim": "Reviewers highlight that the game features significant jank, bugs, and optimization issues.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 3,
-                "negative": 0
-              },
-              "citations": [
-                {
-                  "recommendationid": "228633192",
-                  "hours_at_review": 352.3,
-                  "voted_up": true,
-                  "date": "2026-06-23",
-                  "review_text": "There's a lot of bugs and bad optimization but overall, I still love this game a lot for how fun it is despite it's flaws",
-                  "truncated": false,
-                  "minutes_at_review": 21139
-                },
-                {
-                  "recommendationid": "228615150",
-                  "hours_at_review": 1816.5,
-                  "voted_up": true,
-                  "date": "2026-06-23",
-                  "review_text": "this game is janky but its fun jank with the right mods its a fairly decent game",
-                  "truncated": false,
-                  "minutes_at_review": 108987
-                },
-                {
-                  "recommendationid": "228538547",
-                  "hours_at_review": 1498.5,
-                  "voted_up": true,
-                  "date": "2026-06-22",
-                  "review_text": "1498 hours in, and I can confidently say 7 Days to Die is one of the most addictive survival games I’ve ever played.\n\nWhat keeps me coming back is the perfect mix of base building, looting, crafting, and that constant tension of the blood moon hordes. Few games capture that feeling of “just one more day” like this one does. Whether you’re reinforcing your base at the last second or scavenging a POI that goes sideways fast, it never really gets old.\n\nThe full release feels like the most complete version of the game so far. The visuals are cleaner, progression is more structured, and there’s a lot more polish compared to earlier builds. It still has its quirks here and there, but honestly, that’s part of the charm at this point.\n\nIt’s also one of the best co-op survival experiences out there. Playing with friends turns every horde night into chaos in the best way possible.\n\nIf you enjoy survival games with depth, creativity, and a bit of jank that somehow makes it better, this is absolutely worth your time.\n\n1498 hours later… and I’m still not done.",
-                  "truncated": false,
-                  "minutes_at_review": 89908
+                  "date": "2026-11-27",
+                  "review_text": "The game uses AI icons in game which is sad to see as I am a fan of the game and what it tries to do, but seeing AI art in this game especially without proper disclosure or claiming its only for limited time really sucks",
+                  "truncated": false
                 }
               ]
             }
           ]
         }
       ],
+      "single_points": [
+        {
+          "point_id": "one-67aa89d5",
+          "text": "One reviewer says the developers continue to change the game for the worse and in doing so break every save you have.",
+          "theme": "performance",
+          "citation": {
+            "recommendationid": "242655864",
+            "hours_at_review": 180.0,
+            "minutes_at_review": 10798,
+            "voted_up": false,
+            "date": "2026-11-29",
+            "review_text": "I started playing 7 days to die on ps3 when I was in high school. I could not play enough of it with either friends online or IRL couch co op.  I can say with complete confidence that I don't recommend what the game is now. Whether is be the thousands of changes made along the way or the lack of certain features from that state till now. It makes me sad to say but I don't I will ever play this game again. I can't really understand why the developers continue to change the game for the worse and in doing so break every save you have, but I can say I was happy to have played it before they decided to ruined it.",
+            "truncated": false
+          }
+        }
+      ],
       "sourcing": {
         "level": "baseline",
         "triggers": [],
-        "cited_reviews": 11,
+        "cited_reviews": 10,
         "cited_recommend": 8,
-        "divergence_p": 0.194,
+        "divergence_p": 0.624,
         "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
       }
     }
   ],
   "footer": {
     "pool_n": 1200,
-    "steam_total_reviews": 181551,
+    "steam_total_reviews": 184672,
     "cohort_count": 3,
     "basis": "pre-quota pool swept at ingestion (a sample of Steam, not a census)"
-  },
-  "art": {
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/251570/header.jpg?t=1785351975",
-    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/251570/capsule_231x87.jpg?t=1785351975",
-    "grid": "https://cdn2.steamgriddb.com/grid/9aeeadc118ff7a6797e7b28f39e8d4d1.png"
   }
 }

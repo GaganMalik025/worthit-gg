@@ -1,121 +1,128 @@
 {
   "appid": "990080",
   "game_name": "Hogwarts Legacy",
-  "generated_at": "2026-08-12T10:08:16Z",
+  "generated_at": "2026-11-30T02:37:07Z",
+  "claims_verified": true,
+  "art": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990080/a3cdc6f40d97df8ac993679c2dd1edeb5222421e/header.jpg?t=1778797474",
+    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990080/1b2e4eeed79dd06971492825a461bc5130bf7c28/capsule_231x87.jpg?t=1778797474",
+    "grid": "https://cdn2.steamgriddb.com/grid/43db2b7df1cff247f7efaa0e7e8d7e3c.png"
+  },
   "model": {
     "extraction": "gemini-3.5-flash-lite",
     "synthesis": "gemini-3.5-flash-lite"
   },
+  "cost": {
+    "model_calls": 1,
+    "basis": "gemini requests charged to this appid on this quota day, on the machine that generated it. equals this run's cost on a fresh CI runner; a same-day regeneration on a dev machine accumulates. pipeline diagnostic - never rendered."
+  },
   "verdict": {
     "word": "Wait",
-    "tagline": "Stunning castle details wrapped in repetitive tasks and performance hiccups.",
+    "tagline": "Magical halls and deep combat burdened by persistent technical flaws.",
     "for_you_if": [
-      "you want to explore a faithful castle recreation",
-      "you enjoy fast spell casting combat"
+      "you want an immersive castle to explore",
+      "you enjoy deep spell combat mechanics"
     ],
     "not_for_you_if": [
-      "you need stable frame rates on release hardware",
-      "you require an offline connection to play",
-      "you dislike repetitive open world checklist tasks"
+      "you cannot tolerate frequent crashes and stutter",
+      "you need stable performance on PC",
+      "you use a Nintendo controller"
     ]
   },
   "split_bar": [
     {
       "bucket": "refund_window",
       "label": "<2h refund window",
-      "pool_n": 24,
-      "pct_positive": 29.2,
-      "muted": true
+      "pool_n": 35,
+      "pct_positive": 54.3,
+      "muted": false
     },
     {
       "bucket": "early",
       "label": "2-20h",
-      "pool_n": 473,
-      "pct_positive": 85.6,
+      "pool_n": 488,
+      "pct_positive": 83.8,
       "muted": false
     },
     {
       "bucket": "mid",
       "label": "20-100h",
-      "pool_n": 595,
-      "pct_positive": 87.6,
+      "pool_n": 556,
+      "pct_positive": 85.8,
       "muted": false
     },
     {
       "bucket": "veteran",
       "label": "100h+",
-      "pool_n": 163,
-      "pct_positive": 87.7,
+      "pool_n": 121,
+      "pct_positive": 91.7,
       "muted": false
     }
   ],
-  "distortion_flags": [],
+  "distortion_flags": [
+    {
+      "flag_id": "cohort_divergence",
+      "type": "segmentation",
+      "direction": null,
+      "shape": "monotonic_increase",
+      "sentence": "Player sentiment becomes progressively more positive as play time increases past the initial hours.",
+      "evidence": {
+        "sequence": [
+          {
+            "cohort": "refund_window",
+            "label": "under 2 hours",
+            "pct_positive": 54.3,
+            "pool_n": 35
+          },
+          {
+            "cohort": "early",
+            "label": "2-20 hours",
+            "pct_positive": 83.8,
+            "pool_n": 488
+          },
+          {
+            "cohort": "mid",
+            "label": "20-100 hours",
+            "pct_positive": 85.8,
+            "pool_n": 556
+          },
+          {
+            "cohort": "veteran",
+            "label": "over 100 hours",
+            "pct_positive": 91.7,
+            "pool_n": 121
+          }
+        ],
+        "shape": "monotonic_increase",
+        "low_cohort": "refund_window",
+        "low_cohort_label": "under 2 hours",
+        "low_pct_positive": 54.3,
+        "low_pool_n": 35,
+        "high_cohort": "veteran",
+        "high_cohort_label": "over 100 hours",
+        "high_pct_positive": 91.7,
+        "high_pool_n": 121,
+        "gap_pts": 37.4
+      }
+    }
+  ],
   "cohorts": [
     {
       "bucket": "refund_window",
       "label": "<2h refund window",
       "hours_range": "under 2 hours",
-      "pool_n": 24,
-      "pct_positive": 29.2,
-      "muted": true,
-      "n_note": "n=19 - too few reviews to call",
-      "summary": null,
-      "themes": []
-    },
-    {
-      "bucket": "early",
-      "label": "2-20h",
-      "hours_range": "2-20 hours",
-      "pool_n": 473,
-      "pct_positive": 85.6,
+      "pool_n": 35,
+      "pct_positive": 54.3,
       "muted": false,
       "n_note": null,
-      "summary": "Players find the castle visually stunning but encounter empty open spaces, brief classes, technical crashes, and forced online connectivity.",
+      "summary": "Players encounter immediate technical instability at launch and controller mapping issues.",
       "themes": [
         {
-          "theme": "content",
+          "theme": "difficulty",
           "claims": [
             {
-              "claim_id": "ear-9b396e",
-              "claim": "Reviewers note that the game features a detailed, visually stunning recreation of Hogwarts castle and an open world that is enjoyable to explore.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 2,
-                "negative": 1
-              },
-              "citations": [
-                {
-                  "recommendationid": "232497636",
-                  "hours_at_review": 3.1,
-                  "voted_up": true,
-                  "date": "2026-08-10",
-                  "review_text": "Hogwarts Legacy is a visually stunning and immersive RPG that captures the magic of Hogwarts with breathtaking graphics, enchanting sound design, and engaging exploration, even if its storyline feels predictable at times.",
-                  "truncated": false,
-                  "minutes_at_review": 186
-                },
-                {
-                  "recommendationid": "232134726",
-                  "hours_at_review": 7.3,
-                  "voted_up": false,
-                  "date": "2026-08-05",
-                  "review_text": "I gave this game a try, but there isn't much positive I can say about it. The game feels like a single-player MMO, with an extremely generic main quest, boring side quests, and thousands of collectibles scattered across the world. None of the characters have any real charisma or personality, making it hard to care about them.\n\nThe protagonist is the generic \"chosen one\" who masters everything on the first attempt and excels at everything without effort. You attend Hogwarts, yet the classes themselves are reduced to short cutscenes, which completely misses the point of a game set at Hogwarts. They could have made the protagonist an Auror with amnesia, and the story would have made more sense.\n\nThe game is also very poorly optimized, although it remains playable. I don't recommend using upscaling, as it introduced visual artifacts and rendering issues that made the experience much worse. During my holidays I wanted to continue playing, but I couldn't even launch the game because of Denuvo. It's outrageous that a single-player game require a constant internet connection just to play and than game dev is crying about piracy. \n\nThe one aspect the game absolutely gets right is Hogwarts itself. The castle is beautiful, highly detailed, and a joy to explore. It's a shame, because with better optimization and actual story this could have been a great game. Instead, it feels like an empty shell made for die-hard Harry Potter fans.",
-                  "truncated": false,
-                  "minutes_at_review": 438
-                },
-                {
-                  "recommendationid": "225987338",
-                  "hours_at_review": 12.6,
-                  "voted_up": true,
-                  "date": "2026-05-20",
-                  "review_text": "Even after just 7 hours, Hogwarts Legacy already feels like a love letter to Harry Potter fans. Exploring Hogwarts, learning spells, and flying around the world is genuinely immersive. The castle itself is packed with detail and secrets that make you want to keep exploring. Combat is surprisingly fun and fluid too.\r\n\r\nThe story starts a bit slow, but once the world opens up, it becomes hard to stop playing. If you enjoy magic, exploration, and RPG progression, this game is definitely worth experiencing.",
-                  "truncated": false,
-                  "minutes_at_review": 757
-                }
-              ]
-            },
-            {
-              "claim_id": "ear-718752",
-              "claim": "Reviewers state that classes at Hogwarts are reduced to brief cutscenes rather than playable lessons.",
+              "claim_id": "ref-b3ba80",
+              "claim": "Reviewers report that using a Nintendo controller results in missing icons or difficult-to-read control prompts.",
               "citation_verdict": "negative",
               "citation_split": {
                 "positive": 0,
@@ -123,98 +130,22 @@
               },
               "citations": [
                 {
-                  "recommendationid": "232134726",
-                  "hours_at_review": 7.3,
+                  "recommendationid": "240479289",
+                  "hours_at_review": 0.5,
+                  "minutes_at_review": 30,
                   "voted_up": false,
-                  "date": "2026-08-05",
-                  "review_text": "I gave this game a try, but there isn't much positive I can say about it. The game feels like a single-player MMO, with an extremely generic main quest, boring side quests, and thousands of collectibles scattered across the world. None of the characters have any real charisma or personality, making it hard to care about them.\n\nThe protagonist is the generic \"chosen one\" who masters everything on the first attempt and excels at everything without effort. You attend Hogwarts, yet the classes themselves are reduced to short cutscenes, which completely misses the point of a game set at Hogwarts. They could have made the protagonist an Auror with amnesia, and the story would have made more sense.\n\nThe game is also very poorly optimized, although it remains playable. I don't recommend using upscaling, as it introduced visual artifacts and rendering issues that made the experience much worse. During my holidays I wanted to continue playing, but I couldn't even launch the game because of Denuvo. It's outrageous that a single-player game require a constant internet connection just to play and than game dev is crying about piracy. \n\nThe one aspect the game absolutely gets right is Hogwarts itself. The castle is beautiful, highly detailed, and a joy to explore. It's a shame, because with better optimization and actual story this could have been a great game. Instead, it feels like an empty shell made for die-hard Harry Potter fans.",
-                  "truncated": false,
-                  "minutes_at_review": 438
+                  "date": "2026-11-18",
+                  "review_text": "controls need serious work. I have a pc w/ a nintendo switch controller. Controlls are difficult to read when teaching on the switch and the minimum sensitivity is sickeningly high. Can't believe I played this game 3 years after release and these issues aren't fixed by now...",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "227019582",
-                  "hours_at_review": 10.3,
+                  "recommendationid": "240289897",
+                  "hours_at_review": 1.7,
+                  "minutes_at_review": 101,
                   "voted_up": false,
-                  "date": "2026-06-02",
-                  "review_text": ">game is called Hogwarts Legacy\n>game barely takes place at Hogwarts\nYou only spend 2 hours in the beginning with classes at Hogwarts, then the rest of the game turns into Ubisoft open world checklist slop. BORING!",
-                  "truncated": false,
-                  "minutes_at_review": 616
-                }
-              ]
-            },
-            {
-              "claim_id": "ear-625816",
-              "claim": "Reviewers report that the open world outside of the castle feels empty, lifeless, and filled with repetitive checklist tasks.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 3
-              },
-              "citations": [
-                {
-                  "recommendationid": "232217505",
-                  "hours_at_review": 18.0,
-                  "voted_up": false,
-                  "date": "2026-08-06",
-                  "review_text": "2/10 Good graph, empty world, story can't hold.",
-                  "truncated": false,
-                  "minutes_at_review": 1080
-                },
-                {
-                  "recommendationid": "231848382",
-                  "hours_at_review": 10.6,
-                  "voted_up": false,
-                  "date": "2026-08-01",
-                  "review_text": "Man this game is so \"ok\" and mild, the graphics and ambient and the sights are really pretty and nice, the combat even feels different, albeit limiting to 4 spells set at a time is annoying. The Main story seems interesting but everything else feels so lifeless, for such a magical world having generic NPC dialogue, quests and tedious boring things to do before getting a spell sure feels like a lot of filler and nothing.",
-                  "truncated": false,
-                  "minutes_at_review": 637
-                },
-                {
-                  "recommendationid": "227019582",
-                  "hours_at_review": 10.3,
-                  "voted_up": false,
-                  "date": "2026-06-02",
-                  "review_text": ">game is called Hogwarts Legacy\n>game barely takes place at Hogwarts\nYou only spend 2 hours in the beginning with classes at Hogwarts, then the rest of the game turns into Ubisoft open world checklist slop. BORING!",
-                  "truncated": false,
-                  "minutes_at_review": 616
-                }
-              ]
-            },
-            {
-              "claim_id": "ear-28665e",
-              "claim": "Reviewers find the main story and side quests generic and lacking in emotional depth.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 3
-              },
-              "citations": [
-                {
-                  "recommendationid": "232134726",
-                  "hours_at_review": 7.3,
-                  "voted_up": false,
-                  "date": "2026-08-05",
-                  "review_text": "I gave this game a try, but there isn't much positive I can say about it. The game feels like a single-player MMO, with an extremely generic main quest, boring side quests, and thousands of collectibles scattered across the world. None of the characters have any real charisma or personality, making it hard to care about them.\n\nThe protagonist is the generic \"chosen one\" who masters everything on the first attempt and excels at everything without effort. You attend Hogwarts, yet the classes themselves are reduced to short cutscenes, which completely misses the point of a game set at Hogwarts. They could have made the protagonist an Auror with amnesia, and the story would have made more sense.\n\nThe game is also very poorly optimized, although it remains playable. I don't recommend using upscaling, as it introduced visual artifacts and rendering issues that made the experience much worse. During my holidays I wanted to continue playing, but I couldn't even launch the game because of Denuvo. It's outrageous that a single-player game require a constant internet connection just to play and than game dev is crying about piracy. \n\nThe one aspect the game absolutely gets right is Hogwarts itself. The castle is beautiful, highly detailed, and a joy to explore. It's a shame, because with better optimization and actual story this could have been a great game. Instead, it feels like an empty shell made for die-hard Harry Potter fans.",
-                  "truncated": false,
-                  "minutes_at_review": 438
-                },
-                {
-                  "recommendationid": "227454197",
-                  "hours_at_review": 12.4,
-                  "voted_up": false,
-                  "date": "2026-06-08",
-                  "review_text": "once the magic of exploring the wizard world of hogwarts wears off the game becomes quite boring. The characters seem nice at first but there is little depth to most of them. Get this game on sale is you can just for the nostalgia but that is really all there is to enjoy. Definitely feels like a game made for \"modern audiences\"",
-                  "truncated": false,
-                  "minutes_at_review": 742
-                },
-                {
-                  "recommendationid": "225296641",
-                  "hours_at_review": 2.4,
-                  "voted_up": false,
-                  "date": "2026-05-11",
-                  "review_text": "Rarely in my life have I had this little fun playing a game. The gameplay was unimaginative, boring, ridiculously easy, incredibly tedious, the map was beautiful but absolutely awful to traverse, the characters were forgettable, the story was uninteresting, the dialogue was horrible. I hated every second of it.",
-                  "truncated": false,
-                  "minutes_at_review": 142
+                  "date": "2026-11-15",
+                  "review_text": "I spent two days trying to make it work with Nintendo Pro Controller. The icons are missing.  I can not play the game. Only game that has issues with it.",
+                  "truncated": false
                 }
               ]
             }
@@ -224,46 +155,136 @@
           "theme": "performance",
           "claims": [
             {
-              "claim_id": "ear-22c25a",
-              "claim": "Reviewers experience performance issues on PC, including lag, heavy frame rate drops, and stutters.",
+              "claim_id": "ref-eb451e",
+              "claim": "Reviewers experience technical instability at launch, including crashes during the intro or while loading shaders.",
               "citation_verdict": "negative",
               "citation_split": {
                 "positive": 0,
-                "negative": 3
+                "negative": 2
               },
               "citations": [
                 {
-                  "recommendationid": "232582380",
-                  "hours_at_review": 3.0,
+                  "recommendationid": "238769259",
+                  "hours_at_review": 1.6,
+                  "minutes_at_review": 93,
                   "voted_up": false,
-                  "date": "2026-08-11",
-                  "review_text": "After the meat-whatever village, the game lags so much I can't play anymore, too bad I played more than 2hours so I can't refund. Please do not buy this game.",
-                  "truncated": false,
-                  "minutes_at_review": 178
+                  "date": "2026-10-28",
+                  "review_text": "Crashed 3 times in the intro. Refunded",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "232389101",
-                  "hours_at_review": 2.5,
+                  "recommendationid": "238024449",
+                  "hours_at_review": 0.2,
+                  "minutes_at_review": 10,
                   "voted_up": false,
-                  "date": "2026-08-09",
-                  "review_text": "performance is so bad, the stuttering and camera makes your head hurt, big halls and then short hall, you are running at 120 fps and then drop to 30. it's really bad. if you can play it on console i heard optimization is better there.",
-                  "truncated": false,
-                  "minutes_at_review": 149
+                  "date": "2026-10-18",
+                  "review_text": "I did not even make it to the main menu. It keeps crashing at loading the shaders.\n\nTried the current fixes, including completely deleting and reinstalling the game, delete Local folders or files etc. but nothing works. Not even to the menu of the game. \n\nUnplayable. Refund requested.",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "single_points": [
+        {
+          "point_id": "one-f593e890",
+          "text": "One reviewer says the game crashed three times in the intro.",
+          "theme": "performance",
+          "citation": {
+            "recommendationid": "238769259",
+            "hours_at_review": 1.6,
+            "minutes_at_review": 93,
+            "voted_up": false,
+            "date": "2026-10-28",
+            "review_text": "Crashed 3 times in the intro. Refunded",
+            "truncated": false
+          }
+        }
+      ],
+      "sourcing": {
+        "level": "escalated",
+        "triggers": [
+          "thin"
+        ],
+        "cited_reviews": 4,
+        "cited_recommend": 0,
+        "divergence_p": 0.0436,
+        "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
+      }
+    },
+    {
+      "bucket": "early",
+      "label": "2-20h",
+      "hours_range": "2-20 hours",
+      "pool_n": 488,
+      "pct_positive": 83.8,
+      "muted": false,
+      "n_note": null,
+      "summary": "Early playtime brings severe performance issues, stuttering, setting resets, and save rollbacks.",
+      "themes": [
+        {
+          "theme": "performance",
+          "claims": [
+            {
+              "claim_id": "ear-35d674",
+              "claim": "Reviewers report severe performance issues and traversal stutter on PC.",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 0,
+                "negative": 5
+              },
+              "citations": [
+                {
+                  "recommendationid": "240808300",
+                  "hours_at_review": 3.8,
+                  "minutes_at_review": 229,
+                  "voted_up": false,
+                  "date": "2026-11-22",
+                  "review_text": "Terrible traversal stutter. Thought it was shader caching stutter, but nope. Even with SCSKiller it still stutters in certain areas (courtyard, traveling to Hogsmead).",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "227699150",
-                  "hours_at_review": 14.7,
+                  "recommendationid": "240668960",
+                  "hours_at_review": 16.3,
+                  "minutes_at_review": 978,
                   "voted_up": false,
-                  "date": "2026-06-11",
-                  "review_text": "Gameplay and story are fine, its just this game doesn't run really well, sometimes borderline unplayable. Known problems I have are fps(even on lower settings), ui breaking, stutters, lag spike, part of the map becoming no texture.",
-                  "truncated": false,
-                  "minutes_at_review": 882
+                  "date": "2026-11-20",
+                  "review_text": "Unacceptably terrible PC port. Stuttering and framerate issues make this game unplayable years after launch, forcing you to try and fix the problem through third party software and screwing around with your BIOs. The game defaults back to whatever the graphic benchmark is every time you restart, leading to negative feedback loop because it keeps turning ray tracing on and when I turn it off, it doesn't apply without restarting. But when I restart, it turns ray tracing back on. Nothing worked, frames drop to single digits and non-stop graphical bugs immediately upon booting the game up.\r\nThe \"hours played\" for me is also misleading. I only played maybe two hours before the memory leak and stuttering issues where non-stop. The hours played is inflated because quitting the game doesn't actually stop the game from running, so you have to force stop it in the steam UI. \r\n\r\nAwful.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240582653",
+                  "hours_at_review": 5.5,
+                  "minutes_at_review": 330,
+                  "voted_up": false,
+                  "date": "2026-11-19",
+                  "review_text": "sutters on every pc  no matter what settings wtf what even devs doing still no fix?",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240524774",
+                  "hours_at_review": 3.3,
+                  "minutes_at_review": 200,
+                  "voted_up": false,
+                  "date": "2026-11-18",
+                  "review_text": "After all these years still plagued by the stutters and performance issues not only on my desktop not the newest but not a potato PC, also in my 50 series laptop, this is unacceptable.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "239912596",
+                  "hours_at_review": 3.8,
+                  "minutes_at_review": 227,
+                  "voted_up": false,
+                  "date": "2026-11-11",
+                  "review_text": "The game runs like shit and is very poorly optimized. i've played far more demanding games on my laptop and they run pretty well. This however is a disaster.",
+                  "truncated": false
                 }
               ]
             },
             {
-              "claim_id": "ear-5175cf",
-              "claim": "Reviewers report that the game crashes during the shader preparation phase on PC.",
+              "claim_id": "ear-e1ff73",
+              "claim": "Reviewers note that settings revert or do not apply correctly after restarting the game.",
               "citation_verdict": "negative",
               "citation_split": {
                 "positive": 0,
@@ -271,33 +292,28 @@
               },
               "citations": [
                 {
-                  "recommendationid": "232198730",
-                  "hours_at_review": 18.1,
+                  "recommendationid": "240769884",
+                  "hours_at_review": 13.2,
+                  "minutes_at_review": 789,
                   "voted_up": false,
-                  "date": "2026-08-06",
-                  "review_text": "I enjoy the game but it is so poorly optimized for PC that it crashes constantly. Very annoying.",
-                  "truncated": false,
-                  "minutes_at_review": 1085
+                  "date": "2026-11-22",
+                  "review_text": "I've never had more technical difficulties with a game than with this one. I really wanted to like this but there are so many things preventing me from doing so that I just can't be bothered anymore. And I know it won't be fixed since the game has been out for some time and they are already working on sequel.\r\n\r\n-Fog is almost everywhere, including castle. It makes everything look washed out and bland. You can't turn off the fog, unless you do it manually by editing the engine.ini\r\n-Settings keep reverting randomly after restarting the game\r\n-Blinding lights inside caves, apparently it has something to do with ray tracing\r\n-My save got rolled back (this is my breaking point) for no apparent reason even after I've saved manually\r\n-I've had shaders redownload like 5 times after opening the game\r\n-I've also had some problems with HDR way back, I don't remember what exactly it was, but it was so bad that I didn't even dare to turn on HDR the second time I've played\r\n\r\nAbsolute technical disaster.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "227139581",
-                  "hours_at_review": 7.3,
+                  "recommendationid": "240668960",
+                  "hours_at_review": 16.3,
+                  "minutes_at_review": 978,
                   "voted_up": false,
-                  "date": "2026-06-04",
-                  "review_text": "The state of this game is not just pathetic, its an INSULT to anyone who had the misfortune of paying for this.\n\nFor context, I first played Hogwarts Legacy on the Series S, and there it ran like a charm and looked the part too, so I ask you, how with my PC being at least twice as powerful and the game having 3 years to 'fix', does it STILL run like this?!\nIm sorry, did Port Key games not get enough billions of dollars to justify ♥♥♥♥♥♥♥♥ TRYING???\n\nThis joke of software has crashed on me more times than any Bethesda game ive ever played, ive already needed to edit the damn file setting in the Player config folder, simply to get this to run!\nYet AGAIN today when I decided to try and play (emphasis on TRY), HL decided to \"prepare shaders\" and once again crash 10% of the way! Im so ♥♥♥♥♥♥♥♥ over this.\n\nThe state of this release on PC is such a blatant insult to the PC gaming community that it genuinely feels personal!\nThe sheer fact this title made over $2 BILLION yet they clearly didnt give half a damn to even fix the PC port is INSANE!!!\n\nIf it isnt clear by now, I dont recommend you waste your money on this game, Port Key clearly didnt either!\n\nFor Context: \nNever in all my years playing on PC have I felt such frustration at the sheer lack of effort a studio has put into the state of their release, and thats coming from someone who loved Fallout and The Elder Scrolls!\nPerhaps I wouldnt be so mad if the game itself was as bad as this port, but no. HL is a solid 8/10, yet this PC port is so horrid, it brings the whole score down to 3/10 and thats being generous! \n\nScore:\nWorld Design: 10/10\nAudio and immersion: 9/10\nCharacter and story: 8/10\nPacing: 6/10\nPerformance and Optimization: -9/10\n\nFinal rating: 3/10\n\nId say do better Port Key, but youve clearly had enough years to prove you dont care!\n\n\n",
-                  "truncated": false,
-                  "minutes_at_review": 439
+                  "date": "2026-11-20",
+                  "review_text": "Unacceptably terrible PC port. Stuttering and framerate issues make this game unplayable years after launch, forcing you to try and fix the problem through third party software and screwing around with your BIOs. The game defaults back to whatever the graphic benchmark is every time you restart, leading to negative feedback loop because it keeps turning ray tracing on and when I turn it off, it doesn't apply without restarting. But when I restart, it turns ray tracing back on. Nothing worked, frames drop to single digits and non-stop graphical bugs immediately upon booting the game up.\r\nThe \"hours played\" for me is also misleading. I only played maybe two hours before the memory leak and stuttering issues where non-stop. The hours played is inflated because quitting the game doesn't actually stop the game from running, so you have to force stop it in the steam UI. \r\n\r\nAwful.",
+                  "truncated": false
                 }
               ]
-            }
-          ]
-        },
-        {
-          "theme": "access",
-          "claims": [
+            },
             {
-              "claim_id": "ear-78b74c",
-              "claim": "Reviewers state that the game requires an internet connection to play due to Denuvo.",
+              "claim_id": "ear-752f8f",
+              "claim": "Reviewers describe save files rolling back or failing to save progress properly.",
               "citation_verdict": "negative",
               "citation_split": {
                 "positive": 0,
@@ -305,26 +321,42 @@
               },
               "citations": [
                 {
-                  "recommendationid": "232134726",
-                  "hours_at_review": 7.3,
+                  "recommendationid": "240858097",
+                  "hours_at_review": 3.1,
+                  "minutes_at_review": 186,
                   "voted_up": false,
-                  "date": "2026-08-05",
-                  "review_text": "I gave this game a try, but there isn't much positive I can say about it. The game feels like a single-player MMO, with an extremely generic main quest, boring side quests, and thousands of collectibles scattered across the world. None of the characters have any real charisma or personality, making it hard to care about them.\n\nThe protagonist is the generic \"chosen one\" who masters everything on the first attempt and excels at everything without effort. You attend Hogwarts, yet the classes themselves are reduced to short cutscenes, which completely misses the point of a game set at Hogwarts. They could have made the protagonist an Auror with amnesia, and the story would have made more sense.\n\nThe game is also very poorly optimized, although it remains playable. I don't recommend using upscaling, as it introduced visual artifacts and rendering issues that made the experience much worse. During my holidays I wanted to continue playing, but I couldn't even launch the game because of Denuvo. It's outrageous that a single-player game require a constant internet connection just to play and than game dev is crying about piracy. \n\nThe one aspect the game absolutely gets right is Hogwarts itself. The castle is beautiful, highly detailed, and a joy to explore. It's a shame, because with better optimization and actual story this could have been a great game. Instead, it feels like an empty shell made for die-hard Harry Potter fans.",
-                  "truncated": false,
-                  "minutes_at_review": 438
+                  "date": "2026-11-23",
+                  "review_text": "It doesnt ever let me save so i just end up back at where i was thirty minutes ago  i am sick of this and i will not be playinfg again",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "227139581",
-                  "hours_at_review": 7.3,
+                  "recommendationid": "240769884",
+                  "hours_at_review": 13.2,
+                  "minutes_at_review": 789,
                   "voted_up": false,
-                  "date": "2026-06-04",
-                  "review_text": "The state of this game is not just pathetic, its an INSULT to anyone who had the misfortune of paying for this.\n\nFor context, I first played Hogwarts Legacy on the Series S, and there it ran like a charm and looked the part too, so I ask you, how with my PC being at least twice as powerful and the game having 3 years to 'fix', does it STILL run like this?!\nIm sorry, did Port Key games not get enough billions of dollars to justify ♥♥♥♥♥♥♥♥ TRYING???\n\nThis joke of software has crashed on me more times than any Bethesda game ive ever played, ive already needed to edit the damn file setting in the Player config folder, simply to get this to run!\nYet AGAIN today when I decided to try and play (emphasis on TRY), HL decided to \"prepare shaders\" and once again crash 10% of the way! Im so ♥♥♥♥♥♥♥♥ over this.\n\nThe state of this release on PC is such a blatant insult to the PC gaming community that it genuinely feels personal!\nThe sheer fact this title made over $2 BILLION yet they clearly didnt give half a damn to even fix the PC port is INSANE!!!\n\nIf it isnt clear by now, I dont recommend you waste your money on this game, Port Key clearly didnt either!\n\nFor Context: \nNever in all my years playing on PC have I felt such frustration at the sheer lack of effort a studio has put into the state of their release, and thats coming from someone who loved Fallout and The Elder Scrolls!\nPerhaps I wouldnt be so mad if the game itself was as bad as this port, but no. HL is a solid 8/10, yet this PC port is so horrid, it brings the whole score down to 3/10 and thats being generous! \n\nScore:\nWorld Design: 10/10\nAudio and immersion: 9/10\nCharacter and story: 8/10\nPacing: 6/10\nPerformance and Optimization: -9/10\n\nFinal rating: 3/10\n\nId say do better Port Key, but youve clearly had enough years to prove you dont care!\n\n\n",
-                  "truncated": false,
-                  "minutes_at_review": 439
+                  "date": "2026-11-22",
+                  "review_text": "I've never had more technical difficulties with a game than with this one. I really wanted to like this but there are so many things preventing me from doing so that I just can't be bothered anymore. And I know it won't be fixed since the game has been out for some time and they are already working on sequel.\r\n\r\n-Fog is almost everywhere, including castle. It makes everything look washed out and bland. You can't turn off the fog, unless you do it manually by editing the engine.ini\r\n-Settings keep reverting randomly after restarting the game\r\n-Blinding lights inside caves, apparently it has something to do with ray tracing\r\n-My save got rolled back (this is my breaking point) for no apparent reason even after I've saved manually\r\n-I've had shaders redownload like 5 times after opening the game\r\n-I've also had some problems with HDR way back, I don't remember what exactly it was, but it was so bad that I didn't even dare to turn on HDR the second time I've played\r\n\r\nAbsolute technical disaster.",
+                  "truncated": false
                 }
               ]
             }
           ]
+        }
+      ],
+      "single_points": [
+        {
+          "point_id": "one-c0af7953",
+          "text": "One reviewer says the game freezes every ten minutes.",
+          "theme": "performance",
+          "citation": {
+            "recommendationid": "240243775",
+            "hours_at_review": 6.3,
+            "minutes_at_review": 379,
+            "voted_up": false,
+            "date": "2026-11-15",
+            "review_text": "would love to play the game but it freezes ever 10 min, ive adjusted the settings updated my drivers and graphics, and changed settings in the game",
+            "truncated": false
+          }
         }
       ],
       "sourcing": {
@@ -332,9 +364,9 @@
         "triggers": [
           "divergent"
         ],
-        "cited_reviews": 13,
-        "cited_recommend": 2,
-        "divergence_p": 3.24e-08,
+        "cited_reviews": 7,
+        "cited_recommend": 0,
+        "divergence_p": 2.93e-06,
         "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
       }
     },
@@ -342,213 +374,18 @@
       "bucket": "mid",
       "label": "20-100h",
       "hours_range": "20-100 hours",
-      "pool_n": 595,
-      "pct_positive": 87.6,
+      "pool_n": 556,
+      "pct_positive": 85.8,
       "muted": false,
       "n_note": null,
-      "summary": "Reviewers enjoy the combat and atmosphere while noting repetitive side activities, missing sports features, and performance stutters.",
+      "summary": "Progress reveals enjoyable combat alongside repetitive open-world activities and frequent crashing.",
       "themes": [
         {
           "theme": "content",
           "claims": [
             {
-              "claim_id": "mid-9990a5",
-              "claim": "Reviewers note that the open world features repetitive side activities and collectibles such as Merlin Trials.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 4,
-                "negative": 0
-              },
-              "citations": [
-                {
-                  "recommendationid": "232585725",
-                  "hours_at_review": 35.0,
-                  "voted_up": true,
-                  "date": "2026-08-11",
-                  "review_text": "**⭐⭐⭐⭐⭐ 10/10 — A dream come true for every Harry Potter fan**\n\nAs a lifelong Harry Potter fan, Hogwarts Legacy is honestly one of those games I never wanted to end.\n\nWalking through Hogwarts for the first time was something I will never forget. Seeing the castle, exploring the classrooms, discovering secret passages and simply wandering around the grounds felt incredibly magical.\n\nThis isn't just a game that uses the Harry Potter name.\n\nIt actually makes you **feel like you are part of that world.**\n\nThe attention to detail is amazing. Every corridor, painting, library and little corner of Hogwarts feels like someone genuinely cared about bringing the world to life.\n\nAnd then there is the music.\n\nSometimes I would stop playing just to listen and look around.\n\nFlying over the Hogwarts grounds on a broomstick, exploring Hogsmeade, discovering new locations and learning spells gave me that same feeling I had when I first watched the movies as a kid.\n\nOf course, the game isn't perfect. Some side activities can become repetitive, and there are moments where the open world feels a little too game-like.\n\nBut honestly?\n\nI didn't care.\n\nBecause every time I returned to Hogwarts, I felt like I was coming home.\n\n**10/10.**\n\nIf you grew up loving Harry Potter, play this game.\n\nTurn the lights down, put on headphones, and take your time exploring.\n\nFor a few hours, you won't just be playing a game.\n\n**You'll be going back to Hogwarts.** 🪄\n",
-                  "truncated": false,
-                  "minutes_at_review": 2101
-                },
-                {
-                  "recommendationid": "232491021",
-                  "hours_at_review": 90.4,
-                  "voted_up": true,
-                  "date": "2026-08-10",
-                  "review_text": "If you are a fan of Harry Potter, you will like this game. I loved it. It's an absolutely blast fighting with spells and exploring the wizarding world. The devs did a great job of giving you just enough Harry Potter references to make you love it, while not directly linking the game with the books/movies. The graphics are great, quests are interesting, flying on a broom is AWESOME, and fights are so fun. I wish there were a few more character relationships, but the few there are take a long time to progress and are worth the time and effort. The only downside to this game is that it gets VERY repetitive. I got tired of doing a million treasure dungeon dives and a million merlin trials. But with all of the things I did love, it made these annoyance less of an issue. I would give it overall a 9/10.",
-                  "truncated": false,
-                  "minutes_at_review": 5422
-                },
-                {
-                  "recommendationid": "232184349",
-                  "hours_at_review": 77.3,
-                  "voted_up": true,
-                  "date": "2026-08-06",
-                  "review_text": "The game is absolutely gorgeous and delivers what it promises with all the spells,magical creatures,the dark forest,Hogsmeade etc.You get 1 Unique mission for each house.\nThere are only some things that i find very disappointing-\n1-When you explore the different towns outside of Hogwarts Castle, there is a set number of repetitive filler tasks that makes the game feel boring and breaks immersion. Out of all these tasks, the Merlin Trials are the most annoying, especially since you have to complete hundreds of them if you want to 100% the game.\n2-There is no quidditch game, i mean this is a Harry Potter game with NO QUIDDITCH! this was the most disappointing thing in this game. I hope this gets clarified if the game gets sequels.\n3-The side quest that Sebastian gives you feels better than the main storyline, though the main storyline is not bad by any means.\n4-For a game like this and other hogwarts(Harry Potter) games that i have played the hogwarts castle had a few no. of mysteries(excluding the repetitive ones where you need to cast a specific spell to reveal a collectible) to solve.\nOverall the game is worth it.",
-                  "truncated": false,
-                  "minutes_at_review": 4639
-                },
-                {
-                  "recommendationid": "225187691",
-                  "hours_at_review": 76.9,
-                  "voted_up": true,
-                  "date": "2026-05-10",
-                  "review_text": "[b] As a Harry Potter fan, this is an absolute masterpiece. [/b] This game is so addictive; once you're in, you forget about the time. I loved exploring Hogwarts; some of the details are crazy. I got completely lost in it. \r\n\r\n[b] The story is awesome, [/b] but with the main story, they could have done better with Sebastian. Some of the side quests are really good and interesting, but some things are way too repetitive, like the Merlin Trials. There are a lot of trials; it just feels like they are right next to each other. \r\n\r\n[b] Combat System is really good; [/b] it's satisfying doing combos of spells and boom-bamming enemies. Also, the most creepy thing in the game for me was that quest when you buy your own shop in Hogsmeade. Holy Guacamole, it keeps giving me chills while doing it. It was like I'm playing a horror game; that was thrilling and scary. \r\n\r\n[i] I hope in the next game they improve some things like optimizing the game, etc., for a smoother game. experience. [/i]",
-                  "truncated": false,
-                  "minutes_at_review": 4613
-                }
-              ]
-            },
-            {
-              "claim_id": "mid-7c5520",
-              "claim": "Reviewers report that casting Unforgivable Curses in front of professors or characters carries no meaningful consequences or reactions.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 2,
-                "negative": 1
-              },
-              "citations": [
-                {
-                  "recommendationid": "232483448",
-                  "hours_at_review": 67.1,
-                  "voted_up": true,
-                  "date": "2026-08-10",
-                  "review_text": "Hogwarts Legacy is an awesome and cozy game overall that delivers the ultimate wizarding school fantasy.\n\nHowever, the story logic gets a little bit weird at times. You can literally cast Unforgivable Spells right in front of Hogwarts professors with zero consequences, even just a few minutes after being strictly told never to use them.\n\nWhile exploring Hogwarts castle is magical, the outer open world is even worse than traditional Ubisoft open worlds. It gets bogged down by the same repetitive points of interest scattered across the map, with the only content truly worthy of your time being the unique puzzles.",
-                  "truncated": false,
-                  "minutes_at_review": 4027
-                },
-                {
-                  "recommendationid": "227474083",
-                  "hours_at_review": 30.9,
-                  "voted_up": true,
-                  "date": "2026-06-08",
-                  "review_text": "Hogwarts Professors: \"The Unforgivable Curses are an absolute abomination and using them will result in immediate expulsion!\"\nAlso me: Levitating a poacher into the air, freezing them solid, and then shattering them into a thousand pieces with Diffindo before heading to Herbology class.\nYou do not even need to be a die hard Harry Potter fan to appreciate what an absolute achievement this game is. Though if you did grow up with the books or movies walking into the Great Hall or seeing the common rooms for the first time will genuinely give you goosebumps. It captures the pure magic of the universe in a way no game before it has ever managed.\n\nThe developers clearly poured an immense amount of love and reverence into designing the environment. The castle itself is a masterpiece, it's absolutely packed with moving portraits, hidden rooms and secrets! I spent my first several hours just wandering the corridors and taking in the atmosphere. Hogsmeade feels equally alive, bustling with chatter and backed by a phenomenal soundtrack that perfectly echoes the whimsical energy of the films.\n\nThe open world is vast and visually stunning and getting around is a blast. The broom controls are incredibly smooth and snappy to the point where flying mounts feel almost entirely redundant because the broom is just so much faster to mount and dismount.\n\n\nWhere the game unexpectedly excels is the spellcasting sandbox, the combat is fast, fluid and surprisingly deep. Stringing together combos like pulling an enemy close with Accio, lighting them on fire with Incendio and blasting them off a cliff with Depulso never gets old honestly. You also have access to potions and combat plants like the Chinese Chomping Cabbages (which are essentially 50% vegetable and 50% teeth) that can tear through encounters for you.\n\nThe game leans heavily into making you a one-wizard army. It’s definitely more of a beautiful relaxing journey than a brutal mountain climb; the game is very generous with its dodg…",
-                  "truncated": true,
-                  "minutes_at_review": 1851
-                },
-                {
-                  "recommendationid": "227143618",
-                  "hours_at_review": 33.3,
-                  "voted_up": false,
-                  "date": "2026-06-04",
-                  "review_text": "The story is meh, the character are almost all meh. Why so linear? Why a story so boring and obvious? The only great part is the castle, where you really feel in the HP world. A part from that and the spells (super satisfying), is pretty boring. Also, the unforgivable spells have no consequences,  so unforgivable for who? Nobody reacts a part for some comments in the background.",
-                  "truncated": false,
-                  "minutes_at_review": 2000
-                }
-              ]
-            },
-            {
-              "claim_id": "mid-eb3aa4",
-              "claim": "Reviewers state that the game lacks the Quidditch sport despite being set in the Wizarding World.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 2,
-                "negative": 0
-              },
-              "citations": [
-                {
-                  "recommendationid": "232444200",
-                  "hours_at_review": 87.0,
-                  "voted_up": true,
-                  "date": "2026-08-09",
-                  "review_text": "An enjoyable experience in the Harry Potter world but it sucks that there's no quidditch.",
-                  "truncated": false,
-                  "minutes_at_review": 5219
-                },
-                {
-                  "recommendationid": "232184349",
-                  "hours_at_review": 77.3,
-                  "voted_up": true,
-                  "date": "2026-08-06",
-                  "review_text": "The game is absolutely gorgeous and delivers what it promises with all the spells,magical creatures,the dark forest,Hogsmeade etc.You get 1 Unique mission for each house.\nThere are only some things that i find very disappointing-\n1-When you explore the different towns outside of Hogwarts Castle, there is a set number of repetitive filler tasks that makes the game feel boring and breaks immersion. Out of all these tasks, the Merlin Trials are the most annoying, especially since you have to complete hundreds of them if you want to 100% the game.\n2-There is no quidditch game, i mean this is a Harry Potter game with NO QUIDDITCH! this was the most disappointing thing in this game. I hope this gets clarified if the game gets sequels.\n3-The side quest that Sebastian gives you feels better than the main storyline, though the main storyline is not bad by any means.\n4-For a game like this and other hogwarts(Harry Potter) games that i have played the hogwarts castle had a few no. of mysteries(excluding the repetitive ones where you need to cast a specific spell to reveal a collectible) to solve.\nOverall the game is worth it.",
-                  "truncated": false,
-                  "minutes_at_review": 4639
-                }
-              ]
-            },
-            {
-              "claim_id": "mid-00ae46",
-              "claim": "Reviewers praise the detailed design and atmosphere of Hogwarts castle and Hogsmeade.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 2,
-                "negative": 0
-              },
-              "citations": [
-                {
-                  "recommendationid": "226338948",
-                  "hours_at_review": 88.5,
-                  "voted_up": true,
-                  "date": "2026-05-24",
-                  "review_text": "It’s hard for me to say whether I recommend it or not. Ultimately, let’s say I do, though the game has plenty of issues.\n\nPros:\n- This game is an absolute treat for Potterheads. Hogwarts and Hogsmeade look simply fantastic. There are little details and nods to the series everywhere.\n- The combat is quite engaging and enjoyable. In my opinion, the PC version could be a bit better optimized for keyboard and mouse.\n- Some of the side and main storylines are quite interesting. In my opinion first half of the game is way more charming with attending classes etc.\n\nCons:\n- [i]Revelio, Revelio, Revelio, Revelio[/i]. If players needs to constantly use some kind of special sight your exploration sucks. Period.\n- Absolutely awful, disgusting, and unbearable ludonarrative dissonance. Our character is great at everything. Nothing is difficult for them. And of course they are a Chosen One. Plus, as a student who has barely started at Hogwarts, we go around killing Ashwinders, Goblins, and other magical creatures. Add to that the Unforgivable Curses, which you can cast anywhere and they don’t make an impression on anyone.\n- Even though the world is filled with NPCs, it feels like a dollhouse. Non-player characters practically don’t react to anything happening around them. Open world feels equally empty. The map is enormous yet the amount of unique content is lost in its vastness.\n- The open-world disease. That is, it’s filled with a handful of activities repeated dozens or even hundreds of times. Merlin’s Trials quickly become boring and repetitive. Clearing yet another enemy camp rewards us with nothing more than another trait. Catching magical beasts is just spamming an F so... Adding a mini-game to the Alohomora spell was also a terrible design choice.\n- The game’s optimization leaves much to be desired, even on high-end hardware.\n\nI maxed game achievements, but at times I had to clench my teeth as I waded through some of the developers' decisions.",
-                  "truncated": false,
-                  "minutes_at_review": 5309
-                },
-                {
-                  "recommendationid": "225955314",
-                  "hours_at_review": 98.3,
-                  "voted_up": true,
-                  "date": "2026-05-19",
-                  "review_text": "Hogwarts and Hogsmeade are wonderfully crafted - the sheer amount of detail is easily the best part of the game. The music is incredible, too. You can truly feel the passion and love that went into the architecture, music, and Potter lore.\n\nBut overall? It’s a pretty mid game.\n\nThe quests and characters are unbelievably dull, and the 'plot twists' are idiotic, even for kindergarteners. Character models also look outdated and rigid. Gameplay is mid at best. Honestly, if you want a decent experience, you need to install 30+ QoL mods just to make the game feel complete.\n\nThat being said, I'm glad I played it. In fleeting moments, it still managed to capture that magical fairy-tale feeling from childhood - just like when I first read Harry Potter or watched The Chronicles of Narnia. A great part of that feeling came from Hogsmeade and Hogwarts with that beautiful music, just roaming around and taking everything in.",
-                  "truncated": false,
-                  "minutes_at_review": 5899
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "theme": "performance",
-          "claims": [
-            {
-              "claim_id": "mid-499914",
-              "claim": "Reviewers describe performance issues including lag spikes and traversal stutters during gameplay.",
-              "citation_verdict": "mixed",
-              "citation_split": {
-                "positive": 2,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "232099046",
-                  "hours_at_review": 55.9,
-                  "voted_up": true,
-                  "date": "2026-08-05",
-                  "review_text": "Still has lots of bugs but worth the hassle. Performance is not very well optimized either.",
-                  "truncated": false,
-                  "minutes_at_review": 3354
-                },
-                {
-                  "recommendationid": "228720945",
-                  "hours_at_review": 27.8,
-                  "voted_up": true,
-                  "date": "2026-06-24",
-                  "review_text": "Amazing game!!!! I love it so much!!!!\n\nI'm not a huge fan of Harry Potter, but I do love all the movies and been watching them since my childhood. I played Harry Potter The Philosopher's Stone and Chamber of secrets and I'm big fan of these!! Hogwarts Legacy feels just like my old HP games (philoshoper's stone and chamber of secrets) but much much more detailed!!! I'm having a blast!!! \nThe story is awesome! The game feels like you're literally living inside Hogwarts. Im using 100 mods, there are cute mods such as clothes, and FMC (female) preset, all done very beautifully by people. The mods are installed inside the game menu, which I appreciate a lot! You can browsing any mods directly from game menu. I personally love to use Scarlet head hair mod as my female character, allowing me to play as a cute japanese young girl. wearing Burberry coat and running around Hogwarts!! wow! \n\nI particularly love the \"cards\" design of each quests icons!! \n\nThe game runs really well, 200-250fps+ fully maxed out 2560X1600 ray tracing full + X4 frame gen. no issues at all. There are very small traversal stutters, which is common for Unreal Engine, but thanks god the game doesnt have stutters.\nI do use my own Reshade + Relook, this makes the game insanely gorgeous and I might release a mod on Nexus. Basically it removes the yellow tint and makes the game to look like as it has Path Tracing. Bright surface and exceptional photorealistic lightning + LUT.  Very realistic look. However it does have a big hit, around 50-90fps (Im at 150-180fps now).\n",
-                  "truncated": false,
-                  "minutes_at_review": 1666
-                },
-                {
-                  "recommendationid": "228396165",
-                  "hours_at_review": 52.9,
-                  "voted_up": false,
-                  "date": "2026-06-20",
-                  "review_text": "[h1]Bugs, Stutters, Heavy RAM Usage, Graphical and Sound Issues[/h1]\n\nAs a potterhead, you will love this game and play it no matter what. They did some fine job making this game, especially regarding the design of the game and its in-game environment. But after a few times playing it, you will be suffered by how this great game is a mess from within. I'm wondering where are the developers of this game and on what they are working on exactly right now? The bugs are so nerve-wrecking. The visual bugs even more! The ray-tracing is awful and it'd be only acceptable if you turn on ray reconstruction. RAM usage is on NINETY PERCENT! I had never achieved that number in any AAA game, and this game is doing whatever he can to eat up that RAM. And why?? It doesn't even work as well as a 90% RAM using game should. At one moment, the camera is focused on the character who is speaking and the moment camera comes back to your character, most of its surrounding objects are blurred out and re-rendered AGAIN! I'm wondering what is stored in the 90% then... . \nThen there goes the problem with sound. The sounds echo sometimes, and sometimes just the sound is too low on my headphone while other games are loud enough. And sometimes some SFXs simply act bug-ish like.\nAgain, I say that the game front-end is fine for a potterhead, but the back-end is a trash. I hope someone someday cleans this mess, because rn, the devs seems to be idling.",
-                  "truncated": false,
-                  "minutes_at_review": 3176
-                },
-                {
-                  "recommendationid": "227387375",
-                  "hours_at_review": 88.3,
-                  "voted_up": false,
-                  "date": "2026-06-07",
-                  "review_text": "Runs like crap, not had any game have so many lag spikes, spent half the time playing a powerpoint",
-                  "truncated": false,
-                  "minutes_at_review": 5296
-                }
-              ]
-            },
-            {
-              "claim_id": "mid-f0b316",
-              "claim": "Reviewers report experiencing heavy RAM usage and performance stutters while playing.",
+              "claim_id": "mid-53d938",
+              "claim": "Reviewers report that the open world outside the castle features repetitive activities and collectible challenges such as Merlin Trials.",
               "citation_verdict": "mixed",
               "citation_split": {
                 "positive": 1,
@@ -556,323 +393,22 @@
               },
               "citations": [
                 {
-                  "recommendationid": "228396165",
-                  "hours_at_review": 52.9,
+                  "recommendationid": "240814961",
+                  "hours_at_review": 82.1,
+                  "minutes_at_review": 4924,
+                  "voted_up": true,
+                  "date": "2026-11-22",
+                  "review_text": "Beautiful world, forgettable main story\r\n\r\nHogwarts Legacy absolutely nails the atmosphere. Exploring the castle, wandering through the Forbidden Forest, finding hidden corners and little secrets everywhere... if you grew up with Harry Potter, it's honestly a dream come true. The world feels alive and so carefully made that I often just stopped to look around instead of following the quest marker.\r\n\r\nThe main story, though, didn't really grab me. It's fine, but I never felt properly invested in it, and I can't say it stuck with me after the credits. The side content is where the game shines for me. The companion questlines with Poppy and Sebastian, plus Nerida's storyline, were way more interesting and had much more heart than the main plot. A few of the other side quests were also better written than the actual campaign, which is a bit sad.\r\n\r\nMy biggest gripe is the repetitive collectibles. Merlin Trials, aerial balloons and similar stuff are fun at first, but after a while they turn into pure chores. If you're a completionist like me and want to get everything to 100%, it starts to feel like the game is padding its playtime instead of offering something new. I kept going, but not always because I was enjoying it.\r\n\r\nI enjoyed my time with it, but I wouldn't replay it. And if you're not a fan of J.K. Rowling's wizarding world, I doubt it would keep you hooked until the end, because the magic of the setting is doing a lot of the heavy lifting.\r\n\r\nTLDR: A gorgeous love letter to the Wizarding World that Potter fans will enjoy, but a repetitive grind and an average main story keep it from being truly great.\r\n\r\n7/10",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240548907",
+                  "hours_at_review": 66.6,
+                  "minutes_at_review": 3995,
                   "voted_up": false,
-                  "date": "2026-06-20",
-                  "review_text": "[h1]Bugs, Stutters, Heavy RAM Usage, Graphical and Sound Issues[/h1]\n\nAs a potterhead, you will love this game and play it no matter what. They did some fine job making this game, especially regarding the design of the game and its in-game environment. But after a few times playing it, you will be suffered by how this great game is a mess from within. I'm wondering where are the developers of this game and on what they are working on exactly right now? The bugs are so nerve-wrecking. The visual bugs even more! The ray-tracing is awful and it'd be only acceptable if you turn on ray reconstruction. RAM usage is on NINETY PERCENT! I had never achieved that number in any AAA game, and this game is doing whatever he can to eat up that RAM. And why?? It doesn't even work as well as a 90% RAM using game should. At one moment, the camera is focused on the character who is speaking and the moment camera comes back to your character, most of its surrounding objects are blurred out and re-rendered AGAIN! I'm wondering what is stored in the 90% then... . \nThen there goes the problem with sound. The sounds echo sometimes, and sometimes just the sound is too low on my headphone while other games are loud enough. And sometimes some SFXs simply act bug-ish like.\nAgain, I say that the game front-end is fine for a potterhead, but the back-end is a trash. I hope someone someday cleans this mess, because rn, the devs seems to be idling.",
-                  "truncated": false,
-                  "minutes_at_review": 3176
-                },
-                {
-                  "recommendationid": "228720945",
-                  "hours_at_review": 27.8,
-                  "voted_up": true,
-                  "date": "2026-06-24",
-                  "review_text": "Amazing game!!!! I love it so much!!!!\n\nI'm not a huge fan of Harry Potter, but I do love all the movies and been watching them since my childhood. I played Harry Potter The Philosopher's Stone and Chamber of secrets and I'm big fan of these!! Hogwarts Legacy feels just like my old HP games (philoshoper's stone and chamber of secrets) but much much more detailed!!! I'm having a blast!!! \nThe story is awesome! The game feels like you're literally living inside Hogwarts. Im using 100 mods, there are cute mods such as clothes, and FMC (female) preset, all done very beautifully by people. The mods are installed inside the game menu, which I appreciate a lot! You can browsing any mods directly from game menu. I personally love to use Scarlet head hair mod as my female character, allowing me to play as a cute japanese young girl. wearing Burberry coat and running around Hogwarts!! wow! \n\nI particularly love the \"cards\" design of each quests icons!! \n\nThe game runs really well, 200-250fps+ fully maxed out 2560X1600 ray tracing full + X4 frame gen. no issues at all. There are very small traversal stutters, which is common for Unreal Engine, but thanks god the game doesnt have stutters.\nI do use my own Reshade + Relook, this makes the game insanely gorgeous and I might release a mod on Nexus. Basically it removes the yellow tint and makes the game to look like as it has Path Tracing. Bright surface and exceptional photorealistic lightning + LUT.  Very realistic look. However it does have a big hit, around 50-90fps (Im at 150-180fps now).\n",
-                  "truncated": false,
-                  "minutes_at_review": 1666
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "theme": "difficulty",
-          "claims": [
-            {
-              "claim_id": "mid-fd64c3",
-              "claim": "Reviewers describe the combat system as featuring fast spell combos, though some find that enemy encounters become repetitive over time.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 2,
-                "negative": 0
-              },
-              "citations": [
-                {
-                  "recommendationid": "232381873",
-                  "hours_at_review": 81.4,
-                  "voted_up": true,
-                  "date": "2026-08-08",
-                  "review_text": "The castle is truly a thing to behold. Possibly one of the coolest single indoor structures ever put in a game. Unfortunately the game peaks there and as the campaign goes on you spend less and less time in it. The combat is fun while you learn it, but after a couple dozen hours it's rinse and repeat no matter what you are fighting. The puzzles, also fun at first, but there are dozens of near 1:1 copies of a handful of puzzle \"types\" that only exist to eat up your time. They simply aren't worth doing. You can easily hit max level while barely making progress in the main story which is pretty deflating. They could have shaved off more than half of the copy/paste crap and the game would be much better for it. Story is stupid but what did you expect. Still it's fun enough, runs well, and it really delivers if you have any nostalgia for the HP world. Game goes on sale all the time, don't spend more than $15 or you're getting robbed.",
-                  "truncated": false,
-                  "minutes_at_review": 4885
-                },
-                {
-                  "recommendationid": "227474083",
-                  "hours_at_review": 30.9,
-                  "voted_up": true,
-                  "date": "2026-06-08",
-                  "review_text": "Hogwarts Professors: \"The Unforgivable Curses are an absolute abomination and using them will result in immediate expulsion!\"\nAlso me: Levitating a poacher into the air, freezing them solid, and then shattering them into a thousand pieces with Diffindo before heading to Herbology class.\nYou do not even need to be a die hard Harry Potter fan to appreciate what an absolute achievement this game is. Though if you did grow up with the books or movies walking into the Great Hall or seeing the common rooms for the first time will genuinely give you goosebumps. It captures the pure magic of the universe in a way no game before it has ever managed.\n\nThe developers clearly poured an immense amount of love and reverence into designing the environment. The castle itself is a masterpiece, it's absolutely packed with moving portraits, hidden rooms and secrets! I spent my first several hours just wandering the corridors and taking in the atmosphere. Hogsmeade feels equally alive, bustling with chatter and backed by a phenomenal soundtrack that perfectly echoes the whimsical energy of the films.\n\nThe open world is vast and visually stunning and getting around is a blast. The broom controls are incredibly smooth and snappy to the point where flying mounts feel almost entirely redundant because the broom is just so much faster to mount and dismount.\n\n\nWhere the game unexpectedly excels is the spellcasting sandbox, the combat is fast, fluid and surprisingly deep. Stringing together combos like pulling an enemy close with Accio, lighting them on fire with Incendio and blasting them off a cliff with Depulso never gets old honestly. You also have access to potions and combat plants like the Chinese Chomping Cabbages (which are essentially 50% vegetable and 50% teeth) that can tear through encounters for you.\n\nThe game leans heavily into making you a one-wizard army. It’s definitely more of a beautiful relaxing journey than a brutal mountain climb; the game is very generous with its dodg…",
-                  "truncated": true,
-                  "minutes_at_review": 1851
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "sourcing": {
-        "level": "baseline",
-        "triggers": [],
-        "cited_reviews": 15,
-        "cited_recommend": 12,
-        "divergence_p": 0.282,
-        "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
-      }
-    },
-    {
-      "bucket": "veteran",
-      "label": "100h+",
-      "hours_range": "over 100 hours",
-      "pool_n": 163,
-      "pct_positive": 87.7,
-      "muted": false,
-      "n_note": null,
-      "summary": "Long term players highlight inventory management friction, meaningless story choices, and lingering technical instability during extended sessions.",
-      "themes": [
-        {
-          "theme": "content",
-          "claims": [
-            {
-              "claim_id": "vet-0b8d93",
-              "claim": "Reviewers report that the open world outside of Hogwarts features repetitive side content such as Merlin Trials.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 4,
-                "negative": 1
-              },
-              "citations": [
-                {
-                  "recommendationid": "232189553",
-                  "hours_at_review": 151.7,
-                  "voted_up": true,
-                  "date": "2026-08-06",
-                  "review_text": "I had an amazing time playing Hogwarts Legacy, I think the approach to the story of this game was decent and I like that it expands the world to places outside of England. Despite the tediousness of locating certain Floo Network areas on the map, I do still like the Map design for the school, and I did get into a few hiccups here and there where the game would crash and I did discover a few bugs but it didn't hinder my experience.\n\nThere were a few times where I found the experience of using Alohomora to be a bit tedious, I felt that if I were to unlock better levels of Alohomora, say 'Alohomora II', I would be able to just automatically unlock the doors of every 'Alohomora I' locks. Is not as if I don't like the idea of these mini games, but when you repeatedly have to play the same mini game, with the exact same challenge over and over again, it gets rather boring. I can also say the same about the Merlin Trials, but at least there's variety, which I did enjoy.\n\nOverall I definitely still love the game, despite its flaws. I love Harry Potter so much when I first started reading the books, the magical world is just so wonderful, and this game truly brought everything that I love about it to life. Being able to cast spells, and fight Mountain Trolls and see magical creatures, I enjoyed it a lot! If possible I'm going to try 100% this game till its completion.",
-                  "truncated": false,
-                  "minutes_at_review": 9103
-                },
-                {
-                  "recommendationid": "232077946",
-                  "hours_at_review": 108.3,
-                  "voted_up": true,
-                  "date": "2026-08-04",
-                  "review_text": "9/10 - Every Harry Potter fan's dream (Even better with mods)\r\n\r\n\r\nif you grew up wanting a hogwarts letter, just get this. walking through the castle for the first time is insane, the detail is incredible. flying on a broom and exploring the highlands feels amazing. combat is actually super fun too, pulling off spell combos makes you feel like a total badass.my only real complaints are that the open world outside hogwarts gets a bit repetitive with the merlin trials, and the gear inventory fills up way too fast.\r\n\r\nbut honestly, downloading mods gives it such an extra fun and good touch. installing quality-of-life mods fixes the annoying inventory limits, and adding silly cosmetic mods adds a hilarious twist to the game.\r\n\r\noverall it's an absolute blast. easily one of the best wizarding games ever made, especially if you mod it.",
-                  "truncated": false,
-                  "minutes_at_review": 6496
-                },
-                {
-                  "recommendationid": "231518921",
-                  "hours_at_review": 264.9,
-                  "voted_up": false,
-                  "date": "2026-07-28",
-                  "review_text": "I got 100% completion on this game, 45/45 achievements, and it got worse and worse as I played. The main story isn't compelling, and is blown way out of proportion for what a 5th year student should be dealing with. Also, it doesn't address the issue with second class citizens in the wizarding world, it just creates a simplified version: the \"good\" goblins in the game submit to wizarding rule, and the \"bad\" ones are all evil and violent and want to murder people and take power for themselves. Also, the whole ancient magic bit doesn't feel at all like a Harry Potter world story. \r\nHogwarts and Hogsmeade are really well crafted and very detailed, so that's nice. The open world is way too big and ambitious, most of it is filler content like Merlin Trials which are repetitive and boring. They should have made it smaller, and focused on the side quests and bandit camps for good content.\r\nProbably my favorite part of the game was going around the open world doing side quests. Some of these are really dark, especially Tangled Web, and they work really well. However, it doesn't make any sense that a 5th year, who just entered Hogwarts, is doing this stuff.\r\nThe combat generally isn't bad. You have the option to do some pretty fun combos, but you can also just spam damage and not try hard at all. This is a bigger problem in boss fights, where the only spells that affect them are damage spells. It quickly becomes a formula of evade attacks, wait until the boss is vulnerable, spam all damage spells quickly, then go back to step one. Very boring. They should have removed damage, and made less enemies, and given each enemy a specific combo of spells to defeat them. This would make combat more engaging, and also would feel more real(Basic cast is such a game term, it's ridiculous to hear characters say it like it's a real spell.)",
-                  "truncated": false,
-                  "minutes_at_review": 15891
-                },
-                {
-                  "recommendationid": "231242063",
-                  "hours_at_review": 147.3,
-                  "voted_up": true,
-                  "date": "2026-07-25",
-                  "review_text": "Without a doubt, my favorite part of Hogwarts Legacy is the worldbuilding. The world of Hogwarts, and especially Hogwarts Castle itself, is brimming with magical charm. It's alive, mysterious... and huge! I spent so much time just exploring the winding passages, hallways, and rooms which never seemed to end. All filled with secrets and interactivity, talking paintings, suits of armor, and floating books. This applies to the wider game world as well, with its gorgeous scenery and landscapes. The music was beautiful, similarly magical and effortlessly setting the tone for the experience from the first time you load the game. Both the music and magical world reminded me quite a bit of Narnia, after which I realized how cool it would be to have a game set in Narnia from the same people responsible for this world's setting.\r\n\r\nI was pleased to see the integrated mod support for Hogwarts Legacy. Even though I didn't make use of it during my first playthrough, I always like when games provide it. There's also plenty to do in terms of gameplay. From main & side quests, to additional content in the world, discovering the world's secrets and solving its puzzles, customizing the Room of Requirement, creature capturing/breeding, and plenty more. Some of it can be a bit repetitive, however. There's too much busywork when it comes to things like the Treasure Vaults or Merlin Trials, which offer little to no rewards past a certain point and only serve to pad out playtime. The spells and combat are varied enough to create a few interesting builds, the spells themselves are satisfying to use, and the flow of combat is engaging once you get into the flow of using your toolkit. \r\n\r\nThe game needs a bit of polish though unfortunately. Non-story cutscenes are stilted and awkward, in both camera use and facial animations of the NPCs. Transitions from gameplay to cutscenes are often clumsy and lazy, with harsh camera cuts or cuts to black. Voice actors are reused a LOT, I think Mr. JB Bla…",
-                  "truncated": true,
-                  "minutes_at_review": 8841
-                },
-                {
-                  "recommendationid": "230534166",
-                  "hours_at_review": 135.7,
-                  "voted_up": true,
-                  "date": "2026-07-15",
-                  "review_text": "136 hours later and I'd still recommend this game to pretty much anyone. Exploring Hogwarts and the rest of the world was easily my favorite part, the combat feels flashy and fun, and I spent way too much time customizing my character. The nostalgia definitely carried a lot of the experience for me. It isn't perfect though. Merlin Trials get repetitive, the gear system becomes more of a chore than anything, and it's kind of funny that nobody cares if you use the Unforgivable Curses. Still, I had a great time and I'd happily give it a 9/10.",
-                  "truncated": false,
-                  "minutes_at_review": 8143
-                }
-              ]
-            },
-            {
-              "claim_id": "vet-687c94",
-              "claim": "Reviewers note that choices made during quests and dialogue do not significantly impact or alter the course of the story.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 3,
-                "negative": 0
-              },
-              "citations": [
-                {
-                  "recommendationid": "232589549",
-                  "hours_at_review": 186.0,
-                  "voted_up": true,
-                  "date": "2026-08-11",
-                  "review_text": "[h3]A fantastic game with a lot of potential for an even better sequel[/h3]\n\nHogwarts Legacy is, overall, a fantastic game. The graphics are beautiful, the map is huge and fun to explore, and the story is genuinely interesting. After 186 hours of gameplay, I can definitely say that I enjoyed my time with it and would recommend it to any Harry Potter fan.\n\nThat said, there are quite a few things that I wish had been developed further (not counting mods):\n\n[list]\n[*]Choices and consequences: This is probably my biggest criticism. While there are choices throughout the game, they rarely have a significant impact on the story. I would have loved for our decisions to actually change the course of events, especially considering the price of the game. It would have made different playthroughs feel much more meaningful.\n[*]Magical creatures: The number of creatures available feels surprisingly limited. Any Harry Potter fan knows there are many more magical creatures that could have been included. I would have loved to see a larger variety, perhaps taking some inspiration from Hogwarts Mystery. It would also have been nice to have larger vivariums, since the number of creatures you can keep at once feels quite restrictive.\n[*]Character customization: The customization options are decent, but I would have loved something much more advanced. Being able to adjust things like eye spacing, nose height, facial proportions, etc. would have made creating a truly unique character much more satisfying.\n[*]Relationships:This isn't necessary for the gameplay, but I think a relationship system would have added a lot. It would have been interesting to have a relationship meter with the main characters that changed depending on your choices. Characters could then react differently to your presence or during missions depending on whether they liked or disliked you. Romance options would have been another interesting addition—not necessary, but definitely something that could have added anot…",
-                  "truncated": true,
-                  "minutes_at_review": 11162
-                },
-                {
-                  "recommendationid": "230051000",
-                  "hours_at_review": 104.0,
-                  "voted_up": true,
-                  "date": "2026-07-09",
-                  "review_text": "So I just finished the game very thoroughly (level 40, 100% challenges), and I'll say overall a very solid RPG. Positives were outstanding visuals - Hogwarts itself is absolutely massive and wonderous, the world is just lovely and well laid out, and just about the right size. Spells were also very cool. I do recommend a fairly powerful video card though. \r\n\r\nThe only real negative for me was that optional dialogue was very tedious with the two choices as to how to respond generally landed you at the same spot. There's no real way to RPG as an evil person - at worst you can occasionally be rude to someone with sometimes very mild consequences for having done so. I'd say the 2nd go around they should try to make your decisions more consequential to the point that it could improve replayability.",
-                  "truncated": false,
-                  "minutes_at_review": 6237
-                },
-                {
-                  "recommendationid": "225437502",
-                  "hours_at_review": 203.6,
-                  "voted_up": true,
-                  "date": "2026-05-13",
-                  "review_text": "for \"choices matter\", your choices REALLY dont matter. but it can be fun, just get it on sale or from a key for like 30 bucks. the animals are sick though",
-                  "truncated": false,
-                  "minutes_at_review": 12215
-                }
-              ]
-            },
-            {
-              "claim_id": "vet-ccd0b9",
-              "claim": "Reviewers state that the gear inventory fills up too quickly and managing or upgrading clothing items becomes tedious.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 3,
-                "negative": 0
-              },
-              "citations": [
-                {
-                  "recommendationid": "232077946",
-                  "hours_at_review": 108.3,
-                  "voted_up": true,
-                  "date": "2026-08-04",
-                  "review_text": "9/10 - Every Harry Potter fan's dream (Even better with mods)\r\n\r\n\r\nif you grew up wanting a hogwarts letter, just get this. walking through the castle for the first time is insane, the detail is incredible. flying on a broom and exploring the highlands feels amazing. combat is actually super fun too, pulling off spell combos makes you feel like a total badass.my only real complaints are that the open world outside hogwarts gets a bit repetitive with the merlin trials, and the gear inventory fills up way too fast.\r\n\r\nbut honestly, downloading mods gives it such an extra fun and good touch. installing quality-of-life mods fixes the annoying inventory limits, and adding silly cosmetic mods adds a hilarious twist to the game.\r\n\r\noverall it's an absolute blast. easily one of the best wizarding games ever made, especially if you mod it.",
-                  "truncated": false,
-                  "minutes_at_review": 6496
-                },
-                {
-                  "recommendationid": "230071227",
-                  "hours_at_review": 160.8,
-                  "voted_up": true,
-                  "date": "2026-07-09",
-                  "review_text": "I like the open world. The crafting and up grading the clothes should be easier and the hats are bloody ugly. It's cool that your character isn't really a \"good\" person, you will murder people and kill creatures will no consequences. It is a beautiful world, great graphics, excellent music, fantastic acting and engaging quests. If you like RPGs, you'll like this game.",
-                  "truncated": false,
-                  "minutes_at_review": 9646
-                },
-                {
-                  "recommendationid": "230534166",
-                  "hours_at_review": 135.7,
-                  "voted_up": true,
-                  "date": "2026-07-15",
-                  "review_text": "136 hours later and I'd still recommend this game to pretty much anyone. Exploring Hogwarts and the rest of the world was easily my favorite part, the combat feels flashy and fun, and I spent way too much time customizing my character. The nostalgia definitely carried a lot of the experience for me. It isn't perfect though. Merlin Trials get repetitive, the gear system becomes more of a chore than anything, and it's kind of funny that nobody cares if you use the Unforgivable Curses. Still, I had a great time and I'd happily give it a 9/10.",
-                  "truncated": false,
-                  "minutes_at_review": 8143
-                }
-              ]
-            },
-            {
-              "claim_id": "vet-8f160a",
-              "claim": "Reviewers mention that the game lacks multiplayer functionality or options to play co-operatively with friends.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 3,
-                "negative": 0
-              },
-              "citations": [
-                {
-                  "recommendationid": "232522742",
-                  "hours_at_review": 336.7,
-                  "voted_up": true,
-                  "date": "2026-08-10",
-                  "review_text": "I'm just missing the multiplayer options but I heard there is a mod now to play multiplayer \r\n",
-                  "truncated": false,
-                  "minutes_at_review": 20200
-                },
-                {
-                  "recommendationid": "230865406",
-                  "hours_at_review": 116.7,
-                  "voted_up": true,
-                  "date": "2026-07-19",
-                  "review_text": "As a huge Harry Potter fan, I absolutely loved Hogwarts Legacy. It truly captured the magic of exploring Hogwarts and the surrounding world. The castle is incredibly detailed, and I found myself getting distracted just wandering around discovering hidden rooms, puzzles, and secrets.\r\n\r\nThe combat is surprisingly fun and fast-paced, with lots of spells to unlock and combine. Flying on a broom, caring for magical beasts, and customizing my Room of Requirement made the experience even better. There was always something new to do, so it never felt repetitive.\r\n\r\nThe graphics are beautiful, the music perfectly matches the Wizarding World, and the attention to detail is amazing. It genuinely feels like you're living as a student at Hogwarts.\r\n\r\nIf you're a Harry Potter fan, this game is a dream come true. Even if you're not deeply familiar with the series, it's still an excellent open-world RPG with plenty to explore. I had an amazing time from beginning to end and would highly recommend it. The only thing I wish it had would be an online option to play with my friends.",
-                  "truncated": false,
-                  "minutes_at_review": 7000
-                },
-                {
-                  "recommendationid": "230642885",
-                  "hours_at_review": 178.0,
-                  "voted_up": true,
-                  "date": "2026-07-16",
-                  "review_text": "If you’ve ever dreamed of being sorted into a house full of kind‑hearted, hard‑working, quietly‑chaotic heroes (I’m a very proud Hufflepuff, and yes, I did pet every beast I met), mastering every flavor of magic, soaring across the countryside on a broomstick, solving ancient puzzles, raising adorable magical creatures, and basically living your most wholesome wizard life… then Hogwarts Legacy is absolutely your game.\r\n\r\nI’ve poured 178 hours into this world — and honestly, it feels like home. The exploration is warm and wonder‑filled. The spellcasting is joyful and just a little mischievous. The vibe? Pure comfort fantasy. And through it all, I wandered around in my yellow‑and‑black robes, helping everyone I could, collecting every plant, and making sure no beast went unloved.\r\n\r\nNow, the one con — and it’s a gentle little ache — is that it’s a single‑player experience. I can only imagine how delightful it would be to explore Hogwarts with friends. Cooperative beast‑care? Cozy herbology hangouts? Broomstick picnics in the sky? The wholesome chaos would be unmatched.\r\n\r\nBut even with that one flaw, Hogwarts Legacy delivers everything I ever wanted from stepping into the magical world of Hogwarts. It’s enchanting, heartfelt, and genuinely hard to put down — especially when you’re a Hufflepuff who believes every quest deserves kindness, curiosity, and maybe a snack break.",
-                  "truncated": false,
-                  "minutes_at_review": 10681
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "theme": "difficulty",
-          "claims": [
-            {
-              "claim_id": "vet-91c064",
-              "claim": "Reviewers mention that the gear inventory fills up too fast and requires management or quality-of-life mods to fix the annoying limits.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 3,
-                "negative": 0
-              },
-              "citations": [
-                {
-                  "recommendationid": "232077946",
-                  "hours_at_review": 108.3,
-                  "voted_up": true,
-                  "date": "2026-08-04",
-                  "review_text": "9/10 - Every Harry Potter fan's dream (Even better with mods)\r\n\r\n\r\nif you grew up wanting a hogwarts letter, just get this. walking through the castle for the first time is insane, the detail is incredible. flying on a broom and exploring the highlands feels amazing. combat is actually super fun too, pulling off spell combos makes you feel like a total badass.my only real complaints are that the open world outside hogwarts gets a bit repetitive with the merlin trials, and the gear inventory fills up way too fast.\r\n\r\nbut honestly, downloading mods gives it such an extra fun and good touch. installing quality-of-life mods fixes the annoying inventory limits, and adding silly cosmetic mods adds a hilarious twist to the game.\r\n\r\noverall it's an absolute blast. easily one of the best wizarding games ever made, especially if you mod it.",
-                  "truncated": false,
-                  "minutes_at_review": 6496
-                },
-                {
-                  "recommendationid": "230738155",
-                  "hours_at_review": 136.3,
-                  "voted_up": true,
-                  "date": "2026-07-18",
-                  "review_text": "Wish there was more to do with the Hogwart houses, classes and role playing, but overall a very big step up from previous Harry Potter games and the world and castle is very fun to explore.",
-                  "truncated": false,
-                  "minutes_at_review": 8177
-                },
-                {
-                  "recommendationid": "228942947",
-                  "hours_at_review": 133.3,
-                  "voted_up": true,
-                  "date": "2026-06-27",
-                  "review_text": "[b]Epic Technical Witch/Wizard of Eternal Bugs...[/b]\n\n+ great cinematic scenes\n+ deep and epic OST\n+ fluid gameplay in 4k (without modding)\n+ much to explore\n+ funny scenes and bits of humour, [spoiler] saw a Knight armor clobbering his Armor Colleague because of the humming, that was funny[/spoiler]\n+ funny interactions while exploring\n+ cool combat\n+ system feels like Witcher 3 at times (which is good)\n+ very detailed and mixed house architecture as well as interior design (cheers to that)\n+ detailed npcs (conversation customized with body language to give more life to npcs)\n+ npc quests and character quests\n+ conversations are not stiff\n+ much detailed stuff lying around and to interact with\n+ detailed wildlife (pond with little frogs, fishes etc.)\n+ filled world with small details\n+ season change, weather change\n+ there was [spoiler]one quest that was really good[/spoiler]\n\n+/- many minigames\n+/- worldbuilding with ppl is a bit off for a 1890 Britain or around that time, too much diversity on the one hand, but logical story implementation in some sidequest the \"why\" and \"how\", so it was ok and fitting\n\n- missing QoL features (such as keeping/lock your Appearance after switching your gear)\n- crucial bugs and issues (Black Flickering, FPS drops out of nowhere, stutter, slomo etc.)\n- misc bugs which are pretty annoying (not solved after years)\n- Bugs like Revellio not responding correctly, some weird physics, some missing content deletion, vanishing objects/houses, vanishing and instantly reappearing npcs, money glued to the ground, falling through objects/ground, graphic loads slow (washed out tiles), light-effect problems in dark rooms (winter season), NPCs invisible in certain events (but there, where they shouldnt be, game continue some animations like screenshaking or explosions even there isnt anything there anymore, some Map Icon vanish or dont even pop up when you are close, Pathfinding on map is buggy, deactivated controller controls at times and not resp…",
-                  "truncated": true,
-                  "minutes_at_review": 7996
-                }
-              ]
-            },
-            {
-              "claim_id": "vet-5d7280",
-              "claim": "Reviewers state that there are no difficulty settings or higher difficulty options available for players seeking a more challenging experience.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "232484559",
-                  "hours_at_review": 231.4,
-                  "voted_up": false,
-                  "date": "2026-08-10",
-                  "review_text": "Easy game, good for children and casual gamers who are NOT interested in difficult game play or completionists. However, it's flawed and will piss off experienced gamers with it's garbage. Absolutely NOT for those who want to 100% the game.\n\n$100 for a game that the devs have abandoned yet still full of glitches and bugs impacting a 100% play through??? This immediately renders in-game achievements, collectables, and steam achievements useless... There are no increased difficulties if you wish to play more than one run, you're just repeating the exact same ♥♥♥♥ in another school-house with the same limits and expected consequences. Nothing new there besides a single achievement for each house played. Inaccessible for experienced gamers as there is no difficulty settings, no hardcore features or adult themes within the gameplay. The game is as is and it's easy with bare minimum consequences. I find Hogwarts legacy both accessible for new gamers and inaccessible for expereinced players, massive miss on the market here as the ploy to pray on potter heads was a miss - but I don't think anyone cares anymore because capitalism expects garabage and we as consumers just pay for it. I will still play this, as I enjoy the universe and it's mindlessness after a hard day, but it's not something I can confidently recommend experienced gamers to play. It's incredibly flawed and at times uneventful and boring as a story in general. Like, really? There's ♥♥♥♥♥♥♥ magic, wdym? Especially the housecup cut scene, wtaf was that trash? A ♥♥♥♥♥♥ 5 part montage of nothing. Obviously, I have to complete it as much as possible (lol) even if it's kind of preventing me from doing that... but I really don't feel rewarded after playing this twice... It's become a chore I can't complete and an endeavour I may forget about.",
-                  "truncated": false,
-                  "minutes_at_review": 13884
-                },
-                {
-                  "recommendationid": "231518921",
-                  "hours_at_review": 264.9,
-                  "voted_up": false,
-                  "date": "2026-07-28",
-                  "review_text": "I got 100% completion on this game, 45/45 achievements, and it got worse and worse as I played. The main story isn't compelling, and is blown way out of proportion for what a 5th year student should be dealing with. Also, it doesn't address the issue with second class citizens in the wizarding world, it just creates a simplified version: the \"good\" goblins in the game submit to wizarding rule, and the \"bad\" ones are all evil and violent and want to murder people and take power for themselves. Also, the whole ancient magic bit doesn't feel at all like a Harry Potter world story. \r\nHogwarts and Hogsmeade are really well crafted and very detailed, so that's nice. The open world is way too big and ambitious, most of it is filler content like Merlin Trials which are repetitive and boring. They should have made it smaller, and focused on the side quests and bandit camps for good content.\r\nProbably my favorite part of the game was going around the open world doing side quests. Some of these are really dark, especially Tangled Web, and they work really well. However, it doesn't make any sense that a 5th year, who just entered Hogwarts, is doing this stuff.\r\nThe combat generally isn't bad. You have the option to do some pretty fun combos, but you can also just spam damage and not try hard at all. This is a bigger problem in boss fights, where the only spells that affect them are damage spells. It quickly becomes a formula of evade attacks, wait until the boss is vulnerable, spam all damage spells quickly, then go back to step one. Very boring. They should have removed damage, and made less enemies, and given each enemy a specific combo of spells to defeat them. This would make combat more engaging, and also would feel more real(Basic cast is such a game term, it's ridiculous to hear characters say it like it's a real spell.)",
-                  "truncated": false,
-                  "minutes_at_review": 15891
+                  "date": "2026-11-19",
+                  "review_text": "The trailers, the castle, the promise of finally living the Hogwarts fantasy as my own character… and then I actually played it.\nThe castle is gorgeous. The first few hours of exploring corridors, finding secret passages, and feeling like a student are genuinely magical. That’s it. That’s the high point. Everything after that is a slow, disappointing unraveling.\nThe open world outside Hogwarts is a massive, empty Ubisoft checklist. Merlin Trials, collection chests, enemy camps, and more Merlin Trials. The map is littered with icons that exist solely to waste your time. Combat starts fun with the spell swapping and ancient magic, then quickly becomes the same three enemies in different coats of paint while you mash the same four spells. Quidditch? Nowhere to be found. Actual student life? Barely. You can skip classes with zero consequences. House points? Nonexistent. Friendships and relationships? Surface level at best. The story is forgettable, the main villains are bland, and your “choices” barely matter.\nIt’s a beautiful theme park that runs out of rides after four hours. The magic evaporates the moment the nostalgia wears off and you’re left grinding the same repetitive loops in a world that looks alive but feels hollow.\nI just feel let down. The potential was there. The execution can only be defined as a miss.",
+                  "truncated": false
                 }
               ]
             }
@@ -882,8 +418,135 @@
           "theme": "performance",
           "claims": [
             {
-              "claim_id": "vet-aa3c55",
-              "claim": "Reviewers experience technical instability such as game crashes, screen flickering, stuttering, and dropped frames during extended play sessions.",
+              "claim_id": "mid-b7601f",
+              "claim": "Reviewers note that the game suffers from performance issues including crashing frequently during gameplay.",
+              "citation_verdict": "mixed",
+              "citation_split": {
+                "positive": 1,
+                "negative": 1
+              },
+              "citations": [
+                {
+                  "recommendationid": "240750250",
+                  "hours_at_review": 24.2,
+                  "minutes_at_review": 1452,
+                  "voted_up": true,
+                  "date": "2026-11-22",
+                  "review_text": "A Potter Head's dream come true!\n\nThe Story is kinda whatever in both the main plot and the relationships with other characters as the main story is pretty boring and run of the mill and the side character stuff is a bit immature even when trying to deal with serious themes. The characters are kinda weird as the voice acting can be really good whilst also being average and the writing can be a little too on the nose at some points and even childish which I understand this game takes place in Hogwarts school, however it could have been somewhat matured. \n\nThe Setting is by far the one of the greatest aspects of this title as it truly feels like the movies have been perfectly translated into video game format. The level design can also get really interesting with the magical aspects of the game literally transforming the world around you, however dungeons can get pretty samey after a while. \n\nVisually, its gorgeous. Performance funnily enough was really bad as it would constantly crash multiple times in a single sitting even when having the game at the lowest settings and having it on performance mode. This really pulled me out of the experience for a good bit of this game, not to mention some of the weird AI pathing and lighting bugs that would persist throughout my entire playthrough. There really should be another look at this game because as it stands, it feels like I'm fighting the game for it to work. The Art Direction is nothing but flawless as you can tell the developers have a lot of love and care when it comes to this franchise and the amount of detail in each area was a sight to see.\n\nSound and Audio were on point with the soundtrack feeling like it was ripped right out of the movies in the best way possible and the Audio design had the right amount of impact, especially when fighting enemies which was always great to hear. Even when collecting stuff was a treat to listen to and made the experience that much more rewarding.\n\nIn terms of Gameplay, I feel lik…",
+                  "truncated": true
+                },
+                {
+                  "recommendationid": "240443908",
+                  "hours_at_review": 83.2,
+                  "minutes_at_review": 4995,
+                  "voted_up": false,
+                  "date": "2026-11-17",
+                  "review_text": "The game crashes so often I'm actually losing my mind over it. It's an amazing game, truly, it's super good. The problem is it's CONSTANTLY crashing. I play on low settings everywhere, I don't have the worst specs ever, but for some reason it will literally just randomly close. I walked into my vivarium, pressed H to manage beasts. A UI crashed my game. What the hell? Why man. Why??",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "theme": "difficulty",
+          "claims": [
+            {
+              "claim_id": "mid-1c2075",
+              "claim": "Reviewers describe the combat as enjoyable and satisfying, though it can become repetitive over time.",
+              "citation_verdict": "mixed",
+              "citation_split": {
+                "positive": 1,
+                "negative": 1
+              },
+              "citations": [
+                {
+                  "recommendationid": "240824949",
+                  "hours_at_review": 25.4,
+                  "minutes_at_review": 1526,
+                  "voted_up": false,
+                  "date": "2026-11-23",
+                  "review_text": "While the game is visually stunning and the world looks beautiful, the story is weak and feels like an excuse for the game to exist. The game was made only for the world it is set in and while the world looks beautiful, it feels empty or in other words, it doesn't feel lived in. There are no students in the hallways at night, you cannot interact with any students apart from when it is required for the main missions, the protagonist feels more like an npc than the npcs themselves and it feels like there is absolutely no character development for the very stiff protag. The story itself feels poorly written and boring. The combat is quite impressive given the constraints of this world. However, it does get quite repetitive after a point.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240698148",
+                  "hours_at_review": 54.5,
+                  "minutes_at_review": 3268,
+                  "voted_up": true,
+                  "date": "2026-11-21",
+                  "review_text": "Hogwarts Legacy is a pretty fun game, especially if you're a Harry Potter fan and have always wanted to explore Hogwarts yourself. The castle is beautifully designed and there's a lot to discover, which makes exploring the world quite enjoyable. The combat is also pretty satisfying once you get used to it. However, the open world can feel a bit repetitive after a while, and many side quests start to feel the same. The story is decent but nothing too special, and some characters feel a bit forgettable. I also wish there was more interaction with the world and that being a student at Hogwarts actually played a bigger role in the game. Still, it's a fun experience overall and I'd recommend giving it a try, especially if you're a fan of the Harry Potter universe. Just don't expect a perfect RPG.",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "single_points": [],
+      "sourcing": {
+        "level": "baseline",
+        "triggers": [],
+        "cited_reviews": 6,
+        "cited_recommend": 3,
+        "divergence_p": 0.041,
+        "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
+      }
+    },
+    {
+      "bucket": "veteran",
+      "label": "100h+",
+      "hours_range": "over 100 hours",
+      "pool_n": 121,
+      "pct_positive": 91.7,
+      "muted": false,
+      "n_note": null,
+      "summary": "Long-term players praise the detailed castle and deep combat while noting repetitive side content, mod conflicts, and persistent technical crashes related to DirectX 12 and updates.",
+      "themes": [
+        {
+          "theme": "performance",
+          "claims": [
+            {
+              "claim_id": "vet-45611a",
+              "claim": "Reviewers note that the game experiences crashes related to DirectX 12 GPU errors, water or mist proximity, and extended play sessions.",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 1,
+                "negative": 2
+              },
+              "citations": [
+                {
+                  "recommendationid": "238673272",
+                  "hours_at_review": 196.8,
+                  "minutes_at_review": 11807,
+                  "voted_up": true,
+                  "date": "2026-10-27",
+                  "review_text": "After 192 hours and two playthroughs, one on easy and one on hard, I’ve thoroughly enjoyed Hogwarts Legacy. Given enough of a break, I could easily see myself playing it again.\n\nI like the gameplay and the open world, and the story is interesting and engaging. But a lot of the enjoyment comes from all the little side activities. Potion-making is probably my favourite, regardless of how often I actually use what I brew. I simply enjoy doing it.\n\nI didn’t find the game particularly difficult, even on hard. Completing all the collections is another matter: you need to be meticulous and more or less comb through the game. Still, that’s more about my desire to collect everything than a complaint about the design.\n\nMy biggest frustration has been technical. Getting close to water, or even mist, sometimes made things go completely haywire, despite my setup meeting the requirements. There’s also a side quest with a particularly intense fight and a sequence where the world turns upside down, which repeatedly crashed my system. Those issues interrupted an otherwise enjoyable experience.\n\nThe gear and money could also have been more rewarding. You collect plenty of legendary gear, but much of it ends up being sold. I tended to stick with one set until something better came along and change its appearance when I wanted a different outfit. Eventually, I had plenty of money and little I wanted to spend it on. Once you get comfortable with the combat and earning money, neither presents much of a challenge.\n\nThere’s very little I dislike about the actual gameplay. The technical problems were frustrating, and I would have liked more reasons to use the gear and money I collected, but neither outweighed how much I enjoyed exploring, following the story and getting sidetracked. Two completed playthroughs probably say that better than anything else.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "238537036",
+                  "hours_at_review": 163.9,
+                  "minutes_at_review": 9837,
+                  "voted_up": false,
+                  "date": "2026-10-25",
+                  "review_text": "A wonderful game undermined by persistent PC instability.\n\nHogwarts Legacy is a game I genuinely want to recommend. Its recreation of Hogwarts and the surrounding Highlands is magnificent, the combat is surprisingly deep and satisfying, and there's an enormous amount to enjoy here.\n\nUnfortunately, my experience on PC has been marred by persistent, seemingly random crashes that have continued despite extensive troubleshooting.\n\nMy system:\n- Intel Core i7-12700K\n- AMD Radeon RX 6800 XT (16GB)\n- 32GB DDR5 RAM\n- Windows 11\n- 1440p resolution, using FSR Quality\n\nThe crashes typically occur without warning, sometimes after several hours of uninterrupted gameplay and sometimes multiple times within a couple of hours.\n\nImportantly, I've examined the  crash logs. These aren't merely unexplained application closures. The logs repeatedly identify DirectX 12 GPU errors, including DXGI_ERROR_DEVICE_HUNG.. They do not indicate an out-of-memory condition.\n\nTroubleshooting performed\n\nI've invested a frankly ridiculous amount of time attempting to resolve this problem, including:\n\n- Performing a clean AMD graphics driver installation using the AMD Cleanup Utility.\n- Testing multiple AMD Adrenalin driver versions, including 26.5.1 and 26.10.1.\n- Clearing and rebuilding shader caches.\n- Testing the GPU with all custom overclocking and undervolting disabled, using stock settings.\n- Investigating potential conflicts involving overlays, Windows gaming features, and background software.\n- Experimenting with graphics settings, frame-rate limits, and synchronization settings.\n- Examining crash logs to identify the underlying errors.\n\nNone of these efforts has produced a reliable solution. The game has continued to crash even with the GPU operating at stock settings.\n\nFor transparency, there are two things I have NOT disabled: my CPU undervolt and XMP memory profile.\n\nI recognize that these configurations can, in principle, introduce instability. However, this system has demonstrated excelle…",
+                  "truncated": true
+                },
+                {
+                  "recommendationid": "238139770",
+                  "hours_at_review": 143.7,
+                  "minutes_at_review": 8621,
+                  "voted_up": false,
+                  "date": "2026-10-20",
+                  "review_text": "When I first got this game, it was able to run on my laptop just fine when it was running DirectX 11. Ever since the game was pushed to DirectX 12, it constantly crashes, both the game and it also causes my laptop to crash. If you have a midrange Laptop or Gaming Desktop, I recommend skipping this game until you can upgrade. The game itself is really good, and the mods add so much replayability, but, sadly the devs just didn't take the player into account when they updated the game to DirectX 12.",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "vet-4bbd8c",
+              "claim": "Reviewers state that installing game updates or mods can break existing modifications, disable achievements, or interfere with game progression.",
               "citation_verdict": "positive",
               "citation_split": {
                 "positive": 2,
@@ -891,56 +554,393 @@
               },
               "citations": [
                 {
-                  "recommendationid": "231419222",
-                  "hours_at_review": 224.2,
+                  "recommendationid": "240473825",
+                  "hours_at_review": 122.1,
+                  "minutes_at_review": 7324,
+                  "voted_up": true,
+                  "date": "2026-11-18",
+                  "review_text": "Lots to like to be sure, especially when on sale. However there are a couple of developer faults.\r\n1st: the December update that broke all the great mods , there is a work-around, but it's time consuming.\r\n2nd: The game has some big bugs that won't let game progression happen,  there are mods that fix it, but you have to have the right game version.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240305893",
+                  "hours_at_review": 118.5,
+                  "minutes_at_review": 7113,
+                  "voted_up": true,
+                  "date": "2026-11-15",
+                  "review_text": "It's a really good and fun game. Tons of open world exploration. Hogwarts castle is AMAZING. The whole map is great. Fluent combat system. \r\n\r\nIf you play modded, the achievements get disabled. To enable them again, use \"Achievements Enabler\" in Nexus mods.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "239429115",
+                  "hours_at_review": 167.6,
+                  "minutes_at_review": 10057,
                   "voted_up": false,
-                  "date": "2026-07-27",
-                  "review_text": "I cannot possibly recommend this game to other people. \r\nI find it rather strange that after this game has been out for nearly 3 entire years, the playability get WORSE with every patch. As of July 2026, I cannot play with a controller for more than a few minutes before camera and player movement desync. Graphical glitches have also gotten quiet bad, with certain quests triggering screen blinking, or will shudder and stutter during quests. I have made attempts to play with mods to see if removing or uninstalling them or the game helps, but there are no change in crappy performance when I do.",
-                  "truncated": false,
-                  "minutes_at_review": 13449
+                  "date": "2026-11-05",
+                  "review_text": "Was good, until the mod menu completely broke. Now its meh",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "vet-ccab96",
+              "claim": "Reviewers note that the game was updated to run on DirectX 12, which led to persistent crashing and instability issues on their systems.",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 0,
+                "negative": 2
+              },
+              "citations": [
+                {
+                  "recommendationid": "238537036",
+                  "hours_at_review": 163.9,
+                  "minutes_at_review": 9837,
+                  "voted_up": false,
+                  "date": "2026-10-25",
+                  "review_text": "A wonderful game undermined by persistent PC instability.\n\nHogwarts Legacy is a game I genuinely want to recommend. Its recreation of Hogwarts and the surrounding Highlands is magnificent, the combat is surprisingly deep and satisfying, and there's an enormous amount to enjoy here.\n\nUnfortunately, my experience on PC has been marred by persistent, seemingly random crashes that have continued despite extensive troubleshooting.\n\nMy system:\n- Intel Core i7-12700K\n- AMD Radeon RX 6800 XT (16GB)\n- 32GB DDR5 RAM\n- Windows 11\n- 1440p resolution, using FSR Quality\n\nThe crashes typically occur without warning, sometimes after several hours of uninterrupted gameplay and sometimes multiple times within a couple of hours.\n\nImportantly, I've examined the  crash logs. These aren't merely unexplained application closures. The logs repeatedly identify DirectX 12 GPU errors, including DXGI_ERROR_DEVICE_HUNG.. They do not indicate an out-of-memory condition.\n\nTroubleshooting performed\n\nI've invested a frankly ridiculous amount of time attempting to resolve this problem, including:\n\n- Performing a clean AMD graphics driver installation using the AMD Cleanup Utility.\n- Testing multiple AMD Adrenalin driver versions, including 26.5.1 and 26.10.1.\n- Clearing and rebuilding shader caches.\n- Testing the GPU with all custom overclocking and undervolting disabled, using stock settings.\n- Investigating potential conflicts involving overlays, Windows gaming features, and background software.\n- Experimenting with graphics settings, frame-rate limits, and synchronization settings.\n- Examining crash logs to identify the underlying errors.\n\nNone of these efforts has produced a reliable solution. The game has continued to crash even with the GPU operating at stock settings.\n\nFor transparency, there are two things I have NOT disabled: my CPU undervolt and XMP memory profile.\n\nI recognize that these configurations can, in principle, introduce instability. However, this system has demonstrated excelle…",
+                  "truncated": true
                 },
                 {
-                  "recommendationid": "230781490",
-                  "hours_at_review": 102.9,
+                  "recommendationid": "238139770",
+                  "hours_at_review": 143.7,
+                  "minutes_at_review": 8621,
+                  "voted_up": false,
+                  "date": "2026-10-20",
+                  "review_text": "When I first got this game, it was able to run on my laptop just fine when it was running DirectX 11. Ever since the game was pushed to DirectX 12, it constantly crashes, both the game and it also causes my laptop to crash. If you have a midrange Laptop or Gaming Desktop, I recommend skipping this game until you can upgrade. The game itself is really good, and the mods add so much replayability, but, sadly the devs just didn't take the player into account when they updated the game to DirectX 12.",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "vet-208296",
+              "claim": "Reviewers report occasional memory issues and technical problems where approaching water or mist causes graphical glitches or system crashes.",
+              "citation_verdict": "positive",
+              "citation_split": {
+                "positive": 2,
+                "negative": 0
+              },
+              "citations": [
+                {
+                  "recommendationid": "239871217",
+                  "hours_at_review": 105.6,
+                  "minutes_at_review": 6336,
                   "voted_up": true,
-                  "date": "2026-07-18",
-                  "review_text": "This is not a game without faults, but overall it was a very fun experience that I would recommend. If you're going into this for the story, you may be disappointed; I found the dialogue to be pretty low quality and borderline cringe at times. But the game makes up for it with an extensive world to explore, generally good combat, and many surprising features to find along the way. Definitely worth grabbing during a sale. (and it goes on sale fairly often!) \nBe warned! I encountered a technical glitch OFTEN while playing this game. This game does have an optimization issue for clearing VRAM, which causes the game to start flickering after about 1.5-2 hours into a gaming session. VERY frustrating, lowering the graphics did NOT help, and this problem only gets worse the further you get into the game. HOWEVER, if you can bear with this, it's still a fun game to play. But developers, PLEASE fix this!",
-                  "truncated": false,
-                  "minutes_at_review": 6174
+                  "date": "2026-11-10",
+                  "review_text": "good gameplay, good story, average optimisation. I had a great time with the story, finished most of the side stories too. My only issue with the game was an occasional memory issue that crashed the game after 4-5hrs of game play.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "228942947",
+                  "recommendationid": "238673272",
+                  "hours_at_review": 196.8,
+                  "minutes_at_review": 11807,
+                  "voted_up": true,
+                  "date": "2026-10-27",
+                  "review_text": "After 192 hours and two playthroughs, one on easy and one on hard, I’ve thoroughly enjoyed Hogwarts Legacy. Given enough of a break, I could easily see myself playing it again.\n\nI like the gameplay and the open world, and the story is interesting and engaging. But a lot of the enjoyment comes from all the little side activities. Potion-making is probably my favourite, regardless of how often I actually use what I brew. I simply enjoy doing it.\n\nI didn’t find the game particularly difficult, even on hard. Completing all the collections is another matter: you need to be meticulous and more or less comb through the game. Still, that’s more about my desire to collect everything than a complaint about the design.\n\nMy biggest frustration has been technical. Getting close to water, or even mist, sometimes made things go completely haywire, despite my setup meeting the requirements. There’s also a side quest with a particularly intense fight and a sequence where the world turns upside down, which repeatedly crashed my system. Those issues interrupted an otherwise enjoyable experience.\n\nThe gear and money could also have been more rewarding. You collect plenty of legendary gear, but much of it ends up being sold. I tended to stick with one set until something better came along and change its appearance when I wanted a different outfit. Eventually, I had plenty of money and little I wanted to spend it on. Once you get comfortable with the combat and earning money, neither presents much of a challenge.\n\nThere’s very little I dislike about the actual gameplay. The technical problems were frustrating, and I would have liked more reasons to use the gear and money I collected, but neither outweighed how much I enjoyed exploring, following the story and getting sidetracked. Two completed playthroughs probably say that better than anything else.",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "vet-39816f",
+              "claim": "Reviewers report that the game suffers from crashes and technical instability.",
+              "citation_verdict": "mixed",
+              "citation_split": {
+                "positive": 2,
+                "negative": 3
+              },
+              "citations": [
+                {
+                  "recommendationid": "240327368",
+                  "hours_at_review": 127.9,
+                  "minutes_at_review": 7672,
+                  "voted_up": false,
+                  "date": "2026-11-16",
+                  "review_text": "it keeps crashing my new PC",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "238673272",
+                  "hours_at_review": 196.8,
+                  "minutes_at_review": 11807,
+                  "voted_up": true,
+                  "date": "2026-10-27",
+                  "review_text": "After 192 hours and two playthroughs, one on easy and one on hard, I’ve thoroughly enjoyed Hogwarts Legacy. Given enough of a break, I could easily see myself playing it again.\n\nI like the gameplay and the open world, and the story is interesting and engaging. But a lot of the enjoyment comes from all the little side activities. Potion-making is probably my favourite, regardless of how often I actually use what I brew. I simply enjoy doing it.\n\nI didn’t find the game particularly difficult, even on hard. Completing all the collections is another matter: you need to be meticulous and more or less comb through the game. Still, that’s more about my desire to collect everything than a complaint about the design.\n\nMy biggest frustration has been technical. Getting close to water, or even mist, sometimes made things go completely haywire, despite my setup meeting the requirements. There’s also a side quest with a particularly intense fight and a sequence where the world turns upside down, which repeatedly crashed my system. Those issues interrupted an otherwise enjoyable experience.\n\nThe gear and money could also have been more rewarding. You collect plenty of legendary gear, but much of it ends up being sold. I tended to stick with one set until something better came along and change its appearance when I wanted a different outfit. Eventually, I had plenty of money and little I wanted to spend it on. Once you get comfortable with the combat and earning money, neither presents much of a challenge.\n\nThere’s very little I dislike about the actual gameplay. The technical problems were frustrating, and I would have liked more reasons to use the gear and money I collected, but neither outweighed how much I enjoyed exploring, following the story and getting sidetracked. Two completed playthroughs probably say that better than anything else.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "238537036",
+                  "hours_at_review": 163.9,
+                  "minutes_at_review": 9837,
+                  "voted_up": false,
+                  "date": "2026-10-25",
+                  "review_text": "A wonderful game undermined by persistent PC instability.\n\nHogwarts Legacy is a game I genuinely want to recommend. Its recreation of Hogwarts and the surrounding Highlands is magnificent, the combat is surprisingly deep and satisfying, and there's an enormous amount to enjoy here.\n\nUnfortunately, my experience on PC has been marred by persistent, seemingly random crashes that have continued despite extensive troubleshooting.\n\nMy system:\n- Intel Core i7-12700K\n- AMD Radeon RX 6800 XT (16GB)\n- 32GB DDR5 RAM\n- Windows 11\n- 1440p resolution, using FSR Quality\n\nThe crashes typically occur without warning, sometimes after several hours of uninterrupted gameplay and sometimes multiple times within a couple of hours.\n\nImportantly, I've examined the  crash logs. These aren't merely unexplained application closures. The logs repeatedly identify DirectX 12 GPU errors, including DXGI_ERROR_DEVICE_HUNG.. They do not indicate an out-of-memory condition.\n\nTroubleshooting performed\n\nI've invested a frankly ridiculous amount of time attempting to resolve this problem, including:\n\n- Performing a clean AMD graphics driver installation using the AMD Cleanup Utility.\n- Testing multiple AMD Adrenalin driver versions, including 26.5.1 and 26.10.1.\n- Clearing and rebuilding shader caches.\n- Testing the GPU with all custom overclocking and undervolting disabled, using stock settings.\n- Investigating potential conflicts involving overlays, Windows gaming features, and background software.\n- Experimenting with graphics settings, frame-rate limits, and synchronization settings.\n- Examining crash logs to identify the underlying errors.\n\nNone of these efforts has produced a reliable solution. The game has continued to crash even with the GPU operating at stock settings.\n\nFor transparency, there are two things I have NOT disabled: my CPU undervolt and XMP memory profile.\n\nI recognize that these configurations can, in principle, introduce instability. However, this system has demonstrated excelle…",
+                  "truncated": true
+                },
+                {
+                  "recommendationid": "238139770",
+                  "hours_at_review": 143.7,
+                  "minutes_at_review": 8621,
+                  "voted_up": false,
+                  "date": "2026-10-20",
+                  "review_text": "When I first got this game, it was able to run on my laptop just fine when it was running DirectX 11. Ever since the game was pushed to DirectX 12, it constantly crashes, both the game and it also causes my laptop to crash. If you have a midrange Laptop or Gaming Desktop, I recommend skipping this game until you can upgrade. The game itself is really good, and the mods add so much replayability, but, sadly the devs just didn't take the player into account when they updated the game to DirectX 12.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "239871217",
+                  "hours_at_review": 105.6,
+                  "minutes_at_review": 6336,
+                  "voted_up": true,
+                  "date": "2026-11-10",
+                  "review_text": "good gameplay, good story, average optimisation. I had a great time with the story, finished most of the side stories too. My only issue with the game was an occasional memory issue that crashed the game after 4-5hrs of game play.",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "theme": "content",
+          "claims": [
+            {
+              "claim_id": "vet-00f23c",
+              "claim": "Reviewers describe the open world exploration and castle design as detailed and immersive, noting features like secret rooms and customizable gear appearances.",
+              "citation_verdict": "positive",
+              "citation_split": {
+                "positive": 3,
+                "negative": 0
+              },
+              "citations": [
+                {
+                  "recommendationid": "240774784",
+                  "hours_at_review": 226.1,
+                  "minutes_at_review": 13566,
+                  "voted_up": true,
+                  "date": "2026-11-22",
+                  "review_text": "GREAT game. Expecially like the graphics and all the customisations, and all the secrets about the castle. I really hope the sequel continues the journey! Reccomend!",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240537952",
+                  "hours_at_review": 173.0,
+                  "minutes_at_review": 10379,
+                  "voted_up": true,
+                  "date": "2026-11-18",
+                  "review_text": "Pros \n\n- You can pet cats. I mean what a touch. \n\n- You can wear gear but change what it looks like. This is super clutch. Infact I really wish more games would do this. Nothing worse then getting some awesome looking gear, but having to swap it out for something that looks terrible just because it's better. \n\n- The graphics are absolutely beautiful. Although sometimes you have to mess with the graphics to get it right without weird graphical issues. \n\n- They did an amazing job packing this game with lore about magic, Hogwarts and the local area. \n\n- Nothing in the game is missable so you don't have to stress about order of how to do things. \n\n- The attention to detail in the little graphics. Makes things very immersive. Yes that's two separate points for graphics. \n\n- The little nice things to take in and enjoy. From the beautiful landscapes and architecture. To the music, the paintings and moving painting. Watching things interact with each other. Making the game really feel alive. \n\n- I liked the ending. Very wholesome. \n\n- The boss fights actually felt like boss fights even at max level. Most games fail at this. \n\n- The relationships in this game are really nice. Not many games bring good relationships in the game. \n\n- I like there's a lot of choices in missions side and main. Although I would have liked the dark and good paths to be much more separate. \n\n- I like that people actually die. Brings emotion to the game. \n\n- I like the room of requirements, but also don't. I won't put it in cons because it is a nice touch for a lot of people. I personally barely used it. \n\n- You can get pets \n\n- You can get mounts. \n\n- I enjoyed the combat system. \n\n- I know I have more cons than pros. But for me they are a lot of small cons. Overall I like the game and it boils down to a good story. \n\nCons \n\n\n- The beginning is too fast pace. Makes Harry potter's story look like nothing. I wanted a more simple intro. Basic. Something that brings my childhood out. More is not always…",
+                  "truncated": true
+                },
+                {
+                  "recommendationid": "240220482",
+                  "hours_at_review": 103.3,
+                  "minutes_at_review": 6199,
+                  "voted_up": true,
+                  "date": "2026-11-14",
+                  "review_text": "General rating: 9/10 - The best HP universe game I ever played. I bought this game last year I think when it was on a big discount sale and promised to play one day. That day came now and after 80 hours spent on it, I wasn't disappointed. \n\nPro points:\n- beautiful graphics. everything looks great in this game, the spells, the outfits, the castle, etc. \n- funny and engaging gameplay combat and mechanics. I didn't expect the spells to be so enjoying to play with, by combining different options and discovering your own combinations and style.\n- the best Hogwarts open-world experience. the castle looks incredible and it's HUGE. you will literally get lost on it trying to explore, but in a good way. the pathfinder for quests is amazing and it shows the devs took care so the players don't feel annoyed of not knowing where to go for quests or other locations.\n- item system allows to change how items look. basically items with good stats can be changed to look like other cool items. and hunting for new items just for looks was a big hype to find new stuff.\n- pets menagerie system. I didn't expect to see to this level of advancement but it is amazing. \n- a lot of activities around the world, so it doesn't feel like a big empty world, even if the story doesn't take you on every piece of land available.\n\nCons points:\n- the main story was ok-ish, not boring but felt like it was kinda limited to how much impact over world. it started good, intrigue, mystery, etc. but then during middle it kinda kept repeating the same stuff. the end was interesting.\n- the side stories. I won't enter on details, but I was confused initially like do the side stories engage with main plot at all? then I figured that they don't that much, they are separate stuff which if you choose to skip or not engage with main story, has no impact at all on main story. Some interesting ideas on the side questlines, some were kinda boring to be honest. 1 questline in particular, was amazing and it felt like it was…",
+                  "truncated": true
+                }
+              ]
+            },
+            {
+              "claim_id": "vet-64f8a1",
+              "claim": "Reviewers highlight that the main storyline and certain side quests feel repetitive, generic, or disconnected from the established universe.",
+              "citation_verdict": "positive",
+              "citation_split": {
+                "positive": 2,
+                "negative": 1
+              },
+              "citations": [
+                {
+                  "recommendationid": "240738717",
+                  "hours_at_review": 141.2,
+                  "minutes_at_review": 8473,
+                  "voted_up": false,
+                  "date": "2026-11-21",
+                  "review_text": "I got the game on sale for about 5 euros. With that in mind, it feels a bit unfair to write a negative review, especially because, most of the time, it feels like this could have been the perfect game for the Harry Potter saga.\n\nThe graphics are amazing and fit the Harry Potter universe very well. There is also a lot of content, and it feels like nothing from the movies is missing. Maybe it would have been nice to have Quidditch as well, but personally, I didn't really miss it. Perhaps it would have been a better choice as DLC. The combat mechanics were also surprisingly good. I honestly expected less, so this was quite positive and kept me playing.\n\nNow, let's get to the plot and missions, which ruined the game for me and ultimately led me to the decision that I wouldn't recommend it overall.\n\nMany of the missions, especially the search missions, just feel like annoying chores you have to complete. Yes, they are optional, but they make up a large part of the available missions. In general, it's nice to be able to choose between the different houses, but there is almost no difference between them, and it feels like you are forced to play as the good guy.\n\nThe overall plot felt a bit disconnected from the Harry Potter universe and wasn't particularly meaningful. However, at least some of the boss battles were quite challenging, which made them enjoyable. I just felt that so much more could have been done, perhaps even involving some well-known characters from the movies.\n\nBesides that, there are several side quest lines involving your fellow students. This is a common concept in video games, but these particular side quests felt so boring and meaningless that they eventually became annoying. None of them had a particularly meaningful conclusion, and they never really got me excited. After finishing the game, I wouldn't recommend starting it in the first place.\n\nAs I said at the beginning, it's quite sad to have to write this review because the world, graphics, and co…",
+                  "truncated": true
+                },
+                {
+                  "recommendationid": "240624204",
                   "hours_at_review": 133.3,
+                  "minutes_at_review": 8001,
                   "voted_up": true,
-                  "date": "2026-06-27",
-                  "review_text": "[b]Epic Technical Witch/Wizard of Eternal Bugs...[/b]\n\n+ great cinematic scenes\n+ deep and epic OST\n+ fluid gameplay in 4k (without modding)\n+ much to explore\n+ funny scenes and bits of humour, [spoiler] saw a Knight armor clobbering his Armor Colleague because of the humming, that was funny[/spoiler]\n+ funny interactions while exploring\n+ cool combat\n+ system feels like Witcher 3 at times (which is good)\n+ very detailed and mixed house architecture as well as interior design (cheers to that)\n+ detailed npcs (conversation customized with body language to give more life to npcs)\n+ npc quests and character quests\n+ conversations are not stiff\n+ much detailed stuff lying around and to interact with\n+ detailed wildlife (pond with little frogs, fishes etc.)\n+ filled world with small details\n+ season change, weather change\n+ there was [spoiler]one quest that was really good[/spoiler]\n\n+/- many minigames\n+/- worldbuilding with ppl is a bit off for a 1890 Britain or around that time, too much diversity on the one hand, but logical story implementation in some sidequest the \"why\" and \"how\", so it was ok and fitting\n\n- missing QoL features (such as keeping/lock your Appearance after switching your gear)\n- crucial bugs and issues (Black Flickering, FPS drops out of nowhere, stutter, slomo etc.)\n- misc bugs which are pretty annoying (not solved after years)\n- Bugs like Revellio not responding correctly, some weird physics, some missing content deletion, vanishing objects/houses, vanishing and instantly reappearing npcs, money glued to the ground, falling through objects/ground, graphic loads slow (washed out tiles), light-effect problems in dark rooms (winter season), NPCs invisible in certain events (but there, where they shouldnt be, game continue some animations like screenshaking or explosions even there isnt anything there anymore, some Map Icon vanish or dont even pop up when you are close, Pathfinding on map is buggy, deactivated controller controls at times and not resp…",
-                  "truncated": true,
-                  "minutes_at_review": 7996
+                  "date": "2026-11-20",
+                  "review_text": "Fantastic art, music, exploration, whimsical moments. \n\nWay too long. It's like a 60+ hour game if you're trying to complete the challenges. \n\nThe story is also completely boring and generic. Who is this Roanoke, Ragnorok goblin, and why should i care? I've seen him for 2 minutes... \nSome cool characters, some cool moments, but you don't feel like a hogwarts student. The castle is beautiful but you feel like a tourist rather than someone who goes there. \n\n7.75/10 (B-) \nGreat world, great music, good combat, some fun characters, some jaw dropping whimsical moments. \nCompletely forgettable generic story, beautiful world that is not immersive or engaging \nWay too long for its own good.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "239042723",
+                  "hours_at_review": 200.5,
+                  "minutes_at_review": 12031,
+                  "voted_up": true,
+                  "date": "2026-10-31",
+                  "review_text": "This game was phenomenal for the most part. The graphics were absolutely amazing and the fighting was strangely intuitive and easy to understand for me, and the fact that this is coming from someone who generally dislikes combat games has to mean something. And as someone who has been a HP fan for longer than I can remember, it was really cool being the one walking into Hogwarts.\n\nThe side missions and three friend quest lines you get were pretty well made. A few were kind of repetitive but that's pretty much it. \n\nThe only two critiques I really have for the game is the main storyline and the replayability.\n\nThe main storyline is really nothing special. Chosen one with specific gene or whatever to do special things has to prove himself so he can take down an uprising villain. It's pretty cliche and it's not unique but the way it's made for this game is pretty good.\n\nAnd the replayability... This is the one thing that disappointed me. Mainly because it's good the first time, but you can't really play it again because it gets boring. The last time I played through the whole game again was after two years of not touching it because I had to clear my mind of it. I try to go back into it but I only play for like five minutes before saving and getting off. After you complete the main quests there's really nothing to do other than 100% the achievements, which I did, and after THAT there's nothing else. \n\nI also don't think this game should be sixty bucks but that's also because I'm broke so... :3\n\nI don't regret buying this game whatsoever and I totally recommend.",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "vet-5a7ac3",
+              "claim": "Reviewers point out a lack of meaningful choices, house differentiation, and active school participation elements such as classes or a curfew.",
+              "citation_verdict": "positive",
+              "citation_split": {
+                "positive": 2,
+                "negative": 1
+              },
+              "citations": [
+                {
+                  "recommendationid": "240738717",
+                  "hours_at_review": 141.2,
+                  "minutes_at_review": 8473,
+                  "voted_up": false,
+                  "date": "2026-11-21",
+                  "review_text": "I got the game on sale for about 5 euros. With that in mind, it feels a bit unfair to write a negative review, especially because, most of the time, it feels like this could have been the perfect game for the Harry Potter saga.\n\nThe graphics are amazing and fit the Harry Potter universe very well. There is also a lot of content, and it feels like nothing from the movies is missing. Maybe it would have been nice to have Quidditch as well, but personally, I didn't really miss it. Perhaps it would have been a better choice as DLC. The combat mechanics were also surprisingly good. I honestly expected less, so this was quite positive and kept me playing.\n\nNow, let's get to the plot and missions, which ruined the game for me and ultimately led me to the decision that I wouldn't recommend it overall.\n\nMany of the missions, especially the search missions, just feel like annoying chores you have to complete. Yes, they are optional, but they make up a large part of the available missions. In general, it's nice to be able to choose between the different houses, but there is almost no difference between them, and it feels like you are forced to play as the good guy.\n\nThe overall plot felt a bit disconnected from the Harry Potter universe and wasn't particularly meaningful. However, at least some of the boss battles were quite challenging, which made them enjoyable. I just felt that so much more could have been done, perhaps even involving some well-known characters from the movies.\n\nBesides that, there are several side quest lines involving your fellow students. This is a common concept in video games, but these particular side quests felt so boring and meaningless that they eventually became annoying. None of them had a particularly meaningful conclusion, and they never really got me excited. After finishing the game, I wouldn't recommend starting it in the first place.\n\nAs I said at the beginning, it's quite sad to have to write this review because the world, graphics, and co…",
+                  "truncated": true
+                },
+                {
+                  "recommendationid": "238593810",
+                  "hours_at_review": 137.3,
+                  "minutes_at_review": 8237,
+                  "voted_up": true,
+                  "date": "2026-10-26",
+                  "review_text": "This a great game for huge Harry Potter fans, and even non-Harry Potter fans! In my honest thoughts, the combat in this game is very enticing and fun, I really enjoyed the battles in this game. This is also a great if you like GTA and RDR, its very opened world, with numerous side quests, treasure vaults, and exploration. In my opinion, the game is a solid nine, I loved playing it but I was disappointed from the lack of classes after the first few quests, lack of house point systems, and a lack of a proper curfew. Other than that, it's a VERY good game and I a hundred percent recommend this!",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "238345446",
+                  "hours_at_review": 104.9,
+                  "minutes_at_review": 6295,
+                  "voted_up": true,
+                  "date": "2026-10-23",
+                  "review_text": "Fun game. I did every single thing I could on the game map and all the achievements. I am not a Potter fan so that is why i did not bother playing this game when it came out.\r\nThe only parts that I can say are disappointing is the equipment system. You can basically ignore all the puzzle areas on the map that just give you equipment as there is no special equipment. The equipment is basically only stat based and you can just upgrade the equipment to do what you want. I think there is no point of any of the traits you can add as you can just use concentration 3 on all the armor and it gives you a bunch of damage.\r\nThe combat is easy to understand is and pretty fun. Perfect parry is not that difficult to understand the timing and with the skill tree node it makes it very damaging. Using the unforgivable magic can make the battles super fast and you can curse all the enemies with then instant kill them all at the same time. \r\nThere is no morality penalties so there is no point to not use the unforgivable magic. \r\nTraveling around the world is pretty fun with the broom i never really used the other mounts, i did not see the point. \r\nHopefully the sequel will add a good and evil version of the game so that there is more consequences for what you do. If it still is school based the only way i can think of having that done is to have the masks mean something so you so can have a civilian identity. \r\nOn the open world part of the game i really like it i just kept going and doing the things I found i made it to mid 20's or so in level before I really started doing things in the story.\r\nThe leveling structure is based on doing certain things that the guide tells you, like beat so many dark wizards. So you cant get level 40, which is the max, before you beat the game, assuming you have done every single thing you can do before beating it. That completely makes it pointless to make level 40 gear with max stats because at that point there is nothing to do, but also with the leve…",
+                  "truncated": true
+                }
+              ]
+            },
+            {
+              "claim_id": "vet-fff3ef",
+              "claim": "Reviewers note that side quests and open-world activities become repetitive over the course of a playthrough.",
+              "citation_verdict": "positive",
+              "citation_split": {
+                "positive": 5,
+                "negative": 2
+              },
+              "citations": [
+                {
+                  "recommendationid": "240738717",
+                  "hours_at_review": 141.2,
+                  "minutes_at_review": 8473,
+                  "voted_up": false,
+                  "date": "2026-11-21",
+                  "review_text": "I got the game on sale for about 5 euros. With that in mind, it feels a bit unfair to write a negative review, especially because, most of the time, it feels like this could have been the perfect game for the Harry Potter saga.\n\nThe graphics are amazing and fit the Harry Potter universe very well. There is also a lot of content, and it feels like nothing from the movies is missing. Maybe it would have been nice to have Quidditch as well, but personally, I didn't really miss it. Perhaps it would have been a better choice as DLC. The combat mechanics were also surprisingly good. I honestly expected less, so this was quite positive and kept me playing.\n\nNow, let's get to the plot and missions, which ruined the game for me and ultimately led me to the decision that I wouldn't recommend it overall.\n\nMany of the missions, especially the search missions, just feel like annoying chores you have to complete. Yes, they are optional, but they make up a large part of the available missions. In general, it's nice to be able to choose between the different houses, but there is almost no difference between them, and it feels like you are forced to play as the good guy.\n\nThe overall plot felt a bit disconnected from the Harry Potter universe and wasn't particularly meaningful. However, at least some of the boss battles were quite challenging, which made them enjoyable. I just felt that so much more could have been done, perhaps even involving some well-known characters from the movies.\n\nBesides that, there are several side quest lines involving your fellow students. This is a common concept in video games, but these particular side quests felt so boring and meaningless that they eventually became annoying. None of them had a particularly meaningful conclusion, and they never really got me excited. After finishing the game, I wouldn't recommend starting it in the first place.\n\nAs I said at the beginning, it's quite sad to have to write this review because the world, graphics, and co…",
+                  "truncated": true
+                },
+                {
+                  "recommendationid": "238664122",
+                  "hours_at_review": 100.7,
+                  "minutes_at_review": 6040,
+                  "voted_up": false,
+                  "date": "2026-10-27",
+                  "review_text": "After 100 hours of play going through every angle of game play, I'll admit, I initially enjoyed some of my time playing this, but unfortunately this game was a hollow experience in the end. Overly repetitive gameplay loops, completely bland story, actions don't have real consequences and being a student at Hogwarts feels like an after thought. \r\nPlus, despite the game taking place in the late 1800's this is the most 21st century feeling 19th century. Native people of  Scotland and the UK feel like minorities in their own homeland, forced diverse characters despite actual consensus data showing otherwise. The only black characters that felt natural in this was Natty and her mother. Natty's \"fish out of water\" style story falls flat when there's more black students than native white students at Hogwarts in late 1800s UK. \r\nThere's also a mountain of cut content for this game so this game was obviously sabotaged by focus/sensitivity groups. \r\nWe can only imagine what this game would've been like if SBI type companies and producers kept their diseased hands off during development",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "239365730",
+                  "hours_at_review": 104.0,
+                  "minutes_at_review": 6243,
+                  "voted_up": true,
+                  "date": "2026-11-04",
+                  "review_text": "Finishing Hogwarts Legacy leaves me with a feeling I can't quite put into words. It wasn't just about casting spells, fighting enemies, or completing quests, it was about finally experiencing a world I had spent so many years imagining. Walking through the halls of Hogwarts, exploring its hidden corners, visiting Hogsmeade, and flying around the castle gave me a sense of wonder that I never expected from a game. Of course, it wasn't perfect. Some quests felt repetitive, and I wish there had been more meaningful friendships, choices, and opportunities to experience everyday life as a Hogwarts student. But somehow, none of that takes away from what the game gave me. Now that it's over, I realise I'll miss the little things the most: wandering around the castle, listening to the music, and simply feeling like I belonged in that world. I guess that's what makes saying goodbye so difficult. It wasn't just a game I finished, it was a world I wasn't quite ready to leave. I hope the next game will be more exciting than this.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "238549032",
+                  "hours_at_review": 128.2,
+                  "minutes_at_review": 7690,
+                  "voted_up": true,
+                  "date": "2026-10-25",
+                  "review_text": "Hogwarts Legacy ist vor allem für Fans der Harry-Potter-Welt ein richtig schönes Abenteuer. Die offene Welt rund um Hogwarts ist detailreich gestaltet und lädt zum Erkunden ein, während Zauber, Kämpfe und Rätsel für abwechslungsreiches Gameplay sorgen. Besonders die Atmosphäre und die vielen kleinen Details machen das Spiel zu etwas Besonderem. Die Nebenaktivitäten können sich teilweise wiederholen, aber insgesamt bietet Hogwarts Legacy ein sehr gelungenes Spielerlebnis.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "239108385",
+                  "hours_at_review": 100.2,
+                  "minutes_at_review": 6015,
+                  "voted_up": true,
+                  "date": "2026-11-01",
+                  "review_text": "It's nice if you like the universe, but may get a bit repetitive with the open world quests. And the story seems a bit like it tries to avoid stepping on the main franchise's toes, which is understandable, but maybe not as necessary as it seemed to the devs. And, well, we are a Mary Sue through and through, everyone respects us immediately and is ready to give us an Auror level task without a care in the world despite us obviously being a student. The spell mechanics are deeper than I expected, not too complex for the average player, but enough options that you don't get bored and can always try new things. The animal care system is a nice touch, it feels like a good bit of care was put into it, and the way it tied in to equipment upgrades felt very rewarding. All in all, I definitely recommend this game if you're not tired of open worlds like many people are these days and enjoy the HP universe.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "239042723",
+                  "hours_at_review": 200.5,
+                  "minutes_at_review": 12031,
+                  "voted_up": true,
+                  "date": "2026-10-31",
+                  "review_text": "This game was phenomenal for the most part. The graphics were absolutely amazing and the fighting was strangely intuitive and easy to understand for me, and the fact that this is coming from someone who generally dislikes combat games has to mean something. And as someone who has been a HP fan for longer than I can remember, it was really cool being the one walking into Hogwarts.\n\nThe side missions and three friend quest lines you get were pretty well made. A few were kind of repetitive but that's pretty much it. \n\nThe only two critiques I really have for the game is the main storyline and the replayability.\n\nThe main storyline is really nothing special. Chosen one with specific gene or whatever to do special things has to prove himself so he can take down an uprising villain. It's pretty cliche and it's not unique but the way it's made for this game is pretty good.\n\nAnd the replayability... This is the one thing that disappointed me. Mainly because it's good the first time, but you can't really play it again because it gets boring. The last time I played through the whole game again was after two years of not touching it because I had to clear my mind of it. I try to go back into it but I only play for like five minutes before saving and getting off. After you complete the main quests there's really nothing to do other than 100% the achievements, which I did, and after THAT there's nothing else. \n\nI also don't think this game should be sixty bucks but that's also because I'm broke so... :3\n\nI don't regret buying this game whatsoever and I totally recommend.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "238662637",
+                  "hours_at_review": 138.6,
+                  "minutes_at_review": 8318,
+                  "voted_up": true,
+                  "date": "2026-10-27",
+                  "review_text": "it's ok for the main story after that quite repetitive ... :)",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "theme": "difficulty",
+          "claims": [
+            {
+              "claim_id": "vet-53ccef",
+              "claim": "Reviewers characterize the combat system and spell mechanics as deep, intuitive, and enjoyable.",
+              "citation_verdict": "positive",
+              "citation_split": {
+                "positive": 2,
+                "negative": 1
+              },
+              "citations": [
+                {
+                  "recommendationid": "240220482",
+                  "hours_at_review": 103.3,
+                  "minutes_at_review": 6199,
+                  "voted_up": true,
+                  "date": "2026-11-14",
+                  "review_text": "General rating: 9/10 - The best HP universe game I ever played. I bought this game last year I think when it was on a big discount sale and promised to play one day. That day came now and after 80 hours spent on it, I wasn't disappointed. \n\nPro points:\n- beautiful graphics. everything looks great in this game, the spells, the outfits, the castle, etc. \n- funny and engaging gameplay combat and mechanics. I didn't expect the spells to be so enjoying to play with, by combining different options and discovering your own combinations and style.\n- the best Hogwarts open-world experience. the castle looks incredible and it's HUGE. you will literally get lost on it trying to explore, but in a good way. the pathfinder for quests is amazing and it shows the devs took care so the players don't feel annoyed of not knowing where to go for quests or other locations.\n- item system allows to change how items look. basically items with good stats can be changed to look like other cool items. and hunting for new items just for looks was a big hype to find new stuff.\n- pets menagerie system. I didn't expect to see to this level of advancement but it is amazing. \n- a lot of activities around the world, so it doesn't feel like a big empty world, even if the story doesn't take you on every piece of land available.\n\nCons points:\n- the main story was ok-ish, not boring but felt like it was kinda limited to how much impact over world. it started good, intrigue, mystery, etc. but then during middle it kinda kept repeating the same stuff. the end was interesting.\n- the side stories. I won't enter on details, but I was confused initially like do the side stories engage with main plot at all? then I figured that they don't that much, they are separate stuff which if you choose to skip or not engage with main story, has no impact at all on main story. Some interesting ideas on the side questlines, some were kinda boring to be honest. 1 questline in particular, was amazing and it felt like it was…",
+                  "truncated": true
+                },
+                {
+                  "recommendationid": "239108385",
+                  "hours_at_review": 100.2,
+                  "minutes_at_review": 6015,
+                  "voted_up": true,
+                  "date": "2026-11-01",
+                  "review_text": "It's nice if you like the universe, but may get a bit repetitive with the open world quests. And the story seems a bit like it tries to avoid stepping on the main franchise's toes, which is understandable, but maybe not as necessary as it seemed to the devs. And, well, we are a Mary Sue through and through, everyone respects us immediately and is ready to give us an Auror level task without a care in the world despite us obviously being a student. The spell mechanics are deeper than I expected, not too complex for the average player, but enough options that you don't get bored and can always try new things. The animal care system is a nice touch, it feels like a good bit of care was put into it, and the way it tied in to equipment upgrades felt very rewarding. All in all, I definitely recommend this game if you're not tired of open worlds like many people are these days and enjoy the HP universe.",
+                  "truncated": false
                 }
               ]
             }
           ]
         }
       ],
+      "single_points": [],
       "sourcing": {
         "level": "baseline",
         "triggers": [],
-        "cited_reviews": 17,
-        "cited_recommend": 14,
-        "divergence_p": 0.349,
+        "cited_reviews": 21,
+        "cited_recommend": 15,
+        "divergence_p": 0.00594,
         "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
       }
     }
   ],
   "footer": {
-    "pool_n": 1255,
-    "steam_total_reviews": 180476,
-    "cohort_count": 3,
+    "pool_n": 1200,
+    "steam_total_reviews": 183405,
+    "cohort_count": 4,
     "basis": "pre-quota pool swept at ingestion (a sample of Steam, not a census)"
-  },
-  "art": {
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990080/a3cdc6f40d97df8ac993679c2dd1edeb5222421e/header.jpg?t=1778797474",
-    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990080/1b2e4eeed79dd06971492825a461bc5130bf7c28/capsule_231x87.jpg?t=1778797474",
-    "grid": "https://cdn2.steamgriddb.com/grid/43db2b7df1cff247f7efaa0e7e8d7e3c.png"
   }
 }

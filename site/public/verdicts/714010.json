@@ -1,51 +1,61 @@
 {
   "appid": "714010",
   "game_name": "Aimlabs",
-  "generated_at": "2026-08-12T10:33:45Z",
+  "generated_at": "2026-11-30T02:56:45Z",
+  "claims_verified": true,
+  "art": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/714010/header.jpg?t=1782227933",
+    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/714010/357d48a63421b01245ebdfda99791e5e4cc6140e/capsule_231x87.jpg?t=1782227933",
+    "grid": "https://cdn2.steamgriddb.com/grid/984132444a56920f64b3063bda47f97a.png"
+  },
   "model": {
     "extraction": "gemini-3.5-flash-lite",
     "synthesis": "gemini-3.5-flash-lite"
   },
+  "cost": {
+    "model_calls": 12,
+    "basis": "gemini requests charged to this appid on this quota day, on the machine that generated it. equals this run's cost on a fresh CI runner; a same-day regeneration on a dev machine accumulates. pipeline diagnostic - never rendered."
+  },
   "verdict": {
     "word": "Wait",
-    "tagline": "Powerful aim training buried under paywalls, forced logins, and intrusive ads.",
+    "tagline": "Sharpen your aim, if you can dodge the subscription prompts.",
     "for_you_if": [
-      "you want custom playlists for aiming routines",
-      "you plan to stick with the core training tools"
+      "you want a dedicated practice tool for shooting games",
+      "you can overlook cluttered menus and promotional pop-ups"
     ],
     "not_for_you_if": [
-      "you will not create an account to play",
-      "you mind subscription prompts for basic features",
-      "you need functional controller support"
+      "you will not deal with mandatory account sign-ins",
+      "you expect analytical features without a paid subscription",
+      "you need smooth performance free of launch freezes"
     ]
   },
   "split_bar": [
     {
       "bucket": "refund_window",
       "label": "<2h refund window",
-      "pool_n": 270,
-      "pct_positive": 40.0,
+      "pool_n": 182,
+      "pct_positive": 54.4,
       "muted": false
     },
     {
       "bucket": "early",
       "label": "2-20h",
-      "pool_n": 588,
-      "pct_positive": 82.5,
+      "pool_n": 405,
+      "pct_positive": 82.7,
       "muted": false
     },
     {
       "bucket": "mid",
       "label": "20-100h",
-      "pool_n": 252,
-      "pct_positive": 82.5,
+      "pool_n": 208,
+      "pct_positive": 81.7,
       "muted": false
     },
     {
       "bucket": "veteran",
       "label": "100h+",
-      "pool_n": 93,
-      "pct_positive": 87.1,
+      "pool_n": 105,
+      "pct_positive": 79.0,
       "muted": false
     }
   ],
@@ -55,44 +65,44 @@
       "type": "segmentation",
       "direction": null,
       "shape": "monotonic_increase",
-      "sentence": "Early reviews are significantly more critical than those from players with more time.",
+      "sentence": "Initial approval rises significantly after the opening hours before stabilizing among long-term users.",
       "evidence": {
         "sequence": [
           {
             "cohort": "refund_window",
             "label": "under 2 hours",
-            "pct_positive": 40.0,
-            "pool_n": 270
+            "pct_positive": 54.4,
+            "pool_n": 182
           },
           {
             "cohort": "early",
             "label": "2-20 hours",
-            "pct_positive": 82.5,
-            "pool_n": 588
+            "pct_positive": 82.7,
+            "pool_n": 405
           },
           {
             "cohort": "mid",
             "label": "20-100 hours",
-            "pct_positive": 82.5,
-            "pool_n": 252
+            "pct_positive": 81.7,
+            "pool_n": 208
           },
           {
             "cohort": "veteran",
             "label": "over 100 hours",
-            "pct_positive": 87.1,
-            "pool_n": 93
+            "pct_positive": 79.0,
+            "pool_n": 105
           }
         ],
         "shape": "monotonic_increase",
         "low_cohort": "refund_window",
         "low_cohort_label": "under 2 hours",
-        "low_pct_positive": 40.0,
-        "low_pool_n": 270,
-        "high_cohort": "veteran",
-        "high_cohort_label": "over 100 hours",
-        "high_pct_positive": 87.1,
-        "high_pool_n": 93,
-        "gap_pts": 47.1
+        "low_pct_positive": 54.4,
+        "low_pool_n": 182,
+        "high_cohort": "early",
+        "high_cohort_label": "2-20 hours",
+        "high_pct_positive": 82.7,
+        "high_pool_n": 405,
+        "gap_pts": 28.3
       }
     },
     {
@@ -100,14 +110,14 @@
       "type": "recency",
       "direction": "declined",
       "shape": null,
-      "sentence": "Recent reviews lean more negative than historical averages.",
+      "sentence": "Recent reviews score lower than the historical lifetime average.",
       "evidence": {
-        "recent_pool_pct_positive": 73.3,
-        "recent_pool_n": 1203,
+        "recent_pool_pct_positive": 76.3,
+        "recent_pool_n": 900,
         "recent_window_days": 365,
-        "steam_lifetime_pct_positive": 90.7,
-        "steam_total_reviews": 66108,
-        "delta_pts": -17.4
+        "steam_lifetime_pct_positive": 90.3,
+        "steam_total_reviews": 67154,
+        "delta_pts": -14.0
       }
     }
   ],
@@ -116,126 +126,50 @@
       "bucket": "refund_window",
       "label": "<2h refund window",
       "hours_range": "under 2 hours",
-      "pool_n": 270,
-      "pct_positive": 40.0,
+      "pool_n": 182,
+      "pct_positive": 54.4,
       "muted": false,
       "n_note": null,
-      "summary": "Early players struggle with forced logins, broken controller inputs, and immediate subscription prompts.",
+      "summary": "New users encounter immediate launch freezes alongside aggressive subscription walls and advertisements.",
       "themes": [
         {
-          "theme": "difficulty",
+          "theme": "performance",
           "claims": [
             {
-              "claim_id": "ref-02800e",
-              "claim": "Reviewers report that the user interface is cluttered and difficult to navigate.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 1,
-                "negative": 4
-              },
-              "citations": [
-                {
-                  "recommendationid": "232367391",
-                  "hours_at_review": 0.1,
-                  "voted_up": false,
-                  "date": "2026-08-08",
-                  "review_text": "The game doesn't feel like the game I chose, and unless you are willing to shell out some money, you don't have many options on what you do. the HUD is also super confusing.",
-                  "truncated": false,
-                  "minutes_at_review": 5
-                },
-                {
-                  "recommendationid": "232295027",
-                  "hours_at_review": 0.7,
-                  "voted_up": false,
-                  "date": "2026-08-07",
-                  "review_text": "Most unintuitive UI I've had the displeasure of laying my eyes upon.",
-                  "truncated": false,
-                  "minutes_at_review": 41
-                },
-                {
-                  "recommendationid": "231654514",
-                  "hours_at_review": 0.9,
-                  "voted_up": false,
-                  "date": "2026-07-30",
-                  "review_text": "Absolute corporate bloated slop, i just want to train my aim, not be offered to buy a damn subscription multiple times while i'm getting lost navigating through this hell of a UI",
-                  "truncated": false,
-                  "minutes_at_review": 54
-                },
-                {
-                  "recommendationid": "231229048",
-                  "hours_at_review": 0.1,
-                  "voted_up": false,
-                  "date": "2026-07-24",
-                  "review_text": "UI looks like a cluttered mess almost like a video streaming site. genuinely can't tell how to get into a training mode, but I sure was offered about a dozen different ways to spend money in full screen adverts. \n\nAll I installed this for was to click circles, and Im not making an account to do that. I'm not gonna use your web services, or pay you 10 bucks a month for you to recommend me routines.",
-                  "truncated": false,
-                  "minutes_at_review": 8
-                },
-                {
-                  "recommendationid": "230266056",
-                  "hours_at_review": 0.8,
-                  "voted_up": true,
-                  "date": "2026-07-12",
-                  "review_text": "Great for warmups for just about any game. May be a little confusing at first but is very good for warmups or even for just boredom.",
-                  "truncated": false,
-                  "minutes_at_review": 46
-                }
-              ]
-            },
-            {
-              "claim_id": "ref-f55d46",
-              "claim": "This cohort describes controller support as non-functional or poorly implemented.",
+              "claim_id": "ref-15a916",
+              "claim": "Reviewers describe experiencing freezes and crashes upon launching the software and after finishing tasks.",
               "citation_verdict": "negative",
               "citation_split": {
                 "positive": 0,
-                "negative": 2
+                "negative": 3
               },
               "citations": [
                 {
-                  "recommendationid": "232231366",
-                  "hours_at_review": 0.3,
+                  "recommendationid": "241520151",
+                  "hours_at_review": 1.8,
+                  "minutes_at_review": 109,
                   "voted_up": false,
-                  "date": "2026-08-07",
-                  "review_text": "Controller support is terrible. You cannot have your mouse and controller co-exist and you cannot navigate the menu or anything properly.",
-                  "truncated": false,
-                  "minutes_at_review": 18
+                  "date": "2026-11-24",
+                  "review_text": "cool modes but having to wait a minute after every task for the program to unfreeze is annoying, ur loose me after less than 2 hours of gameplay",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "231168584",
+                  "recommendationid": "240686160",
                   "hours_at_review": 0.2,
+                  "minutes_at_review": 10,
                   "voted_up": false,
-                  "date": "2026-07-24",
-                  "review_text": "The worst controller support ever and so many microtransactions",
-                  "truncated": false,
-                  "minutes_at_review": 13
-                }
-              ]
-            },
-            {
-              "claim_id": "ref-c9e89c",
-              "claim": "Reviewers state that controller support functions poorly, preventing proper navigation and simultaneous use of mouse and controller.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "232231366",
-                  "hours_at_review": 0.3,
-                  "voted_up": false,
-                  "date": "2026-08-07",
-                  "review_text": "Controller support is terrible. You cannot have your mouse and controller co-exist and you cannot navigate the menu or anything properly.",
-                  "truncated": false,
-                  "minutes_at_review": 18
+                  "date": "2026-11-21",
+                  "review_text": "This has to be the most broken garbage piece of shit that I have ever downloaded. The game freezes as soon as it gets to the subscription page. It will go into not responding and never work again. This is honestly pathetic.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "231168584",
-                  "hours_at_review": 0.2,
+                  "recommendationid": "239915408",
+                  "hours_at_review": 0.1,
+                  "minutes_at_review": 6,
                   "voted_up": false,
-                  "date": "2026-07-24",
-                  "review_text": "The worst controller support ever and so many microtransactions",
-                  "truncated": false,
-                  "minutes_at_review": 13
+                  "date": "2026-11-11",
+                  "review_text": "so let me get this right, my PC is able to handle these new AAA games no issues, but this? nope! when i launch the game, it freezes and crashes, after every game, i need to wait for it to unfreeze. now i need to mention this is a FRESH install, sad to see so many other people have had this issue over a year ago in reddit, and the team saw it, still no fix to this day, just completely overlooked",
+                  "truncated": false
                 }
               ]
             }
@@ -245,252 +179,109 @@
           "theme": "monetization",
           "claims": [
             {
-              "claim_id": "ref-36b3c5",
-              "claim": "This cohort reports that a monthly subscription is required to access many of the features and useful training tools.",
+              "claim_id": "ref-28d99b",
+              "claim": "Features such as the sensitivity finder and performance analysis tools are reported to be locked behind a monthly subscription.",
               "citation_verdict": "negative",
               "citation_split": {
-                "positive": 2,
-                "negative": 8
+                "positive": 0,
+                "negative": 6
               },
               "citations": [
                 {
-                  "recommendationid": "232067298",
-                  "hours_at_review": 0.6,
-                  "voted_up": false,
-                  "date": "2026-08-04",
-                  "review_text": "Need to buy 10e subscription to do the ai aim thing...",
-                  "truncated": false,
-                  "minutes_at_review": 34
-                },
-                {
-                  "recommendationid": "231476111",
-                  "hours_at_review": 1.5,
-                  "voted_up": false,
-                  "date": "2026-07-27",
-                  "review_text": "You cant do anyhting without paying",
-                  "truncated": false,
-                  "minutes_at_review": 91
-                },
-                {
-                  "recommendationid": "231229048",
+                  "recommendationid": "242282952",
                   "hours_at_review": 0.1,
+                  "minutes_at_review": 6,
                   "voted_up": false,
-                  "date": "2026-07-24",
-                  "review_text": "UI looks like a cluttered mess almost like a video streaming site. genuinely can't tell how to get into a training mode, but I sure was offered about a dozen different ways to spend money in full screen adverts. \n\nAll I installed this for was to click circles, and Im not making an account to do that. I'm not gonna use your web services, or pay you 10 bucks a month for you to recommend me routines.",
-                  "truncated": false,
-                  "minutes_at_review": 8
+                  "date": "2026-11-27",
+                  "review_text": "Absolutely garbage. Another reviewer called out that they can't say this game is free. The dirtbag devs, being the greedy money goblins they are, decided to reply with a long drawn out essay that essentially amounts to saying \"nuh uh because this one part of the software is free to everyone\". Yeah, but the \"many\" things you say are free make up like 20% of the software's purpose. Here's a list of heavily advertised features that are paywalled by these money goblins:\n-Sensitivity finder\n-PERFORMANCE ANALYSIS! How am I supposed to improve if you hide my mistakes from me?\n-Detailed advice\n-Essentially everything beyond just creating an account and entering practice. That's it. Everything else is paywalled.\n\nHere's another thing that's just flat out poor design-- it asks you what game you play. You can only choose one which is BS because most people play more than one game, and also, the practice the software recommends to you is not even relevant to the specific game you chose. I'm deleting this ASAP as it's a complete waste of hard drive space. You're honestly better off getting cooked and laughed at in actual ranked matches of the game(s) you're trying to improve in (aka getting better at the game the ol' fashioned way) than wasting your time on this software. This software is obviously aimed more towards Overwatch World Championship, Siege Invitational, etc. players who make hundreds of thousands of dollars and can afford to have yet another subscription. Well guess what? Most normal folks can't. Most of us can't afford another subscription.\n\nMake your software useful to the F2P crowd, or get off Steam.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "231150843",
+                  "recommendationid": "242272117",
+                  "hours_at_review": 0.2,
+                  "minutes_at_review": 11,
+                  "voted_up": false,
+                  "date": "2026-11-27",
+                  "review_text": "$10/month subscription service is ridiculous. Pretty much all features of the program are locked behind a monthly superscription and every button feels like a micro-transaction. It feels really scammy. I would have happily paid a one time fee for this like every other game.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "242139728",
+                  "hours_at_review": 0.9,
+                  "minutes_at_review": 56,
+                  "voted_up": false,
+                  "date": "2026-11-27",
+                  "review_text": "Subscription services for sensitivity finder??? In aimlab?? Garbage.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240328115",
                   "hours_at_review": 0.4,
+                  "minutes_at_review": 25,
                   "voted_up": false,
-                  "date": "2026-07-23",
-                  "review_text": "Have to spend money on a monthly basis to use the most basic things to help you, just pay kovack one time instead is what id suggest",
-                  "truncated": false,
-                  "minutes_at_review": 26
+                  "date": "2026-11-16",
+                  "review_text": "I have a lot of problems with how Aim Lab handles monetization. It is a free game so the developers need money but this feels different from just offering paid stuff on the side. The subscription stands out the most because some of the locked tools seem like they would actually help people see where their aim is weak and get better at it. I think giving at least one of those analysis things for free would change how it feels.\n\nIt comes across like you cannot improve fully unless you pay for the premium version. An aim trainer should focus on helping players get better instead of making them notice missing pieces if they stay free. The AI Coach probably uses a lot of processing so that one makes sense as paid only but the other performance tools feel unnecessary to lock away.\n\nI would rather see a one time purchase option than another subscription that keeps coming back. The marketing around the one time deal also seems off because it tries to create pressure by saying the offer will not appear again. That kind of approach leaves a bad taste right away.\n\nThe first screen that shows up after launch is already pushing the subscription and a limited offer. It is strange to get that before really trying anything in a game listed as free. If you skip it then it reminds you that you are missing something that supposedly will not return. That sets the wrong tone and makes the whole thing feel more like a store than training software.\n\nThere is also the privacy policy which mentions collecting IP addresses and device info along with approximate location and usage data. It talks about sharing some of that with advertising partners and that part about location being tied to ads does not sit right. It seems like too much detail for an aim trainer to need just for ads.\n\nPerformance is another issue that stands out because the software is meant for consistent training. When things do not run smoothly it makes the other problems harder to ignore. Developers have to make money and …",
+                  "truncated": true
                 },
                 {
-                  "recommendationid": "231144204",
-                  "hours_at_review": 0.5,
+                  "recommendationid": "240159188",
+                  "hours_at_review": 1.0,
+                  "minutes_at_review": 60,
                   "voted_up": false,
-                  "date": "2026-07-23",
-                  "review_text": "This \"game\", software, aim trainer, whatever it can be cailed... It's horrible. \r\n\r\nAim Labs is one of the messiest, ugliest \"games\" I have ever had the luxury of using. I have only played for about 15 minutes, made an account, got my tier and tested a few modes for fun, and was absolutely shocked by how unpleasant and horrible this played.\r\n\r\nFor 20 GB, you would sure hope that this would be worth using at all. In 20 GB i could download Grand Theft Auto 4, an early Call of Duty title, the legacy version of Counter Strike: Global Offensive, and a load of other games that could *actually* give me some aiming practice, as well as proper multiplayer. Instead, I was not allowed to paste my password in when making an account, making my password manager essentially useless, so I opted for a more... throwaway password.\r\n\r\nAnd I think this was one of the worst things I've ever touched. Charging money every month for an aim trainer, much less one that is supposedly \"free\", is insane. The way this game is moderated in general has a lot of issues, from allowing you to pay for weapon skins to the ability for the target to flash red when \"shot\". You know, a feature that is an essential GIVEN in any title you can play nowadays? Would you like me to also pay for every 10 minutes of gameplay?\r\n\r\nFor the money you spend on an aim trainer like this (every month, no less), you could just as easily buy a skin in whatever game you're training for (be it Counter-Strike or Valorant, or anything in between) and a bit of their virtual currency. Why you would also want to pay for cosmetics on an aim trainer that you won't be revisiting for fun frequently is insanity.\r\n\r\nYou can argue that other aim trainers cost money, so this one is automatically better for being free. Except it's not, because they charge all the cool and NORMALLY GIVEN ♥♥♥♥♥♥♥♥ under a subscription.\r\n\r\nYou would think if they are charging a subscription, the game would at least be good, or at least look nice. Except it doe…",
-                  "truncated": true,
-                  "minutes_at_review": 32
+                  "date": "2026-11-14",
+                  "review_text": "Dogshit application, full to the brim with advertising for plus. There's an AI chatbot on the screen after every session called coach. All information that used to be accessible years ago is now behind a paywall and sensitivity discovery is also locked behind a paywall. An aim trainer doesn't need an AI overview or stupid cosmetics and subscriptions shoved down your throat every 30 seconds. Covers practically half the screen at all times not including during the actual sessions. Just use the practice range inside the actual game not this garbage. You will improve at aim labs but it wont transfer over.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "230988394",
-                  "hours_at_review": 0.1,
-                  "voted_up": false,
-                  "date": "2026-07-21",
-                  "review_text": "You have to pay for a monthly subscription to really utilize this.",
-                  "truncated": false,
-                  "minutes_at_review": 9
-                },
-                {
-                  "recommendationid": "230776348",
-                  "hours_at_review": 0.4,
-                  "voted_up": false,
-                  "date": "2026-07-18",
-                  "review_text": "lmao do not get this. its free but you have to pay a MONTHLY SUBSCRIPTION for any features other than shooting at a target. theres literally no reason not to just practice in the game youre trying to be good at\n\nif you want to get those features, you have to create an account and collect an assload of data on you:\n\nyour scores, account info, and possibly gameplay recordings, plus mouse movement and keystroke patterns, which they legally count as \"biometric data.\" your performance stats can be public on leaderboards unless you turn on anonymous mode, and linking accounts pulls in even more data.\n\nthey say they don't \"sell\" your info, but sharing it with advertisers might count and opting out is on you, not automatic. They also share data with a bunch of third parties (ad networks, analytics/session-recording tools), don't honor \"Do Not Track,\" and don't cap how long they keep your data.\n\nuse the offline mode if you must",
-                  "truncated": false,
-                  "minutes_at_review": 23
-                },
-                {
-                  "recommendationid": "229723570",
-                  "hours_at_review": 1.5,
-                  "voted_up": false,
-                  "date": "2026-07-05",
-                  "review_text": "you get treated like you are a homeless man on the street you cant do anything without money,you need to buy a monthly subscription or whatever to access the features",
-                  "truncated": false,
-                  "minutes_at_review": 88
-                },
-                {
-                  "recommendationid": "229638540",
+                  "recommendationid": "239013665",
                   "hours_at_review": 0.3,
-                  "voted_up": true,
-                  "date": "2026-07-05",
-                  "review_text": "It works, but a LOT of things are behind a paywall of subscriptions.",
-                  "truncated": false,
-                  "minutes_at_review": 16
-                },
-                {
-                  "recommendationid": "229586367",
-                  "hours_at_review": 1.3,
-                  "voted_up": true,
-                  "date": "2026-07-04",
-                  "review_text": "good trainer but you need a subscription",
-                  "truncated": false,
-                  "minutes_at_review": 80
+                  "minutes_at_review": 16,
+                  "voted_up": false,
+                  "date": "2026-10-31",
+                  "review_text": "the program's most advertised function - sensitivity finder - is locked behind a paywall. absolutely useless and a waste of time.",
+                  "truncated": false
                 }
               ]
             },
             {
-              "claim_id": "ref-42e006",
-              "claim": "Reviewers describe encountering prompts and offers for a paid subscription service upon startup.",
+              "claim_id": "ref-b8cf9a",
+              "claim": "Reviewers report that subscription prompts and advertisements appear immediately upon launching the application and after every session.",
               "citation_verdict": "negative",
               "citation_split": {
                 "positive": 0,
-                "negative": 3
+                "negative": 2
               },
               "citations": [
                 {
-                  "recommendationid": "231401909",
-                  "hours_at_review": 0.6,
+                  "recommendationid": "240328115",
+                  "hours_at_review": 0.4,
+                  "minutes_at_review": 25,
                   "voted_up": false,
-                  "date": "2026-07-27",
-                  "review_text": "It gives the option to play without making an account, but if you pick that, it gets stuck on the loading screen, where the only way to get around it is to make an account.\nThe second I get in I get bombarded with their subscription service that I cannot be bothered to care about.\n\nGame is a convoluted mess that takes roughly the same amount of disk space as Helldivers 2??? Seriously??",
-                  "truncated": false,
-                  "minutes_at_review": 37
+                  "date": "2026-11-16",
+                  "review_text": "I have a lot of problems with how Aim Lab handles monetization. It is a free game so the developers need money but this feels different from just offering paid stuff on the side. The subscription stands out the most because some of the locked tools seem like they would actually help people see where their aim is weak and get better at it. I think giving at least one of those analysis things for free would change how it feels.\n\nIt comes across like you cannot improve fully unless you pay for the premium version. An aim trainer should focus on helping players get better instead of making them notice missing pieces if they stay free. The AI Coach probably uses a lot of processing so that one makes sense as paid only but the other performance tools feel unnecessary to lock away.\n\nI would rather see a one time purchase option than another subscription that keeps coming back. The marketing around the one time deal also seems off because it tries to create pressure by saying the offer will not appear again. That kind of approach leaves a bad taste right away.\n\nThe first screen that shows up after launch is already pushing the subscription and a limited offer. It is strange to get that before really trying anything in a game listed as free. If you skip it then it reminds you that you are missing something that supposedly will not return. That sets the wrong tone and makes the whole thing feel more like a store than training software.\n\nThere is also the privacy policy which mentions collecting IP addresses and device info along with approximate location and usage data. It talks about sharing some of that with advertising partners and that part about location being tied to ads does not sit right. It seems like too much detail for an aim trainer to need just for ads.\n\nPerformance is another issue that stands out because the software is meant for consistent training. When things do not run smoothly it makes the other problems harder to ignore. Developers have to make money and …",
+                  "truncated": true
                 },
                 {
-                  "recommendationid": "231251265",
-                  "hours_at_review": 0.1,
+                  "recommendationid": "240159188",
+                  "hours_at_review": 1.0,
+                  "minutes_at_review": 60,
                   "voted_up": false,
-                  "date": "2026-07-25",
-                  "review_text": "Wasn't past login for 15 seconds before it tried to get me to get a monthly subscription for premium.\nLogging in was a pain in the ass. I actually gave up creating an account and played \"offline\".",
-                  "truncated": false,
-                  "minutes_at_review": 6
-                },
-                {
-                  "recommendationid": "231229048",
-                  "hours_at_review": 0.1,
-                  "voted_up": false,
-                  "date": "2026-07-24",
-                  "review_text": "UI looks like a cluttered mess almost like a video streaming site. genuinely can't tell how to get into a training mode, but I sure was offered about a dozen different ways to spend money in full screen adverts. \n\nAll I installed this for was to click circles, and Im not making an account to do that. I'm not gonna use your web services, or pay you 10 bucks a month for you to recommend me routines.",
-                  "truncated": false,
-                  "minutes_at_review": 8
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "theme": "access",
-          "claims": [
-            {
-              "claim_id": "ref-43d6ec",
-              "claim": "Reviewers state that creating an account and logging in are mandatory just to play.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 4
-              },
-              "citations": [
-                {
-                  "recommendationid": "232320545",
-                  "hours_at_review": 0.2,
-                  "voted_up": false,
-                  "date": "2026-08-08",
-                  "review_text": "Needs to Log in just to Play.",
-                  "truncated": false,
-                  "minutes_at_review": 14
-                },
-                {
-                  "recommendationid": "231401909",
-                  "hours_at_review": 0.6,
-                  "voted_up": false,
-                  "date": "2026-07-27",
-                  "review_text": "It gives the option to play without making an account, but if you pick that, it gets stuck on the loading screen, where the only way to get around it is to make an account.\nThe second I get in I get bombarded with their subscription service that I cannot be bothered to care about.\n\nGame is a convoluted mess that takes roughly the same amount of disk space as Helldivers 2??? Seriously??",
-                  "truncated": false,
-                  "minutes_at_review": 37
-                },
-                {
-                  "recommendationid": "231201683",
-                  "hours_at_review": 0.5,
-                  "voted_up": false,
-                  "date": "2026-07-24",
-                  "review_text": "Got to sign in now to play the game now? pathetic lmao ill look elsewhere",
-                  "truncated": false,
-                  "minutes_at_review": 30
-                },
-                {
-                  "recommendationid": "231251265",
-                  "hours_at_review": 0.1,
-                  "voted_up": false,
-                  "date": "2026-07-25",
-                  "review_text": "Wasn't past login for 15 seconds before it tried to get me to get a monthly subscription for premium.\nLogging in was a pain in the ass. I actually gave up creating an account and played \"offline\".",
-                  "truncated": false,
-                  "minutes_at_review": 6
-                }
-              ]
-            },
-            {
-              "claim_id": "ref-15dee3",
-              "claim": "Reviewers note that the software requires creating an account and logging in before playing.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 4
-              },
-              "citations": [
-                {
-                  "recommendationid": "232320545",
-                  "hours_at_review": 0.2,
-                  "voted_up": false,
-                  "date": "2026-08-08",
-                  "review_text": "Needs to Log in just to Play.",
-                  "truncated": false,
-                  "minutes_at_review": 14
-                },
-                {
-                  "recommendationid": "231401909",
-                  "hours_at_review": 0.6,
-                  "voted_up": false,
-                  "date": "2026-07-27",
-                  "review_text": "It gives the option to play without making an account, but if you pick that, it gets stuck on the loading screen, where the only way to get around it is to make an account.\nThe second I get in I get bombarded with their subscription service that I cannot be bothered to care about.\n\nGame is a convoluted mess that takes roughly the same amount of disk space as Helldivers 2??? Seriously??",
-                  "truncated": false,
-                  "minutes_at_review": 37
-                },
-                {
-                  "recommendationid": "231201683",
-                  "hours_at_review": 0.5,
-                  "voted_up": false,
-                  "date": "2026-07-24",
-                  "review_text": "Got to sign in now to play the game now? pathetic lmao ill look elsewhere",
-                  "truncated": false,
-                  "minutes_at_review": 30
-                },
-                {
-                  "recommendationid": "231251265",
-                  "hours_at_review": 0.1,
-                  "voted_up": false,
-                  "date": "2026-07-25",
-                  "review_text": "Wasn't past login for 15 seconds before it tried to get me to get a monthly subscription for premium.\nLogging in was a pain in the ass. I actually gave up creating an account and played \"offline\".",
-                  "truncated": false,
-                  "minutes_at_review": 6
+                  "date": "2026-11-14",
+                  "review_text": "Dogshit application, full to the brim with advertising for plus. There's an AI chatbot on the screen after every session called coach. All information that used to be accessible years ago is now behind a paywall and sensitivity discovery is also locked behind a paywall. An aim trainer doesn't need an AI overview or stupid cosmetics and subscriptions shoved down your throat every 30 seconds. Covers practically half the screen at all times not including during the actual sessions. Just use the practice range inside the actual game not this garbage. You will improve at aim labs but it wont transfer over.",
+                  "truncated": false
                 }
               ]
             }
           ]
         }
       ],
+      "single_points": [],
       "sourcing": {
         "level": "baseline",
         "triggers": [],
-        "cited_reviews": 20,
-        "cited_recommend": 3,
-        "divergence_p": 0.016,
+        "cited_reviews": 9,
+        "cited_recommend": 0,
+        "divergence_p": 0.000852,
         "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
       }
     },
@@ -498,18 +289,52 @@
       "bucket": "early",
       "label": "2-20h",
       "hours_range": "2-20 hours",
-      "pool_n": 588,
-      "pct_positive": 82.5,
+      "pool_n": 405,
+      "pct_positive": 82.7,
       "muted": false,
       "n_note": null,
-      "summary": "As playtime increases, players notice paywalls on specific tools like the sensitivity finder alongside large file downloads.",
+      "summary": "Players pushing past the opening hours note cluttered interfaces and ongoing feature paywalls.",
       "themes": [
+        {
+          "theme": "content",
+          "claims": [
+            {
+              "claim_id": "ear-5803c0",
+              "claim": "Reviewers state the user interface has too much going on or needs work.",
+              "citation_verdict": "positive",
+              "citation_split": {
+                "positive": 2,
+                "negative": 0
+              },
+              "citations": [
+                {
+                  "recommendationid": "241831314",
+                  "hours_at_review": 16.4,
+                  "minutes_at_review": 984,
+                  "voted_up": true,
+                  "date": "2026-11-25",
+                  "review_text": "Good For Aim Training. But still needs work on UI",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "241508899",
+                  "hours_at_review": 12.0,
+                  "minutes_at_review": 719,
+                  "voted_up": true,
+                  "date": "2026-11-24",
+                  "review_text": "good aim trainer just too much going on w the ui",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        },
         {
           "theme": "monetization",
           "claims": [
             {
-              "claim_id": "ear-26ac8e",
-              "claim": "Reviewers report that the sensitivity finder feature requires payment or a subscription.",
+              "claim_id": "ear-bdcc8a",
+              "claim": "Reviewers complain about a paywall or subscription locking certain features.",
               "citation_verdict": "negative",
               "citation_split": {
                 "positive": 0,
@@ -517,60 +342,88 @@
               },
               "citations": [
                 {
-                  "recommendationid": "232508966",
-                  "hours_at_review": 3.1,
+                  "recommendationid": "242141996",
+                  "hours_at_review": 2.9,
+                  "minutes_at_review": 175,
                   "voted_up": false,
-                  "date": "2026-08-10",
-                  "review_text": "i used to play on aimlabs and it was all free.\r\n\r\nnowdays,,,,, i have to pay for finding my sens its just sad.\r\n\r\nwouldn`t recommend it!",
-                  "truncated": false,
-                  "minutes_at_review": 185
+                  "date": "2026-11-27",
+                  "review_text": "basically only used this game for the sens finder, theres no point to it if theres a paywall",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "232452601",
-                  "hours_at_review": 9.5,
+                  "recommendationid": "240256093",
+                  "hours_at_review": 13.4,
+                  "minutes_at_review": 807,
                   "voted_up": false,
-                  "date": "2026-08-09",
-                  "review_text": "requests money for everything lol the sens finder isnt even free anymore LOL",
-                  "truncated": false,
-                  "minutes_at_review": 572
+                  "date": "2026-11-15",
+                  "review_text": "Stupid subscription doing literally nothing but unlock features which should be free.",
+                  "truncated": false
                 }
               ]
-            },
+            }
+          ]
+        }
+      ],
+      "single_points": [],
+      "sourcing": {
+        "level": "escalated",
+        "triggers": [
+          "thin"
+        ],
+        "cited_reviews": 4,
+        "cited_recommend": 2,
+        "divergence_p": 0.141,
+        "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
+      }
+    },
+    {
+      "bucket": "mid",
+      "label": "20-100h",
+      "hours_range": "20-100 hours",
+      "pool_n": 208,
+      "pct_positive": 81.7,
+      "muted": false,
+      "n_note": null,
+      "summary": "Intermediate users point to mandatory account creation and confusing menu layouts.",
+      "themes": [
+        {
+          "theme": "access",
+          "claims": [
             {
-              "claim_id": "ear-4bc27f",
-              "claim": "Reviewers note that features and content are locked behind paywalls or subscriptions.",
+              "claim_id": "mid-5a6901",
+              "claim": "Reviewers report that the software requires a mandatory account sign-in upon opening.",
               "citation_verdict": "negative",
               "citation_split": {
-                "positive": 1,
-                "negative": 2
+                "positive": 0,
+                "negative": 3
               },
               "citations": [
                 {
-                  "recommendationid": "232518568",
-                  "hours_at_review": 4.0,
+                  "recommendationid": "240690233",
+                  "hours_at_review": 62.2,
+                  "minutes_at_review": 3732,
                   "voted_up": false,
-                  "date": "2026-08-10",
-                  "review_text": "after 2 days of owning it to access anything u need to get a subscription",
-                  "truncated": false,
-                  "minutes_at_review": 243
+                  "date": "2026-11-21",
+                  "review_text": "why does an aiming software have a billion updates that are almost 5 gigs a week??? They keep trying to make this into something that it isnt and now you have to have an account to use it. Dont use this.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "232493265",
-                  "hours_at_review": 10.2,
-                  "voted_up": true,
-                  "date": "2026-08-10",
-                  "review_text": "Aim labs is great. only things are that alot of stuff is locked behind a paywall",
-                  "truncated": false,
-                  "minutes_at_review": 612
+                  "recommendationid": "240089564",
+                  "hours_at_review": 26.3,
+                  "minutes_at_review": 1576,
+                  "voted_up": false,
+                  "date": "2026-11-13",
+                  "review_text": "Tried reinstalling this and it requires a sign in once you open aimlabs. So i picked the steam option because you know i installed this on steam and instead of just accepting that it want me to link my steam to an existing account, So i back out and go to sign up and it wants my email, name and bla bla bla. No, when i open i should be able to start playing no emails no names just a steam ecosystem sign in that works when i chose to sign in with steam.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "231393923",
-                  "hours_at_review": 3.5,
+                  "recommendationid": "238995582",
+                  "hours_at_review": 67.3,
+                  "minutes_at_review": 4040,
                   "voted_up": false,
-                  "date": "2026-07-26",
-                  "review_text": "me when i'm a game that let's you play for maybe 3 hours and then puts everything behind a paywall so you can't do anything",
-                  "truncated": false,
-                  "minutes_at_review": 210
+                  "date": "2026-10-31",
+                  "review_text": "It used to be so much more cleaner and simpler, its so freaking bloated and heavy and buggy. Can't even sign in to my account without scratching my head!",
+                  "truncated": false
                 }
               ]
             }
@@ -580,139 +433,62 @@
           "theme": "content",
           "claims": [
             {
-              "claim_id": "ear-407833",
-              "claim": "Reviewers mention that the download file size is large for an aim training software.",
+              "claim_id": "mid-7623b9",
+              "claim": "Reviewers describe the user interface and menus as confusing, bloated, or poorly designed.",
               "citation_verdict": "negative",
               "citation_split": {
-                "positive": 0,
+                "positive": 1,
                 "negative": 3
               },
               "citations": [
                 {
-                  "recommendationid": "232529107",
-                  "hours_at_review": 7.5,
+                  "recommendationid": "240899020",
+                  "hours_at_review": 27.3,
+                  "minutes_at_review": 1637,
                   "voted_up": false,
-                  "date": "2026-08-10",
-                  "review_text": "Why would anyone download 20 GIGABYTES OF SOFTWARE to click circles...",
-                  "truncated": false,
-                  "minutes_at_review": 451
+                  "date": "2026-11-23",
+                  "review_text": "bad ui/ux, very buggy for example:  favorites task duplicate randomly, task tuning does not work for certain tasks, even for offical ones like spidershot, playlist randomly deleting itself, playlist randomly not working, random tasks not working.\n\noverall an very frustating experience, but ok when you only use premade playlists. avoid if you want to create/edit tasks or even playlists",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "231993606",
-                  "hours_at_review": 3.4,
+                  "recommendationid": "238995582",
+                  "hours_at_review": 67.3,
+                  "minutes_at_review": 4040,
                   "voted_up": false,
-                  "date": "2026-08-03",
-                  "review_text": "Я в жизни не пойму как можно сделать игру такой УВЕСИСТОЙ. 18 гигабайтов что бы пострелять в синие шарики... БРУХ!! Люди пользуются только потому что альтернативы нет.",
-                  "truncated": false,
-                  "minutes_at_review": 206
+                  "date": "2026-10-31",
+                  "review_text": "It used to be so much more cleaner and simpler, its so freaking bloated and heavy and buggy. Can't even sign in to my account without scratching my head!",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "231882700",
-                  "hours_at_review": 6.0,
+                  "recommendationid": "238419565",
+                  "hours_at_review": 62.6,
+                  "minutes_at_review": 3756,
                   "voted_up": false,
-                  "date": "2026-08-02",
-                  "review_text": "bro why tf am i downloading 12gb for an aim prac app",
-                  "truncated": false,
-                  "minutes_at_review": 359
+                  "date": "2026-10-24",
+                  "review_text": "the new ui/ux is fucking GARBAGE!!! why change something that didnt need to be changed",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "239267063",
+                  "hours_at_review": 39.4,
+                  "minutes_at_review": 2363,
+                  "voted_up": true,
+                  "date": "2026-11-03",
+                  "review_text": "i don't know if it improves your aim significantly, but i find it really fun and relaxing, you don't need any of the premium options to enjoy it, Overall it is the best aim trainer i tested. Now, i have my concerns, the performance is not the best, the game freezes between tasks with certain frequence, almost always, and the menus are confuse and not so well designed, sometimes i had issues and bugs with the environment an visuals in certain tasks, but the game itself is good.",
+                  "truncated": false
                 }
               ]
             }
           ]
         }
       ],
+      "single_points": [],
       "sourcing": {
-        "level": "escalated",
-        "triggers": [
-          "divergent"
-        ],
-        "cited_reviews": 8,
+        "level": "baseline",
+        "triggers": [],
+        "cited_reviews": 6,
         "cited_recommend": 1,
-        "divergence_p": 3.41e-05,
-        "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
-      }
-    },
-    {
-      "bucket": "mid",
-      "label": "20-100h",
-      "hours_range": "20-100 hours",
-      "pool_n": 252,
-      "pct_positive": 82.5,
-      "muted": false,
-      "n_note": null,
-      "summary": "Mid-tier players encounter advertisements and paywalled features while continuing training.",
-      "themes": [
-        {
-          "theme": "monetization",
-          "claims": [
-            {
-              "claim_id": "mid-eb5f51",
-              "claim": "Reviewers note that the software features pop-ups and advertisements for an Aimlabs+ subscription.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 2,
-                "negative": 0
-              },
-              "citations": [
-                {
-                  "recommendationid": "232438726",
-                  "hours_at_review": 77.5,
-                  "voted_up": true,
-                  "date": "2026-08-09",
-                  "review_text": "Decent and free aim trainer.  Pop ups which suggest their aimlabs+ subscription can get annoying tho",
-                  "truncated": false,
-                  "minutes_at_review": 4649
-                },
-                {
-                  "recommendationid": "232227114",
-                  "hours_at_review": 89.9,
-                  "voted_up": true,
-                  "date": "2026-08-06",
-                  "review_text": "Massive amount of bloat (especially the UI and nonstop subscription ads) but it's a [b]FREE[/b] aim trainer.\r\n\r\n---{ Graphics }---\r\n☐ You forget what reality is\r\n☐ Beautiful\r\n☐ Good\r\n☑ Decent\r\n☐ Bad\r\n☐ Don‘t look too long at it\r\n☐ MS-DOS\r\n\r\n---{ Gameplay }---\r\n☐ Very good\r\n☐ Good\r\n☑ It's just gameplay\r\n☐ Mehh\r\n☐ Watch paint dry instead\r\n☐ Just don't\r\n\r\n---{ Audio }---\r\n☐ Eargasm\r\n☐ Very good\r\n☑ Good\r\n☐ Not too bad\r\n☐ Bad\r\n☐ I'm now deaf\r\n\r\n---{ Audience }---\r\n☑ Kids\r\n☑ Teens\r\n☑ Adults\r\n☑ Grandma\r\n\r\n---{ PC Requirements }---\r\n☐ Check if you can run paint\r\n☑ Potato\r\n☐ Decent\r\n☐ Fast\r\n☐ Rich boi\r\n☐ Ask NASA if they have a spare computer\r\n\r\n---{ Game Size }---\r\n☑ Floppy Disk\r\n☐ Old Fashioned\r\n☐ Workable\r\n☐ Big\r\n☐ Will eat 15% of your 1TB hard drive\r\n☐ You will want an entire hard drive to hold it\r\n☐ You will need to invest in a black hole to hold all the data\r\n\r\n---{ Difficulty }---\r\n☐ Just press 'W'\r\n☐ Easy\r\n☑ Easy to learn / Hard to master\r\n☐ Significant brain usage\r\n☐ Difficult\r\n☐ Dark Souls\r\n\r\n---{ Grind }---\r\n☐ Nothing to grind\r\n☑ Only if u care about leaderboards/ranks\r\n☐ Isn't necessary to progress\r\n☐ Average grind level\r\n☐ Too much grind\r\n☐ You'll need a second life for grinding\r\n\r\n---{ Story }---\r\n☑ No Story\r\n☐ Some lore\r\n☐ Average\r\n☐ Good\r\n☐ Lovely\r\n☐ It'll replace your life\r\n\r\n---{ Game Time }---\r\n☑ Long enough for a cup of coffee\r\n☐ Short\r\n☐ Average\r\n☐ Long\r\n☐ To infinity and beyond\r\n\r\n---{ Price }---\r\n☑ It's free!\r\n☐ Worth the price\r\n☐ If it's on sale\r\n☐ If u have some spare money left\r\n☐ Not recommended\r\n☐ You could also just burn your money\r\n\r\n---{ Bugs }---\r\n☑ Never heard of\r\n☐ Minor bugs\r\n☐ Can get annoying\r\n☐ ARK: Survival Evolved\r\n☐ The game itself is a big terrarium for bugs\r\n\r\n---{ ? / 10 }---\r\n☐ 1\r\n☐ 2\r\n☐ 3\r\n☐ 4\r\n☐ 5\r\n☐ 6\r\n☑ 7\r\n☐ 8\r\n☐ 9\r\n☐ 10",
-                  "truncated": false,
-                  "minutes_at_review": 5393
-                }
-              ]
-            },
-            {
-              "claim_id": "mid-32f1d4",
-              "claim": "Reviewers mention that interesting features or parts of the trainer are locked behind a paywall or the Aimlabs+ subscription.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "229613334",
-                  "hours_at_review": 65.7,
-                  "voted_up": false,
-                  "date": "2026-07-04",
-                  "review_text": "The Base version lacks features everything interesting is locked behind a paywall and sensitivity conversion isnt great, If you want aimlabs+ look for how to get it for free :> Or If youre going to spend the money just buy kovaaks instead",
-                  "truncated": false,
-                  "minutes_at_review": 3941
-                },
-                {
-                  "recommendationid": "229376834",
-                  "hours_at_review": 22.6,
-                  "voted_up": false,
-                  "date": "2026-07-02",
-                  "review_text": "The aim trainer is good, but the sub premium you need to have access to the rest of the trainer is not worth it and predatory. Download this for an easy free experience but do not pay for it. this trainer was better when it was in alpha/beta due to them actually allowing you to use the full program",
-                  "truncated": false,
-                  "minutes_at_review": 1355
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "sourcing": {
-        "level": "escalated",
-        "triggers": [
-          "thin"
-        ],
-        "cited_reviews": 4,
-        "cited_recommend": 2,
-        "divergence_p": 0.144,
+        "divergence_p": 0.00104,
         "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
       }
     },
@@ -720,106 +496,224 @@
       "bucket": "veteran",
       "label": "100h+",
       "hours_range": "over 100 hours",
-      "pool_n": 93,
-      "pct_positive": 87.1,
+      "pool_n": 105,
+      "pct_positive": 79.0,
       "muted": false,
       "n_note": null,
-      "summary": "Long-term players value custom playlists despite a progressively bloated interface.",
+      "summary": "Long-term users cite slow loading sequences, progress resets from updates, and recent subscription changes.",
       "themes": [
+        {
+          "theme": "performance",
+          "claims": [
+            {
+              "claim_id": "vet-32f806",
+              "claim": "Reviewers describe long loading times and performance issues, noting that restarting scenarios or launching the game takes excessive time.",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 1,
+                "negative": 2
+              },
+              "citations": [
+                {
+                  "recommendationid": "239740985",
+                  "hours_at_review": 2337.1,
+                  "minutes_at_review": 140224,
+                  "voted_up": false,
+                  "date": "2026-11-08",
+                  "review_text": "2.0 worst decision they ever made I literally just want to play the game for 15 minutes and I have to spend 15 minutes at least just to load the game",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "239692400",
+                  "hours_at_review": 290.1,
+                  "minutes_at_review": 17409,
+                  "voted_up": false,
+                  "date": "2026-11-08",
+                  "review_text": "they actually ruined it with the AimLabs 2.0.\nBarring all the PRO features the base games performance has been ruined, restarting previously used to cause a very tiny stutter, 2 frames at most on an old ass HDD.\nNow, I've moved the game to an SSD and restarting a scenario takes MULTIPLE SECONDS, keep in mind the biggest competitor allows restarting a scenario with NO stutter or lag.\n\nAdditionally the post scenario screen keeps causing the game to go into \"Not responding\" mode whilst, it tries to load a replay of the scenario.\nAbsolutely useless, just let me click the orbs like before the 2.0 update.\n\nWhy did we ever need a main screen with an avatar in an aim trainer?",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "235259609",
+                  "hours_at_review": 810.0,
+                  "minutes_at_review": 48600,
+                  "voted_up": true,
+                  "date": "2026-09-14",
+                  "review_text": "game is still waaaay to tough to run for an aim trainer, takes ages to load...\n\nstill very good to improve aim on",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "theme": "monetization",
+          "claims": [
+            {
+              "claim_id": "vet-bf7d7f",
+              "claim": "Reviewers state that recent updates have introduced subscription models, paywalls, and difficulties with canceling subscriptions.",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 1,
+                "negative": 4
+              },
+              "citations": [
+                {
+                  "recommendationid": "237770427",
+                  "hours_at_review": 148.3,
+                  "minutes_at_review": 8896,
+                  "voted_up": false,
+                  "date": "2026-10-15",
+                  "review_text": "they will keep you on a subscription base i will not recommend use a different ai m trainer scam as game",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "237129818",
+                  "hours_at_review": 102.6,
+                  "minutes_at_review": 6154,
+                  "voted_up": true,
+                  "date": "2026-10-07",
+                  "review_text": "I cannot cancle my subscription since it moved to 2.0 and they are not answering my emails forcing me to pay ever month!!!! BE CAREFUL WITH IT",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "236784162",
+                  "hours_at_review": 170.4,
+                  "minutes_at_review": 10224,
+                  "voted_up": false,
+                  "date": "2026-10-03",
+                  "review_text": "Recent update made aimlabs totally useless. Everything behind paywall, you can't adjust basic features like size of target or duration of drill. With cost of subscription it's totally dog s*hiiit***.",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        },
         {
           "theme": "content",
           "claims": [
             {
-              "claim_id": "vet-810cb3",
-              "claim": "Reviewers report that the user interface has become cluttered and bloated over time, making it difficult to find previously used features and menus.",
+              "claim_id": "vet-901514",
+              "claim": "Reviewers report that updates reset existing scores, settings, or user progress.",
               "citation_verdict": "negative",
               "citation_split": {
                 "positive": 0,
-                "negative": 3
+                "negative": 2
               },
               "citations": [
                 {
-                  "recommendationid": "231622139",
-                  "hours_at_review": 221.0,
+                  "recommendationid": "237553189",
+                  "hours_at_review": 181.8,
+                  "minutes_at_review": 10905,
                   "voted_up": false,
-                  "date": "2026-07-29",
-                  "review_text": "Every change made in the last 5 years should be reversed they bloated this thing to the point I can't find anything. Thank god I made some custom playlists back in 2019 before they nuked this app. Legit feels like they tried to be the roblox of aim trainers.",
-                  "truncated": false,
-                  "minutes_at_review": 13259
+                  "date": "2026-10-12",
+                  "review_text": "1) Why do i need to remember my password from an Aimlabs when it is deployed in Steam? Use their Auth API ffs. \n2) Why do i have to configure my settings from scratch yet again after playing it for 180+ hours?",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "230515050",
-                  "hours_at_review": 557.5,
+                  "recommendationid": "236502043",
+                  "hours_at_review": 122.6,
+                  "minutes_at_review": 7357,
                   "voted_up": false,
-                  "date": "2026-07-15",
-                  "review_text": "When they started out this was a great program to test and train your aim. As time does though it moves forward and sometimes we get it wrong. This game/app/training software aged like unpasteurized milk. It's bloated and over barren. Then everything you used to use got buried in the clutter. No way to adjust the menu's to get to the things you use to use daily without digging past everything new they want to show you.\n\nContent creators and 'pro' player embeds everywhere. As a marketing strategy? I don't care about either.\n\nThen there's the whole people testing aimbots against tasks. You can look at the leaderboards and visit the replays. Watch as someone flicks in perfect straight lines and when a mistake is made it's corrected the same as any other mistake. Leaderboards flooded with cheats weekly, monthly, and yearly. If you know what you're looking at.\nEven the best angle snapping mouse still allows for a bit of a curve now and then. \n\nWith them not cleaning up leaderboards or banning these people leaderboards have no value. The other side of the coin is the people doing this aren't really there for just the leaderboard. Their testing humanized aiming and training it to look legitimate. They do the best scores but realistically only for a laugh. Then they tune it more and more like the best aimers known. So they'll be less likely to be banned by a program when they play another game. This program without anti cheat is less a tool for improving your aim and more a tool for humanizing your aimbot.",
-                  "truncated": false,
-                  "minutes_at_review": 33447
-                },
-                {
-                  "recommendationid": "229205832",
-                  "hours_at_review": 171.9,
-                  "voted_up": false,
-                  "date": "2026-06-30",
-                  "review_text": "It became less and less appealing with every update. Instead of being a straightforward training tool, it's turned into something with Clash Royale level monetization. If you can tolerate a terrible UI, unnecessary bloat, and awful QoL in the hope that it'll eventually improve, you might find some use in it. Otherwise, just get Kovaak's or use Human Benchmark instead.",
-                  "truncated": false,
-                  "minutes_at_review": 10317
+                  "date": "2026-09-29",
+                  "review_text": "the aimlabs 2.0 update is awful. ALL scores are gone. Not going to be playing it anymore. The reason I enjoyed aimlabs is because I could actually see my hard work and my scores.",
+                  "truncated": false
                 }
               ]
             },
             {
-              "claim_id": "vet-e6533d",
-              "claim": "Reviewers highlight that user-made tracks and custom playlists are available and useful for training.",
-              "citation_verdict": "mixed",
+              "claim_id": "vet-c22e69",
+              "claim": "Reviewers describe the user interface as cluttered with self-advertising, pop-ups, and unnecessary elements like an avatar on the home screen.",
+              "citation_verdict": "negative",
               "citation_split": {
                 "positive": 1,
-                "negative": 1
+                "negative": 3
               },
               "citations": [
                 {
-                  "recommendationid": "231622139",
-                  "hours_at_review": 221.0,
-                  "voted_up": false,
-                  "date": "2026-07-29",
-                  "review_text": "Every change made in the last 5 years should be reversed they bloated this thing to the point I can't find anything. Thank god I made some custom playlists back in 2019 before they nuked this app. Legit feels like they tried to be the roblox of aim trainers.",
-                  "truncated": false,
-                  "minutes_at_review": 13259
+                  "recommendationid": "239456137",
+                  "hours_at_review": 223.8,
+                  "minutes_at_review": 13425,
+                  "voted_up": true,
+                  "date": "2026-11-05",
+                  "review_text": "Its an okay aim trainer for it being free. The only problems are that because it's free, there is a lot of self advertising and pop-ups and other stuff in order for them to make money. If you want something as a quick warm-up, this will work, I just wouldn't use this as my main aim trainer.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "228931422",
-                  "hours_at_review": 142.4,
-                  "voted_up": true,
-                  "date": "2026-06-27",
-                  "review_text": "pretty good aim trainer besides the fact that everything they make themselves is behind a paywall, user made tracks arent bad tho, still good",
-                  "truncated": false,
-                  "minutes_at_review": 8542
+                  "recommendationid": "239692400",
+                  "hours_at_review": 290.1,
+                  "minutes_at_review": 17409,
+                  "voted_up": false,
+                  "date": "2026-11-08",
+                  "review_text": "they actually ruined it with the AimLabs 2.0.\nBarring all the PRO features the base games performance has been ruined, restarting previously used to cause a very tiny stutter, 2 frames at most on an old ass HDD.\nNow, I've moved the game to an SSD and restarting a scenario takes MULTIPLE SECONDS, keep in mind the biggest competitor allows restarting a scenario with NO stutter or lag.\n\nAdditionally the post scenario screen keeps causing the game to go into \"Not responding\" mode whilst, it tries to load a replay of the scenario.\nAbsolutely useless, just let me click the orbs like before the 2.0 update.\n\nWhy did we ever need a main screen with an avatar in an aim trainer?",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "236712599",
+                  "hours_at_review": 361.5,
+                  "minutes_at_review": 21692,
+                  "voted_up": false,
+                  "date": "2026-10-02",
+                  "review_text": "this game is decent for a free aim trainer but theres its ai slop, the ui is cluttered and there are community missing benchmarks. kovaaks is just a better alternative if you are serious about aim training.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "235207151",
+                  "hours_at_review": 853.9,
+                  "minutes_at_review": 51233,
+                  "voted_up": false,
+                  "date": "2026-09-13",
+                  "review_text": "When I saw Aimlabs 2.0 I was excited thinking that they might have fixed the terrible UI and some of the other issues plaguing playlist creation. But no. They didn't fix any of these issues and somehow actually made playlist creation, and most other aspects, worse.\n\nHere is a list of some of the things they did\n- Hit markers appear on every shot (why?)\n- Targets glow (why?)\n- Break some scenarios (why?)\n- Limit api requests breaking things like the Voltaic benchmarks (why?)\n- Add a global chat (why?)\n- Add a 3d Aimlabs man on the home screen (why?)\n- Add 1v1 specific scenarios (why?)\n\nJust buy Kovaaks. They know their customers way better and don't have daily updates to fix their last update.",
+                  "truncated": false
                 }
               ]
             }
           ]
         }
       ],
+      "single_points": [
+        {
+          "point_id": "one-b6614645",
+          "text": "One reviewer says the post scenario screen keeps causing the game to go into not responding mode while loading a replay.",
+          "theme": "content",
+          "citation": {
+            "recommendationid": "239692400",
+            "hours_at_review": 290.1,
+            "minutes_at_review": 17409,
+            "voted_up": false,
+            "date": "2026-11-08",
+            "review_text": "they actually ruined it with the AimLabs 2.0.\nBarring all the PRO features the base games performance has been ruined, restarting previously used to cause a very tiny stutter, 2 frames at most on an old ass HDD.\nNow, I've moved the game to an SSD and restarting a scenario takes MULTIPLE SECONDS, keep in mind the biggest competitor allows restarting a scenario with NO stutter or lag.\n\nAdditionally the post scenario screen keeps causing the game to go into \"Not responding\" mode whilst, it tries to load a replay of the scenario.\nAbsolutely useless, just let me click the orbs like before the 2.0 update.\n\nWhy did we ever need a main screen with an avatar in an aim trainer?",
+            "truncated": false
+          }
+        },
+        {
+          "point_id": "one-73cfa8d1",
+          "text": "One reviewer says a recent update put everything behind a paywall and prevents adjusting basic features like target size or drill duration.",
+          "theme": "monetization",
+          "citation": {
+            "recommendationid": "236784162",
+            "hours_at_review": 170.4,
+            "minutes_at_review": 10224,
+            "voted_up": false,
+            "date": "2026-10-03",
+            "review_text": "Recent update made aimlabs totally useless. Everything behind paywall, you can't adjust basic features like size of target or duration of drill. With cost of subscription it's totally dog s*hiiit***.",
+            "truncated": false
+          }
+        }
+      ],
       "sourcing": {
-        "level": "escalated",
-        "triggers": [
-          "thin"
-        ],
-        "cited_reviews": 4,
-        "cited_recommend": 1,
-        "divergence_p": 0.00776,
+        "level": "baseline",
+        "triggers": [],
+        "cited_reviews": 11,
+        "cited_recommend": 3,
+        "divergence_p": 0.000336,
         "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
       }
     }
   ],
   "footer": {
-    "pool_n": 1203,
-    "steam_total_reviews": 66108,
+    "pool_n": 900,
+    "steam_total_reviews": 67154,
     "cohort_count": 4,
     "basis": "pre-quota pool swept at ingestion (a sample of Steam, not a census)"
-  },
-  "art": {
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/714010/header.jpg?t=1782227933",
-    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/714010/357d48a63421b01245ebdfda99791e5e4cc6140e/capsule_231x87.jpg?t=1782227933",
-    "grid": "https://cdn2.steamgriddb.com/grid/984132444a56920f64b3063bda47f97a.png"
   }
 }
