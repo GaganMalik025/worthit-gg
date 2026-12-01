@@ -1,0 +1,15 @@
+mutate_search_index_exclusion_2026-12-01.py --run
+
+  si01  PASS             CONTROL: pipeline/test_search_index.py green, unmutated
+  si02  CAUGHT+NAMED     build() ignores the exclusion
+  si03  CAUGHT+NAMED     verify() drops the leak check
+  si04  CAUGHT+NAMED     the parser keeps the comment, so no line parses
+  si05  CAUGHT+NAMED     main() builds without the list
+  si06  CAUGHT+NAMED     main() reads an empty list (build and verify both blind)
+  si07  CAUGHT+NAMED     Friend's Pass removed from the duplicate list
+
+restored byte-identical:
+  pipeline/build_search_index.py           True (3aa36823ee51)
+  pipeline/data/duplicate_editions.txt     True (bfa6a272e884)
+shipped search index untouched: True
+7/7 as expected

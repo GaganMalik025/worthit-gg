@@ -99,6 +99,12 @@ jobs:
       - name: genre sections
         run: .venv/bin/python pipeline/test_genres.py
 
+      # Live generation admits any indexed appid, so a duplicate-pool appid
+      # (pipeline/data/duplicate_editions.txt) must stay out of the search index.
+      # Offline: the store walk is stubbed.
+      - name: search index exclusion
+        run: .venv/bin/python pipeline/test_search_index.py
+
       - name: grounding check
         run: .venv/bin/python pipeline/test_ground_check.py
 

@@ -1,0 +1,18 @@
+si01
+CONTROL: pipeline/test_search_index.py green, unmutated
+
+PASS
+                            ok
+  control: without the list, Friend's Pass would be indexed      ok
+
+verify: an index carrying a duplicate-pool appid is refused
+  the leak is reported by appid                                  ok
+  a clean index raises no duplicate-pool problem                 ok
+
+main: the real build applies the list (store walk stubbed, dry run)
+  main completes its integrity check                             ok
+  main reports the excluded count                                ok
+  Friend's Pass is not among main's top rows                     ok
+
+all search index tests passed
+

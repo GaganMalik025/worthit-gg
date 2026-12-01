@@ -84,12 +84,27 @@ leaves no reason in the record.
 > `removed`/`manual`. Neither `run_batch.pending` nor `refresh_pending` returns it. Control:
 > re-adding the row to the catalog in memory brings it back, so the catalog removal does
 > the work and the state record is only the history. Absent from the `verdicts` branch too.
-> **Still open:** the appid is in `search-index-core.json` (the builder does not read the
-> duplicate list), and live generation is admitted for any indexed appid
-> (`site/lib/admission.ts`). It would fail at ingest today at 0 calls, because Steam returns
-> 0 reviews, but would publish a duplicate if Steam served the parent pool again. Proposed,
-> not built: `build_search_index.py` drops the duplicate-list appids. That also drops 900883
-> (Oblivion GOTY Deluxe), which is indexed today.
+> The search box was still a way back: the appid was in `search-index-core.json`, and live
+> generation is admitted for any indexed appid (`site/lib/admission.ts`). **Fixed
+> 2026-12-01 (owner: "proceed")**: `build_search_index.py` drops the duplicate-list appids
+> and its integrity check refuses an index that carries one. That also dropped 900883
+> (Oblivion GOTY Deluxe); its parent 22330 stays searchable. Core shard 7,304 → 7,302 rows,
+> 0 of 542 verdicts missing. Tests: `pipeline/test_search_index.py` (in CI). Mutations:
+> `evals/mutate-search-index-exclusion-2026-12-01.txt`, 7/7.
+
+2026-12-01 | **Site CI has been red since refresh night 4: two contract tests pin real
+verdicts the refresh replaced** | `gh run list --workflow ci.yml`, runs for 920d460 through
+5631a00 | Five pushes, all `test` job failures; `python-guards` passed every time.
+Production is unaffected, because Vercel builds on its own, but the job stops at `npm test`
+and never reaches CI's `npm run build`. Nobody saw it because pushes that ship no
+user-facing output are not watched (2026-08-26), and the batch-night pushes were never
+checked either. (1) `one-reviewer-points.contract.test.tsx` lists 379720 (DOOM 2016) as a
+verdict without one-reviewer points; its night-4 refresh has 7. Red since 920d460.
+(2) `citation-hours.contract.test.tsx` reads Arma 3 (107410) for citation 230637493, the
+118-minute example behind invariant 1's amendment; night 7's refresh no longer cites it.
+Red since 34d46d2. Not fixed. Proposed: drop 379720 from that test's list (the other five
+are seeds, which a refresh skips), and copy the Arma 3 citation from `34d46d2^` into a
+committed test fixture, so the example invariant 1 cites can no longer be refreshed away.
 
 2026-11-25 | **Night 6's failures are proven: Gemini 503 "high demand", all 8** |
 `evals/batch-2026-11-25.txt` from line 42, the records' `stderr` | It is the first

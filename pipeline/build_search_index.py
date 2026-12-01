@@ -85,6 +85,23 @@ PACE_SECONDS = 0.6
 
 SEED_APPIDS = [233860, 553850, 1091500, 413150, 1190460]
 
+# Appids that share ONE review pool with another title (edition SKUs, companion
+# passes). build_catalog.py drops them before ingestion; the index drops them too,
+# because live generation admits any indexed appid (site/lib/admission.ts), and a
+# search-box request for one would publish a second verdict on the same reviews.
+# It Takes Two Friend's Pass (2995920) was exactly that, owner removal 2026-12-01.
+DUPLICATE_PATH = Path(__file__).resolve().parent / "data/duplicate_editions.txt"
+
+
+def excluded_appids(path=DUPLICATE_PATH):
+    """The appids on the duplicate list ('<appid>  # note' lines)."""
+    out = set()
+    for line in Path(path).read_text(encoding="utf-8").splitlines():
+        appid = line.partition("#")[0].strip()
+        if appid.isdigit():
+            out.add(int(appid))
+    return out
+
 # Titles whose appid pairing is asserted on every build. Each one was MISPAIRED
 # by the parallel-run parser this file used to carry (see parse_page), so they
 # are the cheapest possible tripwire for that class of bug returning.
@@ -243,8 +260,9 @@ def merge_verdicts(by_id, verdicts_dir=None):
     return added
 
 
-def build(by_id, min_reviews, core_min):
-    entries = sorted(((a, t, n) for a, (t, n) in by_id.items() if n >= min_reviews),
+def build(by_id, min_reviews, core_min, exclude=frozenset()):
+    entries = sorted(((a, t, n) for a, (t, n) in by_id.items()
+                      if n >= min_reviews and a not in exclude),
                      key=lambda r: (-r[2], r[0]))
     core = [(a, t) for a, t, n in entries if n >= core_min]
     tail = [(a, t) for a, t, n in entries if n < core_min]
@@ -299,9 +317,12 @@ def art_payload(capsules, indexed):
     }
 
 
-def verify(entries, core, tail, min_reviews, core_min, stats=None):
+def verify(entries, core, tail, min_reviews, core_min, stats=None, exclude=()):
     problems = []
     ids = [a for a, _, _ in entries]
+    leaked = sorted(set(ids) & set(exclude))
+    if leaked:
+        problems.append("duplicate-pool appids in the index: %s" % leaked)
     if len(set(ids)) != len(ids):
         problems.append("duplicate appids in the index")
     if any(n < min_reviews for _, _, n in entries):
@@ -360,7 +381,8 @@ def main():
     for appid, name, n in added:
         print("  + %s (%d) not in store search - added from site/public/verdicts/ "
               "(%s reviews)" % (name, appid, f"{n:,}"))
-    entries, core, tail = build(by_id, args.min_reviews, args.core_min)
+    exclude = excluded_appids()
+    entries, core, tail = build(by_id, args.min_reviews, args.core_min, exclude)
     dt = time.time() - t0
 
     print("\n%d pages (%d from cache) in %.1f min" % (pages, cached, dt / 60))
@@ -376,7 +398,7 @@ def main():
           % (args.min_reviews, f"{args.core_min - 1:,}", f"{len(tail):,}"))
 
     problems = verify(entries, core, tail, args.min_reviews, args.core_min,
-                      stats)
+                      stats, exclude)
     if problems:
         print("\nINTEGRITY FAILURES (%d):" % len(problems))
         for p in problems:
@@ -387,9 +409,10 @@ def main():
         print("  (--limit run: partial walk, failures expected)")
     else:
         print("\nintegrity: ids unique, all >= floor, sorted by count desc, "
-              "shards partition, all 5 seed appids present,\n"
+              "shards partition, all 5 seed appids present, %d duplicate-pool "
+              "appids excluded,\n"
               "           %d appid/title pairs spot-checked, every row "
-              "accounted for" % len(SPOT_CHECK))
+              "accounted for" % (len(exclude), len(SPOT_CHECK)))
 
     if args.dry_run:
         print("\nsample rows: %s" % [(a, t) for a, t in core[:3]])
