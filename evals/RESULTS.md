@@ -2704,3 +2704,30 @@ The stored error text held its redaction: there are 0 key-shaped tokens and 0 `.
 | Refresh progress | **177 of 538** non-seed titles verified, 360 to go, Far Cry 5 terminal |
 
 The stored error text in `data/batch_state.json` held its redaction: there are 0 key-shaped tokens and 0 `.env` values.
+
+## 2026-12-01 — Catalog refresh, night 8: 30 of 33 titles regenerated; It Takes Two Friend's Pass removed
+
+**QR-4 — Content safety: PASS (launch gate, invariant 8)**
+
+| | |
+|---|---|
+| Automated gate | **26,060 citations across 543 verdicts, 0 failures**, exit 0, run before the removal below. Raw: `evals/qr4-2026-12-01.txt` |
+| Manual audit | `evals/audit-4.4-2026-12-01.md`, seed 20261201, 10 verdicts, 20 citations, **read by the coding agent on the owner's instruction, not by the owner**, full review text. No NSFW, slur or hate-speech text. All 10 verdict words recomputed from the split bars agree; none within 1 point of a threshold (closest NieR:Automata 90.1). |
+| Search index | rebuilt, 0 of 542 verdict appids missing by set membership. Genre sections rebuilt: 508 in a section, 35 via fallback, 34 in none. |
+
+`pipeline/run_batch_logged.sh --refresh`, log `evals/batch-2026-12-01.txt`, **`EXIT_RC=1`**.
+
+| | |
+|---|---|
+| Ran / published | 33 / **30** |
+| Stage failures | **3**: Crusader Kings II (503 "high demand", extract, 12 calls); It Takes Two (`httpx.ReadError: Connection reset by peer`, extract, 8 calls); It Takes Two Friend's Pass (ingest, 0 calls, no stderr: Steam returns 0 reviews) |
+| Refused at the budget | 327 at 0 calls, none recorded |
+| Model calls | **383**, mean 11.6. The run summary and the ledger `batch_used` 383 agree |
+| Budget | 17 of 400 left. Live reserve untouched |
+| Over TITLE_RESERVE 18 | 0 titles (max 18, Oblivion Remastered) |
+| Verdicts on the 30 | Buy 16 / Wait 12 / Skip 2 → **Buy 16 / Wait 10 / Skip 4**. Battlefront II Buy → Wait; Enshrouded Wait → Buy; The First Descendant and Dark and Darker Wait → Skip |
+| Claims on the 30 | 530 → **435**, plus 67 one-reviewer points |
+| Catalog | **542** verdicts: Friend's Pass (2995920) removed by owner decision, as a duplicate of It Takes Two's review pool (BACKLOG 2026-12-01) |
+| Refresh progress | **207** titles verified, 329 to go (2 of them tonight's retryable failures), Far Cry 5 terminal |
+
+The stored error text in `data/batch_state.json` held its redaction: 0 key-shaped tokens.

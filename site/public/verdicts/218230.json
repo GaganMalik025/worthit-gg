@@ -1,51 +1,61 @@
 {
   "appid": "218230",
   "game_name": "PlanetSide 2",
-  "generated_at": "2026-08-13T09:51:52Z",
+  "generated_at": "2026-12-01T05:29:49Z",
+  "claims_verified": true,
+  "art": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/218230/86a0f9e8396733762ba9aff37169498e603c38b5/header.jpg?t=1765498236",
+    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/218230/6d4adedbd3ff7dd95bf9effd094d42c4729d2d6e/capsule_231x87.jpg?t=1765498236",
+    "grid": "https://cdn2.steamgriddb.com/grid/809b70633a43fb8b657407c5436f49b2.png"
+  },
   "model": {
     "extraction": "gemini-3.5-flash-lite",
     "synthesis": "gemini-3.5-flash-lite"
   },
+  "cost": {
+    "model_calls": 11,
+    "basis": "gemini requests charged to this appid on this quota day, on the machine that generated it. equals this run's cost on a fresh CI runner; a same-day regeneration on a dev machine accumulates. pipeline diagnostic - never rendered."
+  },
   "verdict": {
     "word": "Wait",
-    "tagline": "Massive multi-faction wars fight against technical instability and steep learning.",
+    "tagline": "Massive battles locked behind technical walls and heavy friction.",
     "for_you_if": [
-      "you want massive scale multi-faction combat",
-      "you can overlook a harsh learning curve"
+      "you want massive scale warfare",
+      "you endure steep learning curves"
     ],
     "not_for_you_if": [
-      "you will not install a rootkit anti-cheat",
-      "you expect stability without sudden crashes",
-      "you want a smooth onboarding experience"
+      "you lack patience for frequent crashes",
+      "you are unwilling to wrestle with account issues",
+      "you expect a gentle newcomer experience"
     ]
   },
   "split_bar": [
     {
       "bucket": "refund_window",
       "label": "<2h refund window",
-      "pool_n": 104,
-      "pct_positive": 26.0,
+      "pool_n": 103,
+      "pct_positive": 23.3,
       "muted": false
     },
     {
       "bucket": "early",
       "label": "2-20h",
-      "pool_n": 238,
-      "pct_positive": 70.6,
+      "pool_n": 206,
+      "pct_positive": 65.5,
       "muted": false
     },
     {
       "bucket": "mid",
       "label": "20-100h",
-      "pool_n": 245,
-      "pct_positive": 68.6,
+      "pool_n": 195,
+      "pct_positive": 66.2,
       "muted": false
     },
     {
       "bucket": "veteran",
       "label": "100h+",
-      "pool_n": 413,
-      "pct_positive": 63.2,
+      "pool_n": 296,
+      "pct_positive": 66.6,
       "muted": false
     }
   ],
@@ -54,50 +64,45 @@
       "flag_id": "cohort_divergence",
       "type": "segmentation",
       "direction": null,
-      "shape": "rise_then_fall",
-      "sentence": "Positive sentiment rises after the initial hours before declining among long-term players.",
+      "shape": "monotonic_increase",
+      "sentence": "Initial reviews show much lower positivity compared to later playtime buckets.",
       "evidence": {
         "sequence": [
           {
             "cohort": "refund_window",
             "label": "under 2 hours",
-            "pct_positive": 26.0,
-            "pool_n": 104
+            "pct_positive": 23.3,
+            "pool_n": 103
           },
           {
             "cohort": "early",
             "label": "2-20 hours",
-            "pct_positive": 70.6,
-            "pool_n": 238
+            "pct_positive": 65.5,
+            "pool_n": 206
           },
           {
             "cohort": "mid",
             "label": "20-100 hours",
-            "pct_positive": 68.6,
-            "pool_n": 245
+            "pct_positive": 66.2,
+            "pool_n": 195
           },
           {
             "cohort": "veteran",
             "label": "over 100 hours",
-            "pct_positive": 63.2,
-            "pool_n": 413
+            "pct_positive": 66.6,
+            "pool_n": 296
           }
         ],
-        "shape": "rise_then_fall",
+        "shape": "monotonic_increase",
         "low_cohort": "refund_window",
         "low_cohort_label": "under 2 hours",
-        "low_pct_positive": 26.0,
-        "low_pool_n": 104,
-        "high_cohort": "early",
-        "high_cohort_label": "2-20 hours",
-        "high_pct_positive": 70.6,
-        "high_pool_n": 238,
-        "gap_pts": 44.6,
-        "peak_cohort": "early",
-        "peak_pct_positive": 70.6,
-        "post_peak_low_cohort": "veteran",
-        "post_peak_low_pct_positive": 63.2,
-        "drop_after_peak_pts": 7.4
+        "low_pct_positive": 23.3,
+        "low_pool_n": 103,
+        "high_cohort": "veteran",
+        "high_cohort_label": "over 100 hours",
+        "high_pct_positive": 66.6,
+        "high_pool_n": 296,
+        "gap_pts": 43.3
       }
     },
     {
@@ -105,16 +110,14 @@
       "type": "recency",
       "direction": "declined",
       "shape": null,
-      "sentence": "Recent reviews reflect a decline in positive sentiment compared to historical averages.",
+      "sentence": "Recent reviews show a decline in positivity compared to historical lifetime ratings.",
       "evidence": {
-        "recent_pool_pct_positive": 61.8,
-        "recent_pool_n": 850,
+        "recent_pool_pct_positive": 60.4,
+        "recent_pool_n": 793,
         "recent_window_days": 365,
-        "steam_lifetime_pct_positive": 81.4,
-        "steam_total_reviews": 47480,
-        "delta_pts": -19.6,
-        "within_pool_older_pct_positive": 66.0,
-        "within_pool_older_n": 150
+        "steam_lifetime_pct_positive": 81.3,
+        "steam_total_reviews": 47582,
+        "delta_pts": -20.9
       }
     }
   ],
@@ -123,992 +126,241 @@
       "bucket": "refund_window",
       "label": "<2h refund window",
       "hours_range": "under 2 hours",
-      "pool_n": 104,
-      "pct_positive": 26.0,
+      "pool_n": 103,
+      "pct_positive": 23.3,
       "muted": false,
       "n_note": null,
-      "summary": "New players encounter immediate technical crashes and severe spawn camping by veterans.",
+      "summary": "Early sessions stall under technical walls and account barriers.",
       "themes": [
-        {
-          "theme": "difficulty",
-          "claims": [
-            {
-              "claim_id": "ref-dcbe33",
-              "claim": "New players experience severe disadvantages against veteran players, facing spawn camping by high-level players in tanks and aircraft.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 4
-              },
-              "citations": [
-                {
-                  "recommendationid": "212964588",
-                  "hours_at_review": 0.1,
-                  "voted_up": false,
-                  "date": "2025-12-10",
-                  "review_text": "I really wanted to like this....concept of huge battles sounds amazing.\n\nIn reality? i spent 15 minutes walking across an empty field just to get sniped by an invisible guy I couldn't see\n\nRespawned. Tried to join a fight. Got instantly vaporized by a tank camping the spawn door\n\nThere is zero tutorial on what to actually do. everyone else has guns that seem to kill in 1 second while mine shoot peas. Unless you have 500 hours to learn the map layouts and get farmed by veterans who have been playing for 10 years don't bother\n\nUninstalled",
-                  "truncated": false,
-                  "minutes_at_review": 5
-                },
-                {
-                  "recommendationid": "212643024",
-                  "hours_at_review": 1.4,
-                  "voted_up": false,
-                  "date": "2025-12-05",
-                  "review_text": "Unless you spend money (LIKE EVERYOTHER GAME SINCE 2020) or have 200 frames with the best internet, just don't waste your time. And holy roof campers... The start is just pure hell. You only get killed by lvl 2000+ players with the best guns possible while you tickle them with a feather hoping to get a kill.",
-                  "truncated": false,
-                  "minutes_at_review": 87
-                },
-                {
-                  "recommendationid": "212415526",
-                  "hours_at_review": 0.9,
-                  "voted_up": false,
-                  "date": "2025-12-02",
-                  "review_text": "well if you want to be spawn camped by high level players in tanks and aircrafts this is the game for you",
-                  "truncated": false,
-                  "minutes_at_review": 54
-                },
-                {
-                  "recommendationid": "202943119",
-                  "hours_at_review": 1.3,
-                  "voted_up": false,
-                  "date": "2025-08-26",
-                  "review_text": "dont get this game. first of all the mapping is extremely scuffed and if you havent put 1000 hours in the game you will be going up against people that have all kinds of skills upgrades and weapons that you dont have so you just get destroyed unless you can surprise someone you arent winning a gun fight.",
-                  "truncated": false,
-                  "minutes_at_review": 76
-                }
-              ]
-            },
-            {
-              "claim_id": "ref-8a6095",
-              "claim": "Reviewers describe the tutorial as unskippable.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "224995969",
-                  "hours_at_review": 0.5,
-                  "voted_up": false,
-                  "date": "2026-05-07",
-                  "review_text": "Unplayable, game keeps crashing.\n\nDuring tutorial mission the game randomly crashes, and you can't skip tutorial mission.",
-                  "truncated": false,
-                  "minutes_at_review": 31
-                },
-                {
-                  "recommendationid": "216375980",
-                  "hours_at_review": 0.3,
-                  "voted_up": false,
-                  "date": "2026-01-20",
-                  "review_text": "I hate unskipable tutorials in games and forcing me through one is the quickest way for me to lose interest. Its a free to play game and I have way too many titles in my back log to be handheld through a tutorial. \n\nI quit, uninstalled and loaded up Elden Ring.",
-                  "truncated": false,
-                  "minutes_at_review": 17
-                }
-              ]
-            }
-          ]
-        },
         {
           "theme": "performance",
           "claims": [
             {
-              "claim_id": "ref-336f95",
-              "claim": "Reviewers report encountering crashes during the tutorial phase.",
+              "claim_id": "ref-d73fe2",
+              "claim": "Reviewers report that the game suffers from frequent crashes during the tutorial sequence, preventing them from progressing.",
               "citation_verdict": "negative",
               "citation_split": {
-                "positive": 0,
-                "negative": 12
+                "positive": 1,
+                "negative": 19
               },
               "citations": [
                 {
-                  "recommendationid": "231915266",
-                  "hours_at_review": 0.8,
+                  "recommendationid": "237463366",
+                  "hours_at_review": 0.7,
+                  "minutes_at_review": 42,
                   "voted_up": false,
-                  "date": "2026-08-02",
-                  "review_text": "Got this game along time ago on a recommendation from a friend. We were chatting and decided to install and give a go but could not for the life of me remember why I didn't like it or didn't play much. Its been roughly 12 minutes and the game has crashed 4 times before I could even get through the tutorial. Gonna uninstall and remove from my library. 0/10 dont bother with this game\n\nColdly, \n\nJazz",
-                  "truncated": false,
-                  "minutes_at_review": 47
+                  "date": "2026-10-11",
+                  "review_text": "Games crashed repeatedly\n\ncrashed thrice during the tutorial and when i finally completed tutorial it crashed again in santuery for no reason\n\nwas really excited to play this, but disappointed. uninstalled",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "236974666",
+                  "hours_at_review": 0.6,
+                  "minutes_at_review": 34,
+                  "voted_up": false,
+                  "date": "2026-10-05",
+                  "review_text": "I imagine this game is good from what I hear. But I'll never know because it continues to crash when I am in the tutorial, maybe one day the game will be fixed.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "236904982",
+                  "hours_at_review": 0.6,
+                  "minutes_at_review": 33,
+                  "voted_up": false,
+                  "date": "2026-10-04",
+                  "review_text": "i do not recommend, played this for only 30 minutes only the tutorial because the game keept crashing. I tried 5 times but always crashed after like 5 minutes. The game looks great so i am rating my first impressions. Btw the crashing isnt b ecause of my pc because its a 14 year old game and i have a good pc.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "236658784",
+                  "hours_at_review": 0.2,
+                  "minutes_at_review": 11,
+                  "voted_up": false,
+                  "date": "2026-10-02",
+                  "review_text": "Can't get past the tutorial, crashes repeatedly 2 minutes in. Game is broken.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "236355962",
+                  "hours_at_review": 0.8,
+                  "minutes_at_review": 45,
+                  "voted_up": true,
+                  "date": "2026-09-27",
+                  "review_text": "Can't get past the tutorial because it keeps crashing. Complete slop.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "236089437",
+                  "hours_at_review": 0.4,
+                  "minutes_at_review": 25,
+                  "voted_up": false,
+                  "date": "2026-09-24",
+                  "review_text": "Game Unplayable, crashes during tutorial. Bought brand new and better pc and it still crashes during tutorial at random moments. Unplayable.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "234285660",
+                  "hours_at_review": 0.4,
+                  "minutes_at_review": 26,
+                  "voted_up": false,
+                  "date": "2026-09-02",
+                  "review_text": "Game crashes on Tutorial, this has been going on for over 7 months at the time of writing this judging by looking it up. FIX YO GAME",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "234113835",
+                  "hours_at_review": 0.1,
+                  "minutes_at_review": 9,
+                  "voted_up": false,
+                  "date": "2026-08-30",
+                  "review_text": "Constantly crashes and can't get out of tutorial.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "233140319",
+                  "hours_at_review": 0.1,
+                  "minutes_at_review": 7,
+                  "voted_up": false,
+                  "date": "2026-08-18",
+                  "review_text": "game keeps crashing in tutorial",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "232785502",
+                  "hours_at_review": 0.2,
+                  "minutes_at_review": 12,
+                  "voted_up": false,
+                  "date": "2026-08-14",
+                  "review_text": "I really wanted to play this but I cannot get through the tutorial without crashing",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "232022107",
+                  "hours_at_review": 0.3,
+                  "minutes_at_review": 18,
+                  "voted_up": false,
+                  "date": "2026-08-04",
+                  "review_text": "Looks like a super fun game but is currently unplayable due to well known crashing issue that will probably never be fixed, the tutorial runs fine for like 4m then freezes and crashes every time :(",
+                  "truncated": false
                 },
                 {
                   "recommendationid": "230774510",
                   "hours_at_review": 0.4,
+                  "minutes_at_review": 23,
                   "voted_up": false,
                   "date": "2026-07-18",
                   "review_text": "Been stuck in the tutorial because every time the game crashes, and never made it after.",
-                  "truncated": false,
-                  "minutes_at_review": 23
-                },
-                {
-                  "recommendationid": "230422966",
-                  "hours_at_review": 0.5,
-                  "voted_up": false,
-                  "date": "2026-07-14",
-                  "review_text": "10x CTD before finishing introduction,  game does not appear to be very stable in 2026",
-                  "truncated": false,
-                  "minutes_at_review": 29
-                },
-                {
-                  "recommendationid": "230065986",
-                  "hours_at_review": 1.3,
-                  "voted_up": false,
-                  "date": "2026-07-09",
-                  "review_text": "keeps crashing during training Simulator",
-                  "truncated": false,
-                  "minutes_at_review": 80
+                  "truncated": false
                 },
                 {
                   "recommendationid": "229633987",
                   "hours_at_review": 0.5,
+                  "minutes_at_review": 30,
                   "voted_up": false,
                   "date": "2026-07-04",
                   "review_text": "Non stop crashing. Couldn't even finish the tutorial.",
-                  "truncated": false,
-                  "minutes_at_review": 30
+                  "truncated": false
                 },
                 {
                   "recommendationid": "226631573",
                   "hours_at_review": 0.4,
+                  "minutes_at_review": 23,
                   "voted_up": false,
                   "date": "2026-05-28",
                   "review_text": "i have now crashed 6 times in the game and the worst part is I haven't even gotten past the tutorial and due to the crashes it makes me replay the tutorial FROM THE BEGINING all 40 tutorial objectives replayed over and over just to crash and reset im waiting this out its a shame, this game was far more functional 6 years ago on my potato rig that could barely run Minecraft. \n",
-                  "truncated": false,
-                  "minutes_at_review": 23
+                  "truncated": false
                 },
                 {
                   "recommendationid": "225808382",
                   "hours_at_review": 1.2,
+                  "minutes_at_review": 70,
                   "voted_up": false,
                   "date": "2026-05-18",
                   "review_text": "I cant even make it through tutorial without crashing and i kinda refuse to play the game intill i finish the tutorial because nothing makes sense... hope they fix that soon",
-                  "truncated": false,
-                  "minutes_at_review": 70
+                  "truncated": false
                 },
                 {
                   "recommendationid": "225377904",
                   "hours_at_review": 0.3,
+                  "minutes_at_review": 17,
                   "voted_up": false,
                   "date": "2026-05-13",
                   "review_text": "Can't even get through 5 minutes of the tutorial without it crashing. Yes my drivers are updated. Yes I verified the files. Sucks!",
-                  "truncated": false,
-                  "minutes_at_review": 17
+                  "truncated": false
                 },
                 {
                   "recommendationid": "225224918",
                   "hours_at_review": 0.5,
+                  "minutes_at_review": 31,
                   "voted_up": false,
                   "date": "2026-05-10",
                   "review_text": "unplayable, tutorial crash is real. 05/10/26",
-                  "truncated": false,
-                  "minutes_at_review": 31
+                  "truncated": false
                 },
                 {
                   "recommendationid": "224995969",
                   "hours_at_review": 0.5,
+                  "minutes_at_review": 31,
                   "voted_up": false,
                   "date": "2026-05-07",
                   "review_text": "Unplayable, game keeps crashing.\n\nDuring tutorial mission the game randomly crashes, and you can't skip tutorial mission.",
-                  "truncated": false,
-                  "minutes_at_review": 31
+                  "truncated": false
                 },
                 {
                   "recommendationid": "216275676",
                   "hours_at_review": 1.2,
+                  "minutes_at_review": 73,
                   "voted_up": false,
                   "date": "2026-01-18",
                   "review_text": "Wanted to actually try it out, but it crashed in the tutorial, lmao.",
-                  "truncated": false,
-                  "minutes_at_review": 73
+                  "truncated": false
                 },
                 {
                   "recommendationid": "215802768",
                   "hours_at_review": 0.5,
+                  "minutes_at_review": 29,
                   "voted_up": false,
                   "date": "2026-01-12",
                   "review_text": "Sooooo the game crashes AT THE TUTORIAL",
-                  "truncated": false,
-                  "minutes_at_review": 29
+                  "truncated": false
                 }
               ]
             },
             {
-              "claim_id": "ref-afd7d2",
-              "claim": "This cohort describes experiencing sudden crashes to the desktop shortly after starting gameplay.",
+              "claim_id": "ref-d8eb9e",
+              "claim": "Reviewers report high ping and connection issues on regional servers.",
               "citation_verdict": "negative",
               "citation_split": {
                 "positive": 0,
-                "negative": 4
+                "negative": 3
               },
               "citations": [
                 {
-                  "recommendationid": "232022107",
-                  "hours_at_review": 0.3,
+                  "recommendationid": "234248791",
+                  "hours_at_review": 1.4,
+                  "minutes_at_review": 83,
                   "voted_up": false,
-                  "date": "2026-08-04",
-                  "review_text": "Unplayable due to crashing issue, the game runs fine for like 4m and then freezes and crashes :(",
-                  "truncated": false,
-                  "minutes_at_review": 18
+                  "date": "2026-09-01",
+                  "review_text": "The game's servers are dog shit, 87 minutes of my life spent on trouble shooting on a game just to sit on a thing for 3 minutes or the game crashes. And i didnt even get that far to sit on it. its free, it MIGHT work for you, or not. :)",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "228135397",
-                  "hours_at_review": 0.2,
-                  "voted_up": false,
-                  "date": "2026-06-16",
-                  "review_text": "Sadly crashes every 2-3 minutes, tried fullscreen, windowed, fps limits, enabling/disabling dlss, redownloading game, verifying files, reinstalling battleye, all in vane.",
-                  "truncated": false,
-                  "minutes_at_review": 14
-                },
-                {
-                  "recommendationid": "227997325",
-                  "hours_at_review": 0.2,
-                  "voted_up": false,
-                  "date": "2026-06-15",
-                  "review_text": "Can't even make it through the tutorial. I see two videos introducing a faction before an immediate crash to desktop lol.",
-                  "truncated": false,
-                  "minutes_at_review": 15
-                },
-                {
-                  "recommendationid": "219445519",
+                  "recommendationid": "220132034",
                   "hours_at_review": 0.4,
+                  "minutes_at_review": 25,
                   "voted_up": false,
-                  "date": "2026-02-28",
-                  "review_text": "Game crashed after 10 seconds of being online with others.",
-                  "truncated": false,
-                  "minutes_at_review": 24
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "sourcing": {
-        "level": "baseline",
-        "triggers": [],
-        "cited_reviews": 21,
-        "cited_recommend": 0,
-        "divergence_p": 0.00179,
-        "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
-      }
-    },
-    {
-      "bucket": "early",
-      "label": "2-20h",
-      "hours_range": "2-20 hours",
-      "pool_n": 238,
-      "pct_positive": 70.6,
-      "muted": false,
-      "n_note": null,
-      "summary": "Survivors of the start face steep progression grinds and severe stability hurdles.",
-      "themes": [
-        {
-          "theme": "monetization",
-          "claims": [
-            {
-              "claim_id": "ear-23cd94",
-              "claim": "The weapon unlock progression and credit grind are described as taxing or requiring real-world money.",
-              "citation_verdict": "mixed",
-              "citation_split": {
-                "positive": 3,
-                "negative": 3
-              },
-              "citations": [
-                {
-                  "recommendationid": "231977323",
-                  "hours_at_review": 5.4,
-                  "voted_up": true,
-                  "date": "2026-08-03",
-                  "review_text": "This game feel's like What Halo war's Should have been If It wasn't an RTS, Wish we had a Halo game like this game. But It does feel like battlefield but more futuristic and WAY more fun, the grind for the Credit's to unlock stuff is Taxing though but I enjoy it",
-                  "truncated": false,
-                  "minutes_at_review": 322
+                  "date": "2026-03-07",
+                  "review_text": "don't bother in australia, ping is over 500 ahahaha\n",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "223880445",
-                  "hours_at_review": 7.2,
+                  "recommendationid": "213776137",
+                  "hours_at_review": 1.1,
+                  "minutes_at_review": 65,
                   "voted_up": false,
-                  "date": "2026-04-23",
-                  "review_text": "so i used to play this game alot when it first came out, but trying to pick it up again its been awful, this game is very clearly NOT meant for new players. all of the default weapons you unlock are garbage compared to everyone else. its a very obvious cash grab because you can get all the fancy weapons you unlock in late game but only if your willing to give out real world cash in exchange, other wise youll need to grind for hours only ever being alive for 30 seconds on good runs because if you get a fair one on one, youll loose every time",
-                  "truncated": false,
-                  "minutes_at_review": 429
-                },
-                {
-                  "recommendationid": "223799155",
-                  "hours_at_review": 2.4,
-                  "voted_up": false,
-                  "date": "2026-04-21",
-                  "review_text": "LOVE CHEAP DEATHS? LIKE CONFUSION WITH WHAT TO DO? ENJOY PAY TO WIN FEATURES? DON'T EVEN BOTHER WITH THIS GAME, THERE'S WAY BETTER",
-                  "truncated": false,
-                  "minutes_at_review": 142
-                },
-                {
-                  "recommendationid": "223363882",
-                  "hours_at_review": 9.4,
-                  "voted_up": true,
-                  "date": "2026-04-16",
-                  "review_text": "fun but pay to win not as much as other free to play fps that has vertical progression",
-                  "truncated": false,
-                  "minutes_at_review": 567
-                },
-                {
-                  "recommendationid": "222371913",
-                  "hours_at_review": 8.5,
-                  "voted_up": false,
-                  "date": "2026-04-03",
-                  "review_text": "it's pay to win\n\nthere seems to be a dozen currencies like all predatory games.\n\nthe UI is atrocious. honestly one of the worst UIs I've ever seen in a shooter of any kind\n\nrespawn is absurdly fast so there's no punishment to just zerging mindlessly. no strategy required.\n\nthe game is also extremely buggy or poorly designed. there's a tutorial mission that tasks you with deploying something from a vehicle. however it doesn't tell you where you can or can't deploy it, so you have to run around the map waiting for the game to approve your placement. I gave up after about 10 minutes of running around and the game refusing to let me place it anywhere. there is also no way to cancel deployment. my character is permanently stuck in this deployment menu until I deploy the thing it  won't let me deploy. I had to exit the game entirely and respawn into the map. so I went ahead and closed the game and won't be reopening it again.",
-                  "truncated": false,
-                  "minutes_at_review": 509
-                },
-                {
-                  "recommendationid": "220866398",
-                  "hours_at_review": 7.6,
-                  "voted_up": true,
-                  "date": "2026-03-17",
-                  "review_text": "Pretty fun and good and it's still kept up with by the devs 13 years after release, only problem is the sweats and extremely high levels and the people that buy their way through everything, also could use a lot less in-game purchases such as cosmetics, weapons, etc.",
-                  "truncated": false,
-                  "minutes_at_review": 456
-                }
-              ]
-            },
-            {
-              "claim_id": "ear-a6ece5",
-              "claim": "Reviewers note that default weapons are weaker than later unlocks, creating an extensive grind or requiring real-world currency purchases to compete.",
-              "citation_verdict": "mixed",
-              "citation_split": {
-                "positive": 2,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "231977323",
-                  "hours_at_review": 5.4,
-                  "voted_up": true,
-                  "date": "2026-08-03",
-                  "review_text": "This game feel's like What Halo war's Should have been If It wasn't an RTS, Wish we had a Halo game like this game. But It does feel like battlefield but more futuristic and WAY more fun, the grind for the Credit's to unlock stuff is Taxing though but I enjoy it",
-                  "truncated": false,
-                  "minutes_at_review": 322
-                },
-                {
-                  "recommendationid": "230503090",
-                  "hours_at_review": 12.1,
-                  "voted_up": false,
-                  "date": "2026-07-15",
-                  "review_text": "played this games for years on the PS4, only to find out console was essentially abandoned. got the PC variant and it was awesome. but now i cant even open the game after 2 minutes with out it crashing with no reason. It seems the devs have also abandoned the PC game now as well, focusing on money more than the awesome gameplay. Shame, this was one of my favorites.",
-                  "truncated": false,
-                  "minutes_at_review": 724
-                },
-                {
-                  "recommendationid": "223880445",
-                  "hours_at_review": 7.2,
-                  "voted_up": false,
-                  "date": "2026-04-23",
-                  "review_text": "so i used to play this game alot when it first came out, but trying to pick it up again its been awful, this game is very clearly NOT meant for new players. all of the default weapons you unlock are garbage compared to everyone else. its a very obvious cash grab because you can get all the fancy weapons you unlock in late game but only if your willing to give out real world cash in exchange, other wise youll need to grind for hours only ever being alive for 30 seconds on good runs because if you get a fair one on one, youll loose every time",
-                  "truncated": false,
-                  "minutes_at_review": 429
-                },
-                {
-                  "recommendationid": "220866398",
-                  "hours_at_review": 7.6,
-                  "voted_up": true,
-                  "date": "2026-03-17",
-                  "review_text": "Pretty fun and good and it's still kept up with by the devs 13 years after release, only problem is the sweats and extremely high levels and the people that buy their way through everything, also could use a lot less in-game purchases such as cosmetics, weapons, etc.",
-                  "truncated": false,
-                  "minutes_at_review": 456
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "theme": "difficulty",
-          "claims": [
-            {
-              "claim_id": "ear-1f2f28",
-              "claim": "New players face an overwhelming environment with high-level veteran opponents where fair 1v1 engagements are difficult to win.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 1,
-                "negative": 3
-              },
-              "citations": [
-                {
-                  "recommendationid": "231072400",
-                  "hours_at_review": 3.9,
-                  "voted_up": false,
-                  "date": "2026-07-22",
-                  "review_text": "lol 500 players on steam daily\n\nno idea why anyone would pay money for this",
-                  "truncated": false,
-                  "minutes_at_review": 234
-                },
-                {
-                  "recommendationid": "224800776",
-                  "hours_at_review": 10.9,
-                  "voted_up": false,
-                  "date": "2026-05-05",
-                  "review_text": "Look. I'm not going to sit here and tell you with my metaphorical straight face and say I'm good at shooters. I'm not, never have been, never will be.\n\nBut I promise you, I am not exagerating nor driven by bitterness when I say that this game simply doesnt have a pitch for new players. None. Absolutely nothing. It genuinely doesn't matter what part of the game you end up touching, if it involves directly fighting another guy, and you are not a cut above the average FPS player?\n\nYou won't get rolled. You won't eat rocks. You will be brushed aside with zero effort. Fighting another player in a fair engagement literally feels impossible when you start out. 1v1, 2v2, 4v4, a huge blob at a choke, it doesn't matter. If you don't have someone absolutely pants down, dead to rights, you will lose the matchup a solid 80% of the time. That's not the worth part though, the worst part is the sheer amount of diving that you will have to deal with. Honest to god, I think I died to a light assault flanking me at least every minute. Didn't matter if I was alone or in a group, they are a constant, oppressive presence.\n\nI played for a good hour or so. No tilt feeding, no rushing in alone. Purely by the books. I think I got like maybe 4 kills. 5 tops. I died at least 40 times. That's basically 1-10. For some perspective, even in really difficult tactical shooters like Rising Storm Vietnam, I only ever remember absolute lows of something like going 1-5,. Even then, that was rare, here it's just a regular occurance by all apperances. Seriously though, don't touch it with a 10 foot pole unless you're sure you're up for that. If you want big battles and cordination, you're better off just waiting for Foxhole to get it's ♥♥♥♥ together than wading into whatever this is.\n\nEdit: Upon doing a little bit of searching, it seems that the game becomes relatively tolerable at low hours. I wasn't doing amazing there, but it was at least enough to somewhat enjoy the game.",
-                  "truncated": false,
-                  "minutes_at_review": 653
-                },
-                {
-                  "recommendationid": "223880445",
-                  "hours_at_review": 7.2,
-                  "voted_up": false,
-                  "date": "2026-04-23",
-                  "review_text": "so i used to play this game alot when it first came out, but trying to pick it up again its been awful, this game is very clearly NOT meant for new players. all of the default weapons you unlock are garbage compared to everyone else. its a very obvious cash grab because you can get all the fancy weapons you unlock in late game but only if your willing to give out real world cash in exchange, other wise youll need to grind for hours only ever being alive for 30 seconds on good runs because if you get a fair one on one, youll loose every time",
-                  "truncated": false,
-                  "minutes_at_review": 429
-                },
-                {
-                  "recommendationid": "226158847",
-                  "hours_at_review": 11.5,
-                  "voted_up": true,
-                  "date": "2026-05-22",
-                  "review_text": "i cant even make my character without the game crashing. its kinda pathetic  \n\nedit - they updated it and I've been able to play 10 plus hours without crashing, so as of rn its fixed, i would recommend this game to everyone, i played this game why back when it first came out as a little guy, sadly i couldn't get into my old account, but thankfully the game has updated a lot and has put a lot into the game to make it way easier to start out, and isnt such a grind to get good stuff like it was. only problem with being a newbie on this game is that it has a small player base now, and the people still playing are tryhard vets, but imo its a easy game to learn, and if you give it time, you can be good at it too",
-                  "truncated": false,
-                  "minutes_at_review": 690
-                }
-              ]
-            },
-            {
-              "claim_id": "ear-b551f2",
-              "claim": "Tutorial missions are reported to have bugs or poor guidance that can trap or frustrate new players trying to complete objective placement.",
-              "citation_verdict": "mixed",
-              "citation_split": {
-                "positive": 2,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "232131896",
-                  "hours_at_review": 5.5,
-                  "voted_up": true,
-                  "date": "2026-08-05",
-                  "review_text": "Its Buggy trying to get past the tutorial without crashing multiple times but once you fully load in passed the sync bugged its pretty much fun",
-                  "truncated": false,
-                  "minutes_at_review": 333
-                },
-                {
-                  "recommendationid": "230169426",
-                  "hours_at_review": 19.7,
-                  "voted_up": true,
-                  "date": "2026-07-11",
-                  "review_text": "You finally complete your training. You have learned the difference between all of the classes. You are ready. You spawn in.\n\nYou realize you have no ♥♥♥♥♥♥♥ clue what to do.\n\nYou look around for any indacator of safety. You see a small building to your left.\n\nYou take one step.\n\nThe next thing you know you have been shot in the head by an infiltrator sitting 3,000 miles away named DiscoJesusFish\n\n10/10 would be killed by funkadelic aquatic mesiah again",
-                  "truncated": false,
-                  "minutes_at_review": 1184
-                },
-                {
-                  "recommendationid": "222371913",
-                  "hours_at_review": 8.5,
-                  "voted_up": false,
-                  "date": "2026-04-03",
-                  "review_text": "it's pay to win\n\nthere seems to be a dozen currencies like all predatory games.\n\nthe UI is atrocious. honestly one of the worst UIs I've ever seen in a shooter of any kind\n\nrespawn is absurdly fast so there's no punishment to just zerging mindlessly. no strategy required.\n\nthe game is also extremely buggy or poorly designed. there's a tutorial mission that tasks you with deploying something from a vehicle. however it doesn't tell you where you can or can't deploy it, so you have to run around the map waiting for the game to approve your placement. I gave up after about 10 minutes of running around and the game refusing to let me place it anywhere. there is also no way to cancel deployment. my character is permanently stuck in this deployment menu until I deploy the thing it  won't let me deploy. I had to exit the game entirely and respawn into the map. so I went ahead and closed the game and won't be reopening it again.",
-                  "truncated": false,
-                  "minutes_at_review": 509
-                },
-                {
-                  "recommendationid": "222169077",
-                  "hours_at_review": 3.2,
-                  "voted_up": false,
-                  "date": "2026-03-31",
-                  "review_text": "Unfortunatly the game crashes constanty, once i deploy, my game crashes in around 8 second, my PC is realy good (plenty of ram, great graphics card, and plenty of storage) there are some tutorial, but if i have to learn programing just to play the game then thats a pretty bad sign.",
-                  "truncated": false,
-                  "minutes_at_review": 195
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "theme": "performance",
-          "claims": [
-            {
-              "claim_id": "ear-6ceedc",
-              "claim": "Reviewers report that the game crashes shortly after launching, opening characters, or entering matches.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 3,
-                "negative": 6
-              },
-              "citations": [
-                {
-                  "recommendationid": "232131896",
-                  "hours_at_review": 5.5,
-                  "voted_up": true,
-                  "date": "2026-08-05",
-                  "review_text": "Its Buggy trying to get past the tutorial without crashing multiple times but once you fully load in passed the sync bugged its pretty much fun",
-                  "truncated": false,
-                  "minutes_at_review": 333
-                },
-                {
-                  "recommendationid": "231629094",
-                  "hours_at_review": 5.2,
-                  "voted_up": false,
-                  "date": "2026-07-30",
-                  "review_text": "I wanted to try to get back into the game, but it KEEP CRASHING EVERY 2-5 MINUTES...\n<sigh>",
-                  "truncated": false,
-                  "minutes_at_review": 314
-                },
-                {
-                  "recommendationid": "230503090",
-                  "hours_at_review": 12.1,
-                  "voted_up": false,
-                  "date": "2026-07-15",
-                  "review_text": "played this games for years on the PS4, only to find out console was essentially abandoned. got the PC variant and it was awesome. but now i cant even open the game after 2 minutes with out it crashing with no reason. It seems the devs have also abandoned the PC game now as well, focusing on money more than the awesome gameplay. Shame, this was one of my favorites.",
-                  "truncated": false,
-                  "minutes_at_review": 724
-                },
-                {
-                  "recommendationid": "230456023",
-                  "hours_at_review": 7.8,
-                  "voted_up": false,
-                  "date": "2026-07-14",
-                  "review_text": "A game that released in 2012 still having optimisation issues,Absolute clown devs. \r\nI cant even play the game, The moment a fight starts this garbage crashs to OS.",
-                  "truncated": false,
-                  "minutes_at_review": 467
-                },
-                {
-                  "recommendationid": "230183283",
-                  "hours_at_review": 3.1,
-                  "voted_up": false,
-                  "date": "2026-07-11",
-                  "review_text": "Doesn't work most of the time, just keeps crashing at random.",
-                  "truncated": false,
-                  "minutes_at_review": 185
-                },
-                {
-                  "recommendationid": "226325993",
-                  "hours_at_review": 5.3,
-                  "voted_up": false,
-                  "date": "2026-05-24",
-                  "review_text": "Would really like to try the game out, but it crashes every five seconds. I tried for like 30 min.",
-                  "truncated": false,
-                  "minutes_at_review": 319
-                },
-                {
-                  "recommendationid": "226158847",
-                  "hours_at_review": 11.5,
-                  "voted_up": true,
-                  "date": "2026-05-22",
-                  "review_text": "i cant even make my character without the game crashing. its kinda pathetic  \n\nedit - they updated it and I've been able to play 10 plus hours without crashing, so as of rn its fixed, i would recommend this game to everyone, i played this game why back when it first came out as a little guy, sadly i couldn't get into my old account, but thankfully the game has updated a lot and has put a lot into the game to make it way easier to start out, and isnt such a grind to get good stuff like it was. only problem with being a newbie on this game is that it has a small player base now, and the people still playing are tryhard vets, but imo its a easy game to learn, and if you give it time, you can be good at it too",
-                  "truncated": false,
-                  "minutes_at_review": 690
-                },
-                {
-                  "recommendationid": "224991776",
-                  "hours_at_review": 7.5,
-                  "voted_up": true,
-                  "date": "2026-05-07",
-                  "review_text": "On and off player for the past ~10 or so years. Recently came back after a few years, and was thoroughly enjoying my time back. Though recently every time I launch the game I'm lucky to get five minutes prior to crashing. I have no idea why, but it's actually infuriating. No error codes, no ability to troubleshoot the issue, the game just freezes and closes. Please work on this, I love this game but until those issues are resolved I simply don't plan on coming back.",
-                  "truncated": false,
-                  "minutes_at_review": 447
-                },
-                {
-                  "recommendationid": "222169077",
-                  "hours_at_review": 3.2,
-                  "voted_up": false,
-                  "date": "2026-03-31",
-                  "review_text": "Unfortunatly the game crashes constanty, once i deploy, my game crashes in around 8 second, my PC is realy good (plenty of ram, great graphics card, and plenty of storage) there are some tutorial, but if i have to learn programing just to play the game then thats a pretty bad sign.",
-                  "truncated": false,
-                  "minutes_at_review": 195
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "sourcing": {
-        "level": "baseline",
-        "triggers": [],
-        "cited_reviews": 18,
-        "cited_recommend": 7,
-        "divergence_p": 0.00512,
-        "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
-      }
-    },
-    {
-      "bucket": "mid",
-      "label": "20-100h",
-      "hours_range": "20-100 hours",
-      "pool_n": 245,
-      "pct_positive": 68.6,
-      "muted": false,
-      "n_note": null,
-      "summary": "Players experience shrinking battle scales alongside unexpected crashes and cheater encounters.",
-      "themes": [
-        {
-          "theme": "content",
-          "claims": [
-            {
-              "claim_id": "mid-2b6c39",
-              "claim": "The active player count has significantly declined, leading to fewer large-scale battles and struggles to find matches during off-peak hours.",
-              "citation_verdict": "mixed",
-              "citation_split": {
-                "positive": 3,
-                "negative": 3
-              },
-              "citations": [
-                {
-                  "recommendationid": "231784136",
-                  "hours_at_review": 97.8,
-                  "voted_up": true,
-                  "date": "2026-08-01",
-                  "review_text": "Easy workaround for crashes:\n\n[list]\n    [*]Load into game\n    [*]Immediately run to Warp terminal and warp to unlocked continent\n    [*]Deploy anywhere into a vehicle and play as you wish\n[/list]\n\nTake too long at or between any of these steps and you will likely crash within 10 minutes. You don't need to waste time riding around at the home base, but some prefer to do so.\n\nCheck out SteamCharts for player count. As of writing, peak player count in the last 30 days was 700. My biggest gripe would be that you'll probably only play 2 or so different continents since games appear to take longer to end. I feel like I only play Amerish and Hossin in the evenings.",
-                  "truncated": false,
-                  "minutes_at_review": 5869
-                },
-                {
-                  "recommendationid": "230476346",
-                  "hours_at_review": 68.6,
-                  "voted_up": false,
-                  "date": "2026-07-14",
-                  "review_text": "Not worth installing. The games claim to fame  is MASSIVE planet wide battles, and there's no other game that compares. The issue? You NEED a lot of active players (I'm talking tens of thousands for a game of this scale). The game has been neglected for years, due to it being F2P the cash shop took priority over core game play. The queue to even get into a game used to be larger than the games current active player count (about 400 on a good day). The only way out of the dark for this franchise is Planet Side 3, unfortunately unless someone else buys the IP the odds of that happening are non existent.",
-                  "truncated": false,
-                  "minutes_at_review": 4115
-                },
-                {
-                  "recommendationid": "229404851",
-                  "hours_at_review": 69.6,
-                  "voted_up": false,
-                  "date": "2026-07-02",
-                  "review_text": "Crashes every 3 minutes or so, I tried coming back to see what's new and it has underwhelming amount of players.",
-                  "truncated": false,
-                  "minutes_at_review": 4175
-                },
-                {
-                  "recommendationid": "226111014",
-                  "hours_at_review": 49.4,
-                  "voted_up": false,
-                  "date": "2026-05-22",
-                  "review_text": "used to like this game, decided to revisit it after not playing for 6 years, game is entirely unplayable. it crashes after like 5 minutes max every single time. player count has dropped to extreme lows because of this so even if I could play it would probably be pretty lame. sucks man.",
-                  "truncated": false,
-                  "minutes_at_review": 2966
-                },
-                {
-                  "recommendationid": "224878486",
-                  "hours_at_review": 88.7,
-                  "voted_up": true,
-                  "date": "2026-05-06",
-                  "review_text": "If you’ve never tried Planetside 2, it’s one of those games that’s hard to fully explain until you’ve dropped into your first massive battle. It’s a true large-scale FPS where hundreds of players fight across a persistent world. After 13 years of playing on and off, for me it still creates moments that no other game does.\n\nThe scale isn’t quite as wild as it was say 5-6 years ago —those organized formations and absolutely chaotic, screen-filling battles are a bit rare now—but don’t get the wrong idea. Big fights still happen, and when they do, they’re something special. Tanks rolling in formation, aircraft dueling overhead, infantry pushing through choke points—it can feel like a living battlefield.\n\nThat said, this game can be rough for new players. You will die a lot at first, and it might feel confusing or overwhelming. That’s normal. Planetside 2 isn’t about instant mastery—it’s about learning the flow of battles, figuring out your role, and gradually improving. Stick with it, ask questions, join a squad, and give yourself time to understand what’s going on before deciding if it’s for you.\nIf you’re willing to push past that early learning curve, you’ll find a game that offers something genuinely unique: unscripted, player-driven warfare on a massive scale. And when everything clicks, there’s nothing else quite like it. \n\nThis game deserves glory. It’s currently on a downtrend, but I think with a light touch of care the new ownership, and devs can really make Planetside 2 be as big, if not bigger then before. Sky’s the limit here. It’s not gonna take moving mountains either.",
-                  "truncated": false,
-                  "minutes_at_review": 5324
-                },
-                {
-                  "recommendationid": "219825595",
-                  "hours_at_review": 24.3,
-                  "voted_up": true,
-                  "date": "2026-03-04",
-                  "review_text": "Great game. I used to play this masterpiece back in 2014-2016 and decided to return in 2026. It's a shame the servers lag occasionally and there aren't many players during off-peak hours",
-                  "truncated": false,
-                  "minutes_at_review": 1457
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "theme": "difficulty",
-          "claims": [
-            {
-              "claim_id": "mid-4f5164",
-              "claim": "New players face a steep learning curve and high skill gap against veteran players, making it difficult to compete without advanced gear or knowledge.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 1,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "228310468",
-                  "hours_at_review": 31.9,
-                  "voted_up": false,
-                  "date": "2026-06-19",
-                  "review_text": "There is a lot of stuff in this game i like. the guns, the class's, and the large battles. i have never seen a FPS feel like a MMO before, But the thing that ruins the game for a new player is the skill gap, it's vary high. head shots do 2x damage so everyone who can are running around with scout or sniper rifles, 1-2 tapping people in the head. even with the  heavy's nano shield you still die in two hits.  I wouldn't recommend this game to a new player, but if you are stubborn and hate yourself then maybe give it a try",
-                  "truncated": false,
-                  "minutes_at_review": 1917
-                },
-                {
-                  "recommendationid": "224247089",
-                  "hours_at_review": 23.4,
-                  "voted_up": false,
-                  "date": "2026-04-27",
-                  "review_text": "Too much grind. Leveling up and upgrading in the game takes a lot of time. The game is old and for newcomer there is no motivation to play with already full gear players.",
-                  "truncated": false,
-                  "minutes_at_review": 1404
-                },
-                {
-                  "recommendationid": "220185257",
-                  "hours_at_review": 67.9,
-                  "voted_up": true,
-                  "date": "2026-03-08",
-                  "review_text": "Game's good, but if you haven't played this game since it releases or play as the VS/NC then you're going to have a hell of a time being able to compete against other players.",
-                  "truncated": false,
-                  "minutes_at_review": 4073
-                }
-              ]
-            },
-            {
-              "claim_id": "mid-3d80ca",
-              "claim": "The tutorial is outdated and fails to properly explain core systems, objectives, or daily missions.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "225132116",
-                  "hours_at_review": 56.7,
-                  "voted_up": false,
-                  "date": "2026-05-09",
-                  "review_text": "Crashes constantly unless you do a workaround with your drivers, very outdated tutorial, daily missions don't bother to teach you what the objectives really are (What's a conduit?), the dailies also do not care if an objective is even currently possible, you simply have to wait til it is. Innate controller bindings are very awful. Lots of oddities that don't make sense randomly with the guns. Voice chat is of the worst quality I've ever seen even with it's volume maxed I can't hear ♥♥♥♥. I really want to like this game because it's far bigger than battlefield and has many things that battlefield won't do, but it's showing it's age. Oh and there are hackers very often. BattleEye is blind. Flying spinning Sunderers shooting your through walls into your spawn happens fairly often.",
-                  "truncated": false,
-                  "minutes_at_review": 3403
-                },
-                {
-                  "recommendationid": "220455028",
-                  "hours_at_review": 39.9,
-                  "voted_up": false,
-                  "date": "2026-03-11",
-                  "review_text": "Cant get past the tutorial, repair the terminal quest. Its an actual gate to the broader game but doesnt ever open. Uninstalling this clown show",
-                  "truncated": false,
-                  "minutes_at_review": 2394
-                }
-              ]
-            },
-            {
-              "claim_id": "mid-a422b9",
-              "claim": "Reviewers encounter cheaters using mechanics like shooting through walls and flying vehicles.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 3
-              },
-              "citations": [
-                {
-                  "recommendationid": "225920103",
-                  "hours_at_review": 28.3,
-                  "voted_up": false,
-                  "date": "2026-05-19",
-                  "review_text": "the game is a GREAT idea, and wouldve been a great game if it was actually fair, the weapons are horrendous, accuracy is bollocks, and even if your shot lands, your chances of getting the kill are slim when your alone unless you have endgame gear, which you cant earn, you can get a couple of other weapons which are shared between classes but your stats dont really change all that much, just how fast your gun shoots, all armour however you can ONLY buy with real money, forcing you to stay as basic cannon fodder. which rips through everybody and makes it completely unfair to new players, in my own experience so far the idea of having everybody in the game in one server in 3 factions is a great idea but it doesnt work very well with the lack of a system stopping veterans fighting newbies, the PVP is broken having still lost a 1 vs 1 against high level characters unloading multiple mags into them yet still not breaking through overshields, yet they completely annihilate me in 2-4 shots, players instantly running into a room and doing full 180 degree turns and locking straight onto me when in positions they shouldnt be able to know i existed, players shooting through walls and entire rooms, and ontop of that theres no way from what i could find of reporting individual players for ............. suspiscious activity.\n\ndont even get me started on the utterly stupid piloting controls that make the air vehicles un-flyable unless youve had about 8 red bulls and spent so long at a compter that you can use your keyboard upside down with your toes (im ALWAYS piloting in any other game ive played if i can, but i REFUSE to touch the air vehicles in this game)",
-                  "truncated": false,
-                  "minutes_at_review": 1698
-                },
-                {
-                  "recommendationid": "225132116",
-                  "hours_at_review": 56.7,
-                  "voted_up": false,
-                  "date": "2026-05-09",
-                  "review_text": "Crashes constantly unless you do a workaround with your drivers, very outdated tutorial, daily missions don't bother to teach you what the objectives really are (What's a conduit?), the dailies also do not care if an objective is even currently possible, you simply have to wait til it is. Innate controller bindings are very awful. Lots of oddities that don't make sense randomly with the guns. Voice chat is of the worst quality I've ever seen even with it's volume maxed I can't hear ♥♥♥♥. I really want to like this game because it's far bigger than battlefield and has many things that battlefield won't do, but it's showing it's age. Oh and there are hackers very often. BattleEye is blind. Flying spinning Sunderers shooting your through walls into your spawn happens fairly often.",
-                  "truncated": false,
-                  "minutes_at_review": 3403
-                },
-                {
-                  "recommendationid": "218918970",
-                  "hours_at_review": 82.1,
-                  "voted_up": false,
-                  "date": "2026-02-22",
-                  "review_text": "Spawn in, get killed by thing without corporeal form, spawn in, get killed by player who hasn't checked steam new releases in seven years, spawn in, get killed by a golf cart a plane and a tank simultaneously, spawn in, spawn in, spawn in, spawn in. Spawn in until 4,000 weeks pass. Spawn in as the moon and sun dance wildly above, counting out a 24/7 waltz as they pirouette in each other's gravitational fields, converting your room into a zoetrope as you spawn in, spawn in, spawn in. The world peers through your window, at you, the automaton, as you spawn in, spawn in, spawn in. It's as if a pane of glass is set between you and the world, inducing a silence that robs the meaning from a couple's embrace - it seems ridiculous, essentially comic, as you spawn in, spawn in, spawn in. The only thing that changes is the world around you.\r\n\r\nand then you get killed by a fukcing sunderyher through a wall for the fortioeth ♥♥♥♥♥♥♥ tume tonight and its jsut like no ♥♥♥♥ this ♥♥♥♥ im done ♥♥♥♥ this lame ass game",
-                  "truncated": false,
-                  "minutes_at_review": 4926
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "theme": "performance",
-          "claims": [
-            {
-              "claim_id": "mid-42d9a9",
-              "claim": "Reviewers report that the game crashes upon entering full screen or starting active combat.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "232296716",
-                  "hours_at_review": 57.7,
-                  "voted_up": false,
-                  "date": "2026-08-07",
-                  "review_text": "I just crashed 3 times in a row... just by being Full screen.......\n\nEDIT: 4 TIMES!! No more. Dead Game..",
-                  "truncated": false,
-                  "minutes_at_review": 3463
-                },
-                {
-                  "recommendationid": "228660368",
-                  "hours_at_review": 28.3,
-                  "voted_up": false,
-                  "date": "2026-06-23",
-                  "review_text": "Played the game a couple years ago and it was a blast. Wanted to get back into it, but crashes as soon as I start battling.",
-                  "truncated": false,
-                  "minutes_at_review": 1700
-                }
-              ]
-            },
-            {
-              "claim_id": "mid-706bdb",
-              "claim": "Reviewers note that the game crashes during the tutorial or shortly after spawning.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 3
-              },
-              "citations": [
-                {
-                  "recommendationid": "231940717",
-                  "hours_at_review": 40.1,
-                  "voted_up": false,
-                  "date": "2026-08-03",
-                  "review_text": "It crashed a few seconds into the tutorial. Seems pretty dead to me.",
-                  "truncated": false,
-                  "minutes_at_review": 2406
-                },
-                {
-                  "recommendationid": "230716871",
-                  "hours_at_review": 65.7,
-                  "voted_up": false,
-                  "date": "2026-07-17",
-                  "review_text": "Wanted to play this game today after not playing for a while but as soon as I spawned to the planet and started configuring my loadout it crashed. Good job Daybreak. I hate you",
-                  "truncated": false,
-                  "minutes_at_review": 3939
-                },
-                {
-                  "recommendationid": "220455028",
-                  "hours_at_review": 39.9,
-                  "voted_up": false,
-                  "date": "2026-03-11",
-                  "review_text": "Cant get past the tutorial, repair the terminal quest. Its an actual gate to the broader game but doesnt ever open. Uninstalling this clown show",
-                  "truncated": false,
-                  "minutes_at_review": 2394
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "sourcing": {
-        "level": "baseline",
-        "triggers": [],
-        "cited_reviews": 17,
-        "cited_recommend": 4,
-        "divergence_p": 0.000174,
-        "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
-      }
-    },
-    {
-      "bucket": "veteran",
-      "label": "100h+",
-      "hours_range": "over 100 hours",
-      "pool_n": 413,
-      "pct_positive": 63.2,
-      "muted": false,
-      "n_note": null,
-      "summary": "Long-term players celebrate massive warfare while battling technical issues, cheaters, and rootkit installations.",
-      "themes": [
-        {
-          "theme": "content",
-          "claims": [
-            {
-              "claim_id": "vet-822c58",
-              "claim": "Reviewers state that returning after a break can result in deleted accounts or missing high-level characters and progression.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 3
-              },
-              "citations": [
-                {
-                  "recommendationid": "232201750",
-                  "hours_at_review": 370.9,
-                  "voted_up": false,
-                  "date": "2026-08-06",
-                  "review_text": "logged out for a few months ago and just came back. my high lv nso is gone idk if its a bug or what i cant even join the game with my other characters + they removed max revive \n",
-                  "truncated": false,
-                  "minutes_at_review": 22252
-                },
-                {
-                  "recommendationid": "231793309",
-                  "hours_at_review": 1127.3,
-                  "voted_up": false,
-                  "date": "2026-08-01",
-                  "review_text": "One of my favorite first person shooters of all time and after taking a break for a year and a bit I log back in to find they've deleted my account. over 1000 hrs playtime and $300 invested. F#@k Daybreak games I'll never play another game you ever make. way to F#@k the people who enjoyed the game for no reason.",
-                  "truncated": false,
-                  "minutes_at_review": 67636
-                },
-                {
-                  "recommendationid": "227951547",
-                  "hours_at_review": 478.4,
-                  "voted_up": false,
-                  "date": "2026-06-14",
-                  "review_text": "I logged a lot of hours on it and even paid to have some cool stuff. I downloaded and tried playing it after a couple of years of not playing and it wont recover my account, lost all the money i put into it. I made a new account and the game play has turned to trash. not worth the 2hr to re-download it. I am now uninstalling it. Not because i need the space, but because it is has become so bad, i know i will never play it again.",
-                  "truncated": false,
-                  "minutes_at_review": 28702
-                }
-              ]
-            },
-            {
-              "claim_id": "vet-1a7deb",
-              "claim": "Reviewers note that the game features large-scale, multi-faction battles across continents involving infantry, armor, and aircraft.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 6,
-                "negative": 0
-              },
-              "citations": [
-                {
-                  "recommendationid": "232333150",
-                  "hours_at_review": 2784.6,
-                  "voted_up": true,
-                  "date": "2026-08-08",
-                  "review_text": "TO PREVENT CRASHING THAT IS CURRENT HAPPENING IN THE GAME SPAWN A VEHICLE IN WARPGATE AND SIT ON IT FOR A FEW MINS THEN GO ABOUT YOUR GAMEPLAY FIXES THE CRASH ISSUE ANNOYING BUT IT WORKS.\n\nI have both a love and hate relationship with this game, it's been a very long road from where it had started originally with many promises of features/maps which have never come to fruition, but the fact that it is still running after all these years and changing ownership many times. Whilst it is a shell of its former self population and server-wise, the game still has a beating heart, although smaller than it used to be.\n\nThis game excels once you are able to find yourself a group of like-minded people to play with, whether that is as infantry or in vehicle gameplay on the ground or in the sky. I'm not saying it's not fun for a solo, but it truly shines with some people to play with.\n\nInfantry gameplay for me is, unfortunately, not where I find my enjoyment anymore, as over the years my home server Briggs closed due to reasons [downscaling of new owners/population], so I'm playing with a larger ping now on EU/US servers, and with client-side infantry gameplay, I end up dying a bunch when I'm behind cover, which can be frustrating. Although, admittedly, an essential part of the game for point defense and so on, infantry is the backbone of the game.\n\nVehicle gameplay, though, I feel is where this game shines for me — the driving force between bases and the air force to cover the skies and protect the little guys, flanking to take out targets, and the freedom of movement on the large maps between bases allows vehicle players so many possibilities and directions to do whatever they want, to have whatever impact they want on the battlefield. Nothing can prepare you for trying to defend a road between bases and 30+ vehicles coming rolling down the road with air support. It's just something you need to experience.\n\nAir gameplay can be quite fun to learn but requires a whole heap of pa…",
-                  "truncated": true,
-                  "minutes_at_review": 167076
-                },
-                {
-                  "recommendationid": "232156955",
-                  "hours_at_review": 250.1,
-                  "voted_up": true,
-                  "date": "2026-08-06",
-                  "review_text": "Been playing since release and there has still yet to be a game like planetside 2. I wish it were still popular but the early pay to win mechanics of the game I'm certain turned lots of players off right away. I understand the slow degrade. Throughout the years I have had very few crashes, some cheaters, but not too many.. less than other games for sure. I have spent very little money on this game and it has given me hours of enjoyment. In my opinion this is one of the best examples of a free steam game and a fantastic shooter. The learning curve is not steep by any means by today's standards, it's straight forward zerg faction battles. It's a great mix of Halo, Battlefield/COD, and some RPG if you want to go that route with farming and mining... I think competitive gaming has just taken too high of a priority over playing games with their intent in mind - to have fun. I would love to see a Planetside 3. \n\nIs it a good time to play? Sure. It's certainly a shadow of it's former glory, though. There is seriously nothing, and I mean NOTHING like having three 300-man battalions all fighting each other over one or two small territories (The Crown!)",
-                  "truncated": false,
-                  "minutes_at_review": 15007
-                },
-                {
-                  "recommendationid": "231987542",
-                  "hours_at_review": 149.8,
-                  "voted_up": true,
-                  "date": "2026-08-03",
-                  "review_text": "Still no other game like it. If you like the idea of huge player driven battles involving infantry, armor, aircraft and even naval units this game is head and shoulders above anything else out there. There are a few notable bugs making it tricky when trying to log in which I imagine has turned away more than a few new players.",
-                  "truncated": false,
-                  "minutes_at_review": 8990
-                },
-                {
-                  "recommendationid": "231661854",
-                  "hours_at_review": 533.1,
-                  "voted_up": true,
-                  "date": "2026-07-30",
-                  "review_text": "This game has many flaws, however, there is literally nothing like participating in the huge combined arms battles that only PlanetSide2 can generate.  I wholeheartedly recommend sinking a hundred hours into this game and seeing if it's something that speaks to you.",
-                  "truncated": false,
-                  "minutes_at_review": 31988
-                },
-                {
-                  "recommendationid": "229676860",
-                  "hours_at_review": 302.0,
-                  "voted_up": true,
-                  "date": "2026-07-05",
-                  "review_text": "PlanetSide 1 was THE game of my childhood. Even now, years later, PlanetSide 2 still hits different. Whenever i have absolutely no idea what to play, i just install it and jump right back in. Sometimes i only last a single day, sometimes i sink two or three full weeks into it. The massive battles, the feeling of being part of something huge, the constant chaos, it is still unmatched.\n\nSure, it frustrates the hell out of me when it crashes right in the middle of a big fight or I get disconnected at the worst possible moment. And of course you cannot forget about all the cheaters and hackers that still roam the game. That is the main reason I eventually delete it again. But even with those problems, I cannot deny how much joy both PlanetSide 1 and 2 have given me over the last 20 years.\n\nIf you like big open-world FPS games with epic scale, this one is still worth your time... at least for a few hours until the frustration hits and you end up deleting it again. Thumbs up from me.",
-                  "truncated": false,
-                  "minutes_at_review": 18121
-                },
-                {
-                  "recommendationid": "226989558",
-                  "hours_at_review": 514.7,
-                  "voted_up": true,
-                  "date": "2026-06-02",
-                  "review_text": "One of the best first person shooters, taking place on a massive scale I've never seen in any other game before or since. There are dozens of ways to play, from aircraft and tanks to infantry combat, and even base building. If you don't like one battle, there's usually 3 more going on elsewhere you can freely redeploy to, or even start your own. The social aspect takes things to a whole new level, with organized squads carrying entire battles. Given it's free to play, there's no excuse to miss out on this game.",
-                  "truncated": false,
-                  "minutes_at_review": 30880
+                  "date": "2025-12-21",
+                  "review_text": "LAGGING/ \nMY PING 200 AND WORSE/ \nONLY 4 SERVERS - USAWEST USAEAST EU ASIA/\n",
+                  "truncated": false
                 }
               ]
             }
@@ -1118,202 +370,49 @@
           "theme": "access",
           "claims": [
             {
-              "claim_id": "vet-2c4b6e",
-              "claim": "Reviewers mention that the game installs the BattlEye rootkit without clear notice on the store page.",
+              "claim_id": "ref-e77038",
+              "claim": "Reviewers describe issues with account creation, login loops, and password resets required just to start playing.",
               "citation_verdict": "negative",
               "citation_split": {
                 "positive": 0,
-                "negative": 2
+                "negative": 4
               },
               "citations": [
                 {
-                  "recommendationid": "226347863",
-                  "hours_at_review": 248.0,
+                  "recommendationid": "235153297",
+                  "hours_at_review": 0.8,
+                  "minutes_at_review": 47,
                   "voted_up": false,
-                  "date": "2026-05-24",
-                  "review_text": "Every \"Maintenance\" update has significantly reduced the stability of this game. Reminds me of when devs break something just to say they fixed it later except these problems are growing. I shouldn't have to validate files, uninstall, validate files again, validate files in launcher, uninstall battle eye, redownload battle eye, and validate files every time I want to just login, then immediately crash when I get to the battlefield. Apparently you have to, once completing the previous steps, sit at warpgate for about 10 minutes before you can actually play. Mind you this process has had steps added at every patch since April '26. I dated it so I don't have to change it when I come back to update my  pre game play process because I would bet money this will continue to get worse. The game is great though. Also, I think its hilarious how many adverts there are for the Premium subscription and all I can think when I see them is \"why would anyone pay for a game that is getting worse?\". If you can actually login and stay logged in I really do enjoy this game.",
-                  "truncated": false,
-                  "minutes_at_review": 14881
+                  "date": "2026-09-13",
+                  "review_text": "was definitely fun years ago when it worked, but after spending 2 hours trying to even just log in to try to play again, i cant recommend this to anyone. shame.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "225719833",
-                  "hours_at_review": 795.0,
+                  "recommendationid": "235112633",
+                  "hours_at_review": 1.6,
+                  "minutes_at_review": 93,
                   "voted_up": false,
-                  "date": "2026-05-17",
-                  "review_text": "sneaky bastards hide from the store page that this game installs the battle eye rootkit. I regret buying anything in-game.",
-                  "truncated": false,
-                  "minutes_at_review": 47703
-                }
-              ]
-            },
-            {
-              "claim_id": "vet-93be66",
-              "claim": "Reviewers state that the game installs the BattlEye rootkit.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "226347863",
-                  "hours_at_review": 248.0,
-                  "voted_up": false,
-                  "date": "2026-05-24",
-                  "review_text": "Every \"Maintenance\" update has significantly reduced the stability of this game. Reminds me of when devs break something just to say they fixed it later except these problems are growing. I shouldn't have to validate files, uninstall, validate files again, validate files in launcher, uninstall battle eye, redownload battle eye, and validate files every time I want to just login, then immediately crash when I get to the battlefield. Apparently you have to, once completing the previous steps, sit at warpgate for about 10 minutes before you can actually play. Mind you this process has had steps added at every patch since April '26. I dated it so I don't have to change it when I come back to update my  pre game play process because I would bet money this will continue to get worse. The game is great though. Also, I think its hilarious how many adverts there are for the Premium subscription and all I can think when I see them is \"why would anyone pay for a game that is getting worse?\". If you can actually login and stay logged in I really do enjoy this game.",
-                  "truncated": false,
-                  "minutes_at_review": 14881
+                  "date": "2026-09-12",
+                  "review_text": "Won't even let me login and make an account, after making an account, after changing my password, then locked me out from changing my password again after it locked me out when I made an account kms",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "225719833",
-                  "hours_at_review": 795.0,
+                  "recommendationid": "214492389",
+                  "hours_at_review": 0.3,
+                  "minutes_at_review": 16,
                   "voted_up": false,
-                  "date": "2026-05-17",
-                  "review_text": "sneaky bastards hide from the store page that this game installs the battle eye rootkit. I regret buying anything in-game.",
-                  "truncated": false,
-                  "minutes_at_review": 47703
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "theme": "performance",
-          "claims": [
-            {
-              "claim_id": "vet-f8df99",
-              "claim": "Reviewers report that the game suffers from unexpected crashes to the desktop during gameplay or upon starting up.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 3,
-                "negative": 11
-              },
-              "citations": [
-                {
-                  "recommendationid": "232333150",
-                  "hours_at_review": 2784.6,
-                  "voted_up": true,
-                  "date": "2026-08-08",
-                  "review_text": "TO PREVENT CRASHING THAT IS CURRENT HAPPENING IN THE GAME SPAWN A VEHICLE IN WARPGATE AND SIT ON IT FOR A FEW MINS THEN GO ABOUT YOUR GAMEPLAY FIXES THE CRASH ISSUE ANNOYING BUT IT WORKS.\n\nI have both a love and hate relationship with this game, it's been a very long road from where it had started originally with many promises of features/maps which have never come to fruition, but the fact that it is still running after all these years and changing ownership many times. Whilst it is a shell of its former self population and server-wise, the game still has a beating heart, although smaller than it used to be.\n\nThis game excels once you are able to find yourself a group of like-minded people to play with, whether that is as infantry or in vehicle gameplay on the ground or in the sky. I'm not saying it's not fun for a solo, but it truly shines with some people to play with.\n\nInfantry gameplay for me is, unfortunately, not where I find my enjoyment anymore, as over the years my home server Briggs closed due to reasons [downscaling of new owners/population], so I'm playing with a larger ping now on EU/US servers, and with client-side infantry gameplay, I end up dying a bunch when I'm behind cover, which can be frustrating. Although, admittedly, an essential part of the game for point defense and so on, infantry is the backbone of the game.\n\nVehicle gameplay, though, I feel is where this game shines for me — the driving force between bases and the air force to cover the skies and protect the little guys, flanking to take out targets, and the freedom of movement on the large maps between bases allows vehicle players so many possibilities and directions to do whatever they want, to have whatever impact they want on the battlefield. Nothing can prepare you for trying to defend a road between bases and 30+ vehicles coming rolling down the road with air support. It's just something you need to experience.\n\nAir gameplay can be quite fun to learn but requires a whole heap of pa…",
-                  "truncated": true,
-                  "minutes_at_review": 167076
+                  "date": "2025-12-28",
+                  "review_text": "can't fuking make a account horrible game\n",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "232306210",
-                  "hours_at_review": 1611.1,
+                  "recommendationid": "214279092",
+                  "hours_at_review": 1.8,
+                  "minutes_at_review": 108,
                   "voted_up": false,
-                  "date": "2026-08-07",
-                  "review_text": "This is one of my favorite games of all time; however, it was ruined by constant crashing to the desktop after a couple of minutes of play. The crashing is widespread among many users, which has plummeted the already dwindling player count in the U.S. It has been months, and the crashing is still not fixed.",
-                  "truncated": false,
-                  "minutes_at_review": 96667
-                },
-                {
-                  "recommendationid": "231704304",
-                  "hours_at_review": 127.4,
-                  "voted_up": true,
-                  "date": "2026-07-30",
-                  "review_text": "I've always loved this game.\r\n\r\nIt's a shame they can't keep the stupid crashes and other stuff from happening.",
-                  "truncated": false,
-                  "minutes_at_review": 7644
-                },
-                {
-                  "recommendationid": "231112670",
-                  "hours_at_review": 272.7,
-                  "voted_up": false,
-                  "date": "2026-07-23",
-                  "review_text": "It's with a heavy heart I have to say this, but DO NOT play this game in 2026.\n\nI've put hours into this game in the past. Had some of my better gaming memories forged in the fight for Auraxis. However something has gone very wrong rendering the game outright broken. Constant CTD with no warning. I can be trying to travel to a continent, I could be spawning a vehicle or I could just be sat doing nothing. Out of the blue and at random I will CTD. This is unacceptable, I don't care if you're no longer supporting the game. Take it off Steam if you're going to let it die. \n\nYears ago I would have given this game the highest rating and recommended it, but I'm sad to say I cannot do that anymore. Save yourself the hassle.",
-                  "truncated": false,
-                  "minutes_at_review": 16361
-                },
-                {
-                  "recommendationid": "230854792",
-                  "hours_at_review": 209.3,
-                  "voted_up": false,
-                  "date": "2026-07-19",
-                  "review_text": "Love the game. But it crashes very often. Also getting server crashes. The game is not getting stable over the years.",
-                  "truncated": false,
-                  "minutes_at_review": 12557
-                },
-                {
-                  "recommendationid": "230285759",
-                  "hours_at_review": 1235.9,
-                  "voted_up": false,
-                  "date": "2026-07-12",
-                  "review_text": "The game is broken, it crashes all the time, and there is no future for it, it is a waste of time.",
-                  "truncated": false,
-                  "minutes_at_review": 74153
-                },
-                {
-                  "recommendationid": "230248800",
-                  "hours_at_review": 252.1,
-                  "voted_up": false,
-                  "date": "2026-07-11",
-                  "review_text": "The game crashes literally 1 second after loading in on a fresh install\n\nAMD Ryzen 7 5800X 8-Core Processor 3.80 GHz\nAsus TUF GAMING B550-PLUS ATX AM4 Motherboard | Be Quiet! Heat Sink\nZotac GeForce RTX 3080 12GB LHR 12 GB Video Card\n64GB of G. Skill DDR4 3200MHz RAM\n512 GB Crucial SSD (running OS)\n1 TB SK Hynix HFM001TD3JX013N M.2 (Where the game is installed)\nWindows 10",
-                  "truncated": false,
-                  "minutes_at_review": 15124
-                },
-                {
-                  "recommendationid": "229676860",
-                  "hours_at_review": 302.0,
-                  "voted_up": true,
-                  "date": "2026-07-05",
-                  "review_text": "PlanetSide 1 was THE game of my childhood. Even now, years later, PlanetSide 2 still hits different. Whenever i have absolutely no idea what to play, i just install it and jump right back in. Sometimes i only last a single day, sometimes i sink two or three full weeks into it. The massive battles, the feeling of being part of something huge, the constant chaos, it is still unmatched.\n\nSure, it frustrates the hell out of me when it crashes right in the middle of a big fight or I get disconnected at the worst possible moment. And of course you cannot forget about all the cheaters and hackers that still roam the game. That is the main reason I eventually delete it again. But even with those problems, I cannot deny how much joy both PlanetSide 1 and 2 have given me over the last 20 years.\n\nIf you like big open-world FPS games with epic scale, this one is still worth your time... at least for a few hours until the frustration hits and you end up deleting it again. Thumbs up from me.",
-                  "truncated": false,
-                  "minutes_at_review": 18121
-                },
-                {
-                  "recommendationid": "227927635",
-                  "hours_at_review": 157.9,
-                  "voted_up": false,
-                  "date": "2026-06-14",
-                  "review_text": "When it works its a fun game, especially for a FTP model. The problem is the frequency of game crashes makes it basically unplayable most of the time. This seems to be a common issue that so far isnt even acknowledged by the dev team.",
-                  "truncated": false,
-                  "minutes_at_review": 9476
-                },
-                {
-                  "recommendationid": "226478857",
-                  "hours_at_review": 429.2,
-                  "voted_up": false,
-                  "date": "2026-05-26",
-                  "review_text": "Keeps crashing right after start up recently.\nPaid for a membership for nothing and its non refundable.\nKeep that in mind in case you wanna spend money on the game.",
-                  "truncated": false,
-                  "minutes_at_review": 25752
-                },
-                {
-                  "recommendationid": "225397410",
-                  "hours_at_review": 711.2,
-                  "voted_up": false,
-                  "date": "2026-05-13",
-                  "review_text": "Now crashes in 1.34 seconds after loging in.",
-                  "truncated": false,
-                  "minutes_at_review": 42671
-                },
-                {
-                  "recommendationid": "225219089",
-                  "hours_at_review": 451.8,
-                  "voted_up": false,
-                  "date": "2026-05-10",
-                  "review_text": "Game consistently crashes upon opening. Not able to play game at all. Cheaters in flying buses or people shooting thru walls, soft aimbot cheaters, all of it just make it not fun anymore. Fix the game please, nothing else is truly like this game and it is special to so many people.",
-                  "truncated": false,
-                  "minutes_at_review": 27106
-                },
-                {
-                  "recommendationid": "225196041",
-                  "hours_at_review": 242.5,
-                  "voted_up": false,
-                  "date": "2026-05-10",
-                  "review_text": "I've been playing Planetside 2 for many years and after a short break I decided to come back. The game is total chaos, crashes and summoning a vehicle sometimes helps but I still have to admit that the fun is gone, what little there. I am done. I don't have the patience to support the game anymore.",
-                  "truncated": false,
-                  "minutes_at_review": 14552
-                },
-                {
-                  "recommendationid": "224928338",
-                  "hours_at_review": 257.5,
-                  "voted_up": false,
-                  "date": "2026-05-06",
-                  "review_text": "Keeps crashing since lastest maintenance. Dont know why but yup.",
-                  "truncated": false,
-                  "minutes_at_review": 15449
+                  "date": "2025-12-26",
+                  "review_text": "Every time I go to log in it tells me I need to reset my password\n\n: EDIT :\n\nAfter a bunch of BS, I got my account to log in and I was able to run the game.\n\ngoddamm ....god fuhkiing damnn......I just want to shoot people. Why am I forced to do this uninspired tutorial.",
+                  "truncated": false
                 }
               ]
             }
@@ -1323,8 +422,674 @@
           "theme": "difficulty",
           "claims": [
             {
-              "claim_id": "vet-60b9b9",
-              "claim": "Reviewers experience encounters with cheaters utilizing exploits such as wall-penetration, aimbots, and abnormal vehicle usage.",
+              "claim_id": "ref-eeef46",
+              "claim": "Reviewers state that the tutorial is mandatory and lacks an option to skip.",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 0,
+                "negative": 4
+              },
+              "citations": [
+                {
+                  "recommendationid": "236196889",
+                  "hours_at_review": 0.6,
+                  "minutes_at_review": 36,
+                  "voted_up": false,
+                  "date": "2026-09-26",
+                  "review_text": "Very long tutorial its so annoying. I can figure out the game myself thank you, shoving a bunch of tutorials without an option to skip yea made me lose interest.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "224995969",
+                  "hours_at_review": 0.5,
+                  "minutes_at_review": 31,
+                  "voted_up": false,
+                  "date": "2026-05-07",
+                  "review_text": "Unplayable, game keeps crashing.\n\nDuring tutorial mission the game randomly crashes, and you can't skip tutorial mission.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "216375980",
+                  "hours_at_review": 0.3,
+                  "minutes_at_review": 17,
+                  "voted_up": false,
+                  "date": "2026-01-20",
+                  "review_text": "I hate unskipable tutorials in games and forcing me through one is the quickest way for me to lose interest. Its a free to play game and I have way too many titles in my back log to be handheld through a tutorial. \n\nI quit, uninstalled and loaded up Elden Ring.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "214279092",
+                  "hours_at_review": 1.8,
+                  "minutes_at_review": 108,
+                  "voted_up": false,
+                  "date": "2025-12-26",
+                  "review_text": "Every time I go to log in it tells me I need to reset my password\n\n: EDIT :\n\nAfter a bunch of BS, I got my account to log in and I was able to run the game.\n\ngoddamm ....god fuhkiing damnn......I just want to shoot people. Why am I forced to do this uninspired tutorial.",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "ref-f14fcb",
+              "claim": "Reviewers encounter cheaters and hackers during gameplay.",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 0,
+                "negative": 4
+              },
+              "citations": [
+                {
+                  "recommendationid": "238675168",
+                  "hours_at_review": 0.4,
+                  "minutes_at_review": 25,
+                  "voted_up": false,
+                  "date": "2026-10-27",
+                  "review_text": "don't bother installing. obvious hacks and enemies seeing thru walls. good concept poor execution. zero anticheat.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "236327161",
+                  "hours_at_review": 1.7,
+                  "minutes_at_review": 101,
+                  "voted_up": false,
+                  "date": "2026-09-27",
+                  "review_text": "Wanted to try it after many many years.\nFirst game - disgusting cheaters ofc.\nNope thanks",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "222332676",
+                  "hours_at_review": 1.8,
+                  "minutes_at_review": 107,
+                  "voted_up": false,
+                  "date": "2026-04-02",
+                  "review_text": "P2W money milker infested with haxxors; and the funniest thing: devs blocked payment in some regions and steam wallet is not supported. Gabe, why is this garbage is even listed?",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "214071757",
+                  "hours_at_review": 1.9,
+                  "minutes_at_review": 117,
+                  "voted_up": false,
+                  "date": "2025-12-24",
+                  "review_text": "Game is not new player friendly, hackers and griefers chasing you down even when you're trying to run, unsportsmanlike and toxic for a videogame. Not recommended for people who are slow-minded like me.",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "single_points": [],
+      "sourcing": {
+        "level": "baseline",
+        "triggers": [],
+        "cited_reviews": 33,
+        "cited_recommend": 1,
+        "divergence_p": 0.00174,
+        "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
+      }
+    },
+    {
+      "bucket": "early",
+      "label": "2-20h",
+      "hours_range": "2-20 hours",
+      "pool_n": 206,
+      "pct_positive": 65.5,
+      "muted": false,
+      "n_note": null,
+      "summary": "Scale emerges despite crashes and steep initial walls.",
+      "themes": [
+        {
+          "theme": "performance",
+          "claims": [
+            {
+              "claim_id": "ear-2d0e8d",
+              "claim": "Reviewers report frequent, repeated game crashes occurring within minutes of launching or deploying.",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 2,
+                "negative": 11
+              },
+              "citations": [
+                {
+                  "recommendationid": "238879594",
+                  "hours_at_review": 2.4,
+                  "minutes_at_review": 145,
+                  "voted_up": false,
+                  "date": "2026-10-30",
+                  "review_text": "My friends crash and we cant seem to get everyone on at the sometime without someone crashing",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "235991940",
+                  "hours_at_review": 4.7,
+                  "minutes_at_review": 279,
+                  "voted_up": false,
+                  "date": "2026-09-24",
+                  "review_text": "Why does the game crash so much, its from 2012 there isn't a reason why. Played 2 hours and crash 4 times",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "235434546",
+                  "hours_at_review": 2.2,
+                  "minutes_at_review": 133,
+                  "voted_up": false,
+                  "date": "2026-09-17",
+                  "review_text": "When it works, it's really good, but as of September 2026 you literally can't play it. It always crashes when deploying after 2-3 minutes, searched online and there's no apparent fix available. Sad because I used to play it a few years ago and it was great.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "235387157",
+                  "hours_at_review": 18.1,
+                  "minutes_at_review": 1083,
+                  "voted_up": false,
+                  "date": "2026-09-16",
+                  "review_text": "This game keeps crashing no matter what I do, try all the usual stuff for repeated crashing and nothing on my side seems to fix it. The game is very much past its prime",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "235330594",
+                  "hours_at_review": 19.5,
+                  "minutes_at_review": 1170,
+                  "voted_up": false,
+                  "date": "2026-09-15",
+                  "review_text": "I've played this game several years back and had fun I believe. Today, well I wouldn't know because the game crashes after 1 or 2 minutes every single time it is opened. So uh... Negative review.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "234001333",
+                  "hours_at_review": 4.0,
+                  "minutes_at_review": 239,
+                  "voted_up": false,
+                  "date": "2026-08-29",
+                  "review_text": "Game keeps crashing a minute after I run around, 13 years ago I was begging in twitch streams for a beta key. I didn't even have the specs to run it and had to deal with lag, then I got my first gaming pc just to play this game, and I could run it and it was amazing and then my parents took my pc away, now I'm an adult and I came across this game in my library so I boot it up, \"oh nice 13th anniversity\" I get in I run around and oh.. crash.. Tried again and just the same crash..\n\nI remember the first game in this series kept itself alive with a seriously dedicated fan base, Is this how you repay them?",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "233345392",
+                  "hours_at_review": 6.2,
+                  "minutes_at_review": 375,
+                  "voted_up": false,
+                  "date": "2026-08-21",
+                  "review_text": "unplayable, too many random ctd's",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "232837673",
+                  "hours_at_review": 9.0,
+                  "minutes_at_review": 540,
+                  "voted_up": false,
+                  "date": "2026-08-14",
+                  "review_text": "Can't get past the mandatory tutorial due to crashes. Ran fine in the past for me. Thought to revisit but I guess not. After a quick search it is very common and still ongoing. Too bad",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "232131896",
+                  "hours_at_review": 5.5,
+                  "minutes_at_review": 333,
+                  "voted_up": true,
+                  "date": "2026-08-05",
+                  "review_text": "Its Buggy trying to get past the tutorial without crashing multiple times but once you fully load in passed the sync bugged its pretty much fun",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "231629094",
+                  "hours_at_review": 5.2,
+                  "minutes_at_review": 314,
+                  "voted_up": false,
+                  "date": "2026-07-30",
+                  "review_text": "I wanted to try to get back into the game, but it KEEP CRASHING EVERY 2-5 MINUTES...\n<sigh>",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "230879349",
+                  "hours_at_review": 3.5,
+                  "minutes_at_review": 211,
+                  "voted_up": true,
+                  "date": "2026-07-20",
+                  "review_text": "this is a fun game but it does lag you and crash sometimes when playing",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "230183283",
+                  "hours_at_review": 3.1,
+                  "minutes_at_review": 185,
+                  "voted_up": false,
+                  "date": "2026-07-11",
+                  "review_text": "Doesn't work most of the time, just keeps crashing at random.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "228453300",
+                  "hours_at_review": 19.6,
+                  "minutes_at_review": 1176,
+                  "voted_up": false,
+                  "date": "2026-06-21",
+                  "review_text": "Devs have apparently abandoned the game, just reinstalled it and crashed instantly on perfect hardware and software, there are reports of instant and 5 minute later crashes going back years unfixed.",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "theme": "content",
+          "claims": [
+            {
+              "claim_id": "ear-bcd0d7",
+              "claim": "The game features massive battles across open territories with infantry, tanks, and aircraft.",
+              "citation_verdict": "positive",
+              "citation_split": {
+                "positive": 5,
+                "negative": 0
+              },
+              "citations": [
+                {
+                  "recommendationid": "241829234",
+                  "hours_at_review": 11.1,
+                  "minutes_at_review": 665,
+                  "voted_up": true,
+                  "date": "2026-11-25",
+                  "review_text": "\nAfter 11 hours, I have seen the main appeal of PlanetSide 2: it genuinely creates the feeling of a large, continuous war. Infantry, tanks, and aircraft fight over enormous territories at the same time, while an organized squad can influence the course of a battle.\nThe newcomer experience is difficult. The game explains its systems poorly, experienced players know every angle, and understanding usually arrives several deaths later than you needed it. Finding an active squad, listening to the leader, and learning with others is much better than trying to understand everything alone.\nThe game is old and occasionally merciless, but I have rarely seen another shooter offer this kind of scale. Sometimes you defend a base like a hero, only to notice that the spawn point is gone, your allies have redeployed, and the entire front has left without you. A realistic war experience: nobody explained anything, but somehow it was your fault.\nRecommended for players willing to endure a difficult beginning for genuinely massive battles.\n",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "236608196",
+                  "hours_at_review": 11.2,
+                  "minutes_at_review": 675,
+                  "voted_up": true,
+                  "date": "2026-10-01",
+                  "review_text": "Massive battles with infantry, tanks, aircraft, and hundreds of players make PlanetSide 2 a unique FPS experience even after all these years. Nothing quite compares to joining an ongoing planetary war - where capturing one base somehow turns into fighting over an entire continent.",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "theme": "difficulty",
+          "claims": [
+            {
+              "claim_id": "ear-5b5029",
+              "claim": "The newcomer experience is difficult with poor explanations of systems, leaving new players to be easily defeated by veterans.",
+              "citation_verdict": "positive",
+              "citation_split": {
+                "positive": 3,
+                "negative": 1
+              },
+              "citations": [
+                {
+                  "recommendationid": "241829234",
+                  "hours_at_review": 11.1,
+                  "minutes_at_review": 665,
+                  "voted_up": true,
+                  "date": "2026-11-25",
+                  "review_text": "\nAfter 11 hours, I have seen the main appeal of PlanetSide 2: it genuinely creates the feeling of a large, continuous war. Infantry, tanks, and aircraft fight over enormous territories at the same time, while an organized squad can influence the course of a battle.\nThe newcomer experience is difficult. The game explains its systems poorly, experienced players know every angle, and understanding usually arrives several deaths later than you needed it. Finding an active squad, listening to the leader, and learning with others is much better than trying to understand everything alone.\nThe game is old and occasionally merciless, but I have rarely seen another shooter offer this kind of scale. Sometimes you defend a base like a hero, only to notice that the spawn point is gone, your allies have redeployed, and the entire front has left without you. A realistic war experience: nobody explained anything, but somehow it was your fault.\nRecommended for players willing to endure a difficult beginning for genuinely massive battles.\n",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "238167894",
+                  "hours_at_review": 4.1,
+                  "minutes_at_review": 246,
+                  "voted_up": false,
+                  "date": "2026-10-20",
+                  "review_text": "If you enjoy getting gear diffed, spawn camped, and generally just killed by random bullshit every 20 seconds, go for it. The game's just past its prime, and the only people left are complete newbies, or people that have been playing for years. There's very little motivation to learn the game when the experience boils down to constantly getting jumped and one-tapped by jetpacking goblins and dude's in loader suits.\r\n\r\nThe game just feels like it belongs to a club of people that only pretend to be accepting new members, but just end up hazing and farming you the entire time instead.",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "theme": "access",
+          "claims": [
+            {
+              "claim_id": "ear-cf6e08",
+              "claim": "Players experience issues logging into accounts, resetting passwords, and dealing with external account management.",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 0,
+                "negative": 3
+              },
+              "citations": [
+                {
+                  "recommendationid": "235053967",
+                  "hours_at_review": 19.8,
+                  "minutes_at_review": 1188,
+                  "voted_up": false,
+                  "date": "2026-09-12",
+                  "review_text": "Tired of going in circles with Daybreak games and their user account admin. Tried resetting my username and password several times, to the point of not even caring about playing the game anymore.\n\nJust let me link my steam account ffs.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "233708723",
+                  "hours_at_review": 19.0,
+                  "minutes_at_review": 1141,
+                  "voted_up": false,
+                  "date": "2026-08-26",
+                  "review_text": "Every time, this game seems to randomly log me out. I have had to create 3+ new accounts. Fun game, but...",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "229950794",
+                  "hours_at_review": 6.2,
+                  "minutes_at_review": 371,
+                  "voted_up": false,
+                  "date": "2026-07-08",
+                  "review_text": "Tried to login to my account today, said I need to reset my password, opened browser and tried to type my password but my password is longer than the text limit for the box on the website. Really stupid. Uninstalled game.",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "single_points": [],
+      "sourcing": {
+        "level": "baseline",
+        "triggers": [],
+        "cited_reviews": 19,
+        "cited_recommend": 4,
+        "divergence_p": 9.53e-05,
+        "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
+      }
+    },
+    {
+      "bucket": "mid",
+      "label": "20-100h",
+      "hours_range": "20-100 hours",
+      "pool_n": 195,
+      "pct_positive": 66.2,
+      "muted": false,
+      "n_note": null,
+      "summary": "Persistent crashes and cheaters strain open conflict.",
+      "themes": [
+        {
+          "theme": "performance",
+          "claims": [
+            {
+              "claim_id": "mid-cdd2f7",
+              "claim": "Reviewers report frequent crashes that occur within minutes of launching, entering combat, or attempting to complete the tutorial.",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 1,
+                "negative": 10
+              },
+              "citations": [
+                {
+                  "recommendationid": "237645112",
+                  "hours_at_review": 42.4,
+                  "minutes_at_review": 2543,
+                  "voted_up": false,
+                  "date": "2026-10-13",
+                  "review_text": "Used to be greatest thing ever now has a KNOWN GURANTEED CRASH BUG that hasnt gone fixed for months hard crashing any player who doesnt instantly hop in a vehicle.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "234887167",
+                  "hours_at_review": 37.8,
+                  "minutes_at_review": 2266,
+                  "voted_up": false,
+                  "date": "2026-09-10",
+                  "review_text": "Came back after a while to give this game a swing again. Well, what do ya know. Make it back through tutorial annnnd crash. Load into a fight annnnd crash. Crashes. Didn't make it longer than 5 Minutes after multiple attempts and setting adjustments.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "234715962",
+                  "hours_at_review": 30.9,
+                  "minutes_at_review": 1855,
+                  "voted_up": false,
+                  "date": "2026-09-07",
+                  "review_text": "Cant even get past the tutorial before the game crashes",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "232920566",
+                  "hours_at_review": 39.1,
+                  "minutes_at_review": 2348,
+                  "voted_up": false,
+                  "date": "2026-08-15",
+                  "review_text": "I'm a returning player, and I was forced to play through the tutorial, which crashes after about 1–2 minutes. The tutorial doesn't save your progress, so you have to start all over again every time.\n\nI read that this might be related to server memory issues, and that a possible fix is to stay inside a vehicle for approximately 3 minutes. Unfortunately, that's not possible during the tutorial.\n\nThis basically softlocks you from getting into an actual game.\n\n10/10 unplayable in its current state. I'm not even sure if the devs are aware of the issue, as it seems to have been a problem for quite some time.\n",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "231940717",
+                  "hours_at_review": 40.1,
+                  "minutes_at_review": 2406,
+                  "voted_up": false,
+                  "date": "2026-08-03",
+                  "review_text": "It crashed a few seconds into the tutorial. Seems pretty dead to me.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "230790079",
+                  "hours_at_review": 22.8,
+                  "minutes_at_review": 1368,
+                  "voted_up": false,
+                  "date": "2026-07-18",
+                  "review_text": "Devs please fix your game i want play it crashes every 2min on good PC.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "230454491",
+                  "hours_at_review": 21.7,
+                  "minutes_at_review": 1301,
+                  "voted_up": false,
+                  "date": "2026-07-14",
+                  "review_text": "Crashes every 2min. Cant even play the game :/",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "229404851",
+                  "hours_at_review": 69.6,
+                  "minutes_at_review": 4175,
+                  "voted_up": false,
+                  "date": "2026-07-02",
+                  "review_text": "Crashes every 3 minutes or so, I tried coming back to see what's new and it has underwhelming amount of players.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "228681438",
+                  "hours_at_review": 56.5,
+                  "minutes_at_review": 3390,
+                  "voted_up": false,
+                  "date": "2026-06-24",
+                  "review_text": "Crashes too often to be fun",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "226133784",
+                  "hours_at_review": 21.0,
+                  "minutes_at_review": 1259,
+                  "voted_up": true,
+                  "date": "2026-05-22",
+                  "review_text": "the game looks cool as hell gameplay looks cool as hell but the game keeps crashing unless u drive a vehicle for some reason this didnt happen when i played it in 2013 didnt play it much tho game still better than battlefields these days lol",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "225922713",
+                  "hours_at_review": 36.0,
+                  "minutes_at_review": 2160,
+                  "voted_up": false,
+                  "date": "2026-05-19",
+                  "review_text": "Disabled primary weapon slot for no reason... Constantly getting kicked out of the game after 2minutes of gameplay.\n\nUninstalled.",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "mid-253881",
+              "claim": "Reviewers describe encountering cheaters using features such as aimbots, wallhacks, and shooting through solid walls.",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 1,
+                "negative": 6
+              },
+              "citations": [
+                {
+                  "recommendationid": "235279374",
+                  "hours_at_review": 76.6,
+                  "minutes_at_review": 4598,
+                  "voted_up": false,
+                  "date": "2026-09-14",
+                  "review_text": "TLDR: If you really like dying and respawning, this game is fantastic\r\n\r\nI cannot in good faith recommend this game anymore, with the constant crashes and the tiny server pops, its just a shell of its former self. I genuinely tried to enjoy the game, played every class, unfortunately spent $50 in ingame currency to see if better gear would help. It didn't. Before yourself go and try and buy a shiny, thinking that it will help, consider why you think it will. \r\n\r\nGo in with an understanding that you are 9 times out of 10 going against someone who has literally played this game for the past 12 years. He will win, he knows the gimmicks, has the perks, has the skills to make use of his better gear. The ocean sized gap in game sense, if it really is that, is too far to reasonably try to cross lest you loose your mind. Population is a huge issue, to the point where your side simply is short 10 or more players. You  WILL get spawn camped until they capture the objective and there is nothing you can do about it.\r\n\r\nVehicles are a horrific grind, the enemy will have fully kitted out and upgraded machines, you wont, you will die. The aircraft have the most genuinely unintuitive flight controls ive seen in the game, it makes flying in Squad look like a cakewalk. That being said, there are people who have been playing for the past 13 years who have somehow figured out how to fly and fly WELL.\r\n\r\nThere is also the genuine issue of cheaters, toggling aimbots, wallhacks, or just straight up noclipping though the map. Ive seen it all in a span of 10 hours. This game isnt for casual players, its for people who want to try out their new cheats on an aging, unsuspecting, dwindling population.  \r\nThere are fundamental problems this game has had for a long time that are only now exasperated by the dwindling population.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "233672575",
+                  "hours_at_review": 26.7,
+                  "minutes_at_review": 1604,
+                  "voted_up": false,
+                  "date": "2026-08-25",
+                  "review_text": "aimboters player tracing through eviermental obstrutions infinite damage reduction shooting through hard walls",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "228193765",
+                  "hours_at_review": 36.8,
+                  "minutes_at_review": 2208,
+                  "voted_up": false,
+                  "date": "2026-06-17",
+                  "review_text": "Game was released in 2012, and has now become a cesspool for cheater VS cheater gameplay. Seeing that the Windows Kernel cheat is free and undetected. And the DEVS indirectly admitting that it costs to much to follow up on cheaters. But they will gladly take your money though.",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "mid-61351b",
+              "claim": "Reviewers experience performance issues and poor optimization, citing high RAM consumption and frame rate drops.",
+              "citation_verdict": "mixed",
+              "citation_split": {
+                "positive": 2,
+                "negative": 2
+              },
+              "citations": [
+                {
+                  "recommendationid": "239203639",
+                  "hours_at_review": 55.4,
+                  "minutes_at_review": 3322,
+                  "voted_up": false,
+                  "date": "2026-11-02",
+                  "review_text": "Need Optimization bad.\n\nHave to use smoothen preference in the Nvidia App not the in game option to boost FPS.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "236557829",
+                  "hours_at_review": 66.7,
+                  "minutes_at_review": 4002,
+                  "voted_up": false,
+                  "date": "2026-09-30",
+                  "review_text": "This is game is so unoptimized it's not even funny. A game that looks like it can play on the PS3 has zero business taking up 4.5 GB of RAM \r\n\r\nI'm desperately waiting for a game to come out just like this so Planetside 2 can finally get put in the grave it already dug itself years ago. \r\n\r\nBTW the fortifications are so fucking broken im surprised they are actually advertising it as a feature and not doing their best to hide that function of their game considering how you can't place anything anywhere that isn't completely flat",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "225873712",
+                  "hours_at_review": 26.9,
+                  "minutes_at_review": 1611,
+                  "voted_up": true,
+                  "date": "2026-05-18",
+                  "review_text": "me like game, pls make it more optimised for potato pcs, much love gamers\n",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "theme": "difficulty",
+          "claims": [
+            {
+              "claim_id": "mid-ceafdf",
+              "claim": "Reviewers note that vehicle flight controls are unintuitive and difficult to master.",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 0,
+                "negative": 2
+              },
+              "citations": [
+                {
+                  "recommendationid": "235279374",
+                  "hours_at_review": 76.6,
+                  "minutes_at_review": 4598,
+                  "voted_up": false,
+                  "date": "2026-09-14",
+                  "review_text": "TLDR: If you really like dying and respawning, this game is fantastic\r\n\r\nI cannot in good faith recommend this game anymore, with the constant crashes and the tiny server pops, its just a shell of its former self. I genuinely tried to enjoy the game, played every class, unfortunately spent $50 in ingame currency to see if better gear would help. It didn't. Before yourself go and try and buy a shiny, thinking that it will help, consider why you think it will. \r\n\r\nGo in with an understanding that you are 9 times out of 10 going against someone who has literally played this game for the past 12 years. He will win, he knows the gimmicks, has the perks, has the skills to make use of his better gear. The ocean sized gap in game sense, if it really is that, is too far to reasonably try to cross lest you loose your mind. Population is a huge issue, to the point where your side simply is short 10 or more players. You  WILL get spawn camped until they capture the objective and there is nothing you can do about it.\r\n\r\nVehicles are a horrific grind, the enemy will have fully kitted out and upgraded machines, you wont, you will die. The aircraft have the most genuinely unintuitive flight controls ive seen in the game, it makes flying in Squad look like a cakewalk. That being said, there are people who have been playing for the past 13 years who have somehow figured out how to fly and fly WELL.\r\n\r\nThere is also the genuine issue of cheaters, toggling aimbots, wallhacks, or just straight up noclipping though the map. Ive seen it all in a span of 10 hours. This game isnt for casual players, its for people who want to try out their new cheats on an aging, unsuspecting, dwindling population.  \r\nThere are fundamental problems this game has had for a long time that are only now exasperated by the dwindling population.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "225920103",
+                  "hours_at_review": 28.3,
+                  "minutes_at_review": 1698,
+                  "voted_up": false,
+                  "date": "2026-05-19",
+                  "review_text": "the game is a GREAT idea, and wouldve been a great game if it was actually fair, the weapons are horrendous, accuracy is bollocks, and even if your shot lands, your chances of getting the kill are slim when your alone unless you have endgame gear, which you cant earn, you can get a couple of other weapons which are shared between classes but your stats dont really change all that much, just how fast your gun shoots, all armour however you can ONLY buy with real money, forcing you to stay as basic cannon fodder. which rips through everybody and makes it completely unfair to new players, in my own experience so far the idea of having everybody in the game in one server in 3 factions is a great idea but it doesnt work very well with the lack of a system stopping veterans fighting newbies, the PVP is broken having still lost a 1 vs 1 against high level characters unloading multiple mags into them yet still not breaking through overshields, yet they completely annihilate me in 2-4 shots, players instantly running into a room and doing full 180 degree turns and locking straight onto me when in positions they shouldnt be able to know i existed, players shooting through walls and entire rooms, and ontop of that theres no way from what i could find of reporting individual players for ............. suspiscious activity.\n\ndont even get me started on the utterly stupid piloting controls that make the air vehicles un-flyable unless youve had about 8 red bulls and spent so long at a compter that you can use your keyboard upside down with your toes (im ALWAYS piloting in any other game ive played if i can, but i REFUSE to touch the air vehicles in this game)",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "mid-2dcd7b",
+              "claim": "Reviewers report facing veterans with superior gear, stats, and map knowledge, creating an unbalancing steep learning curve for newer players.",
+              "citation_verdict": "mixed",
+              "citation_split": {
+                "positive": 2,
+                "negative": 3
+              },
+              "citations": [
+                {
+                  "recommendationid": "242464193",
+                  "hours_at_review": 40.5,
+                  "minutes_at_review": 2433,
+                  "voted_up": true,
+                  "date": "2026-11-28",
+                  "review_text": "This game is an FPS on a massive scale, with hundreds of players fighting over territories using infantry, tanks, aircraft, and everything in between. The best thing about it is the sheer chaos of large battles and the feeling that you're part of an ongoing war rather than just another match. There's a lot of variety in classes, weapons, and vehicles, and teamwork can make a huge difference. On the downside, the game has a steep learning curve, performance issues, and new players often get destroyed by experienced veterans with better gear and map knowledge. It's an incredible experience when battles are active, but it can also be frustrating, especially if you're playing solo.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "235279374",
+                  "hours_at_review": 76.6,
+                  "minutes_at_review": 4598,
+                  "voted_up": false,
+                  "date": "2026-09-14",
+                  "review_text": "TLDR: If you really like dying and respawning, this game is fantastic\r\n\r\nI cannot in good faith recommend this game anymore, with the constant crashes and the tiny server pops, its just a shell of its former self. I genuinely tried to enjoy the game, played every class, unfortunately spent $50 in ingame currency to see if better gear would help. It didn't. Before yourself go and try and buy a shiny, thinking that it will help, consider why you think it will. \r\n\r\nGo in with an understanding that you are 9 times out of 10 going against someone who has literally played this game for the past 12 years. He will win, he knows the gimmicks, has the perks, has the skills to make use of his better gear. The ocean sized gap in game sense, if it really is that, is too far to reasonably try to cross lest you loose your mind. Population is a huge issue, to the point where your side simply is short 10 or more players. You  WILL get spawn camped until they capture the objective and there is nothing you can do about it.\r\n\r\nVehicles are a horrific grind, the enemy will have fully kitted out and upgraded machines, you wont, you will die. The aircraft have the most genuinely unintuitive flight controls ive seen in the game, it makes flying in Squad look like a cakewalk. That being said, there are people who have been playing for the past 13 years who have somehow figured out how to fly and fly WELL.\r\n\r\nThere is also the genuine issue of cheaters, toggling aimbots, wallhacks, or just straight up noclipping though the map. Ive seen it all in a span of 10 hours. This game isnt for casual players, its for people who want to try out their new cheats on an aging, unsuspecting, dwindling population.  \r\nThere are fundamental problems this game has had for a long time that are only now exasperated by the dwindling population.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "232996472",
+                  "hours_at_review": 37.7,
+                  "minutes_at_review": 2261,
+                  "voted_up": true,
+                  "date": "2026-08-16",
+                  "review_text": "Planetside 2 is one of the games I wished I had played long long time ago. I've been following it's reddit pages and what people have been saying about the memories they've had here, these are the things that are the reason of my longing for the old times of planetside 2. \nI was introduced to this game by a few online friends with whom then i proceeded to fight alongside & create an outfit with, we roleplayed as chinese people invading US servers, we had chinese names and all that so it was really funny to see around 20 yo bai ling ( really random name ) 's medi pushing objectives, reviving eachother and capture territories. It was honestly quite funny to play this game in a voice call with everyone screaming\n\nThe game has it's moments, sometimes, it is going to feel boring because most of the people nowadays are basically elite players that have been playing this game for years, even though it is manageable to deal with one or two of them, not having experienced players alongside you, for example an outfit with veteran players in it, you'll most likely lose the territory you are trying to hold, supposing that it is a small forces vs small forces conflict. \n\nWhen it comes to large battles, nothing really is certain, some conflicts can go on for literally hours and hours without any kind of change in the objective statuses, so, patience is also a great part of this game's gameplay. \n\nOverall, it's a really nice game, I wish more played this.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "228310468",
+                  "hours_at_review": 31.9,
+                  "minutes_at_review": 1917,
+                  "voted_up": false,
+                  "date": "2026-06-19",
+                  "review_text": "There is a lot of stuff in this game i like. the guns, the class's, and the large battles. i have never seen a FPS feel like a MMO before, But the thing that ruins the game for a new player is the skill gap, it's vary high. head shots do 2x damage so everyone who can are running around with scout or sniper rifles, 1-2 tapping people in the head. even with the  heavy's nano shield you still die in two hits.  I wouldn't recommend this game to a new player, but if you are stubborn and hate yourself then maybe give it a try",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "225920103",
+                  "hours_at_review": 28.3,
+                  "minutes_at_review": 1698,
+                  "voted_up": false,
+                  "date": "2026-05-19",
+                  "review_text": "the game is a GREAT idea, and wouldve been a great game if it was actually fair, the weapons are horrendous, accuracy is bollocks, and even if your shot lands, your chances of getting the kill are slim when your alone unless you have endgame gear, which you cant earn, you can get a couple of other weapons which are shared between classes but your stats dont really change all that much, just how fast your gun shoots, all armour however you can ONLY buy with real money, forcing you to stay as basic cannon fodder. which rips through everybody and makes it completely unfair to new players, in my own experience so far the idea of having everybody in the game in one server in 3 factions is a great idea but it doesnt work very well with the lack of a system stopping veterans fighting newbies, the PVP is broken having still lost a 1 vs 1 against high level characters unloading multiple mags into them yet still not breaking through overshields, yet they completely annihilate me in 2-4 shots, players instantly running into a room and doing full 180 degree turns and locking straight onto me when in positions they shouldnt be able to know i existed, players shooting through walls and entire rooms, and ontop of that theres no way from what i could find of reporting individual players for ............. suspiscious activity.\n\ndont even get me started on the utterly stupid piloting controls that make the air vehicles un-flyable unless youve had about 8 red bulls and spent so long at a compter that you can use your keyboard upside down with your toes (im ALWAYS piloting in any other game ive played if i can, but i REFUSE to touch the air vehicles in this game)",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "theme": "content",
+          "claims": [
+            {
+              "claim_id": "mid-08c2cb",
+              "claim": "Reviewers state that low active player counts lead to reduced server populations and empty regions.",
               "citation_verdict": "negative",
               "citation_split": {
                 "positive": 1,
@@ -1332,74 +1097,449 @@
               },
               "citations": [
                 {
-                  "recommendationid": "232607657",
-                  "hours_at_review": 837.1,
+                  "recommendationid": "235279374",
+                  "hours_at_review": 76.6,
+                  "minutes_at_review": 4598,
                   "voted_up": false,
-                  "date": "2026-08-11",
-                  "review_text": "WAY too many sus players, definitely plagued with hackers, \"c\" and \"r\" botters and hackers. everything you'd expect from a free to play / PAY TO WIN game. nothing redeeming about this game, after 800+ hours. its barely held together by tape and DayBreak cash. every element of the actual gameplay is unrewarding and stressful.\n\nGunfights feel completely lopsided, unless you're playing with any aim Bot or assist, you will lose every attempt at actually playing the game\n\nyou cannot hide, no matter the class spec or circumstance you will be found and you will be eliminated immediately no matter where or what you're doing, UNLESS you are 500+ meters away looking for nothing that exists because the hackers and bots cant see you.\n\nvehicle combat its mediocre at best, the sweats and lvl 50+ will just farm you in to infinity, it takes way to long, and I mean YEARS not months to unlock everything. and you will be outmatched for months to years, which is the most unrewarding gameplay I've ever experienced. Well unless you use DayBreak cash, and pay literal THOUSANDS to unlock everything you will play unrewarded for maybe 3-5 years.\n\nThis is sellout PTW garbage, hackers go un punished, botters go un punished, and they will take your money for skins and armor that don't do anything, because no matter where you go the \"c\" and \"r\" will find you and ruin your gameplay.",
-                  "truncated": false,
-                  "minutes_at_review": 50225
+                  "date": "2026-09-14",
+                  "review_text": "TLDR: If you really like dying and respawning, this game is fantastic\r\n\r\nI cannot in good faith recommend this game anymore, with the constant crashes and the tiny server pops, its just a shell of its former self. I genuinely tried to enjoy the game, played every class, unfortunately spent $50 in ingame currency to see if better gear would help. It didn't. Before yourself go and try and buy a shiny, thinking that it will help, consider why you think it will. \r\n\r\nGo in with an understanding that you are 9 times out of 10 going against someone who has literally played this game for the past 12 years. He will win, he knows the gimmicks, has the perks, has the skills to make use of his better gear. The ocean sized gap in game sense, if it really is that, is too far to reasonably try to cross lest you loose your mind. Population is a huge issue, to the point where your side simply is short 10 or more players. You  WILL get spawn camped until they capture the objective and there is nothing you can do about it.\r\n\r\nVehicles are a horrific grind, the enemy will have fully kitted out and upgraded machines, you wont, you will die. The aircraft have the most genuinely unintuitive flight controls ive seen in the game, it makes flying in Squad look like a cakewalk. That being said, there are people who have been playing for the past 13 years who have somehow figured out how to fly and fly WELL.\r\n\r\nThere is also the genuine issue of cheaters, toggling aimbots, wallhacks, or just straight up noclipping though the map. Ive seen it all in a span of 10 hours. This game isnt for casual players, its for people who want to try out their new cheats on an aging, unsuspecting, dwindling population.  \r\nThere are fundamental problems this game has had for a long time that are only now exasperated by the dwindling population.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "231506062",
-                  "hours_at_review": 1363.8,
+                  "recommendationid": "234528334",
+                  "hours_at_review": 37.8,
+                  "minutes_at_review": 2265,
                   "voted_up": false,
-                  "date": "2026-07-28",
-                  "review_text": "I have played this game from beta and i can no longer support this game. The game is riddled with cheaters. People place spawn points underneath the map. Wall exploits to see people through walls. I can live with radar that goes over an entire region after maxing out scout radar on a vehicle, but radar doesn't spot you vertically. I can't tell you how many times I've been spotted from climbing over buildings or down tree tops. These people don't even have the sense to not blow up the only enemy spawn point when the number of players left playing this game at peak is what, 80 on a server? You end up running out of nanites and having to walk from the closest ally controlled region. This game is dead and it makes me sad. Don't bother giving them anymore money or time, find something else. I wish someone would make a Planetside 3 or equivalent game. I'm really going to miss how unique each of the classes are and the deep customization.",
-                  "truncated": false,
-                  "minutes_at_review": 81825
+                  "date": "2026-09-05",
+                  "review_text": "No players in SEA. Not what it used to be.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "229676860",
-                  "hours_at_review": 302.0,
+                  "recommendationid": "230476346",
+                  "hours_at_review": 68.6,
+                  "minutes_at_review": 4115,
+                  "voted_up": false,
+                  "date": "2026-07-14",
+                  "review_text": "Not worth installing. The games claim to fame  is MASSIVE planet wide battles, and there's no other game that compares. The issue? You NEED a lot of active players (I'm talking tens of thousands for a game of this scale). The game has been neglected for years, due to it being F2P the cash shop took priority over core game play. The queue to even get into a game used to be larger than the games current active player count (about 400 on a good day). The only way out of the dark for this franchise is Planet Side 3, unfortunately unless someone else buys the IP the odds of that happening are non existent.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "227371966",
+                  "hours_at_review": 92.2,
+                  "minutes_at_review": 5535,
                   "voted_up": true,
-                  "date": "2026-07-05",
-                  "review_text": "PlanetSide 1 was THE game of my childhood. Even now, years later, PlanetSide 2 still hits different. Whenever i have absolutely no idea what to play, i just install it and jump right back in. Sometimes i only last a single day, sometimes i sink two or three full weeks into it. The massive battles, the feeling of being part of something huge, the constant chaos, it is still unmatched.\n\nSure, it frustrates the hell out of me when it crashes right in the middle of a big fight or I get disconnected at the worst possible moment. And of course you cannot forget about all the cheaters and hackers that still roam the game. That is the main reason I eventually delete it again. But even with those problems, I cannot deny how much joy both PlanetSide 1 and 2 have given me over the last 20 years.\n\nIf you like big open-world FPS games with epic scale, this one is still worth your time... at least for a few hours until the frustration hits and you end up deleting it again. Thumbs up from me.",
-                  "truncated": false,
-                  "minutes_at_review": 18121
+                  "date": "2026-06-07",
+                  "review_text": "Great for a large battlefield combat experience with night scene hours long firefights with lasers lighting up the night sky and tanks on either side blowing each other apart with aircraft in the sky ripping each other apart as drop troops fall behind enemy lines. Genuinely great game and experience but such an old game now that I feel like that there's no longer enough of a player base to sustain the former experience. Still great game by all means.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "225219089",
-                  "hours_at_review": 451.8,
+                  "recommendationid": "226111014",
+                  "hours_at_review": 49.4,
+                  "minutes_at_review": 2966,
                   "voted_up": false,
-                  "date": "2026-05-10",
-                  "review_text": "Game consistently crashes upon opening. Not able to play game at all. Cheaters in flying buses or people shooting thru walls, soft aimbot cheaters, all of it just make it not fun anymore. Fix the game please, nothing else is truly like this game and it is special to so many people.",
-                  "truncated": false,
-                  "minutes_at_review": 27106
-                },
-                {
-                  "recommendationid": "224724188",
-                  "hours_at_review": 552.7,
-                  "voted_up": false,
-                  "date": "2026-05-04",
-                  "review_text": "after taking a couple year break from this game i figured i would give it a try again. i see nothing has changed with hackers running around nonstop. first game back in a flying sundy using aim bot killing everyone. hackers are still rampant years later. 5 hours of gameplay in 1 day on and off and 4 hackers is insane. this game went to ♥♥♥♥.",
-                  "truncated": false,
-                  "minutes_at_review": 33162
+                  "date": "2026-05-22",
+                  "review_text": "used to like this game, decided to revisit it after not playing for 6 years, game is entirely unplayable. it crashes after like 5 minutes max every single time. player count has dropped to extreme lows because of this so even if I could play it would probably be pretty lame. sucks man.",
+                  "truncated": false
                 }
               ]
             }
           ]
         }
       ],
+      "single_points": [],
+      "sourcing": {
+        "level": "escalated",
+        "triggers": [
+          "divergent"
+        ],
+        "cited_reviews": 25,
+        "cited_recommend": 5,
+        "divergence_p": 2.9e-06,
+        "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
+      }
+    },
+    {
+      "bucket": "veteran",
+      "label": "100h+",
+      "hours_range": "over 100 hours",
+      "pool_n": 296,
+      "pct_positive": 66.6,
+      "muted": false,
+      "n_note": null,
+      "summary": "Massive scale endures alongside technical instability and cheaters.",
+      "themes": [
+        {
+          "theme": "performance",
+          "claims": [
+            {
+              "claim_id": "vet-d6e368",
+              "claim": "The game suffers from persistent crashing issues that cause desktop crashes during gameplay and affect player ability to enjoy matches.",
+              "citation_verdict": "mixed",
+              "citation_split": {
+                "positive": 9,
+                "negative": 10
+              },
+              "citations": [
+                {
+                  "recommendationid": "237672865",
+                  "hours_at_review": 336.8,
+                  "minutes_at_review": 20207,
+                  "voted_up": false,
+                  "date": "2026-10-14",
+                  "review_text": "abandoned game, low population, hotfix on october 8 2026 but still haven't fixed the flash crash issue",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "237270757",
+                  "hours_at_review": 791.4,
+                  "minutes_at_review": 47483,
+                  "voted_up": false,
+                  "date": "2026-10-09",
+                  "review_text": "- Game crashing for almost a whole year now trying to fix it with Clauded' updates\n- Full censurship in their officiel discord\n- https://steamcharts.com/app/218230#1y\n\nNothing much more to say, any other shooter game is better now at this point",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "236723179",
+                  "hours_at_review": 885.0,
+                  "minutes_at_review": 53102,
+                  "voted_up": false,
+                  "date": "2026-10-02",
+                  "review_text": "cant play anymore due to all the crashes. sad. please fix",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "235503719",
+                  "hours_at_review": 279.0,
+                  "minutes_at_review": 16738,
+                  "voted_up": false,
+                  "date": "2026-09-18",
+                  "review_text": "Crashes after a few mins on boot up, for whatever reason can avoid if you sit in a vehicle for a few mins but have to do it on every launch. It's been so many updates since the issue started and is still not fixed",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "234811208",
+                  "hours_at_review": 1798.3,
+                  "minutes_at_review": 107901,
+                  "voted_up": false,
+                  "date": "2026-09-09",
+                  "review_text": "Crashing makes this game unplayable. I read it was 50% reduced crashing it's the exact opposite and it's like +200% more crashing. 9/8/2026",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "233082038",
+                  "hours_at_review": 152.5,
+                  "minutes_at_review": 9150,
+                  "voted_up": false,
+                  "date": "2026-08-17",
+                  "review_text": "Game crashes all the time",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "232739516",
+                  "hours_at_review": 1182.9,
+                  "minutes_at_review": 70973,
+                  "voted_up": false,
+                  "date": "2026-08-13",
+                  "review_text": "Game keeps crashing. After dozens of bad updates, they finally made one that crashes before you can redeploy into action.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "232306210",
+                  "hours_at_review": 1611.1,
+                  "minutes_at_review": 96667,
+                  "voted_up": false,
+                  "date": "2026-08-07",
+                  "review_text": "This is one of my favorite games of all time; however, it was ruined by constant crashing to the desktop after a couple of minutes of play. The crashing is widespread among many users, which has plummeted the already dwindling player count in the U.S. It has been months, and the crashing is still not fixed.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "231704304",
+                  "hours_at_review": 127.4,
+                  "minutes_at_review": 7644,
+                  "voted_up": true,
+                  "date": "2026-07-30",
+                  "review_text": "I've always loved this game.\r\n\r\nIt's a shame they can't keep the stupid crashes and other stuff from happening.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "231112670",
+                  "hours_at_review": 272.7,
+                  "minutes_at_review": 16361,
+                  "voted_up": false,
+                  "date": "2026-07-23",
+                  "review_text": "It's with a heavy heart I have to say this, but DO NOT play this game in 2026.\n\nI've put hours into this game in the past. Had some of my better gaming memories forged in the fight for Auraxis. However something has gone very wrong rendering the game outright broken. Constant CTD with no warning. I can be trying to travel to a continent, I could be spawning a vehicle or I could just be sat doing nothing. Out of the blue and at random I will CTD. This is unacceptable, I don't care if you're no longer supporting the game. Take it off Steam if you're going to let it die. \n\nYears ago I would have given this game the highest rating and recommended it, but I'm sad to say I cannot do that anymore. Save yourself the hassle.",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "vet-e29087",
+              "claim": "Servers are heavily impacted by cheaters and users employing aimbots or hacks during engagements.",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 2,
+                "negative": 7
+              },
+              "citations": [
+                {
+                  "recommendationid": "242747750",
+                  "hours_at_review": 104.3,
+                  "minutes_at_review": 6257,
+                  "voted_up": false,
+                  "date": "2026-11-30",
+                  "review_text": "I adored this game back in it's hay day, beautiful game, great and fun.\n\nSadly, it's no longer the case.\n\nGame is on life support, servers are full to the brim with hackers and you run the risk of being attacked yourself.\n\nDevs have no idea how to combat this as the games code is 14+ years old and no one can figure it out, AI could assist but instead they decided to use it for awful loading splash screens.\n\nI mourn what this once was, what was and what is are two very different beasts.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "241398535",
+                  "hours_at_review": 193.5,
+                  "minutes_at_review": 11610,
+                  "voted_up": false,
+                  "date": "2026-11-24",
+                  "review_text": "Lots of aimbots used in the game. I might not be the best of shots on PC but when I know for a fact that I hit someone 10 times with a 167dmg gun and they headshot me twice and I barely broke their shields, or Im shot from behind a wall there are hacks happening for sure. I'm a bad shot but Im not daft lol. Now with all that said I still have played almost 200hrs, it is still a really fun game but you just have to learn to accep the fact that you're probably going to get killed 7 of 10 times you engage someone, and that's if you even get a shot off before you're killed. I watched one guy wipe out 7 people including myself while he was surrounded, we all had eyes on him, and most of us were shooting at the same time. It is a very fun game, but I can't recommend it because of the shier difference in skill/hacks vs anyone new who decides to play it. You aren't going to do overly well unless you're a fast learner or have over a thousand hours invested, and even then hacks generally win. They need to do better with preventing people from using hacks to assist aim. Again, countless times its been clear to me that no way two headshots from a 146dmg gun killed me and the guy shot two shots only isn't a hack when I have mag dumped people hitting 15/35 rounds and barely penetrated their shields. So unless you're ready to have a K/D of 0.50 or worse and aren't quick to anger, I can't recommend the game. But if you do play it, it is a entertaining massive war game if you get into the right battlefields (game is past it's prime by a lot of years)",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "236342853",
+                  "hours_at_review": 581.1,
+                  "minutes_at_review": 34866,
+                  "voted_up": false,
+                  "date": "2026-09-27",
+                  "review_text": "They do nothing about cheaters. They don't fix bugs. They don't care about this good game. It is very strange how such a unique game with nothing similar in terms of scale of battles can be so deserted and abandoned by developers. It could be a gold mine in the right hands.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "235744993",
+                  "hours_at_review": 102.9,
+                  "minutes_at_review": 6175,
+                  "voted_up": false,
+                  "date": "2026-09-21",
+                  "review_text": "theres so much cheating its crazy",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "232607657",
+                  "hours_at_review": 837.1,
+                  "minutes_at_review": 50225,
+                  "voted_up": false,
+                  "date": "2026-08-11",
+                  "review_text": "WAY too many sus players, definitely plagued with hackers, \"c\" and \"r\" botters and hackers. everything you'd expect from a free to play / PAY TO WIN game. nothing redeeming about this game, after 800+ hours. its barely held together by tape and DayBreak cash. every element of the actual gameplay is unrewarding and stressful.\n\nGunfights feel completely lopsided, unless you're playing with any aim Bot or assist, you will lose every attempt at actually playing the game\n\nyou cannot hide, no matter the class spec or circumstance you will be found and you will be eliminated immediately no matter where or what you're doing, UNLESS you are 500+ meters away looking for nothing that exists because the hackers and bots cant see you.\n\nvehicle combat its mediocre at best, the sweats and lvl 50+ will just farm you in to infinity, it takes way to long, and I mean YEARS not months to unlock everything. and you will be outmatched for months to years, which is the most unrewarding gameplay I've ever experienced. Well unless you use DayBreak cash, and pay literal THOUSANDS to unlock everything you will play unrewarded for maybe 3-5 years.\n\nThis is sellout PTW garbage, hackers go un punished, botters go un punished, and they will take your money for skins and armor that don't do anything, because no matter where you go the \"c\" and \"r\" will find you and ruin your gameplay.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "231506062",
+                  "hours_at_review": 1363.8,
+                  "minutes_at_review": 81825,
+                  "voted_up": false,
+                  "date": "2026-07-28",
+                  "review_text": "I have played this game from beta and i can no longer support this game. The game is riddled with cheaters. People place spawn points underneath the map. Wall exploits to see people through walls. I can live with radar that goes over an entire region after maxing out scout radar on a vehicle, but radar doesn't spot you vertically. I can't tell you how many times I've been spotted from climbing over buildings or down tree tops. These people don't even have the sense to not blow up the only enemy spawn point when the number of players left playing this game at peak is what, 80 on a server? You end up running out of nanites and having to walk from the closest ally controlled region. This game is dead and it makes me sad. Don't bother giving them anymore money or time, find something else. I wish someone would make a Planetside 3 or equivalent game. I'm really going to miss how unique each of the classes are and the deep customization.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "231174865",
+                  "hours_at_review": 1278.8,
+                  "minutes_at_review": 76725,
+                  "voted_up": false,
+                  "date": "2026-07-24",
+                  "review_text": "severely hacked no fun anymore and devs could care less.",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "theme": "content",
+          "claims": [
+            {
+              "claim_id": "vet-5b3ffe",
+              "claim": "The game features massive-scale battles with hundreds of players fighting across expansive territories using infantry, vehicles, and aircraft.",
+              "citation_verdict": "positive",
+              "citation_split": {
+                "positive": 8,
+                "negative": 0
+              },
+              "citations": [
+                {
+                  "recommendationid": "242777285",
+                  "hours_at_review": 197.9,
+                  "minutes_at_review": 11874,
+                  "voted_up": true,
+                  "date": "2026-11-30",
+                  "review_text": "Planetside 2 is one of those games where you log in expecting a normal firefight and somehow end up in a war involving hundreds of people, tanks, aircraft, explosions, and enough chaos to make a military commander immediately resign.\n\nThere is nothing quite like running toward an objective only to realize the entire population of a small country is currently fighting over it. Infantry getting obliterated, tanks everywhere, aircraft raining death from above, and somewhere in the middle of all this there is probably one guy trying to repair a wall.\n\nThe scale of this game is absolutely insane. Actual massive battles happening across an entire map, with different factions fighting over territory and sometimes seemingly fighting for absolutely no reason other than they woke up and chose violence.\n\nIt is genuinely one of the most unique shooters out there, and there is something incredibly satisfying about being part of a massive battle where your individual contribution actually feels like it matters.\n\n10/10. Nothing like experiencing a full scale war from the comfort of your chair without having to deal with any of the real life consequences.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "233194954",
+                  "hours_at_review": 478.2,
+                  "minutes_at_review": 28691,
+                  "voted_up": true,
+                  "date": "2026-08-19",
+                  "review_text": "Old but gold. Just a warning for new players: the veterans will \"farm you\" to no end if you don't look out for guides on YouTube, since the in-game tutorial, while it will teach you the basics, won't give you much direction. You need to know exactly where your early progression points need to be allocated, otherwise the grind might be too much.\n\nThis game does what no other has: it puts players in gigantic servers with thousands of players per continent and lets them loose to capture any facility they can, with many classes and tools to do so. It does this in a three-faction war, which keeps the conflict more chaotic and less predictable. You can build bases of your own outside of larger complexes to defend chokepoints or provide your outfit (think of a guild inside your faction) with vehicles and a forward spawn.\n\nThe gunplay is also some of the best I have experienced. It has some of the longest time-to-kill in an FPS (the time it takes to shoot someone to kill their character), so things like lag and \"spraying and praying\" aiming become less of a factor. Instead, recoil control and engagement awareness become crucial skills.\n\nThe game is free to play, but I would say it is a subscription game with an extensive free trial. For $15 per month, I think it is rather expensive, even if they reward you handsomely in-game for it. It has those aggressively priced cosmetics from the early 2010s, but cosmetics are not that important (except the pink camo; the pink camo is evil and should have been removed 10 years ago). The grind with a free account is quite severe; you could be grinding for years to unlock everything (not that you would want to do that, trust me). But if you pay for the subscription, it's okay. It gives you enough time to get to know each weapon or vehicle before you start to unlock its customizations and want to try something new.\n\nThere are many issues that can't be properly addressed; the custom engine it works on is dated, and it shows. There is no sho…",
+                  "truncated": true
+                },
+                {
+                  "recommendationid": "232736303",
+                  "hours_at_review": 2136.3,
+                  "minutes_at_review": 128180,
+                  "voted_up": true,
+                  "date": "2026-08-13",
+                  "review_text": "Bugs/issues/crashes etc. can be frustrating, but, the gameplay, strategy, and overall fun I've had with this game is unbeatable. Honestly no other game out there like it, the epic battles (land, air, and sea) are incredible. So many possible ways to capture bases, so many different classes and specs, so many vehicle strategies, so many welcoming/helpful communities, and many friends made along the way. I've been playing off and on since the Beta and would recommend this game to anyone looking for epic battles, strong community, and, overall fun! \r\n\r\nLove, SloshyHambone NC Osprey",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "232156955",
+                  "hours_at_review": 250.1,
+                  "minutes_at_review": 15007,
+                  "voted_up": true,
+                  "date": "2026-08-06",
+                  "review_text": "Been playing since release and there has still yet to be a game like planetside 2. I wish it were still popular but the early pay to win mechanics of the game I'm certain turned lots of players off right away. I understand the slow degrade. Throughout the years I have had very few crashes, some cheaters, but not too many.. less than other games for sure. I have spent very little money on this game and it has given me hours of enjoyment. In my opinion this is one of the best examples of a free steam game and a fantastic shooter. The learning curve is not steep by any means by today's standards, it's straight forward zerg faction battles. It's a great mix of Halo, Battlefield/COD, and some RPG if you want to go that route with farming and mining... I think competitive gaming has just taken too high of a priority over playing games with their intent in mind - to have fun. I would love to see a Planetside 3. \n\nIs it a good time to play? Sure. It's certainly a shadow of it's former glory, though. There is seriously nothing, and I mean NOTHING like having three 300-man battalions all fighting each other over one or two small territories (The Crown!)",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "231987542",
+                  "hours_at_review": 149.8,
+                  "minutes_at_review": 8990,
+                  "voted_up": true,
+                  "date": "2026-08-03",
+                  "review_text": "Still no other game like it. If you like the idea of huge player driven battles involving infantry, armor, aircraft and even naval units this game is head and shoulders above anything else out there. There are a few notable bugs making it tricky when trying to log in which I imagine has turned away more than a few new players.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "231661854",
+                  "hours_at_review": 533.1,
+                  "minutes_at_review": 31988,
+                  "voted_up": true,
+                  "date": "2026-07-30",
+                  "review_text": "This game has many flaws, however, there is literally nothing like participating in the huge combined arms battles that only PlanetSide2 can generate.  I wholeheartedly recommend sinking a hundred hours into this game and seeing if it's something that speaks to you.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "231155531",
+                  "hours_at_review": 278.8,
+                  "minutes_at_review": 16727,
+                  "voted_up": true,
+                  "date": "2026-07-23",
+                  "review_text": "Very fun game, you can get good stuff without paying for anything. Large scale battles, lots of customization and very unique feeling battlefield.\r\n\r\nFor a F2P, they have a good balance of things you can buy to help fund the game, but also expansive gameplay without spending a penny. It's worth to pay for the membership to keep a game like this around, nothing quite fills its place.",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "theme": "difficulty",
+          "claims": [
+            {
+              "claim_id": "vet-edcc11",
+              "claim": "New players face a steep learning curve and risk being heavily farmed by experienced veterans unless they utilize external guides or find groups.",
+              "citation_verdict": "mixed",
+              "citation_split": {
+                "positive": 1,
+                "negative": 1
+              },
+              "citations": [
+                {
+                  "recommendationid": "241398535",
+                  "hours_at_review": 193.5,
+                  "minutes_at_review": 11610,
+                  "voted_up": false,
+                  "date": "2026-11-24",
+                  "review_text": "Lots of aimbots used in the game. I might not be the best of shots on PC but when I know for a fact that I hit someone 10 times with a 167dmg gun and they headshot me twice and I barely broke their shields, or Im shot from behind a wall there are hacks happening for sure. I'm a bad shot but Im not daft lol. Now with all that said I still have played almost 200hrs, it is still a really fun game but you just have to learn to accep the fact that you're probably going to get killed 7 of 10 times you engage someone, and that's if you even get a shot off before you're killed. I watched one guy wipe out 7 people including myself while he was surrounded, we all had eyes on him, and most of us were shooting at the same time. It is a very fun game, but I can't recommend it because of the shier difference in skill/hacks vs anyone new who decides to play it. You aren't going to do overly well unless you're a fast learner or have over a thousand hours invested, and even then hacks generally win. They need to do better with preventing people from using hacks to assist aim. Again, countless times its been clear to me that no way two headshots from a 146dmg gun killed me and the guy shot two shots only isn't a hack when I have mag dumped people hitting 15/35 rounds and barely penetrated their shields. So unless you're ready to have a K/D of 0.50 or worse and aren't quick to anger, I can't recommend the game. But if you do play it, it is a entertaining massive war game if you get into the right battlefields (game is past it's prime by a lot of years)",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "233194954",
+                  "hours_at_review": 478.2,
+                  "minutes_at_review": 28691,
+                  "voted_up": true,
+                  "date": "2026-08-19",
+                  "review_text": "Old but gold. Just a warning for new players: the veterans will \"farm you\" to no end if you don't look out for guides on YouTube, since the in-game tutorial, while it will teach you the basics, won't give you much direction. You need to know exactly where your early progression points need to be allocated, otherwise the grind might be too much.\n\nThis game does what no other has: it puts players in gigantic servers with thousands of players per continent and lets them loose to capture any facility they can, with many classes and tools to do so. It does this in a three-faction war, which keeps the conflict more chaotic and less predictable. You can build bases of your own outside of larger complexes to defend chokepoints or provide your outfit (think of a guild inside your faction) with vehicles and a forward spawn.\n\nThe gunplay is also some of the best I have experienced. It has some of the longest time-to-kill in an FPS (the time it takes to shoot someone to kill their character), so things like lag and \"spraying and praying\" aiming become less of a factor. Instead, recoil control and engagement awareness become crucial skills.\n\nThe game is free to play, but I would say it is a subscription game with an extensive free trial. For $15 per month, I think it is rather expensive, even if they reward you handsomely in-game for it. It has those aggressively priced cosmetics from the early 2010s, but cosmetics are not that important (except the pink camo; the pink camo is evil and should have been removed 10 years ago). The grind with a free account is quite severe; you could be grinding for years to unlock everything (not that you would want to do that, trust me). But if you pay for the subscription, it's okay. It gives you enough time to get to know each weapon or vehicle before you start to unlock its customizations and want to try something new.\n\nThere are many issues that can't be properly addressed; the custom engine it works on is dated, and it shows. There is no sho…",
+                  "truncated": true
+                }
+              ]
+            },
+            {
+              "claim_id": "vet-b19839",
+              "claim": "The in-game tutorial is insufficient for guiding new players on core progression and mechanics.",
+              "citation_verdict": "mixed",
+              "citation_split": {
+                "positive": 1,
+                "negative": 1
+              },
+              "citations": [
+                {
+                  "recommendationid": "233194954",
+                  "hours_at_review": 478.2,
+                  "minutes_at_review": 28691,
+                  "voted_up": true,
+                  "date": "2026-08-19",
+                  "review_text": "Old but gold. Just a warning for new players: the veterans will \"farm you\" to no end if you don't look out for guides on YouTube, since the in-game tutorial, while it will teach you the basics, won't give you much direction. You need to know exactly where your early progression points need to be allocated, otherwise the grind might be too much.\n\nThis game does what no other has: it puts players in gigantic servers with thousands of players per continent and lets them loose to capture any facility they can, with many classes and tools to do so. It does this in a three-faction war, which keeps the conflict more chaotic and less predictable. You can build bases of your own outside of larger complexes to defend chokepoints or provide your outfit (think of a guild inside your faction) with vehicles and a forward spawn.\n\nThe gunplay is also some of the best I have experienced. It has some of the longest time-to-kill in an FPS (the time it takes to shoot someone to kill their character), so things like lag and \"spraying and praying\" aiming become less of a factor. Instead, recoil control and engagement awareness become crucial skills.\n\nThe game is free to play, but I would say it is a subscription game with an extensive free trial. For $15 per month, I think it is rather expensive, even if they reward you handsomely in-game for it. It has those aggressively priced cosmetics from the early 2010s, but cosmetics are not that important (except the pink camo; the pink camo is evil and should have been removed 10 years ago). The grind with a free account is quite severe; you could be grinding for years to unlock everything (not that you would want to do that, trust me). But if you pay for the subscription, it's okay. It gives you enough time to get to know each weapon or vehicle before you start to unlock its customizations and want to try something new.\n\nThere are many issues that can't be properly addressed; the custom engine it works on is dated, and it shows. There is no sho…",
+                  "truncated": true
+                },
+                {
+                  "recommendationid": "232166550",
+                  "hours_at_review": 118.5,
+                  "minutes_at_review": 7112,
+                  "voted_up": false,
+                  "date": "2026-08-06",
+                  "review_text": "Sadly a dead game was fun when it had a player base and new players didn't get locked out of the whole game by not getting past the tutorial cause it crashes!",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "theme": "monetization",
+          "claims": [
+            {
+              "claim_id": "vet-0b391c",
+              "claim": "The implant system is considered pay-to-win, requiring significant time investment or real money to acquire competitive advantages.",
+              "citation_verdict": "mixed",
+              "citation_split": {
+                "positive": 1,
+                "negative": 1
+              },
+              "citations": [
+                {
+                  "recommendationid": "235370518",
+                  "hours_at_review": 116.0,
+                  "minutes_at_review": 6957,
+                  "voted_up": true,
+                  "date": "2026-09-16",
+                  "review_text": "HOW TO FIX tutorial crashes: edit the .ini file to max 30fps. Lowering resolution and quality may help as well.  \n\nGameplay crashes: load continent warpgate, spawn a flash (or an ANT), and sit on it (or earn some XP) for 90 seconds before redeploying. \n\nNew players can probably find better fights by first earning certs via ANT. Try to target events (ps2alerts) because you need a couple implants at lvl 3-4 asap (missions rewarding ISO-4 are important as well). Do be methodical about your ISO-4 spend because it comes slow and the implant casino is the most p2w aspect of the game. You will not be able to quickly gain implants to make more than 1-2 play styles viable unless you pay significant real-world monies. \n\nOnce you decide on a couple play styles/classes you might like, don't be afraid to drop $15-35 on a one month sub and/or some db to fill out your kits; it should then continue to be a decent f2p experience without getting farmed by credit card swiping whales. New to PS2 can be rough, learning the client-side hit detection without implant advantages - maybe expect 20-30 hours of investment to come online if you don't spend any $$ (more if you tinker with the different factions to learn their strengths etc).\n\nBummer that the stability is probably turning a bunch of people away; however, there's still nothing like Planetside. I was a big in PS1 and I'm not sure if it's the A-D strafe nostalgia or the buggy netcode that is endearing... but I'll keep hot dropping towers as long as they let me.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "232607657",
+                  "hours_at_review": 837.1,
+                  "minutes_at_review": 50225,
+                  "voted_up": false,
+                  "date": "2026-08-11",
+                  "review_text": "WAY too many sus players, definitely plagued with hackers, \"c\" and \"r\" botters and hackers. everything you'd expect from a free to play / PAY TO WIN game. nothing redeeming about this game, after 800+ hours. its barely held together by tape and DayBreak cash. every element of the actual gameplay is unrewarding and stressful.\n\nGunfights feel completely lopsided, unless you're playing with any aim Bot or assist, you will lose every attempt at actually playing the game\n\nyou cannot hide, no matter the class spec or circumstance you will be found and you will be eliminated immediately no matter where or what you're doing, UNLESS you are 500+ meters away looking for nothing that exists because the hackers and bots cant see you.\n\nvehicle combat its mediocre at best, the sweats and lvl 50+ will just farm you in to infinity, it takes way to long, and I mean YEARS not months to unlock everything. and you will be outmatched for months to years, which is the most unrewarding gameplay I've ever experienced. Well unless you use DayBreak cash, and pay literal THOUSANDS to unlock everything you will play unrewarded for maybe 3-5 years.\n\nThis is sellout PTW garbage, hackers go un punished, botters go un punished, and they will take your money for skins and armor that don't do anything, because no matter where you go the \"c\" and \"r\" will find you and ruin your gameplay.",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "single_points": [],
       "sourcing": {
         "level": "baseline",
         "triggers": [],
         "cited_reviews": 26,
-        "cited_recommend": 7,
-        "divergence_p": 0.000186,
+        "cited_recommend": 9,
+        "divergence_p": 0.000848,
         "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
       }
     }
   ],
   "footer": {
-    "pool_n": 1000,
-    "steam_total_reviews": 47480,
+    "pool_n": 800,
+    "steam_total_reviews": 47582,
     "cohort_count": 4,
     "basis": "pre-quota pool swept at ingestion (a sample of Steam, not a census)"
-  },
-  "art": {
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/218230/86a0f9e8396733762ba9aff37169498e603c38b5/header.jpg?t=1765498236",
-    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/218230/6d4adedbd3ff7dd95bf9effd094d42c4729d2d6e/capsule_231x87.jpg?t=1765498236",
-    "grid": "https://cdn2.steamgriddb.com/grid/809b70633a43fb8b657407c5436f49b2.png"
   }
 }

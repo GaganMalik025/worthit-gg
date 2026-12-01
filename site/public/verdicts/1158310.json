@@ -1,141 +1,174 @@
 {
   "appid": "1158310",
   "game_name": "Crusader Kings III",
-  "generated_at": "2026-08-13T09:41:05Z",
+  "generated_at": "2026-12-01T05:17:53Z",
+  "claims_verified": true,
+  "art": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158310/8a7e814d13f8e73c0d40471f585ece908f9be282/header.jpg?t=1785862913",
+    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158310/969346b7534d84360e80d8997c3f58636140893f/capsule_231x87.jpg?t=1785862913",
+    "grid": "https://cdn2.steamgriddb.com/grid/44f7c4c0aa53f6dcd25571253c153746.png"
+  },
   "model": {
     "extraction": "gemini-3.5-flash-lite",
     "synthesis": "gemini-3.5-flash-lite"
   },
+  "cost": {
+    "model_calls": 11,
+    "basis": "gemini requests charged to this appid on this quota day, on the machine that generated it. equals this run's cost on a fresh CI runner; a same-day regeneration on a dev machine accumulates. pipeline diagnostic - never rendered."
+  },
   "verdict": {
     "word": "Wait",
-    "tagline": "Grand strategy burdened by steep learning curves and expansion costs.",
+    "tagline": "Deep medieval strategy wrapped in a steep learning curve and expensive expansions.",
     "for_you_if": [
-      "you enjoy complex historical simulation games",
-      "you can invest time into learning intricate mechanics",
-      "you embrace extensive community modding support"
+      "you love deep historical strategy simulations",
+      "you are willing to consult external guides"
     ],
     "not_for_you_if": [
-      "you want a complete experience without purchasing multiple expansions",
-      "you cannot tolerate startup failures and random crashes",
-      "you dislike navigating nested menus for basic actions"
+      "you are put off by expensive downloadable content",
+      "you encounter launch failures and session crashes"
     ]
   },
   "split_bar": [
     {
       "bucket": "refund_window",
       "label": "<2h refund window",
-      "pool_n": 21,
-      "pct_positive": 57.1,
-      "muted": true
+      "pool_n": 39,
+      "pct_positive": 46.2,
+      "muted": false
     },
     {
       "bucket": "early",
       "label": "2-20h",
-      "pool_n": 210,
-      "pct_positive": 81.9,
+      "pool_n": 117,
+      "pct_positive": 65.0,
       "muted": false
     },
     {
       "bucket": "mid",
       "label": "20-100h",
-      "pool_n": 319,
-      "pct_positive": 86.2,
+      "pool_n": 221,
+      "pct_positive": 82.4,
       "muted": false
     },
     {
       "bucket": "veteran",
       "label": "100h+",
-      "pool_n": 688,
-      "pct_positive": 87.1,
+      "pool_n": 823,
+      "pct_positive": 80.1,
       "muted": false
     }
   ],
-  "distortion_flags": [],
+  "distortion_flags": [
+    {
+      "flag_id": "cohort_divergence",
+      "type": "segmentation",
+      "direction": null,
+      "shape": "monotonic_increase",
+      "sentence": "Positive sentiment increases steadily as play time grows from initial exploration to long campaigns.",
+      "evidence": {
+        "sequence": [
+          {
+            "cohort": "refund_window",
+            "label": "under 2 hours",
+            "pct_positive": 46.2,
+            "pool_n": 39
+          },
+          {
+            "cohort": "early",
+            "label": "2-20 hours",
+            "pct_positive": 65.0,
+            "pool_n": 117
+          },
+          {
+            "cohort": "mid",
+            "label": "20-100 hours",
+            "pct_positive": 82.4,
+            "pool_n": 221
+          },
+          {
+            "cohort": "veteran",
+            "label": "over 100 hours",
+            "pct_positive": 80.1,
+            "pool_n": 823
+          }
+        ],
+        "shape": "monotonic_increase",
+        "low_cohort": "refund_window",
+        "low_cohort_label": "under 2 hours",
+        "low_pct_positive": 46.2,
+        "low_pool_n": 39,
+        "high_cohort": "mid",
+        "high_cohort_label": "20-100 hours",
+        "high_pct_positive": 82.4,
+        "high_pool_n": 221,
+        "gap_pts": 36.2
+      }
+    },
+    {
+      "flag_id": "recency_shift",
+      "type": "recency",
+      "direction": "declined",
+      "shape": null,
+      "sentence": "Recent reviews reflect a decline in sentiment compared to the lifetime average.",
+      "evidence": {
+        "recent_pool_pct_positive": 77.9,
+        "recent_pool_n": 1200,
+        "recent_window_days": 365,
+        "steam_lifetime_pct_positive": 89.7,
+        "steam_total_reviews": 70172,
+        "delta_pts": -11.8
+      }
+    }
+  ],
   "cohorts": [
     {
       "bucket": "refund_window",
       "label": "<2h refund window",
       "hours_range": "under 2 hours",
-      "pool_n": 21,
-      "pct_positive": 57.1,
-      "muted": true,
-      "n_note": "n=14 - too few reviews to call",
-      "summary": null,
-      "themes": []
-    },
-    {
-      "bucket": "early",
-      "label": "2-20h",
-      "hours_range": "2-20 hours",
-      "pool_n": 210,
-      "pct_positive": 81.9,
+      "pool_n": 39,
+      "pct_positive": 46.2,
       "muted": false,
       "n_note": null,
-      "summary": "Early players navigate complex nested menus and steep learning curves alongside reported crashes.",
+      "summary": "Early players face confusing interfaces, launch failures, and extensive expansion costs.",
       "themes": [
-        {
-          "theme": "content",
-          "claims": [
-            {
-              "claim_id": "ear-445006",
-              "claim": "The user interface relies heavily on nested menus, sub-menus, and tooltips that require navigating a maze to find specific actions.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "230312402",
-                  "hours_at_review": 13.2,
-                  "voted_up": false,
-                  "date": "2026-07-12",
-                  "review_text": "Massively split on my experience so far. It's a fantastic game with... Issues.\n\nMany hours into a campaign and whilst travelling as an adventurer for a quest I overwrite my save. I then find out there's a 'Travel Bug' with adventurer characters where upon completing a contract, they're forever stuck 'travelling' and no actions work. Completely thrown my entire campaign.\n\nThere's also a bunch of content that appears (but may not be) AI generated. The frequent use of em dashs and oddly worded text feels very 'Claudified', especially when the text doesn't make coherent sense, which could just be human error. I'll try to update with examples at some point. (Again, might not be AI, but there's plenty of textual issues.)\n\nThe UI is also atrocious for newcomers, with SO MUCH content hidden away in mini menus (often feeling like a bunch of randomly stapled on features or functions) that you'll likely have a browser tab open in the background to search for 'How Tos' constantly in your first few hours.\n\nThat all said, this is so addictive. The concept, the experience, the highs and lows are all thoroughly enjoyable.\n\nA mostly fantastic game, but a bug like this for the adventurer (that appears to have been around for a while according to forums) and the 'AI-ified content' completely kills the game and experience for me.",
-                  "truncated": false,
-                  "minutes_at_review": 792
-                },
-                {
-                  "recommendationid": "229699112",
-                  "hours_at_review": 8.2,
-                  "voted_up": false,
-                  "date": "2026-07-05",
-                  "review_text": "There are so many menus, sub-menus, 'helpful' pop-ups and tooltips that I'm forced to click through a maze to find the thing that lets me do what I want to do. And then, once I find it, the game's mechanics and terms around diplomatically managing titles and holdings are impossible to figure out unless you have a degree in history. I shouldn't have to watch YouTube tutorials and read wiki guides to understand how your game works - that's just bad design. I'm sure there's a rich, engaging strategy simulation waiting behind the barrier for entry but the early-game experience is a turn-off. I don't mind a game making me feel dumb and powerless so long as it's entertaining, but this is a chore. I regret giving this game the benefit of the doubt through a 2nd and 3rd try because I'm likely ineligible for a refund due to playtime hours logged.",
-                  "truncated": false,
-                  "minutes_at_review": 490
-                }
-              ]
-            }
-          ]
-        },
         {
           "theme": "difficulty",
           "claims": [
             {
-              "claim_id": "ear-486468",
-              "claim": "The game features a steep learning curve and is described as difficult to get into for newcomers.",
-              "citation_verdict": "positive",
+              "claim_id": "ref-74b4a1",
+              "claim": "Reviewers describe the user interface as confusing and report difficulty understanding how to start or play the game even after completing the tutorial.",
+              "citation_verdict": "negative",
               "citation_split": {
-                "positive": 2,
-                "negative": 0
+                "positive": 1,
+                "negative": 2
               },
               "citations": [
                 {
-                  "recommendationid": "231611085",
-                  "hours_at_review": 10.1,
+                  "recommendationid": "242803108",
+                  "hours_at_review": 1.4,
+                  "minutes_at_review": 84,
                   "voted_up": true,
-                  "date": "2026-07-29",
-                  "review_text": "Steep learning curve, gets tiring to play.. but.. if you're looking for medieval accuracy? Can't complain.",
-                  "truncated": false,
-                  "minutes_at_review": 608
+                  "date": "2026-11-30",
+                  "review_text": "Played the tutorial for an hour and have no idea what's going on, would recommend!",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "229822609",
-                  "hours_at_review": 11.3,
-                  "voted_up": true,
-                  "date": "2026-07-07",
-                  "review_text": "Good game, does suffer occasionally from desync issues. Strong learning curve but can be really fun once learned.",
-                  "truncated": false,
-                  "minutes_at_review": 680
+                  "recommendationid": "240798831",
+                  "hours_at_review": 0.3,
+                  "minutes_at_review": 20,
+                  "voted_up": false,
+                  "date": "2026-11-22",
+                  "review_text": "UI is very confusing, I have no idea how to even start this game. I went through the tutorial and I still had no idea what I was doing. The map is the coolest part of this game imo but idek how to continue, it's really not for me. I prefer Total War and AoE for war strategy games.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "238643236",
+                  "hours_at_review": 0.6,
+                  "minutes_at_review": 34,
+                  "voted_up": false,
+                  "date": "2026-10-26",
+                  "review_text": "Very confusing to figure out and i don't really have 2 hours to spare for the tutorial, i'm sure i'll slowly learn how it all works but at the moment it's not going well",
+                  "truncated": false
                 }
               ]
             }
@@ -145,8 +178,8 @@
           "theme": "performance",
           "claims": [
             {
-              "claim_id": "ear-f5d330",
-              "claim": "Reviewers report encountering crashes during launch or mid-playthrough.",
+              "claim_id": "ref-8b01d6",
+              "claim": "Reviewers report that the game fails to run, experience crashes, or refuses to load upon launch.",
               "citation_verdict": "negative",
               "citation_split": {
                 "positive": 0,
@@ -154,34 +187,392 @@
               },
               "citations": [
                 {
-                  "recommendationid": "231329942",
-                  "hours_at_review": 15.6,
+                  "recommendationid": "240752680",
+                  "hours_at_review": 0.1,
+                  "minutes_at_review": 5,
                   "voted_up": false,
-                  "date": "2026-07-26",
-                  "review_text": "I loved this game when I was actually able to play it. I bought it a few days ago and since then have been completely unable to play it consistently without it crashing mid playthrough or on launch. I've tried everything under the sun to get this game to properly function, but it only worsens. Don't waste your money.",
-                  "truncated": false,
-                  "minutes_at_review": 938
+                  "date": "2026-11-22",
+                  "review_text": "Game wont run. Keeps crashing. Bought it during a sale bundle some time ago and just tried it out.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "229722930",
-                  "hours_at_review": 2.3,
+                  "recommendationid": "240742509",
+                  "hours_at_review": 0.6,
+                  "minutes_at_review": 36,
                   "voted_up": false,
-                  "date": "2026-07-05",
-                  "review_text": "Bought it on Steam Sale, takes 5 min to get to the main menu and then crash's after a couple minutes. Very disappointed.",
-                  "truncated": false,
-                  "minutes_at_review": 139
+                  "date": "2026-11-21",
+                  "review_text": "this game is terrible dude, it wont even load on my fucking computer. Like its annoying, how I am introduced to a game that cant even load. And dont even get me started on the amount of DLCs. Paradox is the reason the gaming community is dying. You release a 50$ game with 300$ worth of DLC. Its worse for HOI4. This game is a ripoff, its the same mechanics and gameplay regardless of what you choose to play. Its a glorified rts sim that sucks.",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "theme": "monetization",
+          "claims": [
+            {
+              "claim_id": "ref-d0f656",
+              "claim": "Reviewers complain about the extensive amount of downloadable content and the high total cost required to own all expansions.",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 0,
+                "negative": 4
+              },
+              "citations": [
+                {
+                  "recommendationid": "240820251",
+                  "hours_at_review": 1.5,
+                  "minutes_at_review": 90,
+                  "voted_up": false,
+                  "date": "2026-11-22",
+                  "review_text": "DLC hell as always...\nAgain a Paradox game which is gutted out and you need to pay 300+ dollar  or forced onto their subscription to plays the whole game. They became the next EA.... sadly another studio which games should be avoided.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240783251",
+                  "hours_at_review": 1.6,
+                  "minutes_at_review": 97,
+                  "voted_up": false,
+                  "date": "2026-11-22",
+                  "review_text": "I must say that the UI looks much cleaner than CK2, and the game seems more accessible overall. It would be nice to buy it, buy being burnt with Paradox predatory monetization practices, I sadly cannot do so. Buying a recent Paradox game means being kidnapped by a consumer-hostile scheme of endless paid DLCs with mounting balancing and debugging debt, when the user pays and pays, often forking over hundreds of dollars, only to end up with a broken product full of contradictory and incompatible DLC additions. A game you have bought years ago will be something else after year of endless greedy additions, and trust me, it won't be easier to play, more stable or polished. Unless Paradox mends its ways, I am not buying anything from them. I have tried CK3 during a free weekend.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240742509",
+                  "hours_at_review": 0.6,
+                  "minutes_at_review": 36,
+                  "voted_up": false,
+                  "date": "2026-11-21",
+                  "review_text": "this game is terrible dude, it wont even load on my fucking computer. Like its annoying, how I am introduced to a game that cant even load. And dont even get me started on the amount of DLCs. Paradox is the reason the gaming community is dying. You release a 50$ game with 300$ worth of DLC. Its worse for HOI4. This game is a ripoff, its the same mechanics and gameplay regardless of what you choose to play. Its a glorified rts sim that sucks.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240590281",
+                  "hours_at_review": 0.6,
+                  "minutes_at_review": 33,
+                  "voted_up": false,
+                  "date": "2026-11-19",
+                  "review_text": "50€ for the game 313€ for dlc's \nI hate paradox greedy ******\nthe only company I feel moraly right in pirating from.",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "theme": "content",
+          "claims": [
+            {
+              "claim_id": "ref-44cbee",
+              "claim": "Reviewers criticize the 3D character models as poorly designed, ugly, or lacking proper textures and shadows compared to older portrait styles.",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 0,
+                "negative": 2
+              },
+              "citations": [
+                {
+                  "recommendationid": "240676301",
+                  "hours_at_review": 1.4,
+                  "minutes_at_review": 83,
+                  "voted_up": false,
+                  "date": "2026-11-21",
+                  "review_text": "It's rare to see game going backwards in art direction but hooly. Just google \"atrocious 3d models in ck3\" and you'll see how bad it got. There is erfect comparison from old well designed character with shadow, texture and proportions to what they did... it looks like those early attempts to make games 3d, no shadow, texture blend out and half assed, literally looks like it was run through some cheap AI which I wouldn't be surprised at this point. I can't imagine why they did that but it's so ugly it hurts. \n\nThere's more reason not to buy the game but the fact they are destryoing what worked and was perfectly fine and making it this bad gives me no hope there is anything worth waiting for in this series.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240297183",
+                  "hours_at_review": 0.9,
+                  "minutes_at_review": 54,
+                  "voted_up": false,
+                  "date": "2026-11-15",
+                  "review_text": "I had to refund this game since it was a huge disappointment for me. Don't get me wrong, CK2 is my favorite strategy game of all time, but this one is awful, and here is why:\n\n- The game is simply too heavy for a strategy title. It consumes a massive amount of RAM, CPU, and GPU, and the late game is barely playable due to lag (look it up and you'll see it happens to everyone).\n- It's way too easy and simplified, especially compared to CK2.\n- The 3D models are ugly and goofy, which kills a lot of the immersion. The 2D portraits and paintings in CK2 were way better.\n- The DLCs are way too expensive (as always).\n\nIn the end, I easily recommend CK2 over CK3. You still need the DLCs, but at least you are going to be playing a real game.",
+                  "truncated": false
                 }
               ]
             }
           ]
         }
       ],
+      "single_points": [],
       "sourcing": {
         "level": "baseline",
         "triggers": [],
-        "cited_reviews": 6,
+        "cited_reviews": 10,
+        "cited_recommend": 1,
+        "divergence_p": 0.0195,
+        "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
+      }
+    },
+    {
+      "bucket": "early",
+      "label": "2-20h",
+      "hours_range": "2-20 hours",
+      "pool_n": 117,
+      "pct_positive": 65.0,
+      "muted": false,
+      "n_note": null,
+      "summary": "Players encounter slow loading times, broken saves after updates, and sparse base content without expansions.",
+      "themes": [
+        {
+          "theme": "performance",
+          "claims": [
+            {
+              "claim_id": "ear-728080",
+              "claim": "The game fails to start or crashes when launching",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 0,
+                "negative": 3
+              },
+              "citations": [
+                {
+                  "recommendationid": "242742880",
+                  "hours_at_review": 3.8,
+                  "minutes_at_review": 227,
+                  "voted_up": false,
+                  "date": "2026-11-30",
+                  "review_text": "This game is, and has always been, unplayable for me. The game will not start, regarless of what I do, and when I reached out to their support they said that it was a known issue and that there was nothing they could do. Do not reccommend.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "239350775",
+                  "hours_at_review": 3.4,
+                  "minutes_at_review": 203,
+                  "voted_up": false,
+                  "date": "2026-11-04",
+                  "review_text": "Wont even fucking launch. How can these devs have the balls to release $300 worth of fucking DLC and then release updates that just break the game",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "238641702",
+                  "hours_at_review": 8.2,
+                  "minutes_at_review": 489,
+                  "voted_up": false,
+                  "date": "2026-10-26",
+                  "review_text": "Don't buy it wont run. Horrible loading times when launching. Then get into the game after five minutes. Select a new game, wait five more minute. Then the game crashes. Nothing fixes the issues. Horrible corporate trash from developers that don't care about games that can or cant run.",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "ear-6ea994",
+              "claim": "Reviewers experience very long loading times when starting the game or opening menus",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 0,
+                "negative": 2
+              },
+              "citations": [
+                {
+                  "recommendationid": "242081282",
+                  "hours_at_review": 4.3,
+                  "minutes_at_review": 258,
+                  "voted_up": false,
+                  "date": "2026-11-26",
+                  "review_text": "it takes like 20 minutes to load in the fucking menu, this sucks ass",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "238641702",
+                  "hours_at_review": 8.2,
+                  "minutes_at_review": 489,
+                  "voted_up": false,
+                  "date": "2026-10-26",
+                  "review_text": "Don't buy it wont run. Horrible loading times when launching. Then get into the game after five minutes. Select a new game, wait five more minute. Then the game crashes. Nothing fixes the issues. Horrible corporate trash from developers that don't care about games that can or cant run.",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "ear-86ff18",
+              "claim": "Game updates and new patches break existing saves and campaigns",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 0,
+                "negative": 2
+              },
+              "citations": [
+                {
+                  "recommendationid": "240295506",
+                  "hours_at_review": 7.9,
+                  "minutes_at_review": 474,
+                  "voted_up": false,
+                  "date": "2026-11-15",
+                  "review_text": "i LOVE this game, but after over 300 hours of campaing and having the most amazing time (started on PS5, just got in on Pc because the graphics are super limited there), Paradox relases a new patch for the new expansion and breaks up my game... i'm so upset i have no words to describe it.. I haven´t even tried to play it again, because new patches are comming soon, and everyone keep saying this happens all the time, so I gave up for now.. super sad about this and don´t think i`ll risk another 300 hours game to a crappy patch launch.  And yes, totally regret my 2x inversion.\n\nso, TLDR: Amazing game, TERRIBLE post sale service.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "239350775",
+                  "hours_at_review": 3.4,
+                  "minutes_at_review": 203,
+                  "voted_up": false,
+                  "date": "2026-11-04",
+                  "review_text": "Wont even fucking launch. How can these devs have the balls to release $300 worth of fucking DLC and then release updates that just break the game",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "theme": "difficulty",
+          "claims": [
+            {
+              "claim_id": "ear-6c4c86",
+              "claim": "The user interface and menu layout are confusing and difficult to navigate",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 0,
+                "negative": 4
+              },
+              "citations": [
+                {
+                  "recommendationid": "242323690",
+                  "hours_at_review": 7.7,
+                  "minutes_at_review": 461,
+                  "voted_up": false,
+                  "date": "2026-11-28",
+                  "review_text": "Loved ck2. I just cant get into this game. The random events dont seem interesting and or boring to read to the point you just select whatevern option gives you desirable outcomes as listed. Too many event are on a wait timer. Women in this game are unattractive and not desirable to pursue.  \r\n\r\nCK3 should have focused more on castle/city building features with visual aspect and custom design with castle defense strategies. Also complex military strategies. Game is just boring in general and UI layout is too confusing. The stress meter is just annoying and another thing to track along with too many other features.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240973886",
+                  "hours_at_review": 8.2,
+                  "minutes_at_review": 492,
+                  "voted_up": false,
+                  "date": "2026-11-23",
+                  "review_text": "I'm a big fan of strategy games (Total War, RTS...) but didn't enjoy CK3. \r\n\r\nI found the UI convoluted: understanding the map, who is ally, enemy is so complicated because of the multiple map layers (county, realm, empire). There are too many counties with different flags for me to remember who is who.\r\n\r\nAfter 8h of play, I still can't figure out how to increase income, raise large armies and paint the map. So I'm stuck raising tiny armies, unable to conquer anything. Hiring troops, reinforcement, mercenaries... nothing is intuitive.\r\n\r\nI tried to develop trade route to import the resources I'm lacking (wood, marble, clothes...). Oddly, it consumes a lot of fame, I don't know how much I'll be to import, but it doesn't matter because the trade got cancelled and I'm not sure I got any benefit. Didn't have enough fame to recreate a trade route, and not even sure it matters. I don't see any consequences for lacking basic resources.\r\n\r\nIn the 2 games I tried, my main character was assassinated within 20mn, so I was left to play with a 0yo baby and a guardian. Once adult, I couldn't even get rid of that guardian although I'm supposed to be the ruler. \r\n\r\nI was looking forward to CK3, but found the economic and military strategy underwhelming, as for the politics... not my cup of tea.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240841250",
+                  "hours_at_review": 18.1,
+                  "minutes_at_review": 1085,
+                  "voted_up": false,
+                  "date": "2026-11-23",
+                  "review_text": "First time playing Crusader Kings 3. Or a Paradox Interactive game. I am used to games like Total War when it comes to grand strategy. I like medieval themed games and Crusader Kings 3 ticks that. And it performs okay on my Mac. The mechanics and the gameplay in general are satisfying. But the User Interface and User Experience of this game needs 3-5 to business months to understand. It is such a bad experience to navigate finding things. I was afraid to try Crusader Kings due how complicated it looked from YouTube gameplays but I gave it a shot now. I am glad I did and it confirmed how poorly the information is displayed in this game. The only thing that holds me playing this more is the very poor optimised user experience and interface.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240752411",
+                  "hours_at_review": 2.7,
+                  "minutes_at_review": 163,
+                  "voted_up": false,
+                  "date": "2026-11-22",
+                  "review_text": "So coming into this game after several iterations.  Played strategy games for 30 years and I dont get this one.  There is nothing intuitive in this UI at all.  If you have to spend hours and hours on the internet to figure out how to play then its poor design and now its a job not entertainment.  Start a game on easy and the computer immediately rolls in with 6000 troops to my 800 after spending all my resources to even have that many.  And it took a bit to figure out how to simply build the troops.  The game has popup tooltips everywhere that tell you what things are but not how to actually do anything.  I have better things to do with my time that are actually fun.",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "theme": "content",
+          "claims": [
+            {
+              "claim_id": "ear-840b10",
+              "claim": "The base game feels sparse or empty without purchasing downloadable content",
+              "citation_verdict": "mixed",
+              "citation_split": {
+                "positive": 1,
+                "negative": 1
+              },
+              "citations": [
+                {
+                  "recommendationid": "241032089",
+                  "hours_at_review": 12.6,
+                  "minutes_at_review": 757,
+                  "voted_up": true,
+                  "date": "2026-11-23",
+                  "review_text": "I've always had a soft spot for Crusader Kings 3 (or any similar kind of game), but I suspect newer players might be a little disappointed with how sparse the base game is without DLCs.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240657426",
+                  "hours_at_review": 6.0,
+                  "minutes_at_review": 361,
+                  "voted_up": false,
+                  "date": "2026-11-20",
+                  "review_text": "I'm glad I waited for the free weekend thing because the base game feels like a demo or preview. there's enough there to feel like a game, but there's also enough locked behind DLCs that the base game feels empty and limited.",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "theme": "monetization",
+          "claims": [
+            {
+              "claim_id": "ear-64e75b",
+              "claim": "The volume and pricing of the downloadable content are excessive and predatory",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 1,
+                "negative": 4
+              },
+              "citations": [
+                {
+                  "recommendationid": "240905940",
+                  "hours_at_review": 12.3,
+                  "minutes_at_review": 738,
+                  "voted_up": false,
+                  "date": "2026-11-23",
+                  "review_text": "I love this game, but it almost has as many dlcs as Sims 4 and that is not okay at all.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240811480",
+                  "hours_at_review": 8.6,
+                  "minutes_at_review": 513,
+                  "voted_up": false,
+                  "date": "2026-11-22",
+                  "review_text": "I can't believe you need a DLC to be able to play the base game. Worse than that, but that all DLCs together are more expensive than the base game",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240669347",
+                  "hours_at_review": 5.9,
+                  "minutes_at_review": 354,
+                  "voted_up": true,
+                  "date": "2026-11-20",
+                  "review_text": "It's pretty good however as per usual it gets overshadowed by the fucking fact that it's filled with DLCs that cost 400 euro to buy, and if you're from a country where your currency is absolutely terrible compared to USD or EUR, you'll have a bad time trying to buy them all. \r\nPersonally majority of these DLCs shouldn't be behind paywalls and actually already in the base game, I feel like paradox loves pay walling off any opportunities to make the base game itself better instead they choose to just make everything expensive.\r\n\r\nI'm genuinely disappointed that Paradox does this but they don't feel any consequences for it because of the fact that the community including me will pay any price to have the whole game if we spend enough time on it. I heavily HEAVILY suggest actually not spending all your money immediately and trying CK3 either from someone else or literally getting it somewhere I cannot say.\r\n",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240028554",
+                  "hours_at_review": 18.4,
+                  "minutes_at_review": 1107,
+                  "voted_up": false,
+                  "date": "2026-11-12",
+                  "review_text": "DLC policy is so shameless and predatory, I would rather not to pay that much for each game. I'm sick of paying money for what would be considered \"feature updates\" for other games and no better than \"Mostly Positive\" at best.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "239466937",
+                  "hours_at_review": 8.8,
+                  "minutes_at_review": 527,
+                  "voted_up": false,
+                  "date": "2026-11-05",
+                  "review_text": "Greedy greedy Paradox. Just look at the pricing on the DLC soooooooo sad",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "single_points": [],
+      "sourcing": {
+        "level": "escalated",
+        "triggers": [
+          "divergent"
+        ],
+        "cited_reviews": 16,
         "cited_recommend": 2,
-        "divergence_p": 0.0118,
+        "divergence_p": 2.25e-05,
         "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
       }
     },
@@ -189,169 +580,70 @@
       "bucket": "mid",
       "label": "20-100h",
       "hours_range": "20-100 hours",
-      "pool_n": 319,
-      "pct_positive": 86.2,
+      "pool_n": 221,
+      "pct_positive": 82.4,
       "muted": false,
       "n_note": null,
-      "summary": "Mid-tier players cite extensive downloadable content requirements and startup loading times alongside community modding support.",
+      "summary": "Those progressing further navigate steep learning curves and session crashes.",
       "themes": [
         {
-          "theme": "monetization",
+          "theme": "difficulty",
           "claims": [
             {
-              "claim_id": "mid-d1f60c",
-              "claim": "Reviewers report that the game requires purchasing multiple expansions or DLCs to access important features and a complete experience.",
-              "citation_verdict": "mixed",
+              "claim_id": "mid-cba77f",
+              "claim": "Players report that the game involves a steep learning curve and requires external guides or tutorials to understand.",
+              "citation_verdict": "positive",
               "citation_split": {
-                "positive": 5,
-                "negative": 4
+                "positive": 2,
+                "negative": 0
               },
               "citations": [
                 {
-                  "recommendationid": "232619705",
-                  "hours_at_review": 36.4,
+                  "recommendationid": "241915184",
+                  "hours_at_review": 62.5,
+                  "minutes_at_review": 3750,
                   "voted_up": true,
-                  "date": "2026-08-11",
-                  "review_text": "right now i only have 36 hours on PC, but on console i have 2476 hours and 34 minutes. I can highly recommend the game, even with the steep price of buying all DLCs.",
-                  "truncated": false,
-                  "minutes_at_review": 2185
+                  "date": "2026-11-26",
+                  "review_text": "As someone new to the Grand Strategy genre this is a really fun and interesting game to get started with that said half the time it makes me feel like smoke is coming out of my ears\n\nYou will almost certainly end up using some guides or tutorials to learn how to play this game",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "232613524",
-                  "hours_at_review": 21.0,
+                  "recommendationid": "240854065",
+                  "hours_at_review": 22.8,
+                  "minutes_at_review": 1365,
                   "voted_up": true,
-                  "date": "2026-08-11",
-                  "review_text": "good but annoying buying all the DLC",
-                  "truncated": false,
-                  "minutes_at_review": 1259
-                },
-                {
-                  "recommendationid": "232520376",
-                  "hours_at_review": 98.7,
-                  "voted_up": true,
-                  "date": "2026-08-10",
-                  "review_text": "Game is truly excellent despite alot of cool features being locked behind DLC would highly recommend to any in depth strategy game player, or CRPG enjoyer!",
-                  "truncated": false,
-                  "minutes_at_review": 5920
-                },
-                {
-                  "recommendationid": "232442609",
-                  "hours_at_review": 51.6,
-                  "voted_up": false,
-                  "date": "2026-08-09",
-                  "review_text": "You know what...its very hard to pick up but its great. Essentially you get to learn the core mechanics and its quite a simple loop that is actually way easier then when you picked it up. I completed a campaign in 3 days. You play another one...another 3 days. it has a fair bit of replay ability but it is just redoing more of the same. I thought \"oh wait, I'll look at the DLC...jesus H christ they're charge how much for all that stuff with should have been added as free DLC? or maybe, MAYBE, at like £2-3.\n\nI want to give this game a good review but the sheer money grabbingness of it....no. The core game is completed really quickly and I'm so happy I waited 3 years later to pay £10 on a CD key 3rd party site. I'd be FURIOUS if I paid full price for this",
-                  "truncated": false,
-                  "minutes_at_review": 3096
-                },
-                {
-                  "recommendationid": "232136019",
-                  "hours_at_review": 60.8,
-                  "voted_up": true,
-                  "date": "2026-08-05",
-                  "review_text": "I can't imagine I managed to put over 50 hours. Never felt like it. That's how good this game is.\n\nUnfortunately, you do have to buy DLC's because some of them add way too many things that are important. Otherwise, the base game itself is pretty good!\n\nAh yes, and F partition succession!",
-                  "truncated": false,
-                  "minutes_at_review": 3650
-                },
-                {
-                  "recommendationid": "231648954",
-                  "hours_at_review": 91.4,
-                  "voted_up": false,
-                  "date": "2026-07-30",
-                  "review_text": "The game itself is well made, with solid strategic depth, excellent replayability, and enough variety to make every playthrough feel different.\n\nUnfortunately, Paradox's DLC policy completely undermines the experience. The base game feels intentionally stripped down, to the point where it's hard to recommend playing it without buying multiple expansions. To get what I would consider a complete and enjoyable experience, you realistically need at least 3–4 DLCs, whose combined cost exceeds the price of the base game.\n\nThat's simply not fair to players who already paid for the game. A €30 DLC should significantly expand an already complete experience—not sell back features that feel essential. Instead, the vanilla version often feels incomplete, while the DLCs are treated as mandatory purchases rather than optional expansions.\n\nI don't mind paying for quality content, but Paradox's approach makes it feel like the real game is locked behind a very expensive paywall. It's a disappointing business model for an otherwise excellent game.",
-                  "truncated": false,
-                  "minutes_at_review": 5482
-                },
-                {
-                  "recommendationid": "231233477",
-                  "hours_at_review": 97.5,
-                  "voted_up": true,
-                  "date": "2026-07-24",
-                  "review_text": "Easily one of my favorite games of all time. You get to set your own goals and can do almost anything in the medieval world. Only complaint is that DLC content changes the game quite a bit so you kinda need them to fully experience the game (like any Paradox game).",
-                  "truncated": false,
-                  "minutes_at_review": 5849
-                },
-                {
-                  "recommendationid": "231259894",
-                  "hours_at_review": 53.6,
-                  "voted_up": false,
-                  "date": "2026-07-25",
-                  "review_text": "I like the game and all but so much content blocked behind a paywall. All content probably costs over $100 + The game itself. If you got money to spare go ahead if not find a better medieval game.",
-                  "truncated": false,
-                  "minutes_at_review": 3218
-                },
-                {
-                  "recommendationid": "226767016",
-                  "hours_at_review": 20.3,
-                  "voted_up": false,
-                  "date": "2026-05-30",
-                  "review_text": "Bought this game a while ago, came back to realize I'd have to pay 200€ to access the full experience due to Paradox's DLC policy. An otherwise nice game ruined by greed",
-                  "truncated": false,
-                  "minutes_at_review": 1220
+                  "date": "2026-11-23",
+                  "review_text": "If I could only use one word to describe the game experience for a new player, I'd pick \"overwhelming\". \n\nI saw a beginner guide that stated \"don't even try to know everything right now\" and, with that (very helpful) advice, it's been a pretty okay experience. I'd definitely consider the amount of content impressive, but the repetitive, automated mechanics do make it feel a little less immersive. The UI feels - to me - barely an improvement on a game like 'Zeus', which came out in 2001. But, I think certain things like the map, zoom effects and smoothness, and the sheer scale of optionality in general makes up for it somewhat.\n\nOverall, I'd recommend it if you had the opportunity to pay less than RP, but there's no way in hell I'm paying £265 for the greatest game bundle in the world, let alone this shit. I'm not sure Paradox Interactive have 1 good game that hasn't been ruined by their under-pay, under-deliver, over-price strategy.\n\nGood luck all.\n\n[PLAYED IT FOR FREE WEEKEND, ONLY 25-30 HOURS]",
+                  "truncated": false
                 }
               ]
             },
             {
-              "claim_id": "mid-4e85c3",
-              "claim": "Reviewers state that essential features and content are locked behind expensive downloadable content and an extensive DLC policy.",
+              "claim_id": "mid-9e71cc",
+              "claim": "New updates introduce mandatory mechanics and complex changes that disrupt existing saves or force players to adapt to unwanted gameplay systems.",
               "citation_verdict": "negative",
               "citation_split": {
-                "positive": 1,
-                "negative": 5
+                "positive": 0,
+                "negative": 2
               },
               "citations": [
                 {
-                  "recommendationid": "232442609",
-                  "hours_at_review": 51.6,
+                  "recommendationid": "242414124",
+                  "hours_at_review": 32.3,
+                  "minutes_at_review": 1939,
                   "voted_up": false,
-                  "date": "2026-08-09",
-                  "review_text": "You know what...its very hard to pick up but its great. Essentially you get to learn the core mechanics and its quite a simple loop that is actually way easier then when you picked it up. I completed a campaign in 3 days. You play another one...another 3 days. it has a fair bit of replay ability but it is just redoing more of the same. I thought \"oh wait, I'll look at the DLC...jesus H christ they're charge how much for all that stuff with should have been added as free DLC? or maybe, MAYBE, at like £2-3.\n\nI want to give this game a good review but the sheer money grabbingness of it....no. The core game is completed really quickly and I'm so happy I waited 3 years later to pay £10 on a CD key 3rd party site. I'd be FURIOUS if I paid full price for this",
-                  "truncated": false,
-                  "minutes_at_review": 3096
+                  "date": "2026-11-28",
+                  "review_text": "I bought this game on the 15th of November. I PAID GTA VI MONEY FOR IT. 2 days later they release a free update that stops letting me enjoy the game, as the mechanics make it overly complex.\r\n\r\nNot only is it that Paradox is milking its users with constant DLCs that seem nowadays to mostly ruin an already good game, but they also seek to make every game feel  like Europa Universalis.\r\n\r\nI want to play CK3, not EUIV / EUV.  Stop ruining my experience. I shouldn't have to play on older versions of the game just to enjoy the game's pure essence.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "231648954",
-                  "hours_at_review": 91.4,
+                  "recommendationid": "240734266",
+                  "hours_at_review": 66.7,
+                  "minutes_at_review": 4003,
                   "voted_up": false,
-                  "date": "2026-07-30",
-                  "review_text": "The game itself is well made, with solid strategic depth, excellent replayability, and enough variety to make every playthrough feel different.\n\nUnfortunately, Paradox's DLC policy completely undermines the experience. The base game feels intentionally stripped down, to the point where it's hard to recommend playing it without buying multiple expansions. To get what I would consider a complete and enjoyable experience, you realistically need at least 3–4 DLCs, whose combined cost exceeds the price of the base game.\n\nThat's simply not fair to players who already paid for the game. A €30 DLC should significantly expand an already complete experience—not sell back features that feel essential. Instead, the vanilla version often feels incomplete, while the DLCs are treated as mandatory purchases rather than optional expansions.\n\nI don't mind paying for quality content, but Paradox's approach makes it feel like the real game is locked behind a very expensive paywall. It's a disappointing business model for an otherwise excellent game.",
-                  "truncated": false,
-                  "minutes_at_review": 5482
-                },
-                {
-                  "recommendationid": "231259894",
-                  "hours_at_review": 53.6,
-                  "voted_up": false,
-                  "date": "2026-07-25",
-                  "review_text": "I like the game and all but so much content blocked behind a paywall. All content probably costs over $100 + The game itself. If you got money to spare go ahead if not find a better medieval game.",
-                  "truncated": false,
-                  "minutes_at_review": 3218
-                },
-                {
-                  "recommendationid": "231233477",
-                  "hours_at_review": 97.5,
-                  "voted_up": true,
-                  "date": "2026-07-24",
-                  "review_text": "Easily one of my favorite games of all time. You get to set your own goals and can do almost anything in the medieval world. Only complaint is that DLC content changes the game quite a bit so you kinda need them to fully experience the game (like any Paradox game).",
-                  "truncated": false,
-                  "minutes_at_review": 5849
-                },
-                {
-                  "recommendationid": "230890648",
-                  "hours_at_review": 34.0,
-                  "voted_up": false,
-                  "date": "2026-07-20",
-                  "review_text": "the last time I played the sims 4, I saw they had millions of DLC and added cosmetic items for really egregious prices. Now that they're adopting this whole medieval aesthetic, letting you play the sims across a map instead of just your house like this, it's gotten even more predatory with the DLC and the prices. I can't believe companies think gamers want this, and I'm more disappointed by all the people leaving positive reviews. Don't pay for DLC. Paradox, Do better",
-                  "truncated": false,
-                  "minutes_at_review": 2037
-                },
-                {
-                  "recommendationid": "226767016",
-                  "hours_at_review": 20.3,
-                  "voted_up": false,
-                  "date": "2026-05-30",
-                  "review_text": "Bought this game a while ago, came back to realize I'd have to pay 200€ to access the full experience due to Paradox's DLC policy. An otherwise nice game ruined by greed",
-                  "truncated": false,
-                  "minutes_at_review": 1220
+                  "date": "2026-11-21",
+                  "review_text": "While I have enjoyed some aspects of the new update. I can't support or recommend this game right now. DLC content used to be an option if you didn't want what was in it you didn't have to buy it but with this last update it was forced on everyone not just the players that bought the DLC. It has ruined the game for a lot of players and they have been voicing it on the forums but all I have been seeing from this community in these posts is \"GAME GOOD NOW Opinion overruled\" or \"it's not that complicated get over it\" it's not about if it's complicated or not it's that it wasn't an option for anyone. They should have added an option to disable this new content. It's a DLC. It shouldn't be forced on everyone. For some people the game they loved no longer exists and that's not a good business practice I can support. And the responses I'm seeing in the forms from this community is make me honestly hate it. They are voicing actual concerns and being met with disdain or ignorance, calling them dumb or lazy because they don't want to play with the new mechanics that everyone loves so much.",
+                  "truncated": false
                 }
               ]
             }
@@ -361,75 +653,8 @@
           "theme": "performance",
           "claims": [
             {
-              "claim_id": "mid-ab94c2",
-              "claim": "Reviewers note that the game takes a long time to load upon startup.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "232401808",
-                  "hours_at_review": 41.0,
-                  "voted_up": false,
-                  "date": "2026-08-09",
-                  "review_text": "bro my game take a while to load in is that normal or no???",
-                  "truncated": false,
-                  "minutes_at_review": 2462
-                },
-                {
-                  "recommendationid": "231063152",
-                  "hours_at_review": 53.5,
-                  "voted_up": false,
-                  "date": "2026-07-22",
-                  "review_text": "Simply can't play it. Game loads minutes upon trying to open, then crashes. Played it couple years back and didn't faced the same issue. deleted mods and past saves but still not working.",
-                  "truncated": false,
-                  "minutes_at_review": 3212
-                }
-              ]
-            },
-            {
-              "claim_id": "mid-2a4680",
-              "claim": "Reviewers report that the game suffers from crashes and startup failures.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 3
-              },
-              "citations": [
-                {
-                  "recommendationid": "232234666",
-                  "hours_at_review": 55.1,
-                  "voted_up": false,
-                  "date": "2026-08-07",
-                  "review_text": "works fine for months then just starts crashing til its unplayable for more than 10 mins",
-                  "truncated": false,
-                  "minutes_at_review": 3304
-                },
-                {
-                  "recommendationid": "231709868",
-                  "hours_at_review": 65.1,
-                  "voted_up": false,
-                  "date": "2026-07-31",
-                  "review_text": "Ever since the 2026 update, I cannot play the game. It fails to initialize.",
-                  "truncated": false,
-                  "minutes_at_review": 3906
-                },
-                {
-                  "recommendationid": "231063152",
-                  "hours_at_review": 53.5,
-                  "voted_up": false,
-                  "date": "2026-07-22",
-                  "review_text": "Simply can't play it. Game loads minutes upon trying to open, then crashes. Played it couple years back and didn't faced the same issue. deleted mods and past saves but still not working.",
-                  "truncated": false,
-                  "minutes_at_review": 3212
-                }
-              ]
-            },
-            {
-              "claim_id": "mid-ba449b",
-              "claim": "Reviewers mention that multiplayer sessions experience desynchronization issues and save file corruption.",
+              "claim_id": "mid-f51742",
+              "claim": "Reviewers note that the game experiences crashes during sessions.",
               "citation_verdict": "mixed",
               "citation_split": {
                 "positive": 1,
@@ -437,165 +662,64 @@
               },
               "citations": [
                 {
-                  "recommendationid": "232271982",
-                  "hours_at_review": 98.1,
-                  "voted_up": true,
-                  "date": "2026-08-07",
-                  "review_text": "Multiplayer desync is a nuisance, apart from that awesome game.",
-                  "truncated": false,
-                  "minutes_at_review": 5888
-                },
-                {
-                  "recommendationid": "232165726",
-                  "hours_at_review": 35.5,
+                  "recommendationid": "242681044",
+                  "hours_at_review": 41.5,
+                  "minutes_at_review": 2487,
                   "voted_up": false,
-                  "date": "2026-08-06",
-                  "review_text": "Crashed and corrupted the save file every time I played co op after about a 100 years",
-                  "truncated": false,
-                  "minutes_at_review": 2133
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "theme": "difficulty",
-          "claims": [
-            {
-              "claim_id": "mid-f1432e",
-              "claim": "Reviewers describe the game as difficult to learn, with complex mechanics that require time and external guides to understand.",
-              "citation_verdict": "mixed",
-              "citation_split": {
-                "positive": 3,
-                "negative": 3
-              },
-              "citations": [
-                {
-                  "recommendationid": "232442609",
-                  "hours_at_review": 51.6,
-                  "voted_up": false,
-                  "date": "2026-08-09",
-                  "review_text": "You know what...its very hard to pick up but its great. Essentially you get to learn the core mechanics and its quite a simple loop that is actually way easier then when you picked it up. I completed a campaign in 3 days. You play another one...another 3 days. it has a fair bit of replay ability but it is just redoing more of the same. I thought \"oh wait, I'll look at the DLC...jesus H christ they're charge how much for all that stuff with should have been added as free DLC? or maybe, MAYBE, at like £2-3.\n\nI want to give this game a good review but the sheer money grabbingness of it....no. The core game is completed really quickly and I'm so happy I waited 3 years later to pay £10 on a CD key 3rd party site. I'd be FURIOUS if I paid full price for this",
-                  "truncated": false,
-                  "minutes_at_review": 3096
+                  "date": "2026-11-29",
+                  "review_text": "I like the game but it's crashed on me at least 30 times and I just can't anymore... I submitted every crash report. I guess I'll be canceling my subscription unfortunately. Hope they fix it soon.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "231833183",
-                  "hours_at_review": 64.9,
+                  "recommendationid": "241938159",
+                  "hours_at_review": 92.0,
+                  "minutes_at_review": 5519,
                   "voted_up": true,
-                  "date": "2026-08-01",
-                  "review_text": "It takes a while to learn everything, but that gives a lot of options and things to explore.",
-                  "truncated": false,
-                  "minutes_at_review": 3896
-                },
-                {
-                  "recommendationid": "231360225",
-                  "hours_at_review": 25.9,
-                  "voted_up": true,
-                  "date": "2026-07-26",
-                  "review_text": "Very in-depth and nuanced strategy. You'll need to hit up the youtubes to learn how to play, but once you do, it's a compelling and in-depth strategy, one of the best of it's kind.",
-                  "truncated": false,
-                  "minutes_at_review": 1553
-                },
-                {
-                  "recommendationid": "231303948",
-                  "hours_at_review": 57.7,
-                  "voted_up": false,
-                  "date": "2026-07-25",
-                  "review_text": "if you like spend a ♥♥♥♥ tone of time trying to learn all of the rules this game as in play from start to finish; this is the game for you. the game isnt great about helping you manage the systems in play to win. youre going to loose a lot before you start understanding them and getting them to work for you",
-                  "truncated": false,
-                  "minutes_at_review": 3464
-                },
-                {
-                  "recommendationid": "230935186",
-                  "hours_at_review": 53.1,
-                  "voted_up": true,
-                  "date": "2026-07-20",
-                  "review_text": "It's fun time-passer and it's offers a different refreshing experince everytime. it's difficulty alone is actually a core not only gameplay wise. But also its core element, which helps the player grow and find a stratagy that fits the player due to varietes and choices it offers,\r\nThe only negative I see in this... is how intricate it can be, which may result in overwhelming the player. (still a very fun game)\r\n",
-                  "truncated": false,
-                  "minutes_at_review": 3185
-                },
-                {
-                  "recommendationid": "225718665",
-                  "hours_at_review": 28.2,
-                  "voted_up": false,
-                  "date": "2026-05-17",
-                  "review_text": "I've put around 30 hours into this game now and its fair to say, its not for me\r\n\r\nYou have to really be a fan of these style of games to enjoy it, but so far for me its been really difficult to understand the mechanics and gameplay loop, I've just been left feeling frustrated.\r\n\r\nThe obvious answer is \"get gud\" and that's fair, but if you don't have much time to invest in this game, you'll just end up feeling frustrated and tired.\r\n\r\n",
-                  "truncated": false,
-                  "minutes_at_review": 1691
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "theme": "content",
-          "claims": [
-            {
-              "claim_id": "mid-edbbed",
-              "claim": "Reviewers note that the game features community mods that add substantial new content and enhance the overall experience.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 5,
-                "negative": 0
-              },
-              "citations": [
-                {
-                  "recommendationid": "232499391",
-                  "hours_at_review": 51.4,
-                  "voted_up": true,
-                  "date": "2026-08-10",
-                  "review_text": "Extremely fun plus community mods",
-                  "truncated": false,
-                  "minutes_at_review": 3084
-                },
-                {
-                  "recommendationid": "232156529",
-                  "hours_at_review": 45.5,
-                  "voted_up": true,
-                  "date": "2026-08-06",
-                  "review_text": "This game is one of the best of its genre i aspecially like the mods inside of it its like a whole other game built into it",
-                  "truncated": false,
-                  "minutes_at_review": 2732
-                },
-                {
-                  "recommendationid": "231851965",
-                  "hours_at_review": 87.9,
-                  "voted_up": true,
-                  "date": "2026-08-01",
-                  "review_text": "Top 2 and it aint 2, i got like 300 hours on playstation but if you download here and are a fan of asoiaf make sure to get the agot mod. Only downside i can give is that you need a good pc to run it, even mine struggles sometimes so if you have a lower end pc or laptop then dont run any mods.",
-                  "truncated": false,
-                  "minutes_at_review": 5273
-                },
-                {
-                  "recommendationid": "231635836",
-                  "hours_at_review": 50.4,
-                  "voted_up": true,
-                  "date": "2026-07-30",
-                  "review_text": "Only bought the game to try the AGOT mod. Took a while to learn everything, but is SO much fun when you figure out the main mechanics.",
-                  "truncated": false,
-                  "minutes_at_review": 3025
-                },
-                {
-                  "recommendationid": "231382245",
-                  "hours_at_review": 65.5,
-                  "voted_up": true,
-                  "date": "2026-07-26",
-                  "review_text": "Fun, and customizable experience. I like the AGOT mod for living out my dragon dreams.",
-                  "truncated": false,
-                  "minutes_at_review": 3930
+                  "date": "2026-11-26",
+                  "review_text": "Overall, a deep and rich title. \n\nYet another strategy sim on Steam! This one is good. There is a lot of reading involved, but it's worth it. Survive as your dynasty until 1453 and you win. \n\nI played it during the free weekend of November 19-23rd, 2026. At first, I was experiencing a massive amount of freezing and/or crashing. Then, after lowering my settings, I finally was able to sustain a good session of gameplay and really sink my teeth into this one. I only wish Sub-Saharan Africa was available to play as.",
+                  "truncated": false
                 }
               ]
             }
           ]
         }
       ],
+      "single_points": [
+        {
+          "point_id": "one-df9b520b",
+          "text": "One reviewer says a free update introduced mechanics that make the game overly complex.",
+          "theme": "difficulty",
+          "citation": {
+            "recommendationid": "242414124",
+            "hours_at_review": 32.3,
+            "minutes_at_review": 1939,
+            "voted_up": false,
+            "date": "2026-11-28",
+            "review_text": "I bought this game on the 15th of November. I PAID GTA VI MONEY FOR IT. 2 days later they release a free update that stops letting me enjoy the game, as the mechanics make it overly complex.\r\n\r\nNot only is it that Paradox is milking its users with constant DLCs that seem nowadays to mostly ruin an already good game, but they also seek to make every game feel  like Europa Universalis.\r\n\r\nI want to play CK3, not EUIV / EUV.  Stop ruining my experience. I shouldn't have to play on older versions of the game just to enjoy the game's pure essence.",
+            "truncated": false
+          }
+        },
+        {
+          "point_id": "one-36ca2404",
+          "text": "One reviewer says new updates always kill their saves.",
+          "theme": "performance",
+          "citation": {
+            "recommendationid": "242651372",
+            "hours_at_review": 53.5,
+            "minutes_at_review": 3213,
+            "voted_up": true,
+            "date": "2026-11-29",
+            "review_text": "Fun. But please dont always kill my safes with new updates. It gets fixed very fast, but it is a bit frustrating.",
+            "truncated": false
+          }
+        }
+      ],
       "sourcing": {
         "level": "baseline",
         "triggers": [],
-        "cited_reviews": 26,
-        "cited_recommend": 14,
-        "divergence_p": 6.92e-05,
+        "cited_reviews": 6,
+        "cited_recommend": 3,
+        "divergence_p": 0.0716,
         "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
       }
     },
@@ -603,164 +727,50 @@
       "bucket": "veteran",
       "label": "100h+",
       "hours_range": "over 100 hours",
-      "pool_n": 688,
-      "pct_positive": 87.1,
+      "pool_n": 823,
+      "pct_positive": 80.1,
       "muted": false,
       "n_note": null,
-      "summary": "Veterans encounter severe learning barriers, artificial intelligence issues during wars, and recurring crashes.",
+      "summary": "Longtime players cite overly complicated reworks and optimization issues tied to recent updates.",
       "themes": [
         {
           "theme": "difficulty",
           "claims": [
             {
-              "claim_id": "vet-06b32b",
-              "claim": "Reviewers note that ally and enemy AI behave poorly during wars, such as allies standing idly by during sieges.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 1,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "232523070",
-                  "hours_at_review": 322.8,
-                  "voted_up": true,
-                  "date": "2026-08-10",
-                  "review_text": "After 300+ hours in Crusader Kings III, I've realized this isn't really a strategy game. It's a medieval family disaster simulator.\n\nYou start a campaign with a simple plan. Maybe you want to unite Ireland, rebuild the Roman Empire or just create a powerful dynasty. Then 30 years later your wife is cheating on you with your brother, your heir is an alcoholic with 4 different diseases, half your kingdom has joined a faction against you, and the Pope hates you because you accidentally slept with your cousin.\n\nAnd somehow it's one of the best strategy games I've ever played.\n\nThe amount of freedom CK3 gives you is insane. You can play as a tiny count with basically nothing and slowly build your family into one of the most powerful dynasties in the world. Or you can start as an emperor and watch everything your family built collapse within one generation because your character died at the worst possible time.\n\nThat's probably what makes the game so good. Losing can genuinely be more entertaining than winning.\n\nAfter 300 hours I'm still discovering mechanics, events and completely ridiculous situations I've never seen before. Every campaign creates its own story, and even when I start with the exact same character, somehow everything goes completely differently.\n\nThe game definitely isn't perfect though. The AI sometimes makes decisions that make absolutely no sense, wars can be frustrating, succession will ruin your life until you understand it, and buying all the DLC isn't exactly cheap.\n\nBut once CK3 actually clicks, it's dangerously addictive.\n\nYou tell yourself you're just going to finish one war before going to bed. Then your ruler dies, so obviously you have to sort out the succession. Then your brother starts a rebellion. Then the Byzantines declare war on you. Then you notice it's 4 AM.\n\n300+ hours and I still have absolutely no idea what I'm doing half the time.\n\n10/10, would execute my brother for trying to steal my kingdom again.",
-                  "truncated": false,
-                  "minutes_at_review": 19365
-                },
-                {
-                  "recommendationid": "232200146",
-                  "hours_at_review": 1309.4,
-                  "voted_up": false,
-                  "date": "2026-08-06",
-                  "review_text": "Suggest for role playing mostly and not combat focus.  Combat mechanics are inconsistent.  Enemy and Ally AI is really bad especially for large battels (crusade, holy war).  Great potential and fun parts but poor implementation of combat.  Sad given it is medieval RP and combat sim.",
-                  "truncated": false,
-                  "minutes_at_review": 78565
-                },
-                {
-                  "recommendationid": "226513472",
-                  "hours_at_review": 953.3,
-                  "voted_up": false,
-                  "date": "2026-05-26",
-                  "review_text": "The game lacks basic things like getting ur allies to join u at a siege (they almost always stay idly by while ure spending 6 months on a siege that should really take like 2 months if ur allies werent useless) and yet they keep working on useless DLCs like abbasid fashion. Like who the hell wants that?",
-                  "truncated": false,
-                  "minutes_at_review": 57199
-                }
-              ]
-            },
-            {
-              "claim_id": "vet-1ef92b",
-              "claim": "Reviewers report that the learning curve is extremely steep and complex for new players.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 4,
-                "negative": 0
-              },
-              "citations": [
-                {
-                  "recommendationid": "232485171",
-                  "hours_at_review": 603.1,
-                  "voted_up": true,
-                  "date": "2026-08-10",
-                  "review_text": "This is a pretty solid game, LOTS of options for what you can do, and what countries you can form, and how. But after a point you hit a road bump in that you've done a lot of the stuff you can do. Of course the Mod Scene is huge, and is only going to get bigger. However for newer players, even people who have played CK 2, this game's learning curve is the size of a small mountain. If you can deal with that you'll get the hang of it eventually, and hopefully have a lot of fun.",
-                  "truncated": false,
-                  "minutes_at_review": 36185
-                },
-                {
-                  "recommendationid": "232430166",
-                  "hours_at_review": 164.0,
-                  "voted_up": true,
-                  "date": "2026-08-09",
-                  "review_text": "There is a learning curve and it will take time to get a hang of all the mechanics and minute details that can make or break your run BUT once that is done, there is so much you can do with the game,",
-                  "truncated": false,
-                  "minutes_at_review": 9842
-                },
-                {
-                  "recommendationid": "232202128",
-                  "hours_at_review": 111.3,
-                  "voted_up": true,
-                  "date": "2026-08-06",
-                  "review_text": "Lose HOURS playing this. You have to get over the steep learning curve first.",
-                  "truncated": false,
-                  "minutes_at_review": 6681
-                },
-                {
-                  "recommendationid": "226221835",
-                  "hours_at_review": 625.2,
-                  "voted_up": true,
-                  "date": "2026-05-23",
-                  "review_text": "Crusader Kings 3 is one of the most unique strategy games I’ve ever played. It stands out because it’s not just about winning wars, but about building a dynasty and telling your own story through generations.\n\nThe depth of the game is incredible. Every decision matters, from politics and alliances to marriages and betrayals. It creates situations that feel personal and unpredictable, which makes every playthrough different.\n\nWhat really makes the game fun is the role-playing aspect. You’re not just controlling a nation—you’re controlling characters with their own traits, goals, and flaws. That makes the experience feel more alive than most strategy games.\n\nThe learning curve can be a bit steep at first, but once you understand the systems, it becomes very rewarding. There’s always something new happening, and the game does a great job of keeping you engaged over long play sessions.\n\nOverall, Crusader Kings 3 is a fantastic strategy game with endless replay value. It’s perfect for players who enjoy deep systems and emergent storytelling. \n\nGameplay: 9/10 Great | Overall: 9/10 Great",
-                  "truncated": false,
-                  "minutes_at_review": 37513
-                }
-              ]
-            },
-            {
-              "claim_id": "vet-62d510",
-              "claim": "Reviewers describe the game's learning curve as steep and difficult for newer players.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 3,
-                "negative": 0
-              },
-              "citations": [
-                {
-                  "recommendationid": "232485171",
-                  "hours_at_review": 603.1,
-                  "voted_up": true,
-                  "date": "2026-08-10",
-                  "review_text": "This is a pretty solid game, LOTS of options for what you can do, and what countries you can form, and how. But after a point you hit a road bump in that you've done a lot of the stuff you can do. Of course the Mod Scene is huge, and is only going to get bigger. However for newer players, even people who have played CK 2, this game's learning curve is the size of a small mountain. If you can deal with that you'll get the hang of it eventually, and hopefully have a lot of fun.",
-                  "truncated": false,
-                  "minutes_at_review": 36185
-                },
-                {
-                  "recommendationid": "232202128",
-                  "hours_at_review": 111.3,
-                  "voted_up": true,
-                  "date": "2026-08-06",
-                  "review_text": "Lose HOURS playing this. You have to get over the steep learning curve first.",
-                  "truncated": false,
-                  "minutes_at_review": 6681
-                },
-                {
-                  "recommendationid": "226221835",
-                  "hours_at_review": 625.2,
-                  "voted_up": true,
-                  "date": "2026-05-23",
-                  "review_text": "Crusader Kings 3 is one of the most unique strategy games I’ve ever played. It stands out because it’s not just about winning wars, but about building a dynasty and telling your own story through generations.\n\nThe depth of the game is incredible. Every decision matters, from politics and alliances to marriages and betrayals. It creates situations that feel personal and unpredictable, which makes every playthrough different.\n\nWhat really makes the game fun is the role-playing aspect. You’re not just controlling a nation—you’re controlling characters with their own traits, goals, and flaws. That makes the experience feel more alive than most strategy games.\n\nThe learning curve can be a bit steep at first, but once you understand the systems, it becomes very rewarding. There’s always something new happening, and the game does a great job of keeping you engaged over long play sessions.\n\nOverall, Crusader Kings 3 is a fantastic strategy game with endless replay value. It’s perfect for players who enjoy deep systems and emergent storytelling. \n\nGameplay: 9/10 Great | Overall: 9/10 Great",
-                  "truncated": false,
-                  "minutes_at_review": 37513
-                }
-              ]
-            },
-            {
-              "claim_id": "vet-fced81",
-              "claim": "Reviewers point out that setting certain game rules, such as accepting same-sex marriage, disables achievements unless modified.",
+              "claim_id": "vet-63a4d3",
+              "claim": "Reviewers report that recent economic and building system reworks are overly complicated and destroy the fun of the game.",
               "citation_verdict": "negative",
               "citation_split": {
                 "positive": 0,
-                "negative": 2
+                "negative": 4
               },
               "citations": [
                 {
-                  "recommendationid": "232151678",
-                  "hours_at_review": 271.9,
+                  "recommendationid": "242775153",
+                  "hours_at_review": 1091.7,
+                  "minutes_at_review": 65502,
                   "voted_up": false,
-                  "date": "2026-08-05",
-                  "review_text": "I have spent so many hours on this game over the years. Would I do it again? Probably not. The roleplay is fun and immersive for a while, but then gets repetitive unless you add in mods. Also, this game is terrible for charging for add-ons. Why cant games just release in one big chunk nowadays like Cyberpunk or BG3? I'm even ok with one or two quality and substantial expansions, but its just a constant trickle of $4.99 or $15.99 expansion packs that really don't add a lot to the overall game. I am tired of being nickel and dimed for a complete game experience. Oh, and one petty thing that makes me rate them badly, they turn off achievements if you set same-sex marriage as accepted in the game as well. Give us a break.",
-                  "truncated": false,
-                  "minutes_at_review": 16314
+                  "date": "2026-11-30",
+                  "review_text": "Do not change the base game with your shite updates.  If i wanted these lame ass concepts and changes to the game i would buy your overpriced skins with some changes to this spreadsheet of a game we all love.  I do not buy them, so don't make their changes in the base game.  \r\n\r\nI uninstalled it and i really enjoyed playing the game it was and that i bought.  This new crap awhile ago with the religion was horrible, then this economic abomination of a game sequence destroyed all the remaining fun for me, so a but uck you to all the managers from top to bottom at shite paradox.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "225643777",
-                  "hours_at_review": 237.1,
+                  "recommendationid": "242613556",
+                  "hours_at_review": 724.3,
+                  "minutes_at_review": 43458,
                   "voted_up": false,
-                  "date": "2026-05-16",
-                  "review_text": "I really, really wanted to like this game. Give it a fair shot. Experience what it has to offer. But, after spending 200 hours on giving it a chance, I don't think I've had a single consistently positive experience. This is a game for masochists who like to pretend their content has a noteworthy level of historical accuracy. Everything about the game seems designed to make you suffer, from the combat mechanics being obtuse enough that not even the in-game \"imminent battle\" predictions know what's going on reliably, to the cultural features not actually telling you any real details about what they do, to the absurd difficulty of just becoming a feudal government, to the fact that half the game's rules options disable achievements unless you circumvent that pain point with a mod.... pick literally any goal. The game will always, within the span of around three or four generations, find a way to make you feel bad about having tried to do whatever it is you started it up for.\n\nI bought this game for $17 on sale and I still feel kind of ripped off. Also, there's a ton of functionality that just... isn't there, unless you shell out over $200 for all the 'content' DLCs. Do not, under any circumstances, buy any of this nonsense at full price.",
-                  "truncated": false,
-                  "minutes_at_review": 14224
+                  "date": "2026-11-29",
+                  "review_text": "This used to be one of my favorite games but the most recent update (1.21, Silk & Silver) totally destroyed any enjoyment I had in the game.  If you like managing the supply and demand of dozens of trade goods and constructing buildings then maybe you'd like it.  But as for me, I find it aggressively not fun.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "242429677",
+                  "hours_at_review": 1473.1,
+                  "minutes_at_review": 88385,
+                  "voted_up": false,
+                  "date": "2026-11-28",
+                  "review_text": "The latest update has just made the building system so complicated and difficult to follow it has just killed all enjoyment I had playing the game. May have to roll back to a previous version that I enjoyed playing.",
+                  "truncated": false
                 }
               ]
             }
@@ -770,40 +780,31 @@
           "theme": "monetization",
           "claims": [
             {
-              "claim_id": "vet-bb0d47",
-              "claim": "Reviewers note that the game features a subscription option for accessing downloadable content.",
-              "citation_verdict": "negative",
+              "claim_id": "vet-520de5",
+              "claim": "Reviewers state that major gameplay mechanics and features are locked behind expensive DLC paywalls.",
+              "citation_verdict": "mixed",
               "citation_split": {
-                "positive": 1,
+                "positive": 3,
                 "negative": 2
               },
               "citations": [
                 {
-                  "recommendationid": "232655638",
-                  "hours_at_review": 548.1,
+                  "recommendationid": "242650758",
+                  "hours_at_review": 813.5,
+                  "minutes_at_review": 48812,
                   "voted_up": false,
-                  "date": "2026-08-12",
-                  "review_text": "Avoid all Paradox games at all costs. A once proud and amazing studio is gone, and in its place are broken games, and endless over priced DLC products that only change the game incrementally. They update policy gives you a third of new DLC's, but without any way of actually manipulating the new mechanics unless you pay for the whole thing. You might say, 'then don't download the updates', to which I will point out that all bug fixes are handled in these updates, and updates are tied to mods, so if you don't update the game nothing gets fixed and the mods break. Either way, you update the game and the publisher makes the game worse, you don't update and the game slowly loses functionality, your choice.",
-                  "truncated": false,
-                  "minutes_at_review": 32884
+                  "date": "2026-11-29",
+                  "review_text": "I have hundreds of ours in this game. It truly ticks all of the boxes for me as a gamer. UNTIL now... I love that they offer expansions and DLC to expand the game. However, they are now adding intricate pieces to the base game that should just be part of the DLC. It makes the thing that I already bought no longer enjoyable to play. --- for instance you're now required to manage the consequences of an elaborate commercial economy, while many of the most interesting ways to actively participate in that economy require another purchase.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "232379928",
-                  "hours_at_review": 154.7,
+                  "recommendationid": "242292177",
+                  "hours_at_review": 975.3,
+                  "minutes_at_review": 58520,
                   "voted_up": true,
-                  "date": "2026-08-08",
-                  "review_text": "If you're looking for a well-balanced medieval strategy game where you have to secure both your dynasty and your kingdom, go play Medieval II: Total War. You will not find that game here. \n\nThis game, first and foremost, is a story generator. The goal of Crusader Kings 3 is to make memorable experiences through emergent gameplay and player meddling. The game is designed around playing different characters, dynasties and kingdoms to create whatever scenario you can imagine. If you try to play it as a serious strategy game, you will likely become disappointed by how easy it is, only to become frustrated when you're suddenly invaded by 100k army. The poor balance sucks for a serious strategy experience, but it is excellent when you're able to change characters mid-game. \n\nAnother major problem is the DLC. I would not suggest getting this game without dlc. There is a monthly subscription to get all the dlc but I can understand some people's apprehensions to this.  My strongest recommendation is to get tours and tournaments, roads to power, and all under heaven before you play the game. \n\nHonestly, I would suggest this game to people who have played the likes of Worldbox or Dwarf Fortress. CK3 shines when you aren't trying to beat the game",
-                  "truncated": false,
-                  "minutes_at_review": 9280
-                },
-                {
-                  "recommendationid": "225409543",
-                  "hours_at_review": 105.8,
-                  "voted_up": false,
-                  "date": "2026-05-13",
-                  "review_text": "Good game but paradox doesnt want regular customers, they only want paypigs and whales since literally no one else is willing to spend €30 for a couple of buttons and modifiers. Take a break for a while and you now have to spend the price of a triple A game just to catch up. Or you can spend €10 a month to own nothing (and be happy!). But you don't understand, they need to charge you a small fortune so that they can continue providing free updated to the poor and huddled masses ;(((((((((((((( even though they routinely get blown out of the water by modders who make things for free but oh well.\n\nIll change my review to positive once i become a shareholder",
-                  "truncated": false,
-                  "minutes_at_review": 6346
+                  "date": "2026-11-28",
+                  "review_text": "I have played this game for many an hour now. \nI have no doubt that Crusader Kings III is one of the most enjoyable and interactive games I've ever played. You can immerse yourself as any ruling figure in the Old World with various different governmental systems (Theocracy, Merchant Republic, Clan etc) or a custom character with your own style and flair. \n\nIf you want a game which you can sink days into, this is it right here.\n\nUpside:\nGreat artistic direction.  Artwork and Design is intuitive, easy to learn and manage.\n\nRuns well on mid-range hardware even at more complex stages and playthroughs.\n\nMassive variety of characters to choose from and playstyles + roleplay freedom.\n\nDownsides:\nDLC paywalls: like all businesses, Paradox needs money, and they don't let you forget it. Major gameplay mechanics and decisions are locked behind DLC and Chapter updates. my recommendation? Try the monthly subscription first if you want to see what the game has to offer, then buy the DLC at discounted rates if possible.\n\nIncreasing UI clutter: As new updates come out, major overhauls change the way the game looks and feels, so playing on the latest version without having a good grasp on the core gameplay mechanics and loop might feel a bit overwhelming and confusing for less experienced players. My recommendation? Start on an older version and take the time to do the tutorial where you have less obligations during your introduction.\n\nOther than that though, this game really does stand out in the 4x Strategy scene, definitely worth buying or keeping on the Wishlist.\n\nThanks and hope to see you out there!\n\n\n\n",
+                  "truncated": false
                 }
               ]
             }
@@ -813,65 +814,67 @@
           "theme": "performance",
           "claims": [
             {
-              "claim_id": "vet-17f5e5",
-              "claim": "Reviewers report encountering crashes during gameplay.",
-              "citation_verdict": "positive",
+              "claim_id": "vet-ad6fee",
+              "claim": "Reviewers complain that recent updates and DLCs have worsened game optimization, leading to slower game speed and increased crashes.",
+              "citation_verdict": "negative",
               "citation_split": {
-                "positive": 2,
-                "negative": 1
+                "positive": 0,
+                "negative": 2
               },
               "citations": [
                 {
-                  "recommendationid": "232540581",
-                  "hours_at_review": 214.1,
-                  "voted_up": true,
-                  "date": "2026-08-10",
-                  "review_text": "This is one of my favorite games. It provides an interesting (but sometimes frustrating) experience as you try to expand your realm. I have played over 200 hours and still feel like I learn something new every time. I play on both PC and Mac. I will say the Mac experience has a few more bugs and can lead to frequent crashes at points. For instance 20ish hours into a game (not in one sitting), all of the sudden entering the Court will crash the game every time. Overall probably one of my favorite games.",
-                  "truncated": false,
-                  "minutes_at_review": 12845
-                },
-                {
-                  "recommendationid": "232455321",
-                  "hours_at_review": 112.6,
+                  "recommendationid": "242526494",
+                  "hours_at_review": 1022.2,
+                  "minutes_at_review": 61335,
                   "voted_up": false,
-                  "date": "2026-08-09",
-                  "review_text": "It's a very fun game, but it crashes so often that it's basically unplayable. Followed all kinds of guides online for how to get it to stop crashing, but it keeps crashing no matter what I do.",
-                  "truncated": false,
-                  "minutes_at_review": 6757
+                  "date": "2026-11-29",
+                  "review_text": "I have been a Paradox game enjoyer for a long time and have thousands of hours across all of their games. CK3 WAS among one of my favourites but the new DLC has been a little bit of a poorly optimized mess. I don't mind the changes with the resources and trade but it has left the game unplayable for me. I have an older rig that used to have no problem playing this game however with the latest update I get maybe 5-10 years ingame and the speed slows to a snails pace. They need to reoptimize the game to allow those with older PCs to enjoy the game as they did previously.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "232145536",
-                  "hours_at_review": 126.5,
-                  "voted_up": true,
-                  "date": "2026-08-05",
-                  "review_text": "One of my all-time favourite games, even though I have issues with it crashing all the tiome.",
-                  "truncated": false,
-                  "minutes_at_review": 7587
+                  "recommendationid": "242302688",
+                  "hours_at_review": 1043.1,
+                  "minutes_at_review": 62585,
+                  "voted_up": false,
+                  "date": "2026-11-28",
+                  "review_text": "This game's optimization has been getting worse, and it crashes more often since Roads to Power was released.",
+                  "truncated": false
                 }
               ]
             }
           ]
         }
       ],
+      "single_points": [
+        {
+          "point_id": "one-141c6cec",
+          "text": "One reviewer describes the recent update as really jarring, forcing them to restart from zero.",
+          "theme": "content",
+          "citation": {
+            "recommendationid": "242797908",
+            "hours_at_review": 316.8,
+            "minutes_at_review": 19006,
+            "voted_up": false,
+            "date": "2026-11-30",
+            "review_text": "Why did you ruin my campaign? I have so little time to play... The recent update is really jarring, basically had to restart from zero.",
+            "truncated": false
+          }
+        }
+      ],
       "sourcing": {
         "level": "baseline",
         "triggers": [],
-        "cited_reviews": 15,
-        "cited_recommend": 8,
-        "divergence_p": 0.00148,
+        "cited_reviews": 7,
+        "cited_recommend": 1,
+        "divergence_p": 0.000361,
         "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
       }
     }
   ],
   "footer": {
-    "pool_n": 1238,
-    "steam_total_reviews": 68348,
-    "cohort_count": 3,
+    "pool_n": 1200,
+    "steam_total_reviews": 70172,
+    "cohort_count": 4,
     "basis": "pre-quota pool swept at ingestion (a sample of Steam, not a census)"
-  },
-  "art": {
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158310/8a7e814d13f8e73c0d40471f585ece908f9be282/header.jpg?t=1785862913",
-    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158310/969346b7534d84360e80d8997c3f58636140893f/capsule_231x87.jpg?t=1785862913",
-    "grid": "https://cdn2.steamgriddb.com/grid/44f7c4c0aa53f6dcd25571253c153746.png"
   }
 }

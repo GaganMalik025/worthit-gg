@@ -1,51 +1,62 @@
 {
   "appid": "1237950",
   "game_name": "STAR WARS™ Battlefront™ II",
-  "generated_at": "2026-08-13T09:31:13Z",
+  "generated_at": "2026-12-01T05:05:24Z",
+  "claims_verified": true,
+  "art": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1237950/header.jpg?t=1777393714",
+    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1237950/capsule_231x87.jpg?t=1777393714",
+    "grid": "https://cdn2.steamgriddb.com/grid/2ca41752ccf4dbdb76d8fe88c488fd44.png"
+  },
   "model": {
     "extraction": "gemini-3.5-flash-lite",
     "synthesis": "gemini-3.5-flash-lite"
   },
+  "cost": {
+    "model_calls": 15,
+    "basis": "gemini requests charged to this appid on this quota day, on the machine that generated it. equals this run's cost on a fresh CI runner; a same-day regeneration on a dev machine accumulates. pipeline diagnostic - never rendered."
+  },
   "verdict": {
-    "word": "Buy",
-    "tagline": "Massive multiplayer battles overshadowed by technical friction.",
+    "word": "Wait",
+    "tagline": "Stunning galactic battles hindered by cheaters and mandatory launchers.",
     "for_you_if": [
-      "you want large scale multiplayer battles",
-      "you enjoy classic sci fi combat"
+      "you want cooperative play against computer-controlled bots",
+      "you enjoy engaging lightsaber dueling mechanics",
+      "you love authentic Star Wars visual presentation"
     ],
     "not_for_you_if": [
-      "you will not install a third party launcher",
-      "you want active developer support",
-      "you dislike encountering cheaters in matches"
+      "you will not install the mandatory EA launcher",
+      "you cannot tolerate cheaters and hackers in multiplayer",
+      "you need reliable progression without inventory bugs"
     ]
   },
   "split_bar": [
     {
       "bucket": "refund_window",
       "label": "<2h refund window",
-      "pool_n": 46,
-      "pct_positive": 47.8,
+      "pool_n": 49,
+      "pct_positive": 53.1,
       "muted": false
     },
     {
       "bucket": "early",
       "label": "2-20h",
-      "pool_n": 612,
-      "pct_positive": 92.8,
+      "pool_n": 566,
+      "pct_positive": 86.2,
       "muted": false
     },
     {
       "bucket": "mid",
       "label": "20-100h",
-      "pool_n": 438,
-      "pct_positive": 91.3,
+      "pool_n": 421,
+      "pct_positive": 88.1,
       "muted": false
     },
     {
       "bucket": "veteran",
       "label": "100h+",
-      "pool_n": 131,
-      "pct_positive": 85.5,
+      "pool_n": 164,
+      "pct_positive": 91.5,
       "muted": false
     }
   ],
@@ -54,50 +65,45 @@
       "flag_id": "cohort_divergence",
       "type": "segmentation",
       "direction": null,
-      "shape": "rise_then_fall",
-      "sentence": "Sentiment starts lower during the initial hours before rising as players engage with core gameplay.",
+      "shape": "monotonic_increase",
+      "sentence": "Review positivity increases steadily the longer players spend with the game.",
       "evidence": {
         "sequence": [
           {
             "cohort": "refund_window",
             "label": "under 2 hours",
-            "pct_positive": 47.8,
-            "pool_n": 46
+            "pct_positive": 53.1,
+            "pool_n": 49
           },
           {
             "cohort": "early",
             "label": "2-20 hours",
-            "pct_positive": 92.8,
-            "pool_n": 612
+            "pct_positive": 86.2,
+            "pool_n": 566
           },
           {
             "cohort": "mid",
             "label": "20-100 hours",
-            "pct_positive": 91.3,
-            "pool_n": 438
+            "pct_positive": 88.1,
+            "pool_n": 421
           },
           {
             "cohort": "veteran",
             "label": "over 100 hours",
-            "pct_positive": 85.5,
-            "pool_n": 131
+            "pct_positive": 91.5,
+            "pool_n": 164
           }
         ],
-        "shape": "rise_then_fall",
+        "shape": "monotonic_increase",
         "low_cohort": "refund_window",
         "low_cohort_label": "under 2 hours",
-        "low_pct_positive": 47.8,
-        "low_pool_n": 46,
-        "high_cohort": "early",
-        "high_cohort_label": "2-20 hours",
-        "high_pct_positive": 92.8,
-        "high_pool_n": 612,
-        "gap_pts": 45.0,
-        "peak_cohort": "early",
-        "peak_pct_positive": 92.8,
-        "post_peak_low_cohort": "veteran",
-        "post_peak_low_pct_positive": 85.5,
-        "drop_after_peak_pts": 7.3
+        "low_pct_positive": 53.1,
+        "low_pool_n": 49,
+        "high_cohort": "veteran",
+        "high_cohort_label": "over 100 hours",
+        "high_pct_positive": 91.5,
+        "high_pool_n": 164,
+        "gap_pts": 38.4
       }
     }
   ],
@@ -106,157 +112,47 @@
       "bucket": "refund_window",
       "label": "<2h refund window",
       "hours_range": "under 2 hours",
-      "pool_n": 46,
-      "pct_positive": 47.8,
+      "pool_n": 49,
+      "pct_positive": 53.1,
       "muted": false,
       "n_note": null,
-      "summary": "Early players face technical bugs, launcher issues, and cheaters right away.",
+      "summary": "Early players struggle with account linking errors, launch crashes, and multiplayer cheaters.",
       "themes": [
         {
           "theme": "performance",
           "claims": [
             {
-              "claim_id": "ref-bf53c9",
-              "claim": "Reviewers report that the multiplayer mode is heavily populated with hackers and cheaters.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 1,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "232612639",
-                  "hours_at_review": 1.1,
-                  "voted_up": false,
-                  "date": "2026-08-11",
-                  "review_text": "Hackers in every single match I play. Would be great if it wasn't for that.",
-                  "truncated": false,
-                  "minutes_at_review": 68
-                },
-                {
-                  "recommendationid": "229325422",
-                  "hours_at_review": 1.0,
-                  "voted_up": true,
-                  "date": "2026-07-01",
-                  "review_text": "I would recommend grabbing battlefront 2 to anyone browsing over this the games almost always on sale you don’t need anything powerful to run the game it always looks great and is still up to par with most modern multiplayer games there is a chance of hackers on regular servers though so I highly recommend downloading kyber v2 \nA modded client that adds 100+ characters and weapons and skins and most importantly a working anti cheat.",
-                  "truncated": false,
-                  "minutes_at_review": 58
-                },
-                {
-                  "recommendationid": "228012521",
-                  "hours_at_review": 0.8,
-                  "voted_up": false,
-                  "date": "2026-06-15",
-                  "review_text": "Would be an awesome game but EA just officially abandoned it. \n\nNow it is full of with hackers, bugs and cheaters. My PC got attacked and my Steam profile infested thanks to this ♥♥♥♥. \nOh and the multiplayer is practically dead. \n\nDO NOT BUY IT EVEN ON 90% SALE!",
-                  "truncated": false,
-                  "minutes_at_review": 50
-                }
-              ]
-            },
-            {
-              "claim_id": "ref-727908",
-              "claim": "Reviewers describe encountering hackers and cheaters in multiplayer matches.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 1,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "232612639",
-                  "hours_at_review": 1.1,
-                  "voted_up": false,
-                  "date": "2026-08-11",
-                  "review_text": "Hackers in every single match I play. Would be great if it wasn't for that.",
-                  "truncated": false,
-                  "minutes_at_review": 68
-                },
-                {
-                  "recommendationid": "229325422",
-                  "hours_at_review": 1.0,
-                  "voted_up": true,
-                  "date": "2026-07-01",
-                  "review_text": "I would recommend grabbing battlefront 2 to anyone browsing over this the games almost always on sale you don’t need anything powerful to run the game it always looks great and is still up to par with most modern multiplayer games there is a chance of hackers on regular servers though so I highly recommend downloading kyber v2 \nA modded client that adds 100+ characters and weapons and skins and most importantly a working anti cheat.",
-                  "truncated": false,
-                  "minutes_at_review": 58
-                },
-                {
-                  "recommendationid": "228012521",
-                  "hours_at_review": 0.8,
-                  "voted_up": false,
-                  "date": "2026-06-15",
-                  "review_text": "Would be an awesome game but EA just officially abandoned it. \n\nNow it is full of with hackers, bugs and cheaters. My PC got attacked and my Steam profile infested thanks to this ♥♥♥♥. \nOh and the multiplayer is practically dead. \n\nDO NOT BUY IT EVEN ON 90% SALE!",
-                  "truncated": false,
-                  "minutes_at_review": 50
-                }
-              ]
-            },
-            {
-              "claim_id": "ref-c09c14",
-              "claim": "Reviewers report a bug where the camera or mouselook gets locked during gameplay.",
+              "claim_id": "ref-e288e1",
+              "claim": "Reviewers report encountering cheaters in multiplayer matches, describing players taking no damage or walking in the air.",
               "citation_verdict": "negative",
               "citation_split": {
                 "positive": 0,
-                "negative": 2
+                "negative": 3
               },
               "citations": [
                 {
-                  "recommendationid": "232148011",
-                  "hours_at_review": 0.9,
+                  "recommendationid": "236948826",
+                  "hours_at_review": 1.4,
+                  "minutes_at_review": 84,
                   "voted_up": false,
-                  "date": "2026-08-05",
-                  "review_text": "I think it's a good game per se, but there is an unfixable bug that makes your camera lock and it keeps happening every few minutes. Absolutely unplayable garbage thanks to this.",
-                  "truncated": false,
-                  "minutes_at_review": 54
+                  "date": "2026-10-05",
+                  "review_text": "A lot of people on the game is cheating the game. It is some people in the game that are taking no damage when I shoot at them. And some people who are cheating the game while they walked in the air where they shouldn't be able to. I have played two matches and everyone would cheat",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "228616336",
-                  "hours_at_review": 0.4,
+                  "recommendationid": "236835134",
+                  "hours_at_review": 0.7,
+                  "minutes_at_review": 43,
                   "voted_up": false,
-                  "date": "2026-06-23",
-                  "review_text": "Mouselook gets stuck too often.  Was a fun 5 minutes!  Well, 30 minutes if you count the time it takes to join a match.",
-                  "truncated": false,
-                  "minutes_at_review": 22
+                  "date": "2026-10-04",
+                  "review_text": "Cheater situation is horrible and I'm tired of getting teleported to the same location and blown up every 5 seconds",
+                  "truncated": false
                 }
               ]
             },
             {
-              "claim_id": "ref-be5370",
-              "claim": "Reviewers report that the game automatically enables HDR, causing display or hardware issues.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "231180978",
-                  "hours_at_review": 0.1,
-                  "voted_up": false,
-                  "date": "2026-07-24",
-                  "review_text": "Auto Enables HDR causing my PC to have a Seizure. I do genuinely want to play this game but Due to that factor it makes me hate my life. You might just have a better time with this on the steam machine than on an actual PC. This was a very thoughtful gift but sadly I can't really use it.",
-                  "truncated": false,
-                  "minutes_at_review": 5
-                },
-                {
-                  "recommendationid": "229795815",
-                  "hours_at_review": 0.2,
-                  "voted_up": false,
-                  "date": "2026-07-06",
-                  "review_text": "This damn game caused problems with my computer's drivers. It's a terrible game. Don't buy it.",
-                  "truncated": false,
-                  "minutes_at_review": 13
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "theme": "difficulty",
-          "claims": [
-            {
-              "claim_id": "ref-eba4a4",
-              "claim": "Reviewers complain about a lack of native controller support or issues with controllers requiring excessive force to run.",
+              "claim_id": "ref-b7e60d",
+              "claim": "Reviewers experience launch failures and crashes during video transitions and campaign missions.",
               "citation_verdict": "negative",
               "citation_split": {
                 "positive": 1,
@@ -264,89 +160,31 @@
               },
               "citations": [
                 {
-                  "recommendationid": "232698684",
+                  "recommendationid": "234616722",
+                  "hours_at_review": 0.6,
+                  "minutes_at_review": 35,
+                  "voted_up": false,
+                  "date": "2026-09-06",
+                  "review_text": "This game is unstable garbage. Trying to play the campaign, it would crash on every video transition, and frequently in the middle of a mission requiring frequent reloading from checkpoints. EA just ripping people off at this point.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "234488175",
                   "hours_at_review": 1.9,
+                  "minutes_at_review": 111,
                   "voted_up": false,
-                  "date": "2026-08-13",
-                  "review_text": "The game is pretty good. However, hero's vs villiains is an absolute sweat fest.\n\nAnd if you're on controller, you gotta kinda press down, hard on the controller joy-stick to run. It's annoying as hell.\nAnother problem i find in this game is that there isn't a lot of people playing this game anymore. so the queue times can be long in multiplayer, on some game modes.\nYou also gotta grind a lot for unlocking special ability's for characters too.",
-                  "truncated": false,
-                  "minutes_at_review": 116
+                  "date": "2026-09-04",
+                  "review_text": "honestly, i love playing this game... but it decided for what ever reason to just stop launching, not only on Steam, but on EA's garbage app as well. nothing i have been told to do has fixed the issue. the game has become self aware, and simply doesnt want to be played.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "229480304",
-                  "hours_at_review": 1.2,
-                  "voted_up": true,
-                  "date": "2026-07-03",
-                  "review_text": "my favourite game of all time but when i switched from console to pc, having no cross progression was pretty bad and also no native controller support. But talking about the game itself its incredible and i would love to see the playerbase bloom.",
-                  "truncated": false,
-                  "minutes_at_review": 70
-                },
-                {
-                  "recommendationid": "228995117",
+                  "recommendationid": "233412713",
                   "hours_at_review": 0.2,
-                  "voted_up": false,
-                  "date": "2026-06-27",
-                  "review_text": "I just downloaded this game and was very excited to get into it. However; the first thing that comes up is my controller is not supported by this game. I'm yet again disappointed with EA. It's not fair for people to purchase a game and then not have the company actually put in the time to fix the problems. Last game I will purchase from EA.  It was a waste of time and money.",
-                  "truncated": false,
-                  "minutes_at_review": 14
-                }
-              ]
-            },
-            {
-              "claim_id": "ref-888114",
-              "claim": "Reviewers note that new players face a heavy grind to unlock character abilities and must contend with long-time players who have superior cards.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "232698684",
-                  "hours_at_review": 1.9,
-                  "voted_up": false,
-                  "date": "2026-08-13",
-                  "review_text": "The game is pretty good. However, hero's vs villiains is an absolute sweat fest.\n\nAnd if you're on controller, you gotta kinda press down, hard on the controller joy-stick to run. It's annoying as hell.\nAnother problem i find in this game is that there isn't a lot of people playing this game anymore. so the queue times can be long in multiplayer, on some game modes.\nYou also gotta grind a lot for unlocking special ability's for characters too.",
-                  "truncated": false,
-                  "minutes_at_review": 116
-                },
-                {
-                  "recommendationid": "229731406",
-                  "hours_at_review": 0.3,
-                  "voted_up": false,
-                  "date": "2026-07-06",
-                  "review_text": "Objectively, this is one of the worst star wars games in history for multiplayer.\n\nThe main issues are lack of ranked play, and long-time players having what essentially boil down to cheat cards.  You're not playing the same game as the long-time players.  This goes back to the game's history as a loot box game.\n\nThis could have been a fantastic game. \n\nPlaying this game is like playing a lobby of CS2 players that are all using cheats ;)",
-                  "truncated": false,
-                  "minutes_at_review": 16
-                }
-              ]
-            },
-            {
-              "claim_id": "ref-22c3ee",
-              "claim": "Reviewers note that the game lacks native controller support.",
-              "citation_verdict": "mixed",
-              "citation_split": {
-                "positive": 1,
-                "negative": 1
-              },
-              "citations": [
-                {
-                  "recommendationid": "229480304",
-                  "hours_at_review": 1.2,
+                  "minutes_at_review": 14,
                   "voted_up": true,
-                  "date": "2026-07-03",
-                  "review_text": "my favourite game of all time but when i switched from console to pc, having no cross progression was pretty bad and also no native controller support. But talking about the game itself its incredible and i would love to see the playerbase bloom.",
-                  "truncated": false,
-                  "minutes_at_review": 70
-                },
-                {
-                  "recommendationid": "228995117",
-                  "hours_at_review": 0.2,
-                  "voted_up": false,
-                  "date": "2026-06-27",
-                  "review_text": "I just downloaded this game and was very excited to get into it. However; the first thing that comes up is my controller is not supported by this game. I'm yet again disappointed with EA. It's not fair for people to purchase a game and then not have the company actually put in the time to fix the problems. Last game I will purchase from EA.  It was a waste of time and money.",
-                  "truncated": false,
-                  "minutes_at_review": 14
+                  "date": "2026-08-22",
+                  "review_text": "for me it keeps crashing",
+                  "truncated": false
                 }
               ]
             }
@@ -356,43 +194,44 @@
           "theme": "access",
           "claims": [
             {
-              "claim_id": "ref-2ccf04",
-              "claim": "Reviewers report technical issues involving account verification codes failing to arrive and blocking access to the game.",
+              "claim_id": "ref-76bc0b",
+              "claim": "Reviewers report being unable to play due to issues linking or verifying accounts through the required EA app, alongside compatibility problems caused by the EA app overlay.",
               "citation_verdict": "negative",
               "citation_split": {
                 "positive": 0,
-                "negative": 2
+                "negative": 3
               },
               "citations": [
                 {
-                  "recommendationid": "232274916",
+                  "recommendationid": "235575836",
                   "hours_at_review": 1.0,
+                  "minutes_at_review": 61,
                   "voted_up": false,
-                  "date": "2026-08-07",
-                  "review_text": "Literally unplayable. You will be prompted for a verification code in order to login, but that verification code will never arrive, locking you out of your account and making you unable to play the game that you paid for.",
-                  "truncated": false,
-                  "minutes_at_review": 61
+                  "date": "2026-09-19",
+                  "review_text": "Honestly, the old game is better. And this version is made so much worse by EA and their stubborn stupidity. You can't play with 2 players, you can't host private servers and you can't disable the EA app overlay (which causes severe compatibility problems on 2 of my computers)\r\nThe game is fun, always was... but EA manage to ruin it, like everything else they do... Idiots.\r\nI really can't wait for their whole company to crap the bed.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "230737382",
-                  "hours_at_review": 0.8,
+                  "recommendationid": "235574781",
+                  "hours_at_review": 0.2,
+                  "minutes_at_review": 13,
                   "voted_up": false,
-                  "date": "2026-07-18",
-                  "review_text": "I don't have access to the email that my steam account is connected to for ea so I can't even play anymore",
-                  "truncated": false,
-                  "minutes_at_review": 47
+                  "date": "2026-09-19",
+                  "review_text": "Won't know how the game plays because EA connected an anonymous account to my Steam. After waiting on their customer support chat for 2 HOURS. I was told they couldn't verify ownership of the account and therefore could not  unlink it. Since Steam Support also could not do this I simply could not play the game. However, I will NEVER be spending money on another EA game again.",
+                  "truncated": false
                 }
               ]
             }
           ]
         }
       ],
+      "single_points": [],
       "sourcing": {
         "level": "baseline",
         "triggers": [],
-        "cited_reviews": 13,
-        "cited_recommend": 2,
-        "divergence_p": 0.0167,
+        "cited_reviews": 7,
+        "cited_recommend": 1,
+        "divergence_p": 0.0445,
         "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
       }
     },
@@ -400,228 +239,268 @@
       "bucket": "early",
       "label": "2-20h",
       "hours_range": "2-20 hours",
-      "pool_n": 612,
-      "pct_positive": 92.8,
+      "pool_n": 566,
+      "pct_positive": 86.2,
       "muted": false,
       "n_note": null,
-      "summary": "Players dive into short campaigns and multiplayer matches despite matchmaking gaps and cheaters.",
+      "summary": "Players encounter persistent camera bugs that require forced respawns.",
       "themes": [
-        {
-          "theme": "access",
-          "claims": [
-            {
-              "claim_id": "ear-5da638",
-              "claim": "Reviewers note that launching the game requires going through the EA application.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 3,
-                "negative": 1
-              },
-              "citations": [
-                {
-                  "recommendationid": "232699897",
-                  "hours_at_review": 4.6,
-                  "voted_up": true,
-                  "date": "2026-08-13",
-                  "review_text": "Pretty fun game wish it was a little easier to launch though it makes you go through EA everytime which is annoying.\r\n",
-                  "truncated": false,
-                  "minutes_at_review": 276
-                },
-                {
-                  "recommendationid": "232613261",
-                  "hours_at_review": 8.1,
-                  "voted_up": true,
-                  "date": "2026-08-11",
-                  "review_text": "wish the campaign was longer, like, ten times longer. 3rd party launcher keeps the fun multiplayer alive",
-                  "truncated": false,
-                  "minutes_at_review": 484
-                },
-                {
-                  "recommendationid": "231856121",
-                  "hours_at_review": 6.3,
-                  "voted_up": false,
-                  "date": "2026-08-01",
-                  "review_text": "U HAVE TO DOWNLOAD EA TO PLAY IT? EA you f%^king suck",
-                  "truncated": false,
-                  "minutes_at_review": 378
-                },
-                {
-                  "recommendationid": "226884239",
-                  "hours_at_review": 4.1,
-                  "voted_up": true,
-                  "date": "2026-05-31",
-                  "review_text": "A very fun, but grindy game. If it is for sale go buy it. Servers are pretty dead, and since this is and EA game, of course, EA launcher install is required.",
-                  "truncated": false,
-                  "minutes_at_review": 248
-                }
-              ]
-            }
-          ]
-        },
         {
           "theme": "performance",
           "claims": [
             {
-              "claim_id": "ear-0c6e4b",
-              "claim": "Reviewers report that multiplayer lobbies are populated by cheaters or hackers.",
+              "claim_id": "ear-53bf35",
+              "claim": "A persistent bug locks the player's camera position during matches, requiring a forced respawn to fix.",
               "citation_verdict": "negative",
               "citation_split": {
                 "positive": 1,
-                "negative": 4
+                "negative": 3
               },
               "citations": [
                 {
-                  "recommendationid": "232212661",
-                  "hours_at_review": 17.5,
+                  "recommendationid": "242533647",
+                  "hours_at_review": 6.7,
+                  "minutes_at_review": 400,
                   "voted_up": false,
-                  "date": "2026-08-06",
-                  "review_text": "[h1]Battlefront 2[/h1]\nI love star wars, but this game...\nIt is house of cheaters and guys which spend a half of life in this game.\nOf course game has exelent graphics, good story about Iden Versio and cool gameplay, but game has not MMR system and anticheat.\n[h2]This game is pain in A$$. [/h2][u]This is my review and this is my opinion.[/u]\nAnd if you new player and masochist you will like it.\n[h1]4,3/10[/h1]\nP.S. I have an error 724/524 with which I cant play with other players.",
-                  "truncated": false,
-                  "minutes_at_review": 1048
+                  "date": "2026-11-29",
+                  "review_text": "I used to have a lot of fun in battlefront back when I played on the Origin app, but I could not recommend the game in its current state to anyone. Despite the beautiful graphics, music, and theme, the gameplay just doesn't flow well. Most matches I get into have had a hacker or two, and the same bugs have been left unfixed for quite some time. The worst bug being one that locks your camera in place whenever a new objective appears, forcing you to have to respawn. In a game where you have to save up points to get to play characters like Luke Skywalker or Boba Fett, having to respawn and lose your current character ruins the entire experience. \n\nAnother issue is that the playerbase is largely old players who are max level on all ability cards and eat sleep and breathe battlefront. I am all for people sticking to the games they love, but in battlefront it's a tricky situation due to the mechanics of the game. It takes a long time to max out your cards, and as a new player you are always the underdog. This can obviously be solved by just getting better at the game and spending hours to level up, but the gameplay is so painful right now that facing these challenges just doesn't feel worth while. I recommend only buying the game when It's on a huge sale. \n",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "232071014",
-                  "hours_at_review": 15.7,
-                  "voted_up": false,
-                  "date": "2026-08-04",
-                  "review_text": "Game is good but hackers in every lobby",
-                  "truncated": false,
-                  "minutes_at_review": 939
-                },
-                {
-                  "recommendationid": "232019685",
-                  "hours_at_review": 15.1,
+                  "recommendationid": "240737719",
+                  "hours_at_review": 3.8,
+                  "minutes_at_review": 228,
                   "voted_up": true,
-                  "date": "2026-08-04",
-                  "review_text": "it's fun when you're not playing with teenagers who call you the n word, or level 600+ players, or hackers or fussing with the EA app",
-                  "truncated": false,
-                  "minutes_at_review": 905
+                  "date": "2026-11-21",
+                  "review_text": "great game but every now and then it locks my mouse in a random position and the only way to fix it is is to respawn",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "231951658",
-                  "hours_at_review": 6.9,
+                  "recommendationid": "240801717",
+                  "hours_at_review": 4.2,
+                  "minutes_at_review": 255,
                   "voted_up": false,
-                  "date": "2026-08-03",
-                  "review_text": "Games good except multiplayer. Cheaters or super sweats in every lobby. So cool.",
-                  "truncated": false,
-                  "minutes_at_review": 413
-                },
-                {
-                  "recommendationid": "227846342",
-                  "hours_at_review": 13.6,
-                  "voted_up": false,
-                  "date": "2026-06-13",
-                  "review_text": "This was actually a pretty fun game once\n\nCampaign wasn't half bad, even for tying into the sequel trilogy (among my least favourite star wars media)\n\nThen it was dumped, given only partial love as is the case with all the big IPs these days\n\nMultiplayer is practically dead, and half of whomever is left are just lonely, depressed cheaters looking for an outlet to troll\n\nMods make this game great again, but my review is solely on the base game as the mods take a lot of work to get going\n\nHad they kept this game alive, it would have been really neat to see what could have been\n\nOne good note for the base game that I'll give it (and maybe the only reason I'd play it again) is Ewok Hunt, that mode is absolutely hilarious, but since the map never changes it does get old fast\n\nThe original Battlefront 2 will always have better memories for me",
-                  "truncated": false,
-                  "minutes_at_review": 818
+                  "date": "2026-11-22",
+                  "review_text": "In short, it's good, but I'd recommend waiting for a sale, i bought it at -80% 7,99€.\n\nCons:\nI had a lot of camera bugs in the first few hours, like the camera getting stuck/not letting me look around, or not following, and some phases have too much corridor grenade spam, finding matches takes like 10 sometimes.\n\nPros:\nGraphics are good, performance is good, runs on Linux too, has the prequel and OG era (I don't care about the sequels), it still has lots of players, has vehicles and heroes.",
+                  "truncated": false
                 }
               ]
             }
           ]
-        },
+        }
+      ],
+      "single_points": [],
+      "sourcing": {
+        "level": "escalated",
+        "triggers": [
+          "thin"
+        ],
+        "cited_reviews": 3,
+        "cited_recommend": 1,
+        "divergence_p": 0.0519,
+        "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
+      }
+    },
+    {
+      "bucket": "mid",
+      "label": "20-100h",
+      "hours_range": "20-100 hours",
+      "pool_n": 421,
+      "pct_positive": 88.1,
+      "muted": false,
+      "n_note": null,
+      "summary": "While praising the visuals and lightsaber combat, players note severe cheater issues, progression bugs, and mandatory launcher requirements alongside active modding.",
+      "themes": [
         {
-          "theme": "content",
+          "theme": "performance",
           "claims": [
             {
-              "claim_id": "ear-3ba6b7",
-              "claim": "Reviewers describe the single-player campaign as short in length.",
-              "citation_verdict": "positive",
+              "claim_id": "mid-8ebb8d",
+              "claim": "Reviewers report that the multiplayer modes are heavily impacted by hackers, cheaters, and camera exploits.",
+              "citation_verdict": "negative",
               "citation_split": {
-                "positive": 3,
-                "negative": 0
+                "positive": 2,
+                "negative": 5
               },
               "citations": [
                 {
-                  "recommendationid": "232613261",
-                  "hours_at_review": 8.1,
-                  "voted_up": true,
-                  "date": "2026-08-11",
-                  "review_text": "wish the campaign was longer, like, ten times longer. 3rd party launcher keeps the fun multiplayer alive",
-                  "truncated": false,
-                  "minutes_at_review": 484
+                  "recommendationid": "242801973",
+                  "hours_at_review": 20.1,
+                  "minutes_at_review": 1206,
+                  "voted_up": false,
+                  "date": "2026-11-30",
+                  "review_text": "in the old day it was good now all hackes and if you'r not a hacker you lose 100% of the time\r\n",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "232189096",
-                  "hours_at_review": 17.9,
+                  "recommendationid": "242341071",
+                  "hours_at_review": 43.0,
+                  "minutes_at_review": 2583,
                   "voted_up": true,
-                  "date": "2026-08-06",
-                  "review_text": "Fun campaign, just a bit too short.",
-                  "truncated": false,
-                  "minutes_at_review": 1076
+                  "date": "2026-11-28",
+                  "review_text": "Mudering the thousands of Hackers In The Heroes Vs Villians Gamemode is funny General Kenobi.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "227691272",
-                  "hours_at_review": 11.7,
+                  "recommendationid": "241531376",
+                  "hours_at_review": 31.1,
+                  "minutes_at_review": 1866,
+                  "voted_up": false,
+                  "date": "2026-11-24",
+                  "review_text": "Really really really fun game. I truly recommend it! If it only wasn't for the dam hackers",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240321042",
+                  "hours_at_review": 65.5,
+                  "minutes_at_review": 3928,
+                  "voted_up": false,
+                  "date": "2026-11-15",
+                  "review_text": "Actual GARBAGE GAME, Full of hackers and sweats Literally Nothing Fun about this game. If you Want Big open Battles Try out Chivalry 2 SAVE YOUR MONEY 3/10 DONT RECCOMEND",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "239579227",
+                  "hours_at_review": 48.3,
+                  "minutes_at_review": 2900,
                   "voted_up": true,
-                  "date": "2026-06-11",
-                  "review_text": "I beat this for the first time on my PS4, and replaying the story reminded me how Disney-SW's best depiction of Luke is in this game. Yes, the narrative is short, even with the expansion that was added, \"Resurrection,\" but it's a story that does not overstay its welcome. Personally, I ended up liking the majority of the cast, due to them being likeable. The PvP is great; probably the best SW game in terms of online (unless one is into MMOs, then there's also The Old Republic, which does have PvP).",
-                  "truncated": false,
-                  "minutes_at_review": 702
+                  "date": "2026-11-07",
+                  "review_text": "Great online star wars game, but sadly EA kind of gave up on this master piece. Over the years there have been a lot of hackers and bugs. (great game though still)",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "239367591",
+                  "hours_at_review": 43.1,
+                  "minutes_at_review": 2589,
+                  "voted_up": false,
+                  "date": "2026-11-04",
+                  "review_text": "Game is pretty much unplayable due to hackers setting up some camera hacks every other match. Sad it was fun while it lasted.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "239189593",
+                  "hours_at_review": 38.7,
+                  "minutes_at_review": 2322,
+                  "voted_up": false,
+                  "date": "2026-11-02",
+                  "review_text": "This Game was such a fun and nostalgic vibe to enjoy after school or even after a day of work. recently though i have seen so many hackers and cheaters its unplayable. floating droids, clones you name it, its a hacker. this game doesn't have a proper anti cheat system which is a shame. its currently 11/2/26 and yesterday i endured 4 hackers in  2 full games. Also if you try and block the hacker on EA it wont let you and reporting wont change anything. FIX YOUR GAME EA.",
+                  "truncated": false
                 }
               ]
             },
             {
-              "claim_id": "ear-dc7c0c",
-              "claim": "Reviewers mention that the player base is low and finding multiplayer matches is difficult.",
-              "citation_verdict": "positive",
+              "claim_id": "mid-d04dbe",
+              "claim": "Reviewers experience bugs including inventory loading errors that prevent progression and leveling up, as well as character models failing to render.",
+              "citation_verdict": "negative",
               "citation_split": {
-                "positive": 6,
-                "negative": 0
+                "positive": 0,
+                "negative": 2
               },
               "citations": [
                 {
-                  "recommendationid": "232563484",
-                  "hours_at_review": 7.7,
-                  "voted_up": true,
-                  "date": "2026-08-11",
-                  "review_text": "This is such a good game despite the early microtransactions which got fixed later after backlash and the state its in right now its such an amazing game. The only issue you may encounter is the lack of players since many people have moved on from it, but if you find a lobby it's totally worth it!",
-                  "truncated": false,
-                  "minutes_at_review": 464
+                  "recommendationid": "239378317",
+                  "hours_at_review": 59.8,
+                  "minutes_at_review": 3587,
+                  "voted_up": false,
+                  "date": "2026-11-04",
+                  "review_text": "The wife bought me this to play with friends but after a few days they got bored. \nThe last thousand or so players have been chugging along on this for years so the skill gap is rather daunting. \n\nRegardless I carried on, and after far tooooo long learning how to fly spaceships and fight as a jedi in a First Person Shooter I finally 100%'d it. \n\nIts pretty, its wonderful to see a game I played on ps2 way back when in modern graphics, and the sound effects... ooo the sound effects... the pew pew of blasters, the whooooommmm of lightsabers... glorious! \n\nThe gameplay is solid, as you may have gathered by my comment about spaceships I didn't like that part. But after sticking it out I got pretty ok at it! \n\nThe worst part is EA being EA left this to die, hackers are rife, bugs that mean you can move and shoot but you can't see your character at all, camera is stuck in a tree or some shit... and there was a bug where your inventory wouldn't load so you couldn't gain EXP.... it took them 3 or 4 DAYS to fix this!!!!! It effected everyone on every system and it took them ~4 days to sort the shite out... insane.\n\nGame gets a 7/10 all in all. EA get 1/10.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "232383516",
-                  "hours_at_review": 11.4,
-                  "voted_up": true,
-                  "date": "2026-08-08",
-                  "review_text": "A very fun experience overall, you'll find this game on sale constantly. Me personally I was able to obtain the celebration edition of this game for only 4.99, for those who don't know this edition includes ALL content this game has to offer, from all the characters to all the skins. Modernly this edition is a absolute must for a true Star Wars fans experience. If you want your favorite character you will need this edition, otherwise kiss your wallet goodbye or get ready to spend hours on this game. A good gameplay cycle and fun mechanics make this game a very enjoyable experience, though modern day its hard to find matches often, i recommend playing this with another friend who shares a affection for the Star Wars franchise. For those who want a lively Star Wars game that makes you feel like your on the frontlines of Tatooine I absolutely suggest this game. 6.8/10.",
-                  "truncated": false,
-                  "minutes_at_review": 682
+                  "recommendationid": "239169104",
+                  "hours_at_review": 87.2,
+                  "minutes_at_review": 5233,
+                  "voted_up": false,
+                  "date": "2026-11-02",
+                  "review_text": "The game was great played it since launch and got it on ps4 loved it. Sucks cross progression doesn't exist so I had to start over. I'm fine with that and the news of bf3 definitely made me get back into the game. I love playing the meme character BB_9E or leveling my obi-wan, but I cant because of this new glitch error 1756 or 1856. says that i cant access my inventory and the issue with that is you cant level your classes. So now my BB-9E is you guessed it locked at lvl 9 so i can't even get the star cards i want. Till it gets fixed there's no reason to play the game because i can't progress. I've tried to uninstall and verify my game files no success if I find a way to fix it I'll update my review. This review is a reflection of this bug but other then that I have no complaints.",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "mid-5e76fa",
+              "claim": "Reviewers encounter inventory and progression bugs that prevent earning experience or leveling classes.",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 0,
+                "negative": 2
+              },
+              "citations": [
+                {
+                  "recommendationid": "239378317",
+                  "hours_at_review": 59.8,
+                  "minutes_at_review": 3587,
+                  "voted_up": false,
+                  "date": "2026-11-04",
+                  "review_text": "The wife bought me this to play with friends but after a few days they got bored. \nThe last thousand or so players have been chugging along on this for years so the skill gap is rather daunting. \n\nRegardless I carried on, and after far tooooo long learning how to fly spaceships and fight as a jedi in a First Person Shooter I finally 100%'d it. \n\nIts pretty, its wonderful to see a game I played on ps2 way back when in modern graphics, and the sound effects... ooo the sound effects... the pew pew of blasters, the whooooommmm of lightsabers... glorious! \n\nThe gameplay is solid, as you may have gathered by my comment about spaceships I didn't like that part. But after sticking it out I got pretty ok at it! \n\nThe worst part is EA being EA left this to die, hackers are rife, bugs that mean you can move and shoot but you can't see your character at all, camera is stuck in a tree or some shit... and there was a bug where your inventory wouldn't load so you couldn't gain EXP.... it took them 3 or 4 DAYS to fix this!!!!! It effected everyone on every system and it took them ~4 days to sort the shite out... insane.\n\nGame gets a 7/10 all in all. EA get 1/10.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "232338548",
-                  "hours_at_review": 11.8,
-                  "voted_up": true,
-                  "date": "2026-08-08",
-                  "review_text": "servers are mostly dead but if you can find a game it's a lot of fun. Pick it up if it goes on sale.",
-                  "truncated": false,
-                  "minutes_at_review": 708
+                  "recommendationid": "239169104",
+                  "hours_at_review": 87.2,
+                  "minutes_at_review": 5233,
+                  "voted_up": false,
+                  "date": "2026-11-02",
+                  "review_text": "The game was great played it since launch and got it on ps4 loved it. Sucks cross progression doesn't exist so I had to start over. I'm fine with that and the news of bf3 definitely made me get back into the game. I love playing the meme character BB_9E or leveling my obi-wan, but I cant because of this new glitch error 1756 or 1856. says that i cant access my inventory and the issue with that is you cant level your classes. So now my BB-9E is you guessed it locked at lvl 9 so i can't even get the star cards i want. Till it gets fixed there's no reason to play the game because i can't progress. I've tried to uninstall and verify my game files no success if I find a way to fix it I'll update my review. This review is a reflection of this bug but other then that I have no complaints.",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "mid-6a2152",
+              "claim": "Reviewers report running into camera and visual bugs during gameplay.",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 0,
+                "negative": 2
+              },
+              "citations": [
+                {
+                  "recommendationid": "239378317",
+                  "hours_at_review": 59.8,
+                  "minutes_at_review": 3587,
+                  "voted_up": false,
+                  "date": "2026-11-04",
+                  "review_text": "The wife bought me this to play with friends but after a few days they got bored. \nThe last thousand or so players have been chugging along on this for years so the skill gap is rather daunting. \n\nRegardless I carried on, and after far tooooo long learning how to fly spaceships and fight as a jedi in a First Person Shooter I finally 100%'d it. \n\nIts pretty, its wonderful to see a game I played on ps2 way back when in modern graphics, and the sound effects... ooo the sound effects... the pew pew of blasters, the whooooommmm of lightsabers... glorious! \n\nThe gameplay is solid, as you may have gathered by my comment about spaceships I didn't like that part. But after sticking it out I got pretty ok at it! \n\nThe worst part is EA being EA left this to die, hackers are rife, bugs that mean you can move and shoot but you can't see your character at all, camera is stuck in a tree or some shit... and there was a bug where your inventory wouldn't load so you couldn't gain EXP.... it took them 3 or 4 DAYS to fix this!!!!! It effected everyone on every system and it took them ~4 days to sort the shite out... insane.\n\nGame gets a 7/10 all in all. EA get 1/10.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "232133579",
-                  "hours_at_review": 5.7,
+                  "recommendationid": "239367591",
+                  "hours_at_review": 43.1,
+                  "minutes_at_review": 2589,
+                  "voted_up": false,
+                  "date": "2026-11-04",
+                  "review_text": "Game is pretty much unplayable due to hackers setting up some camera hacks every other match. Sad it was fun while it lasted.",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "mid-9c02ac",
+              "claim": "Reviewers note that the game is affected by hackers and cheaters.",
+              "citation_verdict": "mixed",
+              "citation_split": {
+                "positive": 1,
+                "negative": 1
+              },
+              "citations": [
+                {
+                  "recommendationid": "239579227",
+                  "hours_at_review": 48.3,
+                  "minutes_at_review": 2900,
                   "voted_up": true,
-                  "date": "2026-08-05",
-                  "review_text": "Its a fun star wars game with lots of cool game modes and characters. I wish it had more players the q's take too long",
-                  "truncated": false,
-                  "minutes_at_review": 344
+                  "date": "2026-11-07",
+                  "review_text": "Great online star wars game, but sadly EA kind of gave up on this master piece. Over the years there have been a lot of hackers and bugs. (great game though still)",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "231795301",
-                  "hours_at_review": 3.5,
-                  "voted_up": true,
-                  "date": "2026-08-01",
-                  "review_text": "very good not many people playing though its amazing",
-                  "truncated": false,
-                  "minutes_at_review": 209
-                },
-                {
-                  "recommendationid": "231689196",
-                  "hours_at_review": 6.2,
-                  "voted_up": true,
-                  "date": "2026-07-30",
-                  "review_text": "This is pretty much the ideal Star Wars multiplayer game. It has heroes, loads of maps, all the eras, lots of cool weapons and vehicles, great interactions, amazing set pieces. and egregiously great graphics for 2017 standards that were incredibly well optimized. The only problems the game have now are tied to the EA Application and the low player base (sadly without crossplay) not being properly accounted for (IE: one game mode splits users up into the Prequel, Original and Sequel trilogies, splitting the userbase).\n\nHere is hoping all of that gets fixed and more gets added to a hopeful Star Wars Battlefront III that does not have any EA Monkey's Paw or slop. Because man... this game is so damn good.",
-                  "truncated": false,
-                  "minutes_at_review": 371
+                  "recommendationid": "239189593",
+                  "hours_at_review": 38.7,
+                  "minutes_at_review": 2322,
+                  "voted_up": false,
+                  "date": "2026-11-02",
+                  "review_text": "This Game was such a fun and nostalgic vibe to enjoy after school or even after a day of work. recently though i have seen so many hackers and cheaters its unplayable. floating droids, clones you name it, its a hacker. this game doesn't have a proper anti cheat system which is a shame. its currently 11/2/26 and yesterday i endured 4 hackers in  2 full games. Also if you try and block the hacker on EA it wont let you and reporting wont change anything. FIX YOUR GAME EA.",
+                  "truncated": false
                 }
               ]
             }
@@ -631,163 +510,42 @@
           "theme": "difficulty",
           "claims": [
             {
-              "claim_id": "ear-787387",
-              "claim": "Reviewers state that the multiplayer matchmaking lacks skill tiers or balance, pitting new players against high-level or experienced opponents.",
-              "citation_verdict": "positive",
+              "claim_id": "mid-08a10d",
+              "claim": "Reviewers describe experiencing a daunting skill gap and difficulty when starting as a new player against veteran high-level players.",
+              "citation_verdict": "negative",
               "citation_split": {
-                "positive": 4,
+                "positive": 0,
                 "negative": 2
               },
               "citations": [
                 {
-                  "recommendationid": "232403903",
-                  "hours_at_review": 7.0,
-                  "voted_up": true,
-                  "date": "2026-08-09",
-                  "review_text": "It says unsupported for steamdeck but it plays great 👍 very fun game , only thing is  there's no tiers for multiplayer matchmaking so if you're level one you're playing against high levels.\n\nStory mode is super fun .",
-                  "truncated": false,
-                  "minutes_at_review": 419
-                },
-                {
-                  "recommendationid": "232212661",
-                  "hours_at_review": 17.5,
+                  "recommendationid": "242064629",
+                  "hours_at_review": 27.6,
+                  "minutes_at_review": 1654,
                   "voted_up": false,
-                  "date": "2026-08-06",
-                  "review_text": "[h1]Battlefront 2[/h1]\nI love star wars, but this game...\nIt is house of cheaters and guys which spend a half of life in this game.\nOf course game has exelent graphics, good story about Iden Versio and cool gameplay, but game has not MMR system and anticheat.\n[h2]This game is pain in A$$. [/h2][u]This is my review and this is my opinion.[/u]\nAnd if you new player and masochist you will like it.\n[h1]4,3/10[/h1]\nP.S. I have an error 724/524 with which I cant play with other players.",
-                  "truncated": false,
-                  "minutes_at_review": 1048
+                  "date": "2026-11-26",
+                  "review_text": "its sad, the game is basic dead, the olly kind of people playing this game now is the new players that culd't play the game at the time at the lauch, and addicteds who cant move on to new games. \nalso is really painfull to start  as a new cuz you are just buffed in everthing and the LvL300 keep killing you in 3 shots wile you need around 10 to kill some one until you liberate some decent weapon, not asking to give everthing in the star but at least this game culd put pep to compatible LvL, so it culd be balanceable. and its monotonous, and big ass grind untill you become decent, and lool im not even talking abou the starships battles. And is hard AF to find matches, and wen you find is unbalece. this is humiliating\ni know back in the day this game was awesome, i wish i culd lpay at that time, but nowthat i have the chance, its worthless",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "232019685",
-                  "hours_at_review": 15.1,
-                  "voted_up": true,
-                  "date": "2026-08-04",
-                  "review_text": "it's fun when you're not playing with teenagers who call you the n word, or level 600+ players, or hackers or fussing with the EA app",
-                  "truncated": false,
-                  "minutes_at_review": 905
-                },
-                {
-                  "recommendationid": "227266290",
-                  "hours_at_review": 4.0,
-                  "voted_up": true,
-                  "date": "2026-06-05",
-                  "review_text": "This game does not get updates anymore so new player beware youre going up against maxed people in all lobbies that are populated. XD",
-                  "truncated": false,
-                  "minutes_at_review": 243
-                },
-                {
-                  "recommendationid": "225443370",
-                  "hours_at_review": 5.3,
+                  "recommendationid": "239378317",
+                  "hours_at_review": 59.8,
+                  "minutes_at_review": 3587,
                   "voted_up": false,
-                  "date": "2026-05-14",
-                  "review_text": "lowkey buns, skill level is huge, just get bodied by advance players, hard to learn as new player. There is no balance what so ever:/ star wars fan too",
-                  "truncated": false,
-                  "minutes_at_review": 318
-                },
-                {
-                  "recommendationid": "225802332",
-                  "hours_at_review": 9.4,
-                  "voted_up": true,
-                  "date": "2026-05-17",
-                  "review_text": "melhor jogo de star wars já feito 🙏😭 rumo ao #battlefront3\nbem otimizado e roda bem no ultra em pc de custo-benefício 2023\nsó tem servidor da gringada (estadunidense principalmente) porque o pessoal de outros lugares não se esforça pra manter o jogo vivo\npessoal que joga desde o lançamento vive dentro do jogo. não querendo chamar de viciados, mas pra iniciante, multijogador é bem complicado",
-                  "truncated": false,
-                  "minutes_at_review": 564
+                  "date": "2026-11-04",
+                  "review_text": "The wife bought me this to play with friends but after a few days they got bored. \nThe last thousand or so players have been chugging along on this for years so the skill gap is rather daunting. \n\nRegardless I carried on, and after far tooooo long learning how to fly spaceships and fight as a jedi in a First Person Shooter I finally 100%'d it. \n\nIts pretty, its wonderful to see a game I played on ps2 way back when in modern graphics, and the sound effects... ooo the sound effects... the pew pew of blasters, the whooooommmm of lightsabers... glorious! \n\nThe gameplay is solid, as you may have gathered by my comment about spaceships I didn't like that part. But after sticking it out I got pretty ok at it! \n\nThe worst part is EA being EA left this to die, hackers are rife, bugs that mean you can move and shoot but you can't see your character at all, camera is stuck in a tree or some shit... and there was a bug where your inventory wouldn't load so you couldn't gain EXP.... it took them 3 or 4 DAYS to fix this!!!!! It effected everyone on every system and it took them ~4 days to sort the shite out... insane.\n\nGame gets a 7/10 all in all. EA get 1/10.",
+                  "truncated": false
                 }
               ]
             }
           ]
-        }
-      ],
-      "sourcing": {
-        "level": "baseline",
-        "triggers": [],
-        "cited_reviews": 21,
-        "cited_recommend": 15,
-        "divergence_p": 0.00294,
-        "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
-      }
-    },
-    {
-      "bucket": "mid",
-      "label": "20-100h",
-      "hours_range": "20-100 hours",
-      "pool_n": 438,
-      "pct_positive": 91.3,
-      "muted": false,
-      "n_note": null,
-      "summary": "Mid game players encounter vacant lobbies, missing features, and technical glitches without updates.",
-      "themes": [
+        },
         {
           "theme": "content",
           "claims": [
             {
-              "claim_id": "mid-d8b6f3",
-              "claim": "Reviewers describe finding full matches as difficult outside of peak hours, leaving certain game modes with vacant lobbies.",
-              "citation_verdict": "mixed",
-              "citation_split": {
-                "positive": 3,
-                "negative": 3
-              },
-              "citations": [
-                {
-                  "recommendationid": "232561203",
-                  "hours_at_review": 28.9,
-                  "voted_up": true,
-                  "date": "2026-08-11",
-                  "review_text": "How is this game still this good?\n\nI genuinely don't understand how a game this old can still feel this alive.\n\nThe gunplay is fun, the heroes are insanely satisfying to play, the sound design is perfect, and the atmosphere is just pure Star Wars. You can spend one match fighting as a normal trooper and the next one running around as Vader, Luke, Maul or Anakin — and somehow it never gets boring.\n\nAnd then there's the 40-player battles...\n\nWhen the lobby is full, explosions are everywhere, starfighters are flying overhead, heroes are fighting in the middle of the battlefield and everyone is pushing toward the objective...\n\nThat's Star Wars.\n\nMy only real complaint is the player count. Finding full matches can sometimes be difficult, especially outside peak hours. It's honestly frustrating knowing how much potential this game still has.\n\nEA really should bring this game back with proper support, new content, or even just a better server browser.\n\nThis game isn't dead.\nIt just needs players.\n\nIf you're a Star Wars fan and you've never played this, you're seriously missing out.\n",
-                  "truncated": false,
-                  "minutes_at_review": 1732
-                },
-                {
-                  "recommendationid": "232513350",
-                  "hours_at_review": 60.0,
-                  "voted_up": true,
-                  "date": "2026-08-10",
-                  "review_text": "Man...I still love this game. I played a ton of hours on playstation before I bought it on pc. Legit one of my favorite multiplayer Star Ears game.\n\nI would say you have to look out when playing other multiplayer modes besides co-op as you may enter hacked lobbies or encounter cheating players. Many of the more niche game modes have vacant lobbies but the core modes still have reasonably filled lobbies.\n\nHighly recommend it to any SW fan.",
-                  "truncated": false,
-                  "minutes_at_review": 3601
-                },
-                {
-                  "recommendationid": "231885353",
-                  "hours_at_review": 50.5,
-                  "voted_up": true,
-                  "date": "2026-08-02",
-                  "review_text": "Great game, wouldnt believe its almost 10y old\nbut matchmaking is hell",
-                  "truncated": false,
-                  "minutes_at_review": 3027
-                },
-                {
-                  "recommendationid": "226086517",
-                  "hours_at_review": 58.5,
-                  "voted_up": false,
-                  "date": "2026-05-21",
-                  "review_text": "One of the best team shooters of the modern era; HOWEVER I cannot recommend because EA ended support leaving the game in a completely broken state. Every game has one of three issues: 1. everyone in the match gets their camera locked to a random direction every few minutes which forces everyone to respawn and decides matches by effectively wiping all heroes on the field. 2. No battle points or XP is awarded so everyone can only choose from the 4 base classes (these are the best matches unfortunately). 3. lack of players in general, some modes will have you stuck waiting for hours and require high numbers of players to begin the match. The game is slowly dying and will eventually reach the point where modes like galactic assault and starfighter assault can no longer be played as they cannot be played with bots. EA needs to release a patch fixing all the bugs, it's ridiculous for a game to degrade so rapidly like this when it isn't being actively developed",
-                  "truncated": false,
-                  "minutes_at_review": 3512
-                },
-                {
-                  "recommendationid": "227837470",
-                  "hours_at_review": 22.2,
-                  "voted_up": false,
-                  "date": "2026-06-13",
-                  "review_text": "All I can say is last time i played this Game it was pretty much alive, now after having invested time to download the Game and trying to enter a Multiplayer Match the Servers are empty... \r\n\r\nSo far so good, i can't really recommend a dead game. Maybe it's the modders that keep this game alive and that's why the steam charts have a ,,Currently Online Players 2'387'', otherwise, meeeh i'm outta here.",
-                  "truncated": false,
-                  "minutes_at_review": 1330
-                },
-                {
-                  "recommendationid": "226361337",
-                  "hours_at_review": 21.9,
-                  "voted_up": false,
-                  "date": "2026-05-25",
-                  "review_text": "I am just baffled at how good this game is, for how dead it's online population is. And for the latter, confused as all hell as to why this game is still $40. \nIf you want to play alone a majority of the time doing 1p missions, story, etc, it's great.\nIf you want to play multiplayer, you have to hit peak player times in order to play with maybe 7-12 other people. Otherwise your queues just go on forever and you spend more time per hour waiting around than actually playing. \n\nThis is really disappointing. It's a great game, but it isn't worth $40 with it's current player population.",
-                  "truncated": false,
-                  "minutes_at_review": 1312
-                }
-              ]
-            },
-            {
-              "claim_id": "mid-c5a754",
-              "claim": "Reviewers state that the game lacks split-screen functionality.",
+              "claim_id": "mid-f5adf8",
+              "claim": "Reviewers highlight that the game features a passionate modding community, with some mentioning specific mods like Kyber.",
               "citation_verdict": "positive",
               "citation_split": {
                 "positive": 2,
@@ -795,244 +553,136 @@
               },
               "citations": [
                 {
-                  "recommendationid": "232064692",
-                  "hours_at_review": 63.4,
+                  "recommendationid": "241635128",
+                  "hours_at_review": 20.1,
+                  "minutes_at_review": 1203,
                   "voted_up": true,
-                  "date": "2026-08-04",
-                  "review_text": "no split screen but fun",
-                  "truncated": false,
-                  "minutes_at_review": 3801
+                  "date": "2026-11-25",
+                  "review_text": "genuinely, the ultimate Star Wars multiplayer experience. It pains my heart every time I remember it's official support ended before the post-sequel-trilogy show era. Extremely fun to play, even casually. Can be intensely sweaty, or extremely chill depending on the mode you're playing. It's visuals have aged TREMENDOUSLY well, and the gunplay just feels right for both the universe and gameplay. A long-time favorite of mine, having pre-ordered and survived its horrific launch. It has settled into a great state, that is still quite active, with a passionate modding community behind it as well to breathe new life into it.\n\nI put so many hours into this game on Origin, I'm happy to report it still works just fine through steam (even if it does force you to download the EA launcher). Worth making the move.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "231859874",
-                  "hours_at_review": 21.7,
+                  "recommendationid": "239396170",
+                  "hours_at_review": 34.5,
+                  "minutes_at_review": 2070,
                   "voted_up": true,
-                  "date": "2026-08-02",
-                  "review_text": "STAR WARS Battlefront II (2017) is a massive multiplayer shooter that drops players directly into the cinematic battles across all three major Star Wars eras.\n\nPros\n* Spectacular visual and audio design that perfectly captures the authentic cinematic atmosphere of the Star Wars universe.\n* Includes a massive roster of playable iconic heroes and villains, from Luke Skywalker and Darth Vader to Rey and Kylo Ren.\n* Complete removal of the controversial launch microtransactions, meaning all gameplay elements, guns, and heroes are unlocked entirely through natural progression.\n* Offers diverse gameplay modes, ranging from 40-player Galactic Assault to intense space dogfights in Starfighter Assault and large-scale tactical battles in Capital Supremacy.\n* Features a highly polished, canonical single-player story campaign that bridges the narrative gap between Return of the Jedi and The Force Awakens.\n* Offline Instant Action and co-op bot modes provide excellent replay-ability for casual players who want to practice without entering competitive lobbies.\n* Playable characters include Luke Skywalker, Han Solo, Leia Organa, Chewbacca, Lando Calrissian, Rey, Yoda, Obi-Wan Kenobi, Anakin Skywalker, Finn, BB-8, Boba Fett, Darth Vader, Emperor Palpatine, Bossk, Kylo Ren, Darth Maul, Captain Phasma, General Grievous, Count Dooku, BB-9E, and Iden Versio.\n\nCons\n* Valve and EA anti-cheat protection is minimal, leading to a persistent and highly frustrating issue with hackers and invincibility exploits in public PC lobbies.\n* The matchmaking system can be incredibly unbalanced, often pitting brand-new players against veterans who have maxed-out Star Card upgrades.\n* Official developer support and content updates ended completely in 2020, meaning no new maps, heroes, or balance patches are being developed.\n* Star Card progression system creates a distinct gameplay advantage for high-level players, granting them faster ability cooldowns and health buffs.\n* Regional multiplayer server po…",
-                  "truncated": true,
-                  "minutes_at_review": 1302
+                  "date": "2026-11-04",
+                  "review_text": "one of the best star wars games oat even in this state. play kyber though it makes it 100000 times better.",
+                  "truncated": false
                 }
               ]
             },
             {
-              "claim_id": "mid-7707ac",
-              "claim": "Reviewers note that the single-player story campaign is enjoyable but short.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 1,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "231933287",
-                  "hours_at_review": 59.0,
-                  "voted_up": true,
-                  "date": "2026-08-02",
-                  "review_text": "very good fps/3rd person shooter with a good campaign",
-                  "truncated": false,
-                  "minutes_at_review": 3542
-                },
-                {
-                  "recommendationid": "227633798",
-                  "hours_at_review": 51.8,
-                  "voted_up": false,
-                  "date": "2026-06-10",
-                  "review_text": "Single player story line if fun...But short. The real issue is the cheaters who have ruined the game. Game has ZERO anti-cheat software incorporated. What Big Brain decided this was a great idea? EA officially stopped supporting the game in 2020. Cheaters in co-op... Cheaters in multiplayer... No honorable players anymore.",
-                  "truncated": false,
-                  "minutes_at_review": 3105
-                },
-                {
-                  "recommendationid": "226361337",
-                  "hours_at_review": 21.9,
-                  "voted_up": false,
-                  "date": "2026-05-25",
-                  "review_text": "I am just baffled at how good this game is, for how dead it's online population is. And for the latter, confused as all hell as to why this game is still $40. \nIf you want to play alone a majority of the time doing 1p missions, story, etc, it's great.\nIf you want to play multiplayer, you have to hit peak player times in order to play with maybe 7-12 other people. Otherwise your queues just go on forever and you spend more time per hour waiting around than actually playing. \n\nThis is really disappointing. It's a great game, but it isn't worth $40 with it's current player population.",
-                  "truncated": false,
-                  "minutes_at_review": 1312
-                }
-              ]
-            },
-            {
-              "claim_id": "mid-71c8d0",
-              "claim": "Reviewers state that EA ended official support and left the game in an unfinished or broken state.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 3
-              },
-              "citations": [
-                {
-                  "recommendationid": "232049919",
-                  "hours_at_review": 37.9,
-                  "voted_up": false,
-                  "date": "2026-08-04",
-                  "review_text": "As much as I love this game, I just cant recommend it due to the fact that EA left it in a half finished state because player's wouldn't let them turn it into a P2W game with god knows how many micro-transactions. It's such a buggy mess its actually just flat out unenjoyable sometimes.",
-                  "truncated": false,
-                  "minutes_at_review": 2273
-                },
-                {
-                  "recommendationid": "226086517",
-                  "hours_at_review": 58.5,
-                  "voted_up": false,
-                  "date": "2026-05-21",
-                  "review_text": "One of the best team shooters of the modern era; HOWEVER I cannot recommend because EA ended support leaving the game in a completely broken state. Every game has one of three issues: 1. everyone in the match gets their camera locked to a random direction every few minutes which forces everyone to respawn and decides matches by effectively wiping all heroes on the field. 2. No battle points or XP is awarded so everyone can only choose from the 4 base classes (these are the best matches unfortunately). 3. lack of players in general, some modes will have you stuck waiting for hours and require high numbers of players to begin the match. The game is slowly dying and will eventually reach the point where modes like galactic assault and starfighter assault can no longer be played as they cannot be played with bots. EA needs to release a patch fixing all the bugs, it's ridiculous for a game to degrade so rapidly like this when it isn't being actively developed",
-                  "truncated": false,
-                  "minutes_at_review": 3512
-                },
-                {
-                  "recommendationid": "227633798",
-                  "hours_at_review": 51.8,
-                  "voted_up": false,
-                  "date": "2026-06-10",
-                  "review_text": "Single player story line if fun...But short. The real issue is the cheaters who have ruined the game. Game has ZERO anti-cheat software incorporated. What Big Brain decided this was a great idea? EA officially stopped supporting the game in 2020. Cheaters in co-op... Cheaters in multiplayer... No honorable players anymore.",
-                  "truncated": false,
-                  "minutes_at_review": 3105
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "theme": "performance",
-          "claims": [
-            {
-              "claim_id": "mid-4572ff",
-              "claim": "Reviewers report that the multiplayer lobbies and matches are heavily populated by hackers, cheaters, and aimbots.",
-              "citation_verdict": "negative",
+              "claim_id": "mid-27294c",
+              "claim": "Reviewers note that the game features engaging lightsaber dueling mechanics.",
+              "citation_verdict": "positive",
               "citation_split": {
                 "positive": 2,
-                "negative": 5
+                "negative": 0
               },
               "citations": [
                 {
-                  "recommendationid": "232685808",
-                  "hours_at_review": 20.6,
+                  "recommendationid": "242689609",
+                  "hours_at_review": 94.1,
+                  "minutes_at_review": 5648,
                   "voted_up": true,
-                  "date": "2026-08-12",
-                  "review_text": "This is one of my all time favorite games ever. Basically the only game I played over the last 10 years until recently. Most of my time spent playing this game was on Xbox. When I got the PC version I was so let down. It’s either hackers or people trying to do 1 vs 1 on PC. Completely ruined the game and experience for me. If I ever play it it’s on Xbox because the Pc community has ruined it.",
-                  "truncated": false,
-                  "minutes_at_review": 1236
+                  "date": "2026-11-30",
+                  "review_text": "This game has many problems that are slightly outweighed by interesting lightsaber dueling mechanics. 6/10",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "232549732",
-                  "hours_at_review": 25.7,
+                  "recommendationid": "242331078",
+                  "hours_at_review": 44.7,
+                  "minutes_at_review": 2684,
                   "voted_up": true,
-                  "date": "2026-08-11",
-                  "review_text": "Hackers completely ruined the game we loved & EA? they don't care about their game...\nIf you still want to experience BF2 the way it should be played, use Kyber instead. The experience is far more enjoyable, with better community support and much less of the frustration you get from the official servers.",
-                  "truncated": false,
-                  "minutes_at_review": 1542
-                },
-                {
-                  "recommendationid": "231539275",
-                  "hours_at_review": 30.3,
-                  "voted_up": false,
-                  "date": "2026-07-28",
-                  "review_text": "I got this for the Heroes VS Villains mode partially because the original BF2 doesn't have dedicated Hero Assault servers anymore. I was very disappointed. Heroes versus Villains is atrocious for several reasons.\n\n\n\n-Blaster characters in general are just obnoxious and not fun to fight or play as and honestly should've had a separate game mode.\n\n-Sidious and Boba Fett are the most unbelievably cancer characters I've ever encountered in a multiplayer game. Their entire gameplan is to run away and be a nuisance. They were designed to be as annoying as possible.\n\n-Sequel characters. Their very presence is an insult to Star Wars.\n\n-Ultra toxic playerbase riddled with cheaters and no-lifes with no way to report or kick people from the match.\n\n-Several maps set above kill zones giving an unfair advantage to characters who can force push.\n\n-Pointless level/card system.\n\n-Super obnoxious announcer.",
-                  "truncated": false,
-                  "minutes_at_review": 1819
-                },
-                {
-                  "recommendationid": "231327812",
-                  "hours_at_review": 22.8,
-                  "voted_up": false,
-                  "date": "2026-07-26",
-                  "review_text": "cool concept but sadly EA is a terrible company and abandoned this game. Couldve done more but is all hackers now.\n",
-                  "truncated": false,
-                  "minutes_at_review": 1368
-                },
-                {
-                  "recommendationid": "226331298",
-                  "hours_at_review": 24.5,
-                  "voted_up": false,
-                  "date": "2026-05-24",
-                  "review_text": "At the current state of the game, I wouldn't recommend purchasing Battlefront 2.\nNot that the game is bad when it comes to gameplay or graphics. This is one of my favorites.\nMy issue is that hackers and annoying glitches are infesting almost EVERY lobby you join. Supremacy? chuds spam in chat about \"no lobby will be spared\" then mass kill the enemy team (or yours if you're unlucky enough.) Okay, let's try Ewok Hunt. Impossible for Stormtroopers to win because the shuttle arriving animation bugs all player cameras. That's fine. Let's see if Galactic Assault works. Annoying bug/hack where all player cameras are fixed in one spot. The only mode \"genre\" that actually works as intended is Heroes and Villains, and half the time the players of that mode are straight ♥♥♥♥♥♥♥♥.",
-                  "truncated": false,
-                  "minutes_at_review": 1469
-                },
-                {
-                  "recommendationid": "226281831",
-                  "hours_at_review": 25.4,
-                  "voted_up": false,
-                  "date": "2026-05-24",
-                  "review_text": "game is cool and fun but it's super buggy and overfilled with cheaters half the people just run around with aimbot so it's not even fun to play this game any more",
-                  "truncated": false,
-                  "minutes_at_review": 1521
-                },
-                {
-                  "recommendationid": "227633798",
-                  "hours_at_review": 51.8,
-                  "voted_up": false,
-                  "date": "2026-06-10",
-                  "review_text": "Single player story line if fun...But short. The real issue is the cheaters who have ruined the game. Game has ZERO anti-cheat software incorporated. What Big Brain decided this was a great idea? EA officially stopped supporting the game in 2020. Cheaters in co-op... Cheaters in multiplayer... No honorable players anymore.",
-                  "truncated": false,
-                  "minutes_at_review": 3105
+                  "date": "2026-11-28",
+                  "review_text": "Dueling in this game is unbelevably fun",
+                  "truncated": false
                 }
               ]
             },
             {
-              "claim_id": "mid-9617fd",
-              "claim": "Reviewers report that the game lacks anti-cheat software.",
-              "citation_verdict": "mixed",
+              "claim_id": "mid-cfbc94",
+              "claim": "Reviewers mention that official support for the game ended before certain eras.",
+              "citation_verdict": "positive",
               "citation_split": {
-                "positive": 1,
+                "positive": 2,
+                "negative": 0
+              },
+              "citations": [
+                {
+                  "recommendationid": "241635128",
+                  "hours_at_review": 20.1,
+                  "minutes_at_review": 1203,
+                  "voted_up": true,
+                  "date": "2026-11-25",
+                  "review_text": "genuinely, the ultimate Star Wars multiplayer experience. It pains my heart every time I remember it's official support ended before the post-sequel-trilogy show era. Extremely fun to play, even casually. Can be intensely sweaty, or extremely chill depending on the mode you're playing. It's visuals have aged TREMENDOUSLY well, and the gunplay just feels right for both the universe and gameplay. A long-time favorite of mine, having pre-ordered and survived its horrific launch. It has settled into a great state, that is still quite active, with a passionate modding community behind it as well to breathe new life into it.\n\nI put so many hours into this game on Origin, I'm happy to report it still works just fine through steam (even if it does force you to download the EA launcher). Worth making the move.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "239203453",
+                  "hours_at_review": 58.1,
+                  "minutes_at_review": 3486,
+                  "voted_up": true,
+                  "date": "2026-11-02",
+                  "review_text": "Pretty fun game im sad that they ended support for it",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "mid-7bfe34",
+              "claim": "Reviewers praise the visual presentation and graphics of the game.",
+              "citation_verdict": "positive",
+              "citation_split": {
+                "positive": 4,
                 "negative": 1
               },
               "citations": [
                 {
-                  "recommendationid": "231859874",
-                  "hours_at_review": 21.7,
+                  "recommendationid": "241635128",
+                  "hours_at_review": 20.1,
+                  "minutes_at_review": 1203,
                   "voted_up": true,
-                  "date": "2026-08-02",
-                  "review_text": "STAR WARS Battlefront II (2017) is a massive multiplayer shooter that drops players directly into the cinematic battles across all three major Star Wars eras.\n\nPros\n* Spectacular visual and audio design that perfectly captures the authentic cinematic atmosphere of the Star Wars universe.\n* Includes a massive roster of playable iconic heroes and villains, from Luke Skywalker and Darth Vader to Rey and Kylo Ren.\n* Complete removal of the controversial launch microtransactions, meaning all gameplay elements, guns, and heroes are unlocked entirely through natural progression.\n* Offers diverse gameplay modes, ranging from 40-player Galactic Assault to intense space dogfights in Starfighter Assault and large-scale tactical battles in Capital Supremacy.\n* Features a highly polished, canonical single-player story campaign that bridges the narrative gap between Return of the Jedi and The Force Awakens.\n* Offline Instant Action and co-op bot modes provide excellent replay-ability for casual players who want to practice without entering competitive lobbies.\n* Playable characters include Luke Skywalker, Han Solo, Leia Organa, Chewbacca, Lando Calrissian, Rey, Yoda, Obi-Wan Kenobi, Anakin Skywalker, Finn, BB-8, Boba Fett, Darth Vader, Emperor Palpatine, Bossk, Kylo Ren, Darth Maul, Captain Phasma, General Grievous, Count Dooku, BB-9E, and Iden Versio.\n\nCons\n* Valve and EA anti-cheat protection is minimal, leading to a persistent and highly frustrating issue with hackers and invincibility exploits in public PC lobbies.\n* The matchmaking system can be incredibly unbalanced, often pitting brand-new players against veterans who have maxed-out Star Card upgrades.\n* Official developer support and content updates ended completely in 2020, meaning no new maps, heroes, or balance patches are being developed.\n* Star Card progression system creates a distinct gameplay advantage for high-level players, granting them faster ability cooldowns and health buffs.\n* Regional multiplayer server po…",
-                  "truncated": true,
-                  "minutes_at_review": 1302
+                  "date": "2026-11-25",
+                  "review_text": "genuinely, the ultimate Star Wars multiplayer experience. It pains my heart every time I remember it's official support ended before the post-sequel-trilogy show era. Extremely fun to play, even casually. Can be intensely sweaty, or extremely chill depending on the mode you're playing. It's visuals have aged TREMENDOUSLY well, and the gunplay just feels right for both the universe and gameplay. A long-time favorite of mine, having pre-ordered and survived its horrific launch. It has settled into a great state, that is still quite active, with a passionate modding community behind it as well to breathe new life into it.\n\nI put so many hours into this game on Origin, I'm happy to report it still works just fine through steam (even if it does force you to download the EA launcher). Worth making the move.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "227633798",
-                  "hours_at_review": 51.8,
-                  "voted_up": false,
-                  "date": "2026-06-10",
-                  "review_text": "Single player story line if fun...But short. The real issue is the cheaters who have ruined the game. Game has ZERO anti-cheat software incorporated. What Big Brain decided this was a great idea? EA officially stopped supporting the game in 2020. Cheaters in co-op... Cheaters in multiplayer... No honorable players anymore.",
-                  "truncated": false,
-                  "minutes_at_review": 3105
-                }
-              ]
-            },
-            {
-              "claim_id": "mid-3237e5",
-              "claim": "Reviewers note that the game suffers from technical issues and bugs, including camera lock glitches that force players to respawn.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 3
-              },
-              "citations": [
-                {
-                  "recommendationid": "232049919",
-                  "hours_at_review": 37.9,
-                  "voted_up": false,
-                  "date": "2026-08-04",
-                  "review_text": "As much as I love this game, I just cant recommend it due to the fact that EA left it in a half finished state because player's wouldn't let them turn it into a P2W game with god knows how many micro-transactions. It's such a buggy mess its actually just flat out unenjoyable sometimes.",
-                  "truncated": false,
-                  "minutes_at_review": 2273
+                  "recommendationid": "241146730",
+                  "hours_at_review": 75.9,
+                  "minutes_at_review": 4556,
+                  "voted_up": true,
+                  "date": "2026-11-24",
+                  "review_text": "Still a GOOD looking and fun game.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "226331298",
-                  "hours_at_review": 24.5,
-                  "voted_up": false,
-                  "date": "2026-05-24",
-                  "review_text": "At the current state of the game, I wouldn't recommend purchasing Battlefront 2.\nNot that the game is bad when it comes to gameplay or graphics. This is one of my favorites.\nMy issue is that hackers and annoying glitches are infesting almost EVERY lobby you join. Supremacy? chuds spam in chat about \"no lobby will be spared\" then mass kill the enemy team (or yours if you're unlucky enough.) Okay, let's try Ewok Hunt. Impossible for Stormtroopers to win because the shuttle arriving animation bugs all player cameras. That's fine. Let's see if Galactic Assault works. Annoying bug/hack where all player cameras are fixed in one spot. The only mode \"genre\" that actually works as intended is Heroes and Villains, and half the time the players of that mode are straight ♥♥♥♥♥♥♥♥.",
-                  "truncated": false,
-                  "minutes_at_review": 1469
+                  "recommendationid": "240750101",
+                  "hours_at_review": 27.3,
+                  "minutes_at_review": 1640,
+                  "voted_up": true,
+                  "date": "2026-11-22",
+                  "review_text": "Loved the story, love the gameplay and love the look/feel of the game.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "226086517",
-                  "hours_at_review": 58.5,
+                  "recommendationid": "239378317",
+                  "hours_at_review": 59.8,
+                  "minutes_at_review": 3587,
                   "voted_up": false,
-                  "date": "2026-05-21",
-                  "review_text": "One of the best team shooters of the modern era; HOWEVER I cannot recommend because EA ended support leaving the game in a completely broken state. Every game has one of three issues: 1. everyone in the match gets their camera locked to a random direction every few minutes which forces everyone to respawn and decides matches by effectively wiping all heroes on the field. 2. No battle points or XP is awarded so everyone can only choose from the 4 base classes (these are the best matches unfortunately). 3. lack of players in general, some modes will have you stuck waiting for hours and require high numbers of players to begin the match. The game is slowly dying and will eventually reach the point where modes like galactic assault and starfighter assault can no longer be played as they cannot be played with bots. EA needs to release a patch fixing all the bugs, it's ridiculous for a game to degrade so rapidly like this when it isn't being actively developed",
-                  "truncated": false,
-                  "minutes_at_review": 3512
+                  "date": "2026-11-04",
+                  "review_text": "The wife bought me this to play with friends but after a few days they got bored. \nThe last thousand or so players have been chugging along on this for years so the skill gap is rather daunting. \n\nRegardless I carried on, and after far tooooo long learning how to fly spaceships and fight as a jedi in a First Person Shooter I finally 100%'d it. \n\nIts pretty, its wonderful to see a game I played on ps2 way back when in modern graphics, and the sound effects... ooo the sound effects... the pew pew of blasters, the whooooommmm of lightsabers... glorious! \n\nThe gameplay is solid, as you may have gathered by my comment about spaceships I didn't like that part. But after sticking it out I got pretty ok at it! \n\nThe worst part is EA being EA left this to die, hackers are rife, bugs that mean you can move and shoot but you can't see your character at all, camera is stuck in a tree or some shit... and there was a bug where your inventory wouldn't load so you couldn't gain EXP.... it took them 3 or 4 DAYS to fix this!!!!! It effected everyone on every system and it took them ~4 days to sort the shite out... insane.\n\nGame gets a 7/10 all in all. EA get 1/10.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "239056438",
+                  "hours_at_review": 56.6,
+                  "minutes_at_review": 3399,
+                  "voted_up": true,
+                  "date": "2026-11-01",
+                  "review_text": "love the phase 1 clones. the models for most of the characters are so clean. love the game. i feel like im actually a clone :)",
+                  "truncated": false
                 }
               ]
             }
@@ -1042,45 +692,73 @@
           "theme": "access",
           "claims": [
             {
-              "claim_id": "mid-297352",
-              "claim": "Reviewers point out that EA dropped support for Linux, preventing the game from launching.",
-              "citation_verdict": "negative",
+              "claim_id": "mid-b40805",
+              "claim": "Reviewers state that launching the game through Steam forces the download of the EA launcher.",
+              "citation_verdict": "mixed",
               "citation_split": {
-                "positive": 0,
-                "negative": 2
+                "positive": 1,
+                "negative": 1
               },
               "citations": [
                 {
-                  "recommendationid": "231718547",
-                  "hours_at_review": 24.6,
-                  "voted_up": false,
-                  "date": "2026-07-31",
-                  "review_text": "EA dropped Linux support for no conceivable reason. I've played this game on Linux in the past but now it won't launch and I see it's been officially labeled as unsupported. EA was already a garbage, anti-consumer company but I assure you it will only get worse now that the Saudis have been cleared to purchase them. NEVER buy an EA game again. Any developers that actually care about gamers and the games they make have already moved on to other studios or other industries.",
-                  "truncated": false,
-                  "minutes_at_review": 1473
+                  "recommendationid": "241635128",
+                  "hours_at_review": 20.1,
+                  "minutes_at_review": 1203,
+                  "voted_up": true,
+                  "date": "2026-11-25",
+                  "review_text": "genuinely, the ultimate Star Wars multiplayer experience. It pains my heart every time I remember it's official support ended before the post-sequel-trilogy show era. Extremely fun to play, even casually. Can be intensely sweaty, or extremely chill depending on the mode you're playing. It's visuals have aged TREMENDOUSLY well, and the gunplay just feels right for both the universe and gameplay. A long-time favorite of mine, having pre-ordered and survived its horrific launch. It has settled into a great state, that is still quite active, with a passionate modding community behind it as well to breathe new life into it.\n\nI put so many hours into this game on Origin, I'm happy to report it still works just fine through steam (even if it does force you to download the EA launcher). Worth making the move.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "226086517",
-                  "hours_at_review": 58.5,
+                  "recommendationid": "239042480",
+                  "hours_at_review": 54.8,
+                  "minutes_at_review": 3285,
                   "voted_up": false,
-                  "date": "2026-05-21",
-                  "review_text": "One of the best team shooters of the modern era; HOWEVER I cannot recommend because EA ended support leaving the game in a completely broken state. Every game has one of three issues: 1. everyone in the match gets their camera locked to a random direction every few minutes which forces everyone to respawn and decides matches by effectively wiping all heroes on the field. 2. No battle points or XP is awarded so everyone can only choose from the 4 base classes (these are the best matches unfortunately). 3. lack of players in general, some modes will have you stuck waiting for hours and require high numbers of players to begin the match. The game is slowly dying and will eventually reach the point where modes like galactic assault and starfighter assault can no longer be played as they cannot be played with bots. EA needs to release a patch fixing all the bugs, it's ridiculous for a game to degrade so rapidly like this when it isn't being actively developed",
-                  "truncated": false,
-                  "minutes_at_review": 3512
+                  "date": "2026-10-31",
+                  "review_text": "Used to love this game when played on consoles, decided to play on PC but met with crazy amount of cheaters and I guess cross launcher system doesnt ban anyone.",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "mid-f86671",
+              "claim": "Reviewers report that the game requires launching through the EA launcher despite being purchased on Steam.",
+              "citation_verdict": "mixed",
+              "citation_split": {
+                "positive": 1,
+                "negative": 1
+              },
+              "citations": [
+                {
+                  "recommendationid": "241635128",
+                  "hours_at_review": 20.1,
+                  "minutes_at_review": 1203,
+                  "voted_up": true,
+                  "date": "2026-11-25",
+                  "review_text": "genuinely, the ultimate Star Wars multiplayer experience. It pains my heart every time I remember it's official support ended before the post-sequel-trilogy show era. Extremely fun to play, even casually. Can be intensely sweaty, or extremely chill depending on the mode you're playing. It's visuals have aged TREMENDOUSLY well, and the gunplay just feels right for both the universe and gameplay. A long-time favorite of mine, having pre-ordered and survived its horrific launch. It has settled into a great state, that is still quite active, with a passionate modding community behind it as well to breathe new life into it.\n\nI put so many hours into this game on Origin, I'm happy to report it still works just fine through steam (even if it does force you to download the EA launcher). Worth making the move.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "239042480",
+                  "hours_at_review": 54.8,
+                  "minutes_at_review": 3285,
+                  "voted_up": false,
+                  "date": "2026-10-31",
+                  "review_text": "Used to love this game when played on consoles, decided to play on PC but met with crazy amount of cheaters and I guess cross launcher system doesnt ban anyone.",
+                  "truncated": false
                 }
               ]
             }
           ]
         }
       ],
+      "single_points": [],
       "sourcing": {
-        "level": "escalated",
-        "triggers": [
-          "divergent"
-        ],
-        "cited_reviews": 18,
-        "cited_recommend": 8,
-        "divergence_p": 5.63e-07,
+        "level": "baseline",
+        "triggers": [],
+        "cited_reviews": 19,
+        "cited_recommend": 10,
+        "divergence_p": 0.000143,
         "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
       }
     },
@@ -1088,124 +766,218 @@
       "bucket": "veteran",
       "label": "100h+",
       "hours_range": "over 100 hours",
-      "pool_n": 131,
-      "pct_positive": 85.5,
+      "pool_n": 164,
+      "pct_positive": 91.5,
       "muted": false,
       "n_note": null,
-      "summary": "Long term players enjoy solid performance despite unaddressed cheaters and lack of developer support.",
+      "summary": "Long-term players highlight co-op modes alongside persistent server issues, unbalanced heroes, and widespread hacking.",
       "themes": [
         {
           "theme": "performance",
           "claims": [
             {
-              "claim_id": "vet-d5ef9a",
-              "claim": "Reviewers describe encountering cheaters and hackers in multiplayer matches.",
-              "citation_verdict": "mixed",
+              "claim_id": "vet-103784",
+              "claim": "Reviewers report that the multiplayer modes are plagued by cheaters and hackers.",
+              "citation_verdict": "positive",
               "citation_split": {
                 "positive": 4,
-                "negative": 3
+                "negative": 2
               },
               "citations": [
                 {
-                  "recommendationid": "232631782",
-                  "hours_at_review": 524.8,
+                  "recommendationid": "241549372",
+                  "hours_at_review": 212.1,
+                  "minutes_at_review": 12723,
+                  "voted_up": true,
+                  "date": "2026-11-25",
+                  "review_text": "Simply Amazing. It's really too bad that EA filled the game with microtransactions at launch which scared people away. Now DICE fixed it but nobody wants to play, and there's too many cheaters on PC anyway. It's too bad because it really is such an amazing game. #Battlefront3",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240146458",
+                  "hours_at_review": 240.2,
+                  "minutes_at_review": 14409,
                   "voted_up": false,
-                  "date": "2026-08-12",
-                  "review_text": "Crawling with cheaters. Made by EA. What do you expect?",
-                  "truncated": false,
-                  "minutes_at_review": 31488
+                  "date": "2026-11-14",
+                  "review_text": "fucking never play this shit its full of cheaters and sweaty, fat swines that dont have anything else to do or play in their freetime",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "231257140",
-                  "hours_at_review": 134.0,
+                  "recommendationid": "239681826",
+                  "hours_at_review": 130.8,
+                  "minutes_at_review": 7847,
+                  "voted_up": true,
+                  "date": "2026-11-08",
+                  "review_text": "Too many cheaters.\r\nNerf Boba.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "236357072",
+                  "hours_at_review": 547.9,
+                  "minutes_at_review": 32872,
+                  "voted_up": true,
+                  "date": "2026-09-27",
+                  "review_text": "Absolutely the most toxic game on steam. On one hand its full to the brim with hackers and cheaters, on the other its full of people who definitely need to leave the house now and again. 10/10 Definitely recommend",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "235044512",
+                  "hours_at_review": 122.7,
+                  "minutes_at_review": 7360,
+                  "voted_up": true,
+                  "date": "2026-09-11",
+                  "review_text": "great game. but its filled with hackers due to it being abandoned",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "234888940",
+                  "hours_at_review": 1145.8,
+                  "minutes_at_review": 68746,
                   "voted_up": false,
-                  "date": "2026-07-25",
-                  "review_text": "This game is amazing as a concept, and though its launch was a little rough, it managed to push past its growing pains and became the best multiplayer hero shooter set in the SW universe by far. DICE managed to make the game look stellar while running on modest hardware, and it made getting heros and specialists less of an RNG coin toss and more based on getting kills or doing objectives.\r\nUnfortunately, the game requires a decent amount of grind in order to get good abilities for your characters, as practically everyone left in this game is a legacy player with their Star Cards maxed out and all their weapons leveled to the max. Despite this, this game is basically the only one out there that will satisfy your itch for a SW hero shooter.\r\n\r\nHowever, to address the big elephant in the room, this game was abandoned by EA in order to focus on the Battlefield franchise, meaning this game receives no dev support. If you load into a game and there is a hacker running around, you have to leave and rejoin another match and hope they arent with you. There is no telling when the servers for this game will shutdown, and since this game is no longer supported by the devs, getting a match on a weekday or non-peak hours can take a VERY long time. \r\n\r\nWith that in mind, I do not recommend this game if you want continued support or updates. However, if you are willing to take the risk, this game is the pretty much the best (and only) star wars multiplayer shooter game out there.",
-                  "truncated": false,
-                  "minutes_at_review": 8038
-                },
-                {
-                  "recommendationid": "230949359",
-                  "hours_at_review": 201.8,
-                  "voted_up": false,
-                  "date": "2026-07-21",
-                  "review_text": "Too many people cheat, EA too pathetic to do anything about it, and it has too many bugs\n",
-                  "truncated": false,
-                  "minutes_at_review": 12108
-                },
-                {
-                  "recommendationid": "230254712",
-                  "hours_at_review": 213.3,
-                  "voted_up": true,
-                  "date": "2026-07-11",
-                  "review_text": "Easily one of my favourite Star Wars experiences, run into cheaters every now and then but not all that often in my experience",
-                  "truncated": false,
-                  "minutes_at_review": 12798
-                },
-                {
-                  "recommendationid": "228681092",
-                  "hours_at_review": 167.8,
-                  "voted_up": true,
-                  "date": "2026-06-24",
-                  "review_text": "Fun but holy s*** please stop the hackers please please please please please please please please please please please please its not fun anymore every 3 games there's at least 1 hacker please please please please please please please",
-                  "truncated": false,
-                  "minutes_at_review": 10069
-                },
-                {
-                  "recommendationid": "229122938",
-                  "hours_at_review": 178.7,
-                  "voted_up": true,
-                  "date": "2026-06-29",
-                  "review_text": "god tier except\r\n\r\n+bots (worst part of multiplayer)\r\n+0 support\r\n+buggy at times\r\n+Hackers (sometiems)",
-                  "truncated": false,
-                  "minutes_at_review": 10722
-                },
-                {
-                  "recommendationid": "229528202",
-                  "hours_at_review": 380.7,
-                  "voted_up": true,
-                  "date": "2026-07-03",
-                  "review_text": "Very playable on low end hardware with great framerates but has a bit of a cheater problem",
-                  "truncated": false,
-                  "minutes_at_review": 22843
+                  "date": "2026-09-10",
+                  "review_text": "I have to say, I've played this game for a very very long time. It most definitely has it's highs, but when it has it's lows, it's very low. Very few lobbies will be active at any given time, and when hackers are running rampant, which they often do, you will have no way to play the game. Customer support on removing hackers is very lackluster, which is very frustrating because they all have weenie god complexes. I recommend if you want to buy this game, paly with kyber, because the base game is almost unplayable online. It's such a shame that EA gave up on this game because they never truly gave it a proper chance. For these reasons I cannot fully recommend buying the game.",
+                  "truncated": false
                 }
               ]
             },
             {
-              "claim_id": "vet-ab088c",
-              "claim": "Reviewers note that the game runs well on modest hardware and the Steam Deck.",
-              "citation_verdict": "positive",
+              "claim_id": "vet-e2c72c",
+              "claim": "Reviewers note the presence of game-breaking bugs, including issues affecting the camera and freezing during matches.",
+              "citation_verdict": "negative",
               "citation_split": {
-                "positive": 2,
-                "negative": 1
+                "positive": 1,
+                "negative": 4
               },
               "citations": [
                 {
-                  "recommendationid": "231457106",
-                  "hours_at_review": 246.6,
-                  "voted_up": true,
-                  "date": "2026-07-27",
-                  "review_text": "Works great on steam deck",
-                  "truncated": false,
-                  "minutes_at_review": 14794
-                },
-                {
-                  "recommendationid": "231257140",
-                  "hours_at_review": 134.0,
+                  "recommendationid": "240813605",
+                  "hours_at_review": 116.4,
+                  "minutes_at_review": 6982,
                   "voted_up": false,
-                  "date": "2026-07-25",
-                  "review_text": "This game is amazing as a concept, and though its launch was a little rough, it managed to push past its growing pains and became the best multiplayer hero shooter set in the SW universe by far. DICE managed to make the game look stellar while running on modest hardware, and it made getting heros and specialists less of an RNG coin toss and more based on getting kills or doing objectives.\r\nUnfortunately, the game requires a decent amount of grind in order to get good abilities for your characters, as practically everyone left in this game is a legacy player with their Star Cards maxed out and all their weapons leveled to the max. Despite this, this game is basically the only one out there that will satisfy your itch for a SW hero shooter.\r\n\r\nHowever, to address the big elephant in the room, this game was abandoned by EA in order to focus on the Battlefield franchise, meaning this game receives no dev support. If you load into a game and there is a hacker running around, you have to leave and rejoin another match and hope they arent with you. There is no telling when the servers for this game will shutdown, and since this game is no longer supported by the devs, getting a match on a weekday or non-peak hours can take a VERY long time. \r\n\r\nWith that in mind, I do not recommend this game if you want continued support or updates. However, if you are willing to take the risk, this game is the pretty much the best (and only) star wars multiplayer shooter game out there.",
-                  "truncated": false,
-                  "minutes_at_review": 8038
+                  "date": "2026-11-22",
+                  "review_text": "Game breaking camera bug in Ewok hunt for a year now...",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "229528202",
-                  "hours_at_review": 380.7,
+                  "recommendationid": "239202410",
+                  "hours_at_review": 667.8,
+                  "minutes_at_review": 40065,
+                  "voted_up": false,
+                  "date": "2026-11-02",
+                  "review_text": "IF YOU ARE GOING TO BUY THIS GAME, BUY IT WHILE IT IS ON SALE. DO NOT BUY IT WHILE IT IS AT FULL PRICE.\n\nI cannot in good conscience reccomend this game to other people, However I will note that I have lost all my progress after my computer overheated while in a match of Galactic Supremacy, on Steam I have a total of 668 Hours on Battlefront 2, But know that I have played it since launch of console back in 2017. (EA has not been helpful, Big shocker) The game itself is a 6/10 for me, 7,5/10 if it were not for the major issue of cheaters & bugs/glitches. It is a good game to have friends with too for a squad.\n\nBattlefront 2 is plagued by cheaters, Bugs that make gamemodes nearly unplayable- if not outright break them, Without clientside mods for bug fixes, And also is just not very optimized even on low settings.\n\nI have exhausted my own options when it comes to this game, And I am not going to waste more of my life on it than I have with its current state and with my problems with the game.\n-\nEdit #1 09.11.2026: As I have failed to get any sort of further help from EA, And I cannot get a refund. I have decided to bite the bullet and work my way towards getting my progress back, Manually.\n-\nEdit #2: After the 3rd reinstall, All my progress has returned, I have no idea how. But I suspect my ticket last week about a refund helped with it. I wish luck to anyone who's had a similar issue.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "238566807",
+                  "hours_at_review": 126.2,
+                  "minutes_at_review": 7574,
+                  "voted_up": false,
+                  "date": "2026-10-25",
+                  "review_text": "it's a fun game. when it works. be ready to spend half your time waiting for your game to unfreeze and then just assuming you died. or if you want to try going against real players, assume at least one person is hacking, either with aimbot or infinite abilities or flying or invincibility or a wide range of other hacks. there is no customer support for 99% of problems.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "238499333",
+                  "hours_at_review": 195.1,
+                  "minutes_at_review": 11703,
+                  "voted_up": false,
+                  "date": "2026-10-24",
+                  "review_text": "Its 2026 and there are game breaking bugs introduced that either locks the camera or gets you stuck in a cinematic intro video during games,",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "vet-6b845b",
+              "claim": "Reviewers report game-breaking bugs that freeze the game, trap players in cinematic loops, lock the camera, or cause character flight issues.",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 1,
+                "negative": 4
+              },
+              "citations": [
+                {
+                  "recommendationid": "240813605",
+                  "hours_at_review": 116.4,
+                  "minutes_at_review": 6982,
+                  "voted_up": false,
+                  "date": "2026-11-22",
+                  "review_text": "Game breaking camera bug in Ewok hunt for a year now...",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "239202410",
+                  "hours_at_review": 667.8,
+                  "minutes_at_review": 40065,
+                  "voted_up": false,
+                  "date": "2026-11-02",
+                  "review_text": "IF YOU ARE GOING TO BUY THIS GAME, BUY IT WHILE IT IS ON SALE. DO NOT BUY IT WHILE IT IS AT FULL PRICE.\n\nI cannot in good conscience reccomend this game to other people, However I will note that I have lost all my progress after my computer overheated while in a match of Galactic Supremacy, on Steam I have a total of 668 Hours on Battlefront 2, But know that I have played it since launch of console back in 2017. (EA has not been helpful, Big shocker) The game itself is a 6/10 for me, 7,5/10 if it were not for the major issue of cheaters & bugs/glitches. It is a good game to have friends with too for a squad.\n\nBattlefront 2 is plagued by cheaters, Bugs that make gamemodes nearly unplayable- if not outright break them, Without clientside mods for bug fixes, And also is just not very optimized even on low settings.\n\nI have exhausted my own options when it comes to this game, And I am not going to waste more of my life on it than I have with its current state and with my problems with the game.\n-\nEdit #1 09.11.2026: As I have failed to get any sort of further help from EA, And I cannot get a refund. I have decided to bite the bullet and work my way towards getting my progress back, Manually.\n-\nEdit #2: After the 3rd reinstall, All my progress has returned, I have no idea how. But I suspect my ticket last week about a refund helped with it. I wish luck to anyone who's had a similar issue.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "238499333",
+                  "hours_at_review": 195.1,
+                  "minutes_at_review": 11703,
+                  "voted_up": false,
+                  "date": "2026-10-24",
+                  "review_text": "Its 2026 and there are game breaking bugs introduced that either locks the camera or gets you stuck in a cinematic intro video during games,",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "238566807",
+                  "hours_at_review": 126.2,
+                  "minutes_at_review": 7574,
+                  "voted_up": false,
+                  "date": "2026-10-25",
+                  "review_text": "it's a fun game. when it works. be ready to spend half your time waiting for your game to unfreeze and then just assuming you died. or if you want to try going against real players, assume at least one person is hacking, either with aimbot or infinite abilities or flying or invincibility or a wide range of other hacks. there is no customer support for 99% of problems.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "236246920",
+                  "hours_at_review": 171.4,
+                  "minutes_at_review": 10282,
                   "voted_up": true,
-                  "date": "2026-07-03",
-                  "review_text": "Very playable on low end hardware with great framerates but has a bit of a cheater problem",
-                  "truncated": false,
-                  "minutes_at_review": 22843
+                  "date": "2026-09-26",
+                  "review_text": "great game when hackers aren't online \nneed balancing in galactic conquest and the bug that makes you fly for 3 minutes on that one jungle stage periodically",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "vet-98086b",
+              "claim": "Reviewers describe encountering persistent bugs that cause camera locks or freeze the game during matches.",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 0,
+                "negative": 3
+              },
+              "citations": [
+                {
+                  "recommendationid": "240813605",
+                  "hours_at_review": 116.4,
+                  "minutes_at_review": 6982,
+                  "voted_up": false,
+                  "date": "2026-11-22",
+                  "review_text": "Game breaking camera bug in Ewok hunt for a year now...",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "238499333",
+                  "hours_at_review": 195.1,
+                  "minutes_at_review": 11703,
+                  "voted_up": false,
+                  "date": "2026-10-24",
+                  "review_text": "Its 2026 and there are game breaking bugs introduced that either locks the camera or gets you stuck in a cinematic intro video during games,",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "239202410",
+                  "hours_at_review": 667.8,
+                  "minutes_at_review": 40065,
+                  "voted_up": false,
+                  "date": "2026-11-02",
+                  "review_text": "IF YOU ARE GOING TO BUY THIS GAME, BUY IT WHILE IT IS ON SALE. DO NOT BUY IT WHILE IT IS AT FULL PRICE.\n\nI cannot in good conscience reccomend this game to other people, However I will note that I have lost all my progress after my computer overheated while in a match of Galactic Supremacy, on Steam I have a total of 668 Hours on Battlefront 2, But know that I have played it since launch of console back in 2017. (EA has not been helpful, Big shocker) The game itself is a 6/10 for me, 7,5/10 if it were not for the major issue of cheaters & bugs/glitches. It is a good game to have friends with too for a squad.\n\nBattlefront 2 is plagued by cheaters, Bugs that make gamemodes nearly unplayable- if not outright break them, Without clientside mods for bug fixes, And also is just not very optimized even on low settings.\n\nI have exhausted my own options when it comes to this game, And I am not going to waste more of my life on it than I have with its current state and with my problems with the game.\n-\nEdit #1 09.11.2026: As I have failed to get any sort of further help from EA, And I cannot get a refund. I have decided to bite the bullet and work my way towards getting my progress back, Manually.\n-\nEdit #2: After the 3rd reinstall, All my progress has returned, I have no idea how. But I suspect my ticket last week about a refund helped with it. I wish luck to anyone who's had a similar issue.",
+                  "truncated": false
                 }
               ]
             }
@@ -1215,65 +987,291 @@
           "theme": "content",
           "claims": [
             {
-              "claim_id": "vet-7b38a8",
-              "claim": "Reviewers state that the game no longer receives updates or developer support from EA.",
+              "claim_id": "vet-7761b6",
+              "claim": "Reviewers describe the single-player campaign as underwhelming or generally meh.",
               "citation_verdict": "positive",
               "citation_split": {
                 "positive": 2,
+                "negative": 0
+              },
+              "citations": [
+                {
+                  "recommendationid": "241779734",
+                  "hours_at_review": 158.1,
+                  "minutes_at_review": 9483,
+                  "voted_up": true,
+                  "date": "2026-11-25",
+                  "review_text": "THE BEST MULTIPLAYER STAR WARS GAME TO DATE.\nNothing else to say except that the story is a bit underwhelming but it's pretty good still and enjoyable.\n🙌🙌 ABSOLUTE CINEMA!!!",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "235345881",
+                  "hours_at_review": 121.4,
+                  "minutes_at_review": 7284,
+                  "voted_up": true,
+                  "date": "2026-09-15",
+                  "review_text": "Campaign is pretty meh\r\nMultiplayer still fun even if it has some pretty big bugs",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "vet-33d4af",
+              "claim": "Reviewers report that the game lacks official standalone or custom servers.",
+              "citation_verdict": "mixed",
+              "citation_split": {
+                "positive": 1,
                 "negative": 1
               },
               "citations": [
                 {
-                  "recommendationid": "231257140",
+                  "recommendationid": "240653177",
+                  "hours_at_review": 174.6,
+                  "minutes_at_review": 10474,
+                  "voted_up": true,
+                  "date": "2026-11-20",
+                  "review_text": "ITS A GOOD GAME THE HERO SHOW DOWN IS AND ALL BUT I JUST WISH THERE WERE STAND ALONE SERVERS",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "236865380",
                   "hours_at_review": 134.0,
+                  "minutes_at_review": 8039,
                   "voted_up": false,
-                  "date": "2026-07-25",
-                  "review_text": "This game is amazing as a concept, and though its launch was a little rough, it managed to push past its growing pains and became the best multiplayer hero shooter set in the SW universe by far. DICE managed to make the game look stellar while running on modest hardware, and it made getting heros and specialists less of an RNG coin toss and more based on getting kills or doing objectives.\r\nUnfortunately, the game requires a decent amount of grind in order to get good abilities for your characters, as practically everyone left in this game is a legacy player with their Star Cards maxed out and all their weapons leveled to the max. Despite this, this game is basically the only one out there that will satisfy your itch for a SW hero shooter.\r\n\r\nHowever, to address the big elephant in the room, this game was abandoned by EA in order to focus on the Battlefield franchise, meaning this game receives no dev support. If you load into a game and there is a hacker running around, you have to leave and rejoin another match and hope they arent with you. There is no telling when the servers for this game will shutdown, and since this game is no longer supported by the devs, getting a match on a weekday or non-peak hours can take a VERY long time. \r\n\r\nWith that in mind, I do not recommend this game if you want continued support or updates. However, if you are willing to take the risk, this game is the pretty much the best (and only) star wars multiplayer shooter game out there.",
-                  "truncated": false,
-                  "minutes_at_review": 8038
+                  "date": "2026-10-04",
+                  "review_text": "Game is full of hackers. \nEA doesn't moderate its game. \nEA doesn't allow custom servers. (So people also can't set up and manage the games themselves either.)\n\n0/10 customer service.\n0/10 option for self service.\n\nNote: \nYou can try playing it using kyber (an officially-unsupported mod that allows people to set up their own servers.)\nBut kyber servers are almost always modded and lack the balance that exist in the vanilla game.",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "vet-70f143",
+              "claim": "Reviewers note the absence of standalone or dedicated official servers, leaving players reliant on third-party community solutions like Kyber.",
+              "citation_verdict": "mixed",
+              "citation_split": {
+                "positive": 3,
+                "negative": 2
+              },
+              "citations": [
+                {
+                  "recommendationid": "236865380",
+                  "hours_at_review": 134.0,
+                  "minutes_at_review": 8039,
+                  "voted_up": false,
+                  "date": "2026-10-04",
+                  "review_text": "Game is full of hackers. \nEA doesn't moderate its game. \nEA doesn't allow custom servers. (So people also can't set up and manage the games themselves either.)\n\n0/10 customer service.\n0/10 option for self service.\n\nNote: \nYou can try playing it using kyber (an officially-unsupported mod that allows people to set up their own servers.)\nBut kyber servers are almost always modded and lack the balance that exist in the vanilla game.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "230782874",
-                  "hours_at_review": 146.9,
+                  "recommendationid": "234888940",
+                  "hours_at_review": 1145.8,
+                  "minutes_at_review": 68746,
+                  "voted_up": false,
+                  "date": "2026-09-10",
+                  "review_text": "I have to say, I've played this game for a very very long time. It most definitely has it's highs, but when it has it's lows, it's very low. Very few lobbies will be active at any given time, and when hackers are running rampant, which they often do, you will have no way to play the game. Customer support on removing hackers is very lackluster, which is very frustrating because they all have weenie god complexes. I recommend if you want to buy this game, paly with kyber, because the base game is almost unplayable online. It's such a shame that EA gave up on this game because they never truly gave it a proper chance. For these reasons I cannot fully recommend buying the game.",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "vet-50f4bf",
+              "claim": "Reviewers report that the game features a co-op mode allowing players to team up against computer-controlled AI bots across different Star Wars eras to earn experience points.",
+              "citation_verdict": "positive",
+              "citation_split": {
+                "positive": 2,
+                "negative": 0
+              },
+              "citations": [
+                {
+                  "recommendationid": "238794885",
+                  "hours_at_review": 122.1,
+                  "minutes_at_review": 7328,
                   "voted_up": true,
-                  "date": "2026-07-18",
-                  "review_text": "really sad that ea abandoned this game",
-                  "truncated": false,
-                  "minutes_at_review": 8812
+                  "date": "2026-10-29",
+                  "review_text": "Star Wars Battlefront 2 has a super cool multiplayer mode called Co-Op Missions where four players get to team up online to fight against a massive army of computer-controlled AI bots.\nInstead of playing against real people who are super sweaty and destroy you instantly, you get to play on a team with three other players. You can choose exactly which era of Star Wars you want to play. You can pick the Prequels with the clones and droids, the Originals with the stormtroopers and rebels, or the Sequels with the First Order and Resistance.\nOnce you pick your era, the game puts your squad on a map, and you are either on offense or defense. If you are on offense, you have to run into a control zone and stand there until the circle fills up to capture it before the timer runs out. If you are on defense, you have to stand your ground and shoot waves and waves of bots that keep rushing at you to take your base.\nWhen you defeat the bots and take the objectives, you get a ton of battle points. You can spend these points during the match to spawn in as super cool reinforcements like the Clone Commando or the Death Trooper. Or, if you get enough points, you can unlock the main heroes and villains from that era, like Obi-Wan Kenobi, Yoda, Darth Vader, or Captain Phasma, and completely wreck the bots with a lightsaber or heavy blasters.\nThe coolest part about Co-Op is that all the experience points you get are real. You can use this mode to level up your classes and heroes really fast. Every time you level up, you get to unlock and upgrade Star Cards, which give you more health or make your abilities recharge faster. Everything you unlock carries over to the rest of the game too.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "227792005",
-                  "hours_at_review": 101.3,
+                  "recommendationid": "235077025",
+                  "hours_at_review": 151.0,
+                  "minutes_at_review": 9059,
                   "voted_up": true,
-                  "date": "2026-06-12",
-                  "review_text": "This is one of my favorite games of all time. I really love Star Wars. After the game stopped getting updates, it declined and the player count started going down. It’s really sad because the game is really good. The Heroes mode is fun, especially fighting other Force users, Darth Vader mogs. Conquest is also a fun mode. There are many more game modes. It has so much content I could go on and on about it, especially playing through the Age of the Republic to the Age of the Resistance. I hope they make Battlefront 3 in the future. It’s the most peak first-person shooter game and third person shooter, I suppose.\n\n10/10\n\"May the Force be with you, young sigma\"\nQuote by Endasogiizhig",
-                  "truncated": false,
-                  "minutes_at_review": 6076
+                  "date": "2026-09-12",
+                  "review_text": "There are two single player campaigns, and the first of the two was simply outstanding.  It benefited from an intertaining story, wonderful characters, good gameplay, great soundtrack, great cinematics, graphics that still look nice even today, and the game runs fairly well even on older hardware.  I played the whole game on ultra settings and had no issues.\r\n\r\nThe campaign gameplay is all action-adventure/story/cinematic/third-person-shooter.  No puzzles or anything like that.  I am quite happy with this.\r\n\r\nI bought  the game primarily to play the single player campaign, and wasn’t disappointed.\r\n\r\nThe second of the two campaigns was very short and the characters weren’t as good, but it was still okay.\r\n\r\nI was pleased to find the multiplayer is also decently fun too, and is still active currently as of September 2026.\r\n\r\nMultiplayer has several game modes.  There is co-op mode where you assault or defend specific locations (the objective), with other friends vs the AI.  There is also a mode called “Supremacy” which is essentially the same thing but it’s a player vs player mode where teams of human players try to either assault/defend locations.  And you can choose from three time periods for these game modes to take place in (Rebel Alliance vs Empire, Galactic Republic vs Separatists, or the time period of the “First Order” from the lower quality newer movies).  You start off initially with four basic classes… basic types of soldier unit, sniper classes, officers (a bit like the Engineer class in Team Fortress 2), or a heavy weapons soldier.  There is also a player vs player spaceship combat mode where you pilot various spaceships in combat with other players, again with objectives.\r\n\r\nOverall the multiplayer is pretty fun and adds a lot of replay value to the game.  The only criticism I have for the multiplayer is that the multiplayer spaceship combat mode doesn’t have VR support like Star Wars: Squadrons does.  That’s disappointing, but overall the great single…",
+                  "truncated": true
+                }
+              ]
+            },
+            {
+              "claim_id": "vet-33cd27",
+              "claim": "Reviewers note the lack of official standalone servers, though some mention an unsupported mod called Kyber used for custom server hosting.",
+              "citation_verdict": "positive",
+              "citation_split": {
+                "positive": 3,
+                "negative": 1
+              },
+              "citations": [
+                {
+                  "recommendationid": "240653177",
+                  "hours_at_review": 174.6,
+                  "minutes_at_review": 10474,
+                  "voted_up": true,
+                  "date": "2026-11-20",
+                  "review_text": "ITS A GOOD GAME THE HERO SHOW DOWN IS AND ALL BUT I JUST WISH THERE WERE STAND ALONE SERVERS",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240406194",
+                  "hours_at_review": 143.9,
+                  "minutes_at_review": 8635,
+                  "voted_up": true,
+                  "date": "2026-11-17",
+                  "review_text": "its good, kyber is legit",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "236865380",
+                  "hours_at_review": 134.0,
+                  "minutes_at_review": 8039,
+                  "voted_up": false,
+                  "date": "2026-10-04",
+                  "review_text": "Game is full of hackers. \nEA doesn't moderate its game. \nEA doesn't allow custom servers. (So people also can't set up and manage the games themselves either.)\n\n0/10 customer service.\n0/10 option for self service.\n\nNote: \nYou can try playing it using kyber (an officially-unsupported mod that allows people to set up their own servers.)\nBut kyber servers are almost always modded and lack the balance that exist in the vanilla game.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "236742878",
+                  "hours_at_review": 266.0,
+                  "minutes_at_review": 15961,
+                  "voted_up": true,
+                  "date": "2026-10-03",
+                  "review_text": "Most of my hours played are mainly on EA's Origin launcher so my hours here on Steam aren't accurate, but I absolutely love this game! The singleplayer campaigns are alright, but the multiplayer is a lot of fun. It's a shame EA stopped supporting this game. Though there is a mod called Kyber that adds a lot of new characters and even hosts its own servers.",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "theme": "difficulty",
+          "claims": [
+            {
+              "claim_id": "vet-62f1da",
+              "claim": "Reviewers state that heroes are unbalanced.",
+              "citation_verdict": "positive",
+              "citation_split": {
+                "positive": 2,
+                "negative": 0
+              },
+              "citations": [
+                {
+                  "recommendationid": "240252461",
+                  "hours_at_review": 112.4,
+                  "minutes_at_review": 6744,
+                  "voted_up": true,
+                  "date": "2026-11-15",
+                  "review_text": "Fuck Boba Fett, otherwise game is amazing, some heroes definitely need rebalancing, and were getting Battlefront 3 wooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "238225159",
+                  "hours_at_review": 231.4,
+                  "minutes_at_review": 13885,
+                  "voted_up": true,
+                  "date": "2026-10-21",
+                  "review_text": "Got buried at launch for the lootboxes and people never came back, which is a shame because DICE fixed everything and then gave the content away free. Galactic Assault still looks and sounds better than most shooters released since. Heroes are unbalanced and always will be, that's the charm at this point. Never spent a euro past the base game and never needed to.",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "vet-afffbd",
+              "claim": "Reviewers report that multiplayer lobbies are dominated by highly skilled veteran players or sweats, making matches difficult for others.",
+              "citation_verdict": "positive",
+              "citation_split": {
+                "positive": 6,
+                "negative": 0
+              },
+              "citations": [
+                {
+                  "recommendationid": "240238045",
+                  "hours_at_review": 313.1,
+                  "minutes_at_review": 18786,
+                  "voted_up": true,
+                  "date": "2026-11-15",
+                  "review_text": "idk man ts is really hard if you go against a bunch of max's. its fun when you play against people your skill level tho",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240113588",
+                  "hours_at_review": 124.2,
+                  "minutes_at_review": 7450,
+                  "voted_up": true,
+                  "date": "2026-11-13",
+                  "review_text": "Great game, Just watch out for the sweats . . .",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "239657197",
+                  "hours_at_review": 247.4,
+                  "minutes_at_review": 14847,
+                  "voted_up": true,
+                  "date": "2026-11-07",
+                  "review_text": "This game is really good, i have played it for a good bit, good graphics, good models, good gameplay, its just PEAK, so good. I love most of the modes, but i think the multiplayer is just too hard, theres to many sweats, and half the time there are none cuz everyone i playing it alone.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "236870856",
+                  "hours_at_review": 112.4,
+                  "minutes_at_review": 6742,
+                  "voted_up": true,
+                  "date": "2026-10-04",
+                  "review_text": "I mean its a really fun game when not playing cheaters/hackers or people that havent got off the game since 2018",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "235554300",
+                  "hours_at_review": 340.9,
+                  "minutes_at_review": 20456,
+                  "voted_up": true,
+                  "date": "2026-09-18",
+                  "review_text": "The best shooter out there, especially if you like Battlefield. You’ll enjoy the game even if you aren’t familiar with the Star Wars universe. It’s a shame the player base is small and full of pros, but skill comes with experience.",
+                  "truncated": false
                 }
               ]
             }
           ]
         }
       ],
+      "single_points": [
+        {
+          "point_id": "one-d6f128d6",
+          "text": "One reviewer says the first of the two single player campaigns was outstanding with an entertaining story, good gameplay, great soundtrack, and graphics that still look nice, running well on older hardware on ultra settings without issues.",
+          "theme": "content",
+          "citation": {
+            "recommendationid": "235077025",
+            "hours_at_review": 151.0,
+            "minutes_at_review": 9059,
+            "voted_up": true,
+            "date": "2026-09-12",
+            "review_text": "There are two single player campaigns, and the first of the two was simply outstanding.  It benefited from an intertaining story, wonderful characters, good gameplay, great soundtrack, great cinematics, graphics that still look nice even today, and the game runs fairly well even on older hardware.  I played the whole game on ultra settings and had no issues.\r\n\r\nThe campaign gameplay is all action-adventure/story/cinematic/third-person-shooter.  No puzzles or anything like that.  I am quite happy with this.\r\n\r\nI bought  the game primarily to play the single player campaign, and wasn’t disappointed.\r\n\r\nThe second of the two campaigns was very short and the characters weren’t as good, but it was still okay.\r\n\r\nI was pleased to find the multiplayer is also decently fun too, and is still active currently as of September 2026.\r\n\r\nMultiplayer has several game modes.  There is co-op mode where you assault or defend specific locations (the objective), with other friends vs the AI.  There is also a mode called “Supremacy” which is essentially the same thing but it’s a player vs player mode where teams of human players try to either assault/defend locations.  And you can choose from three time periods for these game modes to take place in (Rebel Alliance vs Empire, Galactic Republic vs Separatists, or the time period of the “First Order” from the lower quality newer movies).  You start off initially with four basic classes… basic types of soldier unit, sniper classes, officers (a bit like the Engineer class in Team Fortress 2), or a heavy weapons soldier.  There is also a player vs player spaceship combat mode where you pilot various spaceships in combat with other players, again with objectives.\r\n\r\nOverall the multiplayer is pretty fun and adds a lot of replay value to the game.  The only criticism I have for the multiplayer is that the multiplayer spaceship combat mode doesn’t have VR support like Star Wars: Squadrons does.  That’s disappointing, but overall the great single…",
+            "truncated": true
+          }
+        }
+      ],
       "sourcing": {
         "level": "baseline",
         "triggers": [],
-        "cited_reviews": 10,
-        "cited_recommend": 7,
-        "divergence_p": 0.167,
+        "cited_reviews": 26,
+        "cited_recommend": 19,
+        "divergence_p": 0.00495,
         "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
       }
     }
   ],
   "footer": {
-    "pool_n": 1227,
-    "steam_total_reviews": 59212,
+    "pool_n": 1200,
+    "steam_total_reviews": 60231,
     "cohort_count": 4,
     "basis": "pre-quota pool swept at ingestion (a sample of Steam, not a census)"
-  },
-  "art": {
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1237950/header.jpg?t=1777393714",
-    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1237950/capsule_231x87.jpg?t=1777393714",
-    "grid": "https://cdn2.steamgriddb.com/grid/2ca41752ccf4dbdb76d8fe88c488fd44.png"
   }
 }

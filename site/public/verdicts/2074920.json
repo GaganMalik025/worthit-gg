@@ -1,52 +1,61 @@
 {
   "appid": "2074920",
   "game_name": "The First Descendant",
-  "generated_at": "2026-08-13T09:36:43Z",
+  "generated_at": "2026-12-01T05:11:49Z",
+  "claims_verified": true,
+  "art": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2074920/dc8ac02c8328d66f2f78ea8b83472bdd7e281a62/header.jpg?t=1787211276",
+    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2074920/60eef59662d80f0b38492a8061e018c2613afefa/capsule_231x87.jpg?t=1787211276",
+    "grid": "https://cdn2.steamgriddb.com/grid/a42714ec747e619be50c63bbe376784d.png"
+  },
   "model": {
     "extraction": "gemini-3.5-flash-lite",
     "synthesis": "gemini-3.5-flash-lite"
   },
+  "cost": {
+    "model_calls": 14,
+    "basis": "gemini requests charged to this appid on this quota day, on the machine that generated it. equals this run's cost on a fresh CI runner; a same-day regeneration on a dev machine accumulates. pipeline diagnostic - never rendered."
+  },
   "verdict": {
-    "word": "Wait",
-    "tagline": "Rough technical starts and heavy grinds gate a flashy cooperative shooter.",
+    "word": "Skip",
+    "tagline": "A flashy shooter bogged down by technical walls and endless grinding.",
     "for_you_if": [
       "you enjoy cooperative loot shooters",
-      "you can push through a repetitive campaign",
-      "you want a free-to-play grind to sink time into"
+      "you have the patience for extensive character and gear grinding"
     ],
     "not_for_you_if": [
-      "you will not install a third-party launcher",
-      "you need stable frame rates on release hardware",
-      "you want varied endgame missions"
+      "you run SteamOS or Linux systems blocked by anti-cheat",
+      "you want to avoid paying real money for extra character slots",
+      "you are sensitive to heavy performance stutters and system crashes"
     ]
   },
   "split_bar": [
     {
       "bucket": "refund_window",
       "label": "<2h refund window",
-      "pool_n": 100,
-      "pct_positive": 27.0,
+      "pool_n": 80,
+      "pct_positive": 26.2,
       "muted": false
     },
     {
       "bucket": "early",
       "label": "2-20h",
-      "pool_n": 347,
-      "pct_positive": 65.4,
+      "pool_n": 265,
+      "pct_positive": 67.5,
       "muted": false
     },
     {
       "bucket": "mid",
       "label": "20-100h",
-      "pool_n": 325,
-      "pct_positive": 72.3,
+      "pool_n": 272,
+      "pct_positive": 68.8,
       "muted": false
     },
     {
       "bucket": "veteran",
       "label": "100h+",
-      "pool_n": 431,
-      "pct_positive": 72.2,
+      "pool_n": 583,
+      "pct_positive": 52.1,
       "muted": false
     }
   ],
@@ -55,45 +64,50 @@
       "flag_id": "cohort_divergence",
       "type": "segmentation",
       "direction": null,
-      "shape": "monotonic_increase",
-      "sentence": "Review sentiment shifts significantly from negative impressions during early hours to more favorable views over longer playtimes.",
+      "shape": "rise_then_fall",
+      "sentence": "Player sentiment rises past the initial technical barrier before dipping among long-term players due to the heavy endgame grind.",
       "evidence": {
         "sequence": [
           {
             "cohort": "refund_window",
             "label": "under 2 hours",
-            "pct_positive": 27.0,
-            "pool_n": 100
+            "pct_positive": 26.2,
+            "pool_n": 80
           },
           {
             "cohort": "early",
             "label": "2-20 hours",
-            "pct_positive": 65.4,
-            "pool_n": 347
+            "pct_positive": 67.5,
+            "pool_n": 265
           },
           {
             "cohort": "mid",
             "label": "20-100 hours",
-            "pct_positive": 72.3,
-            "pool_n": 325
+            "pct_positive": 68.8,
+            "pool_n": 272
           },
           {
             "cohort": "veteran",
             "label": "over 100 hours",
-            "pct_positive": 72.2,
-            "pool_n": 431
+            "pct_positive": 52.1,
+            "pool_n": 583
           }
         ],
-        "shape": "monotonic_increase",
+        "shape": "rise_then_fall",
         "low_cohort": "refund_window",
         "low_cohort_label": "under 2 hours",
-        "low_pct_positive": 27.0,
-        "low_pool_n": 100,
+        "low_pct_positive": 26.2,
+        "low_pool_n": 80,
         "high_cohort": "mid",
         "high_cohort_label": "20-100 hours",
-        "high_pct_positive": 72.3,
-        "high_pool_n": 325,
-        "gap_pts": 45.3
+        "high_pct_positive": 68.8,
+        "high_pool_n": 272,
+        "gap_pts": 42.6,
+        "peak_cohort": "mid",
+        "peak_pct_positive": 68.8,
+        "post_peak_low_cohort": "veteran",
+        "post_peak_low_pct_positive": 52.1,
+        "drop_after_peak_pts": 16.7
       }
     }
   ],
@@ -102,121 +116,92 @@
       "bucket": "refund_window",
       "label": "<2h refund window",
       "hours_range": "under 2 hours",
-      "pool_n": 100,
-      "pct_positive": 27.0,
+      "pool_n": 80,
+      "pct_positive": 26.2,
       "muted": false,
       "n_note": null,
-      "summary": "Players early on experience crashes, launcher errors, and confusing introductory hub areas.",
+      "summary": "Early players run into severe startup failures, performance stuttering, and anti-cheat compatibility blocks.",
       "themes": [
         {
           "theme": "performance",
           "claims": [
             {
-              "claim_id": "ref-5e50b0",
-              "claim": "Players describe launcher errors involving Easy Anti-Cheat and software interception files that prevent the game from starting.",
+              "claim_id": "ref-43c056",
+              "claim": "Reviewers describe severe performance issues, including heavy stuttering, laggy loading screens, low frame rates, and crashes during startup or gameplay.",
               "citation_verdict": "negative",
               "citation_split": {
                 "positive": 0,
-                "negative": 2
+                "negative": 7
               },
               "citations": [
                 {
-                  "recommendationid": "227199194",
-                  "hours_at_review": 1.4,
-                  "voted_up": false,
-                  "date": "2026-06-05",
-                  "review_text": "There's a new bug in the launcher that says Please close intercept before launching the Game i don't know what that is its never done this to me before and now i just can't play the game.",
-                  "truncated": false,
-                  "minutes_at_review": 81
-                },
-                {
-                  "recommendationid": "219835334",
-                  "hours_at_review": 0.1,
-                  "voted_up": false,
-                  "date": "2026-03-04",
-                  "review_text": "the game doesn't even launch, easy anti-cheat wants me to close some interception whatever it is and that's it. nice job out there devs, putting all that efforts into the game that doesn't even launch.",
-                  "truncated": false,
-                  "minutes_at_review": 5
-                }
-              ]
-            },
-            {
-              "claim_id": "ref-728274",
-              "claim": "Reviewers report performance issues including game freezes, frame rate drops, and lagging during cutscenes, locale changes, or general gameplay.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 2,
-                "negative": 5
-              },
-              "citations": [
-                {
-                  "recommendationid": "228701463",
-                  "hours_at_review": 0.6,
-                  "voted_up": false,
-                  "date": "2026-06-24",
-                  "review_text": "The game looks gorgeous, and the mechanics are quite nice. But there is something wrong with all the cutscenes and the audio/video matchup. Every time there is a cutscene or locale change the game freezes for a significant amount of time. The audio lags behind the video by an annoyingly noticeable amount.",
-                  "truncated": false,
-                  "minutes_at_review": 35
-                },
-                {
-                  "recommendationid": "224244148",
-                  "hours_at_review": 0.7,
-                  "voted_up": false,
-                  "date": "2026-04-27",
-                  "review_text": "The game seems great but it is not optimized. It takes forever to load and even basic functions like moving around HQ causes lag and freezes often. I have no issue playing other heavy games.",
-                  "truncated": false,
-                  "minutes_at_review": 43
-                },
-                {
-                  "recommendationid": "222388345",
+                  "recommendationid": "242221286",
                   "hours_at_review": 0.3,
+                  "minutes_at_review": 21,
                   "voted_up": false,
-                  "date": "2026-04-03",
-                  "review_text": "Game seems to be lagging quite a bit compared to before; has become almost unplayable",
-                  "truncated": false,
-                  "minutes_at_review": 21
+                  "date": "2026-11-27",
+                  "review_text": "the game is very badly optimized. performance is horrible",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "221355362",
-                  "hours_at_review": 0.9,
-                  "voted_up": false,
-                  "date": "2026-03-22",
-                  "review_text": "HUGE performance issues. Running on 32gb of ram, 4080super and a Ryzen 9 7900x, and im getting stutter issues, lowered the frame rate, graphics, tweaked more settings. Yeah nah im good bro.",
-                  "truncated": false,
-                  "minutes_at_review": 53
-                },
-                {
-                  "recommendationid": "220202595",
-                  "hours_at_review": 0.6,
-                  "voted_up": true,
-                  "date": "2026-03-08",
-                  "review_text": "too high quality, too laggy",
-                  "truncated": false,
-                  "minutes_at_review": 33
-                },
-                {
-                  "recommendationid": "219645278",
+                  "recommendationid": "239308581",
                   "hours_at_review": 0.7,
-                  "voted_up": true,
-                  "date": "2026-03-02",
-                  "review_text": "i like this game. beautiful ghraphics. but i cant play it smoothly due to it was so laggy even i have good internet. even in low settings, the game  freezes and consicutive lagging.",
-                  "truncated": false,
-                  "minutes_at_review": 44
+                  "minutes_at_review": 44,
+                  "voted_up": false,
+                  "date": "2026-11-03",
+                  "review_text": "Will not run...Game stops after intro.............!Not worth my time...",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "219295695",
-                  "hours_at_review": 1.1,
+                  "recommendationid": "239274657",
+                  "hours_at_review": 1.4,
+                  "minutes_at_review": 83,
                   "voted_up": false,
-                  "date": "2026-02-26",
-                  "review_text": "This game's first impressions were \"We copied Warframe and made it worse.\" Just go play Warframe if you want a game. If you want to see big tits, i guess play this? (Although if you're freaky enough still play Warframe.)\n\nJust want to add; Seems that there's defenders of this game trying to say it's not that bad. It is. It's terrible. It doesn't hold a candle gameplay wise to the two titans of this genre, despite Nexon being such a money farm they could definitely have afforded to make this game good.\n\nHere's the issues I had in the first hour:\n - Font and menu system is the same awful looking font and layout that nexon has used since 2012\n - The base models for the characters (especially the faces) are the same that nexon has used since 2012\n - Guns feel boring to shoot\n - Abilities feel boring to use\n - Movement feels terrible\n - Grappling hook is somehow unsatisfying and boring (how do you even do that?)\n - Game runs terribly\n - Game looks outdated on the highest settings (because nexon hasn't updated any of their assets)\n - Story is overbearing. In my first hour I quite literally did not stop getting dialogue even during gameplay. It was obnoxious\n - Story is also nothing. I'm spending an hour hearing non-stop yap that amounts to \"Guys we're gonna save the universe and we are descendants 0.0\n - Build system copied from Warframe\n - Mission broke because the thing I needed to interact with despawned.\n\nPros:\n - My character and the bunny thing had a phat booty and big booba (I actually talk to women in real life so this wasn't that appealing for me.) \n\nI could not take more than an hour of this game. It really feels like it didn't want me to play it, it wanted me to get neuron activation from booba and spend 500 dollars on skimpy cosmetics. I.E. Nexon's usual MO. Game's free, honestly not that grindy compared to destiny from what I've seen, and still has a dwarf of a player base compared to Warframe and Destiny. It has worse reviews than both, which is hilarious co…",
-                  "truncated": true,
-                  "minutes_at_review": 65
+                  "date": "2026-11-03",
+                  "review_text": "Freezes every time I try to start the game...\nThe SteamServiceExe issue pops up repeatedly on the screen, even though other games don't have this problem at all... This is the only game with no solution, other than just uninstalling it... Waste of time downloading and waiting... I've been looking for a solution for days and there's still no fix..",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "237878819",
+                  "hours_at_review": 0.9,
+                  "minutes_at_review": 55,
+                  "voted_up": false,
+                  "date": "2026-10-16",
+                  "review_text": "game crashes like crazy a lot of shuttering and basically just a goon game avoid this one",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "236359255",
+                  "hours_at_review": 0.8,
+                  "minutes_at_review": 47,
+                  "voted_up": false,
+                  "date": "2026-09-27",
+                  "review_text": "optimization in this game is next level, I don't have best pc but hey, plenty of games are going well, for exampe rdr2 even black desert online was so much better. This crap is lagging not only in missions but also loading screens are way too long and laggy. I didn't taste this game properly becouse of how much pain i was getting from this shit. In my opinion this type of game cannot require nasa pc from you like any other online game. I don't remember when was last time that i quit game becouse of lags, i'm glad that game is free and i didn't pay single coin for that.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "235153194",
+                  "hours_at_review": 1.1,
+                  "minutes_at_review": 65,
+                  "voted_up": false,
+                  "date": "2026-09-13",
+                  "review_text": "Game could not run worse if they tried. 15 FPS in the hub area. Peak UE5 performance... and I have a GTX 1650 Super, which is supposedly better than a GTX 1050 TI, which is stated to be the minimum specs...",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "234130293",
+                  "hours_at_review": 1.2,
+                  "minutes_at_review": 70,
+                  "voted_up": false,
+                  "date": "2026-08-31",
+                  "review_text": "Buggy incoherent mess, on high end PC we are averaging 5 seconds of gameplay for every 20 seconds of slideshow.",
+                  "truncated": false
                 }
               ]
             },
             {
-              "claim_id": "ref-d1763d",
-              "claim": "Reviewers experience technical launch failures where the game crashes to desktop immediately upon starting or fails to open after an initial crash.",
+              "claim_id": "ref-f3089a",
+              "claim": "Reviewers experience freezing and infinite loading screens upon startup.",
               "citation_verdict": "negative",
               "citation_split": {
                 "positive": 0,
@@ -224,187 +209,37 @@
               },
               "citations": [
                 {
-                  "recommendationid": "229706469",
-                  "hours_at_review": 0.3,
+                  "recommendationid": "242033622",
+                  "hours_at_review": 0.8,
+                  "minutes_at_review": 49,
                   "voted_up": false,
-                  "date": "2026-07-05",
-                  "review_text": "the game wouldn't even start",
-                  "truncated": false,
-                  "minutes_at_review": 19
+                  "date": "2026-11-26",
+                  "review_text": "[b]The Drawbacks:[/b]\n[list]\n[*] [b]Game-Breaking Infinite Loading Screens:[/b] Recent patches introduced widespread freezing and infinite loading bugs that trap you on the loading screen every single time—making the game literally unplayable over two years post-launch regardless of troubleshooting.\n[*] [b]Predatory Monetization & Cosmetic Greed:[/b] Ultimate character bundles and cosmetic packs hit $70–$100+ USD, currency packs are priced to leave you just short of purchases, and basic armor paints are single-use consumables that cannot even be applied to default outfits.\n[*] [b]Soul-Crushing Grind & Layered RNG:[/b] Progression forces endless repetition of shallow missions and dungeons for material drop rates dipping as low as 6%, compounded by exhausting RNG layers like rerolling weapon elements and farming Ancestor Modules.\n[*] [b]Severe Power Creep & Weak Endgame:[/b] Unfocused balancing leaves older and newer characters feeling useless next to a few broken meta picks, with little meaningful endgame variety to justify the grind.\n[*] [b]Intrusive Anti-Cheat:[/b] Installs Nexon Game Security (BlackCipher) alongside Easy Anti-Cheat, causing startup errors and leaving leftover files behind even after uninstalling.\n[/list]\n\n[b]Verdict:[/b] Between an update that literally locks you out on the loading screen and a live-service model that treats players like wallets rather than gamers, this is an easy skip.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "222927238",
-                  "hours_at_review": 0.1,
+                  "recommendationid": "239274657",
+                  "hours_at_review": 1.4,
+                  "minutes_at_review": 83,
                   "voted_up": false,
-                  "date": "2026-04-10",
-                  "review_text": "Game does not work. It crashed to desktop within 1min of launching.\nI read from lots of people it has bugs.\nI can't even launch the game to even do anything - it gets through the logo splash screens and crashes to desktop for no reason.\n\nI spent 5 mins relaunching and watching it fail, and nobody else in the discussion forums knows about this issue either.\n\nThis game gets an F for FAIL!",
-                  "truncated": false,
-                  "minutes_at_review": 7
+                  "date": "2026-11-03",
+                  "review_text": "Freezes every time I try to start the game...\nThe SteamServiceExe issue pops up repeatedly on the screen, even though other games don't have this problem at all... This is the only game with no solution, other than just uninstalling it... Waste of time downloading and waiting... I've been looking for a solution for days and there's still no fix..",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "220240826",
-                  "hours_at_review": 0.7,
+                  "recommendationid": "236359255",
+                  "hours_at_review": 0.8,
+                  "minutes_at_review": 47,
                   "voted_up": false,
-                  "date": "2026-03-09",
-                  "review_text": "i cant say it a good game or a bad game but it crash one time and never want to open again ...\ni mean it not normal at all",
-                  "truncated": false,
-                  "minutes_at_review": 39
+                  "date": "2026-09-27",
+                  "review_text": "optimization in this game is next level, I don't have best pc but hey, plenty of games are going well, for exampe rdr2 even black desert online was so much better. This crap is lagging not only in missions but also loading screens are way too long and laggy. I didn't taste this game properly becouse of how much pain i was getting from this shit. In my opinion this type of game cannot require nasa pc from you like any other online game. I don't remember when was last time that i quit game becouse of lags, i'm glad that game is free and i didn't pay single coin for that.",
+                  "truncated": false
                 }
               ]
             },
             {
-              "claim_id": "ref-9c6ba9",
-              "claim": "Reviewers report technical instability, including crashes to the desktop during startup or shortly after launching.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "222927238",
-                  "hours_at_review": 0.1,
-                  "voted_up": false,
-                  "date": "2026-04-10",
-                  "review_text": "Game does not work. It crashed to desktop within 1min of launching.\nI read from lots of people it has bugs.\nI can't even launch the game to even do anything - it gets through the logo splash screens and crashes to desktop for no reason.\n\nI spent 5 mins relaunching and watching it fail, and nobody else in the discussion forums knows about this issue either.\n\nThis game gets an F for FAIL!",
-                  "truncated": false,
-                  "minutes_at_review": 7
-                },
-                {
-                  "recommendationid": "220240826",
-                  "hours_at_review": 0.7,
-                  "voted_up": false,
-                  "date": "2026-03-09",
-                  "review_text": "i cant say it a good game or a bad game but it crash one time and never want to open again ...\ni mean it not normal at all",
-                  "truncated": false,
-                  "minutes_at_review": 39
-                }
-              ]
-            },
-            {
-              "claim_id": "ref-461060",
-              "claim": "Reviewers note that the game suffers from stuttering and performance issues even on high-end hardware configurations.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "221355362",
-                  "hours_at_review": 0.9,
-                  "voted_up": false,
-                  "date": "2026-03-22",
-                  "review_text": "HUGE performance issues. Running on 32gb of ram, 4080super and a Ryzen 9 7900x, and im getting stutter issues, lowered the frame rate, graphics, tweaked more settings. Yeah nah im good bro.",
-                  "truncated": false,
-                  "minutes_at_review": 53
-                },
-                {
-                  "recommendationid": "224244148",
-                  "hours_at_review": 0.7,
-                  "voted_up": false,
-                  "date": "2026-04-27",
-                  "review_text": "The game seems great but it is not optimized. It takes forever to load and even basic functions like moving around HQ causes lag and freezes often. I have no issue playing other heavy games.",
-                  "truncated": false,
-                  "minutes_at_review": 43
-                }
-              ]
-            },
-            {
-              "claim_id": "ref-61070b",
-              "claim": "Reviewers experience freezes and synchronization issues where audio lags noticeably behind cutscenes and locale changes.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "228701463",
-                  "hours_at_review": 0.6,
-                  "voted_up": false,
-                  "date": "2026-06-24",
-                  "review_text": "The game looks gorgeous, and the mechanics are quite nice. But there is something wrong with all the cutscenes and the audio/video matchup. Every time there is a cutscene or locale change the game freezes for a significant amount of time. The audio lags behind the video by an annoyingly noticeable amount.",
-                  "truncated": false,
-                  "minutes_at_review": 35
-                },
-                {
-                  "recommendationid": "224244148",
-                  "hours_at_review": 0.7,
-                  "voted_up": false,
-                  "date": "2026-04-27",
-                  "review_text": "The game seems great but it is not optimized. It takes forever to load and even basic functions like moving around HQ causes lag and freezes often. I have no issue playing other heavy games.",
-                  "truncated": false,
-                  "minutes_at_review": 43
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "theme": "difficulty",
-          "claims": [
-            {
-              "claim_id": "ref-d13b77",
-              "claim": "The tutorial introduces confusing hub areas overflowing with multiple currencies, timers, and shop interfaces.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "230935200",
-                  "hours_at_review": 0.9,
-                  "voted_up": false,
-                  "date": "2026-07-20",
-                  "review_text": "It starts on ok in story mode, as it should. Then after you get done with the first portion of a mid game, you get thrown into some weird multiplayer lobby with zero explanation and no easy way to get back to the story mode you were just enjoying. Personally, I couldn't be bothered to run around some weird multiplayer lobby that I had zero interest in just to find out if there's a way back to the story line that I actually came here for. Immediate uninstall. It was barely holding my attention to begin with.",
-                  "truncated": false,
-                  "minutes_at_review": 53
-                },
-                {
-                  "recommendationid": "227392328",
-                  "hours_at_review": 0.6,
-                  "voted_up": false,
-                  "date": "2026-06-07",
-                  "review_text": "\nDid not like it at all, meaning that the new player experience is dogwater, terrible.\nThe game:\nThe \"missions\" and \"fights\" if you can even call them that were extremely short for the tutorial, and extremely short after the tutorial - what I think was supposed to be some kind of \"story\".\nThe combat felt good-ish, but it was over about 5 seconds before it started, every mission, every group of enemies - deleted in a second.\nEven the big bad mech at the end of the tutorial - I shot it ONCE and it triggered a cutscene and exploded - I did not have a chance to even do anything, not even move.\n\nThe store(s):\nWhen I got past the tutorial, of course I was overwhelmed by 40000000 currencies, timers, lootboxes, special draws, etc, etc. Basically a cauldron of shop-slop dumped over my screen in what I think was the hub/sanctuary/chill zone.\n\n2/10, maybe even 1/10. It did nothing to engage me, just funnelled me through some linear, 2-second \"fights\" and then showed me everything I could spend real money on.",
-                  "truncated": false,
-                  "minutes_at_review": 38
-                }
-              ]
-            },
-            {
-              "claim_id": "ref-91eb33",
-              "claim": "Reviewers describe the new player experience as overly confusing, dropping players into a multiplayer hub with zero explanation after the introductory section.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "230935200",
-                  "hours_at_review": 0.9,
-                  "voted_up": false,
-                  "date": "2026-07-20",
-                  "review_text": "It starts on ok in story mode, as it should. Then after you get done with the first portion of a mid game, you get thrown into some weird multiplayer lobby with zero explanation and no easy way to get back to the story mode you were just enjoying. Personally, I couldn't be bothered to run around some weird multiplayer lobby that I had zero interest in just to find out if there's a way back to the story line that I actually came here for. Immediate uninstall. It was barely holding my attention to begin with.",
-                  "truncated": false,
-                  "minutes_at_review": 53
-                },
-                {
-                  "recommendationid": "227392328",
-                  "hours_at_review": 0.6,
-                  "voted_up": false,
-                  "date": "2026-06-07",
-                  "review_text": "\nDid not like it at all, meaning that the new player experience is dogwater, terrible.\nThe game:\nThe \"missions\" and \"fights\" if you can even call them that were extremely short for the tutorial, and extremely short after the tutorial - what I think was supposed to be some kind of \"story\".\nThe combat felt good-ish, but it was over about 5 seconds before it started, every mission, every group of enemies - deleted in a second.\nEven the big bad mech at the end of the tutorial - I shot it ONCE and it triggered a cutscene and exploded - I did not have a chance to even do anything, not even move.\n\nThe store(s):\nWhen I got past the tutorial, of course I was overwhelmed by 40000000 currencies, timers, lootboxes, special draws, etc, etc. Basically a cauldron of shop-slop dumped over my screen in what I think was the hub/sanctuary/chill zone.\n\n2/10, maybe even 1/10. It did nothing to engage me, just funnelled me through some linear, 2-second \"fights\" and then showed me everything I could spend real money on.",
-                  "truncated": false,
-                  "minutes_at_review": 38
-                }
-              ]
-            },
-            {
-              "claim_id": "ref-fe9a3a",
-              "claim": "Reviewers find the game excessively grindy.",
+              "claim_id": "ref-edf8a4",
+              "claim": "Reviewers note that the game fails to run on SteamOS or through Proton due to anti-cheat requirements.",
               "citation_verdict": "mixed",
               "citation_split": {
                 "positive": 1,
@@ -412,34 +247,160 @@
               },
               "citations": [
                 {
-                  "recommendationid": "227533724",
-                  "hours_at_review": 0.1,
-                  "voted_up": true,
-                  "date": "2026-06-09",
-                  "review_text": "I played this on the ps5 orginally but the game overall is a lot of fun, loved leveling up and using some of the characters, even if i stuck to one most of the time. \n\nthe only complaint I have is it is very grindy, like extremely grindy/",
-                  "truncated": false,
-                  "minutes_at_review": 8
+                  "recommendationid": "241938822",
+                  "hours_at_review": 0.7,
+                  "minutes_at_review": 40,
+                  "voted_up": false,
+                  "date": "2026-11-26",
+                  "review_text": "Does not work under Proton :(",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "228968742",
-                  "hours_at_review": 1.1,
+                  "recommendationid": "233867939",
+                  "hours_at_review": 0.3,
+                  "minutes_at_review": 19,
+                  "voted_up": true,
+                  "date": "2026-08-28",
+                  "review_text": "Gameplay's fun, anti-cheat requirements gives issues for steamos....",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "ref-71edaa",
+              "claim": "Reviewers report poor performance including severe lag, low frame rates, and freezing during missions and loading screens.",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 0,
+                "negative": 4
+              },
+              "citations": [
+                {
+                  "recommendationid": "242033622",
+                  "hours_at_review": 0.8,
+                  "minutes_at_review": 49,
                   "voted_up": false,
-                  "date": "2026-06-27",
-                  "review_text": "Game looks amazing if you're here for fat tits and juicy buns with great jiggle physics. Bunny and the girls deliver exactly what you want.\nEverything else is trash  boring repetitive missions, endless boring grind, and mid gameplay. It's all hype and no substance.",
-                  "truncated": false,
-                  "minutes_at_review": 69
+                  "date": "2026-11-26",
+                  "review_text": "[b]The Drawbacks:[/b]\n[list]\n[*] [b]Game-Breaking Infinite Loading Screens:[/b] Recent patches introduced widespread freezing and infinite loading bugs that trap you on the loading screen every single time—making the game literally unplayable over two years post-launch regardless of troubleshooting.\n[*] [b]Predatory Monetization & Cosmetic Greed:[/b] Ultimate character bundles and cosmetic packs hit $70–$100+ USD, currency packs are priced to leave you just short of purchases, and basic armor paints are single-use consumables that cannot even be applied to default outfits.\n[*] [b]Soul-Crushing Grind & Layered RNG:[/b] Progression forces endless repetition of shallow missions and dungeons for material drop rates dipping as low as 6%, compounded by exhausting RNG layers like rerolling weapon elements and farming Ancestor Modules.\n[*] [b]Severe Power Creep & Weak Endgame:[/b] Unfocused balancing leaves older and newer characters feeling useless next to a few broken meta picks, with little meaningful endgame variety to justify the grind.\n[*] [b]Intrusive Anti-Cheat:[/b] Installs Nexon Game Security (BlackCipher) alongside Easy Anti-Cheat, causing startup errors and leaving leftover files behind even after uninstalling.\n[/list]\n\n[b]Verdict:[/b] Between an update that literally locks you out on the loading screen and a live-service model that treats players like wallets rather than gamers, this is an easy skip.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "236359255",
+                  "hours_at_review": 0.8,
+                  "minutes_at_review": 47,
+                  "voted_up": false,
+                  "date": "2026-09-27",
+                  "review_text": "optimization in this game is next level, I don't have best pc but hey, plenty of games are going well, for exampe rdr2 even black desert online was so much better. This crap is lagging not only in missions but also loading screens are way too long and laggy. I didn't taste this game properly becouse of how much pain i was getting from this shit. In my opinion this type of game cannot require nasa pc from you like any other online game. I don't remember when was last time that i quit game becouse of lags, i'm glad that game is free and i didn't pay single coin for that.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "235153194",
+                  "hours_at_review": 1.1,
+                  "minutes_at_review": 65,
+                  "voted_up": false,
+                  "date": "2026-09-13",
+                  "review_text": "Game could not run worse if they tried. 15 FPS in the hub area. Peak UE5 performance... and I have a GTX 1650 Super, which is supposedly better than a GTX 1050 TI, which is stated to be the minimum specs...",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "234130293",
+                  "hours_at_review": 1.2,
+                  "minutes_at_review": 70,
+                  "voted_up": false,
+                  "date": "2026-08-31",
+                  "review_text": "Buggy incoherent mess, on high end PC we are averaging 5 seconds of gameplay for every 20 seconds of slideshow.",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "theme": "access",
+          "claims": [
+            {
+              "claim_id": "ref-5c82a4",
+              "claim": "Reviewers state that the anti-cheat software causes startup errors, fails to run under SteamOS or Proton, and leaves leftover files after uninstallation.",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 0,
+                "negative": 3
+              },
+              "citations": [
+                {
+                  "recommendationid": "242033622",
+                  "hours_at_review": 0.8,
+                  "minutes_at_review": 49,
+                  "voted_up": false,
+                  "date": "2026-11-26",
+                  "review_text": "[b]The Drawbacks:[/b]\n[list]\n[*] [b]Game-Breaking Infinite Loading Screens:[/b] Recent patches introduced widespread freezing and infinite loading bugs that trap you on the loading screen every single time—making the game literally unplayable over two years post-launch regardless of troubleshooting.\n[*] [b]Predatory Monetization & Cosmetic Greed:[/b] Ultimate character bundles and cosmetic packs hit $70–$100+ USD, currency packs are priced to leave you just short of purchases, and basic armor paints are single-use consumables that cannot even be applied to default outfits.\n[*] [b]Soul-Crushing Grind & Layered RNG:[/b] Progression forces endless repetition of shallow missions and dungeons for material drop rates dipping as low as 6%, compounded by exhausting RNG layers like rerolling weapon elements and farming Ancestor Modules.\n[*] [b]Severe Power Creep & Weak Endgame:[/b] Unfocused balancing leaves older and newer characters feeling useless next to a few broken meta picks, with little meaningful endgame variety to justify the grind.\n[*] [b]Intrusive Anti-Cheat:[/b] Installs Nexon Game Security (BlackCipher) alongside Easy Anti-Cheat, causing startup errors and leaving leftover files behind even after uninstalling.\n[/list]\n\n[b]Verdict:[/b] Between an update that literally locks you out on the loading screen and a live-service model that treats players like wallets rather than gamers, this is an easy skip.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "241938822",
+                  "hours_at_review": 0.7,
+                  "minutes_at_review": 40,
+                  "voted_up": false,
+                  "date": "2026-11-26",
+                  "review_text": "Does not work under Proton :(",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "ref-d0c5ee",
+              "claim": "Reviewers state that the game features mandatory data-sharing agreements and third-party anti-cheat requirements that cause startup and account linking issues.",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 1,
+                "negative": 3
+              },
+              "citations": [
+                {
+                  "recommendationid": "238485812",
+                  "hours_at_review": 1.8,
+                  "minutes_at_review": 108,
+                  "voted_up": false,
+                  "date": "2026-10-24",
+                  "review_text": "Avoid this game. I spent over 100+ minutes trying every workaround possible just to bypass their mandatory data-sharing agreement.\nYou cannot play the game unless you give them permission to hand your personal data over to third-party companies. There is completely no way to opt out and actually play.\nConclusion: The game is absolute trash. Don't waste your time or your data.\n\n",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "233867939",
+                  "hours_at_review": 0.3,
+                  "minutes_at_review": 19,
+                  "voted_up": true,
+                  "date": "2026-08-28",
+                  "review_text": "Gameplay's fun, anti-cheat requirements gives issues for steamos....",
+                  "truncated": false
                 }
               ]
             }
           ]
         }
       ],
+      "single_points": [
+        {
+          "point_id": "one-0045b60c",
+          "text": "One reviewer says the cursor is locked in the main monitor while being in Borderless mode when using several monitors.",
+          "theme": "performance",
+          "citation": {
+            "recommendationid": "240845488",
+            "hours_at_review": 0.6,
+            "minutes_at_review": 34,
+            "voted_up": false,
+            "date": "2026-11-23",
+            "review_text": "First, the Dev Team need to learn that it is not 1990 and a lot of ppl play on PC with several monitors. Locking the cursor in the main monitor while being in Borderless mode is more than frustrating. No, I am not going to Alt+Tab or press anything, it is not necessary in other games = it is possible. \nI just uninstalled the game AGAIN. MAYBE, IF this is fixed I would give a chance to try it.\n",
+            "truncated": false
+          }
+        }
+      ],
       "sourcing": {
         "level": "baseline",
         "triggers": [],
-        "cited_reviews": 16,
-        "cited_recommend": 3,
-        "divergence_p": 0.336,
+        "cited_reviews": 11,
+        "cited_recommend": 1,
+        "divergence_p": 0.173,
         "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
       }
     },
@@ -447,41 +408,50 @@
       "bucket": "early",
       "label": "2-20h",
       "hours_range": "2-20 hours",
-      "pool_n": 347,
-      "pct_positive": 65.4,
+      "pool_n": 265,
+      "pct_positive": 67.5,
       "muted": false,
       "n_note": null,
-      "summary": "Stepping further in reveals cross-progression alongside steep research times and empty environments.",
+      "summary": "Moving past startup, players find familiar loot shooter loops alongside confusing navigation, easy early encounters, and aggressive storefront pricing.",
       "themes": [
         {
-          "theme": "monetization",
+          "theme": "performance",
           "claims": [
             {
-              "claim_id": "ear-722acc",
-              "claim": "Unlocking characters without paying real money requires a heavy grind and long research times.",
-              "citation_verdict": "mixed",
+              "claim_id": "ear-3b33bd",
+              "claim": "Reviewers report severe optimization issues, including stuttering, lag, and poor frame rates.",
+              "citation_verdict": "negative",
               "citation_split": {
                 "positive": 1,
-                "negative": 1
+                "negative": 2
               },
               "citations": [
                 {
-                  "recommendationid": "231437674",
-                  "hours_at_review": 16.4,
+                  "recommendationid": "242669218",
+                  "hours_at_review": 4.2,
+                  "minutes_at_review": 254,
                   "voted_up": false,
-                  "date": "2026-07-27",
-                  "review_text": "There are things that are great about the game. But it's growing to a very small list.\nPros: Cross progression between consoles. A somewhat satisfying gameplay loop (can be Improved) And a nice character roster, Pretty ladies, cool dudes. \nCons: Said pretty ladies and cool dudes are a pain to unlock freely, and you can't unlock them all without spending real money.(that was a big thing I would have hoped fixed on my 2 year retreat) The research is still as bad as I remember. And The sudden spike in said gameplay loop forcing you to either Grind super hard or spend money. The last thing is the transaction difference between real money and their fake currency, it's not adjusted as I would have hoped, I get licensed content being a little more, but for the in game character skins not related to anything those should be a little cheaper, the devs really need to figure it out if they are also nerfing Descendants in a PVE game like the dumb devs from Helldivers 2 nerfing weapons in a PVE game, It makes no sense!\n",
-                  "truncated": false,
-                  "minutes_at_review": 984
+                  "date": "2026-11-29",
+                  "review_text": "Never seen a game with this bad optimization.\nLike whaaaaat?",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "229758598",
-                  "hours_at_review": 11.5,
+                  "recommendationid": "237869547",
+                  "hours_at_review": 8.7,
+                  "minutes_at_review": 524,
                   "voted_up": true,
-                  "date": "2026-07-06",
-                  "review_text": "eh its ok for a free to play if you have some time on your hands. Things to shoot & stuff to level. Unsure exactly how long i'll stick with it as I'm getting a bit bored of the base 3 characters (yes 4 if we count bunny) but no way of getting a the others 'early' without paying or devoting a chunk of focus & grind time. (you need specific things you cant get at until you have completed XYZ & unlock NPCs/objective types)  Not sure I'm ready to sink real $ into it & I don't think I'll play it enough to get the suit I want. Basically the thing that would give me an incentive to play more & forget the time, is locked behind a pay/grind wall & at low levels that doesnt inspire me to sink even more time yet. Maybe if there was a quest at level X that gives you 1 'pick a non-ultimate character of your choice' instead of just Frenya.",
-                  "truncated": false,
-                  "minutes_at_review": 689
+                  "date": "2026-10-16",
+                  "review_text": "is anyone elses game super laggy whare if feels like the game is a slideshow?",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "236536052",
+                  "hours_at_review": 6.0,
+                  "minutes_at_review": 363,
+                  "voted_up": false,
+                  "date": "2026-09-30",
+                  "review_text": "What a stuttery, laggy mess.",
+                  "truncated": false
                 }
               ]
             }
@@ -491,8 +461,60 @@
           "theme": "content",
           "claims": [
             {
-              "claim_id": "ear-ba41d1",
-              "claim": "The game features cross-progression when linking platforms with a Nexon account.",
+              "claim_id": "ear-1da701",
+              "claim": "Reviewers describe the game as heavily inspired by or directly comparable to Warframe and Destiny.",
+              "citation_verdict": "mixed",
+              "citation_split": {
+                "positive": 2,
+                "negative": 2
+              },
+              "citations": [
+                {
+                  "recommendationid": "242415533",
+                  "hours_at_review": 14.9,
+                  "minutes_at_review": 892,
+                  "voted_up": true,
+                  "date": "2026-11-28",
+                  "review_text": "É tipo uma mistura de destiny com warframe, tem os varios \"locais abertos\" com missões como destiny, pesquisa e construção de armas e descendentes que nem warframe, e os modulos que nem os mods do warframe, auemntando alcance, poder duração, dano etc...",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240482963",
+                  "hours_at_review": 5.2,
+                  "minutes_at_review": 315,
+                  "voted_up": false,
+                  "date": "2026-11-18",
+                  "review_text": "If Warframe didn't exist this would probably be... acceptable, or maybe even decent.\nBut Warframe does exist.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240380271",
+                  "hours_at_review": 2.3,
+                  "minutes_at_review": 138,
+                  "voted_up": false,
+                  "date": "2026-11-16",
+                  "review_text": "I think for me, the first Descendent is not good. I played it when it first came out. I was admittedly pretty excited for it. It has a lot of destiny 2 vibes to it. And definitely some gooner baiting in this game, which I do not like. And unfortunately, this game suffers a lot from the same things that destiny 2 does, where there's a whole lot of content. But none of it is really that good. And don't get me wrong, I'm not throwing shade. At destiny 2 that game at one point was really good. But the first descendant really is a lot like destiny 2, I think that the first descendant has too much going on sometimes and can be a wee bit confusing. There's just a lot of menus and stuff. It can be very overwhelming and easily confusing to a new player. I definitely was when I first started playing this game. But overall, I guess if you're a fan of destiny, 2. But don't like destiny 2 anymore. I would probably give this a try. Although once again, just way too much content, and none of it's that good is really what this game suffers from. And just the grind, it's very grind heavy, once again, if you like destiny 2 you might like this but I would avoiding it, but hey, it's free if you wanna try it.\n",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "238344781",
+                  "hours_at_review": 13.4,
+                  "minutes_at_review": 803,
+                  "voted_up": true,
+                  "date": "2026-10-23",
+                  "review_text": "A good mix between Destiny and warframe. Plenty of customization and characters to choose from. Need I say more?",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "theme": "difficulty",
+          "claims": [
+            {
+              "claim_id": "ear-47e418",
+              "claim": "Reviewers state that mission objectives and tracking can be confusing or disorienting, leading players to get lost.",
               "citation_verdict": "mixed",
               "citation_split": {
                 "positive": 1,
@@ -500,63 +522,116 @@
               },
               "citations": [
                 {
-                  "recommendationid": "231437674",
-                  "hours_at_review": 16.4,
-                  "voted_up": false,
-                  "date": "2026-07-27",
-                  "review_text": "There are things that are great about the game. But it's growing to a very small list.\nPros: Cross progression between consoles. A somewhat satisfying gameplay loop (can be Improved) And a nice character roster, Pretty ladies, cool dudes. \nCons: Said pretty ladies and cool dudes are a pain to unlock freely, and you can't unlock them all without spending real money.(that was a big thing I would have hoped fixed on my 2 year retreat) The research is still as bad as I remember. And The sudden spike in said gameplay loop forcing you to either Grind super hard or spend money. The last thing is the transaction difference between real money and their fake currency, it's not adjusted as I would have hoped, I get licensed content being a little more, but for the in game character skins not related to anything those should be a little cheaper, the devs really need to figure it out if they are also nerfing Descendants in a PVE game like the dumb devs from Helldivers 2 nerfing weapons in a PVE game, It makes no sense!\n",
-                  "truncated": false,
-                  "minutes_at_review": 984
+                  "recommendationid": "241562412",
+                  "hours_at_review": 5.4,
+                  "minutes_at_review": 325,
+                  "voted_up": true,
+                  "date": "2026-11-25",
+                  "review_text": "honestly, the game is quite good; it combines a hack and slash style with a shooter, which makes for an interesting mix, however, i feel the game has a bit of an issue it can be confusing, specifically regarding mission objectives, sometimes they appear, and sometimes they don’t, which can be quite disorienting, aside from that, the game is really solid, with great mechanics and everything else",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "229734493",
-                  "hours_at_review": 7.0,
-                  "voted_up": true,
-                  "date": "2026-07-06",
-                  "review_text": "This is my kind of game. It's not too deep, variety of game modes and playstyles. It's the child of Destiny 2 and Warframe raised by a Gooner uncle. Borderlands would be this games cousin.\n\nI only have a few hours on Steam, but on Playstation 5 I have put in over 1200 hours and have all standard characters and all ultimates unlocked. This is a cross-progression game when you link platforms with Nexcon account.",
-                  "truncated": false,
-                  "minutes_at_review": 418
+                  "recommendationid": "237567220",
+                  "hours_at_review": 5.1,
+                  "minutes_at_review": 308,
+                  "voted_up": false,
+                  "date": "2026-10-12",
+                  "review_text": " pro\r\nthe game look good (kinda)\r\ncons\r\n- map empty \r\n- you do a lot of movement between npcs to craft or lvl up anything \r\n- you need to open guide (this is normal for a lot of game like it )\r\n- even with guide you feel lost\r\n-map tracking get you lost some time ignoring  the tracking mark work better\r\n\r\n i like to play grindy game i didn't like this one if you want to try it go for it it's f2p but don't have high hope",
+                  "truncated": false
                 }
               ]
             },
             {
-              "claim_id": "ear-c17ee7",
-              "claim": "Reviewers describe environments as empty, repetitive, and uninspired.",
-              "citation_verdict": "mixed",
+              "claim_id": "ear-2f2289",
+              "claim": "Reviewers report that standard enemies and bosses can be defeated extremely easily, often with a single shot.",
+              "citation_verdict": "negative",
               "citation_split": {
                 "positive": 1,
+                "negative": 2
+              },
+              "citations": [
+                {
+                  "recommendationid": "239443093",
+                  "hours_at_review": 13.3,
+                  "minutes_at_review": 801,
+                  "voted_up": false,
+                  "date": "2026-11-05",
+                  "review_text": "What's the point of even having skills when a single bullet from my SMG kills every single enemy in the entire fucking game? This is by far the EASIEST most braindead game ever made. The only way you could ever die in The First Descendant is if you literally die irl while logged in. I fought a \"colossus\" 80 times my size and it died before I emptied a clip on it.\n\ninb4 \"it gets hard at the end game after x hours of playing\", yeah, good luck making that far in this snoozefest. KR developers maybe it's time to stop treating your players like literal fucking toddlers.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "236652795",
+                  "hours_at_review": 12.8,
+                  "minutes_at_review": 768,
+                  "voted_up": true,
+                  "date": "2026-10-01",
+                  "review_text": "It's a good combination of Destiny 2 and Warframe, just don't like how everything is killable with one shot with a very basic build.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "236110111",
+                  "hours_at_review": 2.2,
+                  "minutes_at_review": 131,
+                  "voted_up": false,
+                  "date": "2026-09-25",
+                  "review_text": "The game looks good, performed poorly on my machine, and my number 1 gripe was its WAAAAAAAY TOO EASY of a game. There's absolutely zero difficulty, you one shot everything including bosses, get funneled insane gear crazy early. Unfortunate that its not better because I was interested in the story and the game looks nice.",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "theme": "monetization",
+          "claims": [
+            {
+              "claim_id": "ear-6923ea",
+              "claim": "Reviewers state that cosmetic items and skins are heavily locked behind paywalls and priced too high.",
+              "citation_verdict": "positive",
+              "citation_split": {
+                "positive": 2,
                 "negative": 1
               },
               "citations": [
                 {
-                  "recommendationid": "230313945",
-                  "hours_at_review": 4.7,
-                  "voted_up": false,
-                  "date": "2026-07-12",
-                  "review_text": "feels like a Warframe clone with an excessive focus on fan service. Pushing the game toward nudity and overly sexualized female character designs isn't going to create a better game or keep players interested in the long run.\n\nI first played it at launch, and while it had potential and was at least somewhat enjoyable, I came back nearly two years later after all the updates and somehow it feels even worse. The gameplay is still clunky, the UI feels like it's designed for a mobile game, the environments are repetitive and uninspired, and the world feels empty and lifeless.\n\nIt's disappointing because I was genuinely excited for this game when it was announced. Instead of focusing on improving the gameplay, world, and story, it feels like the developers have leaned harder into aggressive monetization, pay-to-win mechanics, and fan service. Modern games seem too focused on selling cosmetics and appealing through sexualized designs instead of delivering memorable stories and polished gameplay.\n",
-                  "truncated": false,
-                  "minutes_at_review": 281
+                  "recommendationid": "238491371",
+                  "hours_at_review": 3.5,
+                  "minutes_at_review": 213,
+                  "voted_up": true,
+                  "date": "2026-10-24",
+                  "review_text": "Game is fun but cosmetics are overpriced.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "229566790",
-                  "hours_at_review": 10.0,
+                  "recommendationid": "238226486",
+                  "hours_at_review": 2.8,
+                  "minutes_at_review": 170,
+                  "voted_up": false,
+                  "date": "2026-10-21",
+                  "review_text": "Pretty meh and average, this game feels dated and would have been fine 10 years ago. Rince and repeat dull gameplay akin to Phantasy Star Online 1 but lacking as much content this isn't ok in 2026. I will say one thing it is pretty and looks good and well optimized.\n\nThe game loop is run around a hub talk to some NPCs, drop into a mission kill stuff go back to hub and watch some story. Then unlock new hubs/areas. Missions are all kill weak enemies and waves then fight a boss. Linear routes no exploration, no puzzles and no choices. Bosses are fairly interesting I guess.\n\nThe game lacks classes there are only three and there isn't massive variety between them. Tonnes of cosmetics locked behind paywall too. No skill tree and the abilities you have only seem useful against the bosses as most of the standard enemies can just be killed using your weapon. Maybe harder difficulties add something.\n\nPlus points are its free, its cross platform and the graphics are nice but so many other free games with more content. There is a roadmap but 2 years in I hold little hope so won't be trying it again.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "236507914",
+                  "hours_at_review": 18.8,
+                  "minutes_at_review": 1130,
                   "voted_up": true,
-                  "date": "2026-07-04",
-                  "review_text": "Hmmmm This is a weird one for me.\n\nThis game feels like it has an identity crisis, the characters, guns, and monsters all feel like they are from different universes. The story line feels like it was written by AI and the voice acting is very... lacking (also feels like its AI, that or they asked Jerry down the street to say a few lines here and there.)\n\nThe game is very beautiful and the environments (while feeling very empty) are beautiful and fun to look at, the models all feel unique and well designed but I struggle to understand where they fit in with the lore or plot of the game. (Im only 10 hours in so maybe it will make more sense later on?)\n\nI know this game is free to play but I feel like they ask for way too much money for what choices you have. Feels like a  gotcha game after a while. They gave me good stuff at the start but It began to fell off fast and I felt like If I wanted to keep progressing smoothly without a lot of grind then I needed to buy loot. (and im only 10 hours in.)\n\nIll play some more, for a free to play game, ill recommend it.",
-                  "truncated": false,
-                  "minutes_at_review": 599
+                  "date": "2026-09-29",
+                  "review_text": "Pretty fun game, scratched that itch no other game besides CS could, so yeah thats one thing, just lower the skin prices man, 30$??? make it 5$ ill buy em all\r\n",
+                  "truncated": false
                 }
               ]
             }
           ]
         }
       ],
+      "single_points": [],
       "sourcing": {
         "level": "baseline",
         "triggers": [],
-        "cited_reviews": 5,
-        "cited_recommend": 3,
-        "divergence_p": 0.564,
+        "cited_reviews": 15,
+        "cited_recommend": 7,
+        "divergence_p": 0.0772,
         "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
       }
     },
@@ -564,59 +639,169 @@
       "bucket": "mid",
       "label": "20-100h",
       "hours_range": "20-100 hours",
-      "pool_n": 325,
-      "pct_positive": 72.3,
+      "pool_n": 272,
+      "pct_positive": 68.8,
       "muted": false,
       "n_note": null,
-      "summary": "Mid-tier players navigate repetitive loops, restricted multiplayer during the campaign, and character slot limits.",
+      "summary": "Progress reveals repetitive mission structures, heavy crafting grinds, and monetization restrictions on character slots and cosmetic customization.",
       "themes": [
         {
           "theme": "difficulty",
           "claims": [
             {
-              "claim_id": "mid-5e5241",
-              "claim": "Reviewers note that the game features a heavy and repetitive grind, particularly in the endgame or when farming materials and characters.",
+              "claim_id": "mid-52045c",
+              "claim": "Reviewers report that the game features heavy grinding and long research wait times for crafting characters and gear.",
               "citation_verdict": "negative",
               "citation_split": {
-                "positive": 0,
-                "negative": 4
+                "positive": 1,
+                "negative": 2
               },
               "citations": [
                 {
-                  "recommendationid": "231979570",
-                  "hours_at_review": 83.3,
-                  "voted_up": false,
-                  "date": "2026-08-03",
-                  "review_text": "Honestly, The First Descendant is a masterclass in how to take a fun shooter framework and bury it under some of the most aggressive, soul crushing grind walls in recent memory. Running the same missions fifty times just to get a single piece of a character feels less like playing a video game and more like submitting to a part time job that doesn't pay. The boss fights are bullet sponges wrapped in cheap one shot mechanics, and the endgame loop gets stale faster than a loaf of bread left out on the counter.\n\nWith that being said, the developers clearly spent ninety percent of their budget and brainpower exclusively on the character design, and credit where credit is due, the gooner skins are absolute works of art. The physics engine is doing heavy lifting, the outfits are jaw droppingly unhinged, and you can tell the art team poured every ounce of their passion into making sure the characters look phenomenal while you are slowly losing your sanity. If you want a fun game, look elsewhere, but if you are just here to admire the digital tailoring and empty your wallet for maximum aesthetic culture, it delivers on that front.",
-                  "truncated": false,
-                  "minutes_at_review": 4999
+                  "recommendationid": "242466550",
+                  "hours_at_review": 75.7,
+                  "minutes_at_review": 4543,
+                  "voted_up": true,
+                  "date": "2026-11-28",
+                  "review_text": "it is a fun game with lots of characters, heavy in the grind to get the builds you want and you can do most everything without spending any real money. still its a gotcha type game and can get tempting to customize your characters.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "230808273",
-                  "hours_at_review": 44.7,
+                  "recommendationid": "238652919",
+                  "hours_at_review": 26.7,
+                  "minutes_at_review": 1601,
                   "voted_up": false,
-                  "date": "2026-07-19",
-                  "review_text": "all i have to do to win is start a mission. everyone else insta-kills enemies with AoE.\ncant get good if i cant play\n----\nupdate: i have been able to solo all the normal difficulty content. bunny is all you need, even for normal risk sigma sectors (havent tried high-risk yet). thunder cage smg is all you need. stay mobile and you wont have issues.\nits fun, but all the little annoyances with menu clutter, balancing, modules, equipment drops....its just a slog to get through. i barely know the story since ive been skipping dialogue, but not the cutscenes. the acting is just OK.\nmastering weapons (proficiency) is INCREDIBLY tedious and time consuming, especially when you have ultimate weapons available",
-                  "truncated": false,
-                  "minutes_at_review": 2680
+                  "date": "2026-10-27",
+                  "review_text": "its plays like destiny 2 just with of lot of fan service and horrible i mean absolutely terrible RNG and then not only do you have to fight with RNG if you wanna craft characters and guns you have to wait literal hours IRL\n for it to finish",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "228623948",
-                  "hours_at_review": 36.7,
+                  "recommendationid": "237173386",
+                  "hours_at_review": 60.7,
+                  "minutes_at_review": 3643,
                   "voted_up": false,
-                  "date": "2026-06-23",
-                  "review_text": "I think I'm starting to finally understand the trend of these free to play games that I don't like. They are incredibly steeped in Microtransactions where you can pay for in-game things like the descendants, weapons, material etc or you can spend hundreds of hours grinding/farming the same repetitive, tediously boring, bland overland content for material and XP in order to not only have best in slot gear, but also get access to content that should not be blocked by any kind of grind, more specifically, Story content.\r\n\r\nI gave The First Descendant a solid try, even coming back years after it's initial launch to see how far it's come but it wasn't enough, even after 36 hours, to keep me interested. As a Story-driven gamer, the story of First Descendant from what I have played (up to Season 2's story quest requiring you to be Master Rank 20, I was MR 12 to fight a Colossi) is very mediocre and super trope heavy and not all that entertaining especially not to grind for hundreds of hours to see if it gets any better. Weather it's seen as a clone of Destiny or just that Destiny and Warframe were heavy influncers, The First Descendant doesn't really feel like it does much to be unique or a stand out.\r\n\r\nPros:\r\n-Visually it's pretty solid especially considering it's made in Unreal Engine 5\r\n-Gunplay, while simple and easy to pick up it feels good.\r\n-Voice acting for the characters that I came across were decent enough\r\n\r\nCons:\r\n-Super grindy and repetitive gameplay loop with little to no diversity in activities and structure.\r\n-Story is pretty forgettable and generic and leaves a lot to be desired espceially since exposition is through conversation briefings that feel very one side between missions and there are very few cutscenes throughout.\r\n-Over Sexualization of Women all over the place and in your face. Skimpy and/or tight fitting outfits and incredibly unnecessary over the top \"Jiggle physics\" that thankfully can be turned down or off in the settings...if you go digg…",
-                  "truncated": true,
-                  "minutes_at_review": 2202
+                  "date": "2026-10-08",
+                  "review_text": "I was unfairly banned from matchmaking for 7 days despite actively participating in every battle and even carrying my team at times. I have over 226 hours logged on PS5 alone and have been a consistently active player, yet they still decided to ban me for no legitimate reason. Complete BS. I was getting exhausted with the grinding and ridiculous research wait times anyways. Deleting this POS. No wonder their community is dying.",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "theme": "monetization",
+          "claims": [
+            {
+              "claim_id": "mid-b0fd82",
+              "claim": "Reviewers note that paints for armor are single-use consumables tied to a single item rather than being permanently unlocked.",
+              "citation_verdict": "positive",
+              "citation_split": {
+                "positive": 2,
+                "negative": 1
+              },
+              "citations": [
+                {
+                  "recommendationid": "237352678",
+                  "hours_at_review": 52.5,
+                  "minutes_at_review": 3151,
+                  "voted_up": true,
+                  "date": "2026-10-10",
+                  "review_text": "It's fun to play but:\n\nYes, microtransactions for cosmetics keep the game going. They're not at all necessary to play but what kills that is 'paints' are multi-time use per one item they get bound to. That's quite shitty. My personal rule for games/mmos is $1 for every hour i expect to play. That said, don't know if i really want to spend $50 in the shop after 50 hours.\n\nNow gameplay-wise: Gear has 'overall' value called arche points. It behaves much like the Destiny or Division-6 gear in that aspect. It is extremely easy to be OP for missions and i find that i'm 1.5x to 1.9x over powered for missions so there's no challenge. just equipping the last set of gear you looted keeps you at 1.2x the 'stat' requirement for whatever you're doing. Once you get your AOE habits down, enemies are basically all one-hit kills. Combat is somewhere between Destiny 2 and Warframe. As for what to expect visually with characters, the publisher is Nexon so think Vindictus when it comes to aesthetics.\n\nIt's a pretty game, and yes the story and voice acting is fairly meh... but IT'S STILL ENTERTAINING. Spend money at your own risk or support the game to what you think it's worth. Vindictus got $20 bucks from me after 100 hours, so maybe TFD one will get that much in another 50 hours.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "227886278",
-                  "hours_at_review": 72.2,
+                  "recommendationid": "235789219",
+                  "hours_at_review": 40.7,
+                  "minutes_at_review": 2442,
                   "voted_up": false,
-                  "date": "2026-06-13",
-                  "review_text": "crazy ones you beat the story the game drops off the cliff, nothing to do but run same kill zones over and over",
-                  "truncated": false,
-                  "minutes_at_review": 4332
+                  "date": "2026-09-21",
+                  "review_text": "I enjoyed the premise, characters, abilities, fanservice, and overall combat. I understood going in it was heavily gatcha mechanics, but one thing that absolutely insane is that I paid for the equivalent of a season pass to unlock a bunch of items and paints for your armor, etc., only to find that that you had to pay EXTRA to APPLY the paint to your armor. So unlocking the paint and applying the paint are two different transactions?!? It wasn't exactly clear on that either before purchase. F' that. Gameplay was a bit repetitive too. Also, reading about people getting banned for exploiting a loot cave goes against everything gaming has been since its inception, finding the best and most efficient way of doing something, It's like banning someone for doing Baal Runs in Diablo II.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "235632192",
+                  "hours_at_review": 38.4,
+                  "minutes_at_review": 2306,
+                  "voted_up": true,
+                  "date": "2026-09-19",
+                  "review_text": "the game is fun to play (for me). I did not pay a single penny for cosmetics and all that. and I could get anything I wanted. you can get strong without paying money, unlock all characters and guns. \r\n\r\nthe problem which disappointed me was changing color of your skins, which is single-use items that can be used on single characters. They could at least make some colors available for every character without limit. for new players, it is overwhelming because there are so many thing that is hard to understand. even now I don't understand many items and all that. there are a lots of items which is overwhelming at first. another thing that can be considered as a negative point is, most of the missions are just same thing. so it can get repetitive. to unlock characters you need four items, some can be acquired through missions. some needs to be \"researched\", thus they need materials and you can get them through missions and some other gameplay features. so you have to replay missions to get the materials for research. the story is ok in my opinion. the dialogues are just fine. I mostly just skim through the dialogues and skip them. the game does not have many cutscenes. most of them are related either to characters missions and the main story. also the main story does not have cutscene for every mission. think of it this way, there are cutscenes at the beginning of the chapter, middle, and at the end. most of the other \"cutscenes\" are characters talking like an RPG game (standing and talking, I hope I could convey my point).\r\n\r\nevery character has their own sets of missions. some of them are short and some are long. I played these missions for two characters. so I still don't know if its for every character or not.\r\nthe guns and characters and fun to upgrade in my opinion. you can tweak your build to get the most desirable solution you want. some guns have unique ability which is quite fun. \r\nthe design of the characters are also look cool and beautiful. some characters …",
+                  "truncated": true
+                }
+              ]
+            },
+            {
+              "claim_id": "mid-db1fab",
+              "claim": "Players must purchase additional character slots with real money in order to own and play new descendants.",
+              "citation_verdict": "positive",
+              "citation_split": {
+                "positive": 2,
+                "negative": 1
+              },
+              "citations": [
+                {
+                  "recommendationid": "239166675",
+                  "hours_at_review": 87.7,
+                  "minutes_at_review": 5263,
+                  "voted_up": true,
+                  "date": "2026-11-02",
+                  "review_text": "Not sure why there are so many mixed reviews. I hopped on when it first released, then took a 18 month break and now that I've returned I've been playing it for hours! This game is free-to-play friendly and has so many missions and things you can do. Oh and let's not forget the wonderful ASSets 😏 that the game has hehe\n\nWorks well on my hp victus lapton and ps4 controller \n\nOnly thing is you'll have to spend money eventually if you want to get more slots for your characters because they only give you 10 that's about it. You can achieve pretty much everything else without having to pay anything",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "238523131",
+                  "hours_at_review": 51.3,
+                  "minutes_at_review": 3080,
+                  "voted_up": false,
+                  "date": "2026-10-25",
+                  "review_text": "I can't say the game is terrible. Overall, most things were pretty much what you'd expect from a looter shooter: skins, boosters to speed up crafting, paying to access things more easily, or grinding the same mission over and over to unlock a character. None of that is really a problem; we're all used to it, and we enjoy the game anyway.\n\nBut there's one thing that makes absolutely no sense:having to buy Descendant slots just to own new Descendants.\n\nI understand that you're trying to get free-to-play players to spend money, but why should I have to buy a character slot just to play a character I've already spent time grinding and crafting? If I want to spend money on the game, I'd rather buy skins and other cosmetics. Why would I want to spend money on extra slots instead?\n\nIt just makes no sense. I was actually willing to spend money on the game and buy cosmetics, but after realizing that I have to pay just to use a character I've already worked to unlock, I've changed my mind. Now, I'm not even sure I want to keep playing the game anymore.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "238012905",
+                  "hours_at_review": 26.3,
+                  "minutes_at_review": 1578,
+                  "voted_up": true,
+                  "date": "2026-10-18",
+                  "review_text": "PROS -\r\n- Decent story\r\n- Great character designs\r\n- Fun gameplay\r\n\r\nCONS -\r\n- Very laggy post initialization\r\n- Bit Grindy\r\n- Complicated storage system\r\n- Very Limited capacity expansion which requires to spend real money",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "mid-8f3469",
+              "claim": "Reviewers state that players must purchase extra character slots using real currency in order to hold and play newly crafted descendants.",
+              "citation_verdict": "positive",
+              "citation_split": {
+                "positive": 2,
+                "negative": 1
+              },
+              "citations": [
+                {
+                  "recommendationid": "239166675",
+                  "hours_at_review": 87.7,
+                  "minutes_at_review": 5263,
+                  "voted_up": true,
+                  "date": "2026-11-02",
+                  "review_text": "Not sure why there are so many mixed reviews. I hopped on when it first released, then took a 18 month break and now that I've returned I've been playing it for hours! This game is free-to-play friendly and has so many missions and things you can do. Oh and let's not forget the wonderful ASSets 😏 that the game has hehe\n\nWorks well on my hp victus lapton and ps4 controller \n\nOnly thing is you'll have to spend money eventually if you want to get more slots for your characters because they only give you 10 that's about it. You can achieve pretty much everything else without having to pay anything",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "238523131",
+                  "hours_at_review": 51.3,
+                  "minutes_at_review": 3080,
+                  "voted_up": false,
+                  "date": "2026-10-25",
+                  "review_text": "I can't say the game is terrible. Overall, most things were pretty much what you'd expect from a looter shooter: skins, boosters to speed up crafting, paying to access things more easily, or grinding the same mission over and over to unlock a character. None of that is really a problem; we're all used to it, and we enjoy the game anyway.\n\nBut there's one thing that makes absolutely no sense:having to buy Descendant slots just to own new Descendants.\n\nI understand that you're trying to get free-to-play players to spend money, but why should I have to buy a character slot just to play a character I've already spent time grinding and crafting? If I want to spend money on the game, I'd rather buy skins and other cosmetics. Why would I want to spend money on extra slots instead?\n\nIt just makes no sense. I was actually willing to spend money on the game and buy cosmetics, but after realizing that I have to pay just to use a character I've already worked to unlock, I've changed my mind. Now, I'm not even sure I want to keep playing the game anymore.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "238012905",
+                  "hours_at_review": 26.3,
+                  "minutes_at_review": 1578,
+                  "voted_up": true,
+                  "date": "2026-10-18",
+                  "review_text": "PROS -\r\n- Decent story\r\n- Great character designs\r\n- Fun gameplay\r\n\r\nCONS -\r\n- Very laggy post initialization\r\n- Bit Grindy\r\n- Complicated storage system\r\n- Very Limited capacity expansion which requires to spend real money",
+                  "truncated": false
                 }
               ]
             }
@@ -626,487 +811,31 @@
           "theme": "content",
           "claims": [
             {
-              "claim_id": "mid-090779",
-              "claim": "Reviewers state that the character designs heavily feature sexualized or revealing outfits.",
-              "citation_verdict": "positive",
+              "claim_id": "mid-ef5b34",
+              "claim": "Reviewers describe mission structures as repetitive, consisting of going to a location and clearing waves of enemies.",
+              "citation_verdict": "negative",
               "citation_split": {
-                "positive": 3,
-                "negative": 1
+                "positive": 0,
+                "negative": 3
               },
               "citations": [
                 {
-                  "recommendationid": "232525425",
-                  "hours_at_review": 84.9,
+                  "recommendationid": "236434496",
+                  "hours_at_review": 68.8,
+                  "minutes_at_review": 4130,
                   "voted_up": false,
-                  "date": "2026-08-10",
-                  "review_text": "Miserable-ass grind for resources, game world dead with no players, no matches with players, tasteless gooner skins all over the lobby space (give me an option to just show others as default skin, maybe?)",
-                  "truncated": false,
-                  "minutes_at_review": 5094
+                  "date": "2026-09-28",
+                  "review_text": "If mediocrity was a contest, this game would no doubt get first prize. It's neither excitingly good nor terribly bad. Just... ehh~\r\nIt starts out okay, as with all games, it has a decent hook. But everything just kind of immediately falls off once you get past the starting quest. But even then, you might get bored early because there's no one doing early missions, so you'll be playing solo for the first 10 hours or so.\r\n\r\nThe issue ultimately comes with the mission, maps and game designs.\r\n\r\n[h2] Mission design [/h2] \r\nPretty much every mission boils down to go to place, kill 200-300 enemies, kill 1-5 elite enemies, go to next area. Rince and repeat. It's so mind-numbingly dull. It was somewhat  cathartic at the beginning when everything was weak and you could mow people down by the dozens easily, but the difficulty just randomly jumps once you reach a certain point. Enemies go from having 400k hp to 70 million HP. Not only is their HP inflated to fuck, but they also gain a ton of damage resist, making them even bigger damage sponges.\r\n\r\n\r\n[h2] Maps [/h2] \r\nThey started out decent. Each biome has an unique theme and look, but once you get through the start of the game, and get into the late game, they ditch those interesting and different looking biomes immediately, replaced with borderline UE5 asset flip maps.\r\nBig, massive featureless room with maybe a few boxes, platforms and nothing else. There's nothing worth exploring and nothing worth seeing. One \"open world\" map is literally just a grey wasteland with nothing to explore or find except resources crate scattered around as haphazardly as breadcrumbs on your kitchen counter.\r\nWorse though is how boring the map actually plays. They seem massive in scale, but they are so barren you'll find more things of interest in 1.0 No Man Sky.\r\nAnd don't worry, the maps aren't randomized, they will be the exact same every time. You'll get sick of them very quickly.\r\n\r\n[h2] Game Design [/h2]\r\nThe balance is all screwed because…",
+                  "truncated": true
                 },
                 {
-                  "recommendationid": "231576607",
-                  "hours_at_review": 69.2,
-                  "voted_up": true,
-                  "date": "2026-07-29",
-                  "review_text": "The game looks great but for limited characters, Fun to play and the good thing you can farm for the characters and guns not like Gatcha games. it pretty laggy and drops fps. Moreover, they over gooning the female design.",
-                  "truncated": false,
-                  "minutes_at_review": 4151
-                },
-                {
-                  "recommendationid": "229041848",
+                  "recommendationid": "236729045",
                   "hours_at_review": 76.9,
-                  "voted_up": true,
-                  "date": "2026-06-28",
-                  "review_text": "I think the game has a potential if Nexon starts focusing on making TFD its own identity rather than a conglomerate entity of Destiny, Warframe, The Division, and Apex.\n\nStop focusing on the gooner ♥♥♥♥, yeah it's allowed, but don't make THAT the game's identity, it feels almost forced upon rather than just cosmetic at this point.\nWe need meaningful missions, content, farm loops, re-playability, some sort of legitimate raid. \nStreamline the game without penalizing those that have been here since day-1. Meaning, don't make the hours they spent grinding and farming completely trivial. \nAdd legitimate Ult Weapon drops on certain bosses, colossi, or new content bosses.\n\nAnd if you are intent on keeping this game a conglomerate of the aforementioned games- then give us descriptions of what each effect does. It took me a week to figure out what \"Towed\" was and how to activate it onto an enemy. Destiny has pop-up windows that give descriptions of certain effects. Do that. \n\nDon't expect to gain new players to play casually and concurrently on a game with a system that is specifically made for you to NOT play the game, click out of the game and find something someone posted on reddit. \n\nThere are too many words in your game, honestly. Short and Sweet always wins. People want to play, not read a novella just to understand what certain Ultimate Weapons do.\n\n\n\nI do recommend this game so far, it's a very convoluted game and experience, just when you think you're starting to understand the game, you're immediately hit with a jumpscare of new information that completely trumps the information you THOUGHT you knew prior.\n \nBut there's gotta be an ending right?...",
-                  "truncated": false,
-                  "minutes_at_review": 4616
-                },
-                {
-                  "recommendationid": "228064165",
-                  "hours_at_review": 93.5,
-                  "voted_up": true,
-                  "date": "2026-06-15",
-                  "review_text": "Reaching 100 hours now so it felt like a good time to spit out some pros and cons, to whoever is interested in a honest review:\n\n1- I guess it's not rocket science to figure this point by yourself: Dont play this game if you dont like games with very, and i mean VERY sexualized characters. Not in a background/story sense, but more with the 1 million possibilities to costumize them being 999,999,999 cute & sexy options. Accept it.. Even youre not into it, most people around you will be wearing VERY revealing outfits. Is not something that will influentiate your gameplay at all, but your descendants will be ALL very attractive and beautiful and the means of costumize them with outfits and such, will always push more into the \"Lets show as much skin possible\" in a somehow reasonable and fun/cool looking way.\n\n2- Grinding maybe will feel hard and frustrating sometimes, but trust me and others when we say: It was wayyyyyy harder back on start. Devs are doing a fairly good job imho, buffing this and that, increasing the chances of obtaining X or Y, and probably the most welcoming factor for newcomers being regular events where you can get a wide variety of vital things for free. And that leads me to the next and extremely important point in my eyes.\n\n3- Micro transactions are 100% optional. Sure you can make a big list of games that work the same way, but this game does a pretty awesome job balancing the \"Attracting players by offering free stuff vs Draining the wallets of the ones who stay and willingly want to buy things\" - Dont get me wrong, i say this in a good sense. For exemple, if you enjoy the game, is fun progressing, unlocking new descendants etc. You grind hard and while at it, you think that would be cool to have another outfit/look on your descendant? Well, you can fairly easy get a free and tbf nice looking outfit. \n\n3.1- Between the multiple methods, i need to compliment the attendance events that been going non-stop, and the insertion of the attendace coin…",
-                  "truncated": true,
-                  "minutes_at_review": 5611
-                }
-              ]
-            },
-            {
-              "claim_id": "mid-8605ff",
-              "claim": "Reviewers mention that story missions are strictly single-player and multiplayer only unlocks after completing the campaign.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "230256278",
-                  "hours_at_review": 36.2,
+                  "minutes_at_review": 4614,
                   "voted_up": false,
-                  "date": "2026-07-12",
-                  "review_text": "Clams to be a multiplayer game. IT IS NOT.\nthe entirety of the story missions to unlock the map are ALL SINGLE-PLAYER ONLY. And you can only do multiplayer after the single player story is completed",
-                  "truncated": false,
-                  "minutes_at_review": 2174
-                },
-                {
-                  "recommendationid": "228623948",
-                  "hours_at_review": 36.7,
-                  "voted_up": false,
-                  "date": "2026-06-23",
-                  "review_text": "I think I'm starting to finally understand the trend of these free to play games that I don't like. They are incredibly steeped in Microtransactions where you can pay for in-game things like the descendants, weapons, material etc or you can spend hundreds of hours grinding/farming the same repetitive, tediously boring, bland overland content for material and XP in order to not only have best in slot gear, but also get access to content that should not be blocked by any kind of grind, more specifically, Story content.\r\n\r\nI gave The First Descendant a solid try, even coming back years after it's initial launch to see how far it's come but it wasn't enough, even after 36 hours, to keep me interested. As a Story-driven gamer, the story of First Descendant from what I have played (up to Season 2's story quest requiring you to be Master Rank 20, I was MR 12 to fight a Colossi) is very mediocre and super trope heavy and not all that entertaining especially not to grind for hundreds of hours to see if it gets any better. Weather it's seen as a clone of Destiny or just that Destiny and Warframe were heavy influncers, The First Descendant doesn't really feel like it does much to be unique or a stand out.\r\n\r\nPros:\r\n-Visually it's pretty solid especially considering it's made in Unreal Engine 5\r\n-Gunplay, while simple and easy to pick up it feels good.\r\n-Voice acting for the characters that I came across were decent enough\r\n\r\nCons:\r\n-Super grindy and repetitive gameplay loop with little to no diversity in activities and structure.\r\n-Story is pretty forgettable and generic and leaves a lot to be desired espceially since exposition is through conversation briefings that feel very one side between missions and there are very few cutscenes throughout.\r\n-Over Sexualization of Women all over the place and in your face. Skimpy and/or tight fitting outfits and incredibly unnecessary over the top \"Jiggle physics\" that thankfully can be turned down or off in the settings...if you go digg…",
-                  "truncated": true,
-                  "minutes_at_review": 2202
-                }
-              ]
-            },
-            {
-              "claim_id": "mid-cd7950",
-              "claim": "Reviewers state that the endgame content lacks variety and feels repetitive.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 2,
-                "negative": 1
-              },
-              "citations": [
-                {
-                  "recommendationid": "231986902",
-                  "hours_at_review": 94.2,
-                  "voted_up": true,
-                  "date": "2026-08-03",
-                  "review_text": "try it out it is free & fun. until you reach endgame that is lacking but not that bad. \n",
-                  "truncated": false,
-                  "minutes_at_review": 5649
-                },
-                {
-                  "recommendationid": "227886278",
-                  "hours_at_review": 72.2,
-                  "voted_up": false,
-                  "date": "2026-06-13",
-                  "review_text": "crazy ones you beat the story the game drops off the cliff, nothing to do but run same kill zones over and over",
-                  "truncated": false,
-                  "minutes_at_review": 4332
-                },
-                {
-                  "recommendationid": "227689981",
-                  "hours_at_review": 86.9,
-                  "voted_up": true,
-                  "date": "2026-06-11",
-                  "review_text": "Excessive waifu pandering but pretty on par if not better than Warframe's gameplay. MTX economy is iffy but more or less the same with other games of it's type. Endgame leaves a lot to be desired. ",
-                  "truncated": false,
-                  "minutes_at_review": 5216
-                }
-              ]
-            },
-            {
-              "claim_id": "mid-69173e",
-              "claim": "Reviewers describe the main campaign story as mediocre or uninteresting.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 2,
-                "negative": 1
-              },
-              "citations": [
-                {
-                  "recommendationid": "232520940",
-                  "hours_at_review": 32.5,
-                  "voted_up": true,
-                  "date": "2026-08-10",
-                  "review_text": "looter shooter with a lot of stuff to do. story not great. but im still having fun with the gameplay and the endless loot chase.",
-                  "truncated": false,
-                  "minutes_at_review": 1947
-                },
-                {
-                  "recommendationid": "228623948",
-                  "hours_at_review": 36.7,
-                  "voted_up": false,
-                  "date": "2026-06-23",
-                  "review_text": "I think I'm starting to finally understand the trend of these free to play games that I don't like. They are incredibly steeped in Microtransactions where you can pay for in-game things like the descendants, weapons, material etc or you can spend hundreds of hours grinding/farming the same repetitive, tediously boring, bland overland content for material and XP in order to not only have best in slot gear, but also get access to content that should not be blocked by any kind of grind, more specifically, Story content.\r\n\r\nI gave The First Descendant a solid try, even coming back years after it's initial launch to see how far it's come but it wasn't enough, even after 36 hours, to keep me interested. As a Story-driven gamer, the story of First Descendant from what I have played (up to Season 2's story quest requiring you to be Master Rank 20, I was MR 12 to fight a Colossi) is very mediocre and super trope heavy and not all that entertaining especially not to grind for hundreds of hours to see if it gets any better. Weather it's seen as a clone of Destiny or just that Destiny and Warframe were heavy influncers, The First Descendant doesn't really feel like it does much to be unique or a stand out.\r\n\r\nPros:\r\n-Visually it's pretty solid especially considering it's made in Unreal Engine 5\r\n-Gunplay, while simple and easy to pick up it feels good.\r\n-Voice acting for the characters that I came across were decent enough\r\n\r\nCons:\r\n-Super grindy and repetitive gameplay loop with little to no diversity in activities and structure.\r\n-Story is pretty forgettable and generic and leaves a lot to be desired espceially since exposition is through conversation briefings that feel very one side between missions and there are very few cutscenes throughout.\r\n-Over Sexualization of Women all over the place and in your face. Skimpy and/or tight fitting outfits and incredibly unnecessary over the top \"Jiggle physics\" that thankfully can be turned down or off in the settings...if you go digg…",
-                  "truncated": true,
-                  "minutes_at_review": 2202
-                },
-                {
-                  "recommendationid": "228540935",
-                  "hours_at_review": 57.2,
-                  "voted_up": true,
-                  "date": "2026-06-22",
-                  "review_text": "From new player who just try for only 50 hours in. This game is decent 8/10 so I encourage you guys to try it out. Great gameplay. Good game to get lost.\n\nThings to point out to newer player, like myself at first, you will get lost. So just follow main quest, clear maps at least 1 map a day or something, and soon you will learn the game. They teach as you progress main quest, and missions unlock through out the main story. Even side story teach you how to do things. So if you are those who want to get to end game quick, do main story quest and everything will unlock. Once everything unlock, you can grind and chill.\n\nQuest story 6/10, just because you have no real progress system with NPC that you rooted for in game, no connection, NPC in quest just pop in here and there, that is it.\n\nGameplay 7/10, let me expained why...\n-2 Points cause of heavily balancing issue with Descendant, but they are working on it. \n-1 Point cause of Female descendants will out-shrine male descendants in this game, in both combat and costume. They are also working on it, on male, slowly.\n\nGraphic, performance. You can see my specs, I don't think I got potatoe PC.\n8/10, let me explained why.\n-1 Point cause I often CTD here and there, reason? Because I use borderless window mode and browser at the same time? I don't ♥♥♥♥♥♥♥ know.\n-1 Point cause sometime the game froze when I try to enter the login menu and the reason? I don't ♥♥♥♥♥♥♥ know why I can't use browser at the same time without it being CTD or Froze. I don't have issue with other game.",
-                  "truncated": false,
-                  "minutes_at_review": 3430
-                }
-              ]
-            },
-            {
-              "claim_id": "mid-67cad3",
-              "claim": "Reviewers note that the game features a repetitive mission structure and gameplay loop.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 1,
-                "negative": 3
-              },
-              "citations": [
-                {
-                  "recommendationid": "231101051",
-                  "hours_at_review": 27.4,
-                  "voted_up": true,
-                  "date": "2026-07-23",
-                  "review_text": "Definitely a 7.5/10!\r\n\r\nFirst and foremost, its a free to play Looter Shooter. The game loops a small handful of objectives (Defend this circle, Kill all enemies, follow this drone, collect the orbs, etc). Sometimes the mission is a combination of them, especially around halfway through the main game. \r\n\r\nAs far as the F2P and Microtransactions go, this game has a very good balance compared to others. The store is definitely there, but its perfectly viable to never look at it and have a great time. One of the 3 starter characters you can play as, Ajax, can singlehandedly clear the entire base game without doing anything other than hitting \"Use recommended modules\". Also completing the MSQ gave me Ultimate Bunny, which is one of the strongest characters in the whole game ($50 if you wanted to buy it for some reason)\r\n\r\nThe game absolutely loves to shower you in gear. Following the in game guide rewards you with a handful of legendary weapons that honestly feel broken because of how strong they are. A Machine Gun with infinite ammo, a Sword that can almost One shot all base game bosses, a Submachine Gun that can hit a dozen enemies with lightning, along with several others.\r\n\r\nAt the time of review I've spent 27 hours in game. In that time i got 5 characters to max level, completed the MSQ, unlocked 2 farmed characters, and got to Battle Pass (free tier) level 65. I had the game instant crash on 3 different play sessions, with no warning. There may also be a small memory leak, after extended playing there would be stutters, FPS drops completely randomly. 95% of the time the game ran locked at 75FPS with my build at 1080p and most settings maxed. \r\n\r\nThe only complaints i have about this game really are the \"fan service\" aspects. The character outfits you can purchase teeter on grossly sexualized. The in game chat can get very yucky at times too.",
-                  "truncated": false,
-                  "minutes_at_review": 1641
-                },
-                {
-                  "recommendationid": "228391566",
-                  "hours_at_review": 71.7,
-                  "voted_up": false,
-                  "date": "2026-06-20",
-                  "review_text": "Game was fun, but after doing the missions for a while they are just the exact same missions just in a different biome and terrain, they get really repetitive after a while. The cosmetics were cool and it was cool that you can get the paid cosmetics free just by grinding, when I seen that they had a Neon Genesis event going on I wanted to get them and I loaded in just to be told I can unlock the skins for free, then I looked into it more and you cant get a single character skin by playing and have to spend $100 just for them.",
-                  "truncated": false,
-                  "minutes_at_review": 4304
-                },
-                {
-                  "recommendationid": "228623948",
-                  "hours_at_review": 36.7,
-                  "voted_up": false,
-                  "date": "2026-06-23",
-                  "review_text": "I think I'm starting to finally understand the trend of these free to play games that I don't like. They are incredibly steeped in Microtransactions where you can pay for in-game things like the descendants, weapons, material etc or you can spend hundreds of hours grinding/farming the same repetitive, tediously boring, bland overland content for material and XP in order to not only have best in slot gear, but also get access to content that should not be blocked by any kind of grind, more specifically, Story content.\r\n\r\nI gave The First Descendant a solid try, even coming back years after it's initial launch to see how far it's come but it wasn't enough, even after 36 hours, to keep me interested. As a Story-driven gamer, the story of First Descendant from what I have played (up to Season 2's story quest requiring you to be Master Rank 20, I was MR 12 to fight a Colossi) is very mediocre and super trope heavy and not all that entertaining especially not to grind for hundreds of hours to see if it gets any better. Weather it's seen as a clone of Destiny or just that Destiny and Warframe were heavy influncers, The First Descendant doesn't really feel like it does much to be unique or a stand out.\r\n\r\nPros:\r\n-Visually it's pretty solid especially considering it's made in Unreal Engine 5\r\n-Gunplay, while simple and easy to pick up it feels good.\r\n-Voice acting for the characters that I came across were decent enough\r\n\r\nCons:\r\n-Super grindy and repetitive gameplay loop with little to no diversity in activities and structure.\r\n-Story is pretty forgettable and generic and leaves a lot to be desired espceially since exposition is through conversation briefings that feel very one side between missions and there are very few cutscenes throughout.\r\n-Over Sexualization of Women all over the place and in your face. Skimpy and/or tight fitting outfits and incredibly unnecessary over the top \"Jiggle physics\" that thankfully can be turned down or off in the settings...if you go digg…",
-                  "truncated": true,
-                  "minutes_at_review": 2202
-                },
-                {
-                  "recommendationid": "227886278",
-                  "hours_at_review": 72.2,
-                  "voted_up": false,
-                  "date": "2026-06-13",
-                  "review_text": "crazy ones you beat the story the game drops off the cliff, nothing to do but run same kill zones over and over",
-                  "truncated": false,
-                  "minutes_at_review": 4332
-                }
-              ]
-            },
-            {
-              "claim_id": "mid-492649",
-              "claim": "Reviewers describe the endgame content as lacking or falling off in quality.",
-              "citation_verdict": "mixed",
-              "citation_split": {
-                "positive": 2,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "231986902",
-                  "hours_at_review": 94.2,
-                  "voted_up": true,
-                  "date": "2026-08-03",
-                  "review_text": "try it out it is free & fun. until you reach endgame that is lacking but not that bad. \n",
-                  "truncated": false,
-                  "minutes_at_review": 5649
-                },
-                {
-                  "recommendationid": "227689981",
-                  "hours_at_review": 86.9,
-                  "voted_up": true,
-                  "date": "2026-06-11",
-                  "review_text": "Excessive waifu pandering but pretty on par if not better than Warframe's gameplay. MTX economy is iffy but more or less the same with other games of it's type. Endgame leaves a lot to be desired. ",
-                  "truncated": false,
-                  "minutes_at_review": 5216
-                },
-                {
-                  "recommendationid": "231979570",
-                  "hours_at_review": 83.3,
-                  "voted_up": false,
-                  "date": "2026-08-03",
-                  "review_text": "Honestly, The First Descendant is a masterclass in how to take a fun shooter framework and bury it under some of the most aggressive, soul crushing grind walls in recent memory. Running the same missions fifty times just to get a single piece of a character feels less like playing a video game and more like submitting to a part time job that doesn't pay. The boss fights are bullet sponges wrapped in cheap one shot mechanics, and the endgame loop gets stale faster than a loaf of bread left out on the counter.\n\nWith that being said, the developers clearly spent ninety percent of their budget and brainpower exclusively on the character design, and credit where credit is due, the gooner skins are absolute works of art. The physics engine is doing heavy lifting, the outfits are jaw droppingly unhinged, and you can tell the art team poured every ounce of their passion into making sure the characters look phenomenal while you are slowly losing your sanity. If you want a fun game, look elsewhere, but if you are just here to admire the digital tailoring and empty your wallet for maximum aesthetic culture, it delivers on that front.",
-                  "truncated": false,
-                  "minutes_at_review": 4999
-                },
-                {
-                  "recommendationid": "227886278",
-                  "hours_at_review": 72.2,
-                  "voted_up": false,
-                  "date": "2026-06-13",
-                  "review_text": "crazy ones you beat the story the game drops off the cliff, nothing to do but run same kill zones over and over",
-                  "truncated": false,
-                  "minutes_at_review": 4332
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "theme": "monetization",
-          "claims": [
-            {
-              "claim_id": "mid-887cc6",
-              "claim": "Reviewers point out that unlocking more than ten characters requires purchasing additional character slots with premium currency.",
-              "citation_verdict": "mixed",
-              "citation_split": {
-                "positive": 1,
-                "negative": 1
-              },
-              "citations": [
-                {
-                  "recommendationid": "231380523",
-                  "hours_at_review": 51.0,
-                  "voted_up": true,
-                  "date": "2026-07-26",
-                  "review_text": "recommend Letting new players have an option to purchase old battle passes for some easy $$$",
-                  "truncated": false,
-                  "minutes_at_review": 3063
-                },
-                {
-                  "recommendationid": "228292149",
-                  "hours_at_review": 59.2,
-                  "voted_up": false,
-                  "date": "2026-06-18",
-                  "review_text": "I was enjoying the game quite recently after not playing for a year. I only had 5 characters to mess about with. I've spent nothing on the game. I like the grind. Getting each gun and character to lvl 40 was my goal. Key word, \"WAS\". Now I don't play it. Why? Because I tried to collect my 11th character and turns out you need premium currency to pay for more character slots. I briefly looked into how to get that currency through trading like you do in warframe and it mentioned a bunch of stuff I have no idea about and I don't have the time to work it out. I also don't have the money to buy something so useless like character slots for an online game. It didn't bother me at first because I thought \"if I get the ultimate versions of the characters I already own then I don't need to keep the standard ones anymore\" but then I realised that there are more than 10 different characters to unlock. So I basically put myself off of playing it despite by the time I'd get to that point then I may have what I need to trade for premium currency but then I thought again \"Can I be bothered?\". The answer is \"ehh nah\".",
-                  "truncated": false,
-                  "minutes_at_review": 3553
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "sourcing": {
-        "level": "baseline",
-        "triggers": [],
-        "cited_reviews": 17,
-        "cited_recommend": 9,
-        "divergence_p": 0.0698,
-        "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
-      }
-    },
-    {
-      "bucket": "veteran",
-      "label": "100h+",
-      "hours_range": "over 100 hours",
-      "pool_n": 431,
-      "pct_positive": 72.2,
-      "muted": false,
-      "n_note": null,
-      "summary": "Long-term players face repetitive missions, endgame balance issues, and expensive cosmetic pricing.",
-      "themes": [
-        {
-          "theme": "content",
-          "claims": [
-            {
-              "claim_id": "vet-32752e",
-              "claim": "Players describe the core mission design as repetitive, noting that objectives consistently follow the same formula of clearing enemies, reaching a point, and fighting a boss.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 3
-              },
-              "citations": [
-                {
-                  "recommendationid": "232335612",
-                  "hours_at_review": 339.8,
-                  "voted_up": false,
-                  "date": "2026-08-08",
-                  "review_text": "The game has very little content overall. If you're a new player, you might have fun with it for a week or so because everything still feels fresh, but the amount of time it takes to go from starting out to endgame is extremely short.\n\nI honestly wouldn't recommend investing much time or money into this game. Here are a few things to consider:\n\n1. The character balance is absolutely terrible.\n\nThe power gap between characters is way too big to just say \"play whoever you like.\" In the endgame, some stages basically require specific characters and specific weapons to clear efficiently. There’s barely any room for strategy or alternative playstyles.\n\nIf you don't bring the \"correct\" character, you can even have random teammates leave the party. That's how bad the character balance is right now.\n\n2. The content is repetitive and the mission design is extremely limited.\n\nPretty much every mission follows the same formula:\n\nKill enemies → go to a point → kill enemies → go to another point → kill the boss.\n\nAnd that's basically it. The enemies are also constantly recycled, with only a few different types showing up over and over again. At most, the map looks a little different.\n\nFor a game that expects you to repeatedly grind for materials, this gets boring really fast. There’s just nothing particularly fun or interesting about doing the same thing over and over.\n\nThese two problems combined make the game feel even more empty. The terrible balance severely limits the number of characters that are actually worth playing, which makes you wonder what the point of releasing so many characters even is.\n\nThen you have repetitive enemies and extremely limited mission types. Put everything together, and the game ends up feeling incredibly shallow and boring.\n\nAt this point, it feels like the game mostly has the character fanservice going for it.\n\nAnd don't be fooled by the huge number of modules available in the game. In reality, you’re still using the same few builds over and ove…",
-                  "truncated": true,
-                  "minutes_at_review": 20390
-                },
-                {
-                  "recommendationid": "231879291",
-                  "hours_at_review": 611.9,
-                  "voted_up": false,
-                  "date": "2026-08-02",
-                  "review_text": "Review reflects everything up to the pre-release of the unit Dia when i did not bother to play anymore.\n\nWarframe-esque game meaning looter shooter galore with halfway good gameplay not much content to play so you are repeating missions non stop and grind to collect parts for weapons, Descendants, companions (dogs) and collect materials to enhance your overall stats.\n\nStory 4/10\nSound 6/10\nDesign 4/10\nGameplay 5/10\nFun 4/10 but can get frustrating due to the gameplay loop/grind",
-                  "truncated": false,
-                  "minutes_at_review": 36714
-                },
-                {
-                  "recommendationid": "229594088",
-                  "hours_at_review": 1132.1,
-                  "voted_up": false,
-                  "date": "2026-07-04",
-                  "review_text": "Drip fed content that is similar if not basically the same gameplay loop as previous updates (tedious braindead chore like content/grind) . Devs don't know what they are doing they have no direction at all. They can't pick a ♥♥♥♥♥♥♥ lane and stick with it. End game content requires a meta for a few select characters. Fun for a free to play game to a point though.",
-                  "truncated": false,
-                  "minutes_at_review": 67926
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "theme": "difficulty",
-          "claims": [
-            {
-              "claim_id": "vet-1ef8a2",
-              "claim": "Reviewers note that character balance is poor in the endgame, with certain stages requiring specific characters and loadouts while others are heavily nerfed.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 3
-              },
-              "citations": [
-                {
-                  "recommendationid": "232335612",
-                  "hours_at_review": 339.8,
-                  "voted_up": false,
-                  "date": "2026-08-08",
-                  "review_text": "The game has very little content overall. If you're a new player, you might have fun with it for a week or so because everything still feels fresh, but the amount of time it takes to go from starting out to endgame is extremely short.\n\nI honestly wouldn't recommend investing much time or money into this game. Here are a few things to consider:\n\n1. The character balance is absolutely terrible.\n\nThe power gap between characters is way too big to just say \"play whoever you like.\" In the endgame, some stages basically require specific characters and specific weapons to clear efficiently. There’s barely any room for strategy or alternative playstyles.\n\nIf you don't bring the \"correct\" character, you can even have random teammates leave the party. That's how bad the character balance is right now.\n\n2. The content is repetitive and the mission design is extremely limited.\n\nPretty much every mission follows the same formula:\n\nKill enemies → go to a point → kill enemies → go to another point → kill the boss.\n\nAnd that's basically it. The enemies are also constantly recycled, with only a few different types showing up over and over again. At most, the map looks a little different.\n\nFor a game that expects you to repeatedly grind for materials, this gets boring really fast. There’s just nothing particularly fun or interesting about doing the same thing over and over.\n\nThese two problems combined make the game feel even more empty. The terrible balance severely limits the number of characters that are actually worth playing, which makes you wonder what the point of releasing so many characters even is.\n\nThen you have repetitive enemies and extremely limited mission types. Put everything together, and the game ends up feeling incredibly shallow and boring.\n\nAt this point, it feels like the game mostly has the character fanservice going for it.\n\nAnd don't be fooled by the huge number of modules available in the game. In reality, you’re still using the same few builds over and ove…",
-                  "truncated": true,
-                  "minutes_at_review": 20390
-                },
-                {
-                  "recommendationid": "231111022",
-                  "hours_at_review": 117.1,
-                  "voted_up": false,
-                  "date": "2026-07-23",
-                  "review_text": "I wanted to recommend this game, but after what happened, I just can't...The character designs are awesome (warframe with jiggles) and feel unique in their mechanics, but once you get into late game, you quickly realize only a couple of characters are actually worth investing in. Couple that with the constant nerfs I witnessed in just 2-3 weeks of playtime and you realise the devs are looking for some kind of artificial difficulty to forge some reason for player to take longer to complete (honestly speaking) lack of content. Having a small roster and nerfing them constantly doesn't add up.\r\n\r\nThe real reason for the negative review, though, is the support team:\r\n\r\n- A friend and I were playing this game pretty much every day. In the last two weeks alone, he put over 120 hours into it. We were even talking about spending real money on the game because we were having a good time. \r\n\r\nhe then found out his account was linked to an old email address that no longer exists, contacted support to get it sorted out, and instead of helping, they closed his ticket without fixing anything. Now he's locked out of his account and all that progress is just gone and I still dont understand why he lost access to it only after telling them the e-mail no longer exists... maybe they looked into his expenditure of real money and once they saw he had spent 0 € in 2 weeks, they dicided it was easier to lock him out of the game over that.\r\n\r\nSeeing that completely killed any interest I had in spending money on this game. If this is how they treat someone who invested over 120 hours in two weeks, why should I believe they'll help me if I ever have an account issue? They'd probably just close my ticket too and pretend nothing happened.\r\n\r\nI can deal with balance issues. I can deal with a weak roster. What I can't deal with is a support team that acts like players don't matter. If the devs are okay with people losing their accounts because support can't be bothered to actually help, then they…",
-                  "truncated": true,
-                  "minutes_at_review": 7025
-                },
-                {
-                  "recommendationid": "230453097",
-                  "hours_at_review": 449.5,
-                  "voted_up": false,
-                  "date": "2026-07-14",
-                  "review_text": "The devs continue to make content for a select few descendants then are surprised when those descendants have a higher performance rate than others. Which then leads to nerfs of those descendants and no buffs to the underperforming ones in a PvE only game so now every descendant is just ♥♥♥♥ at the content they create instead of being good for specific scenarios. Good job Nexon",
-                  "truncated": false,
-                  "minutes_at_review": 26968
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "theme": "monetization",
-          "claims": [
-            {
-              "claim_id": "vet-03a4e8",
-              "claim": "Reviewers state that premium cosmetics and microtransactions in the store are very expensive.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 3,
-                "negative": 0
-              },
-              "citations": [
-                {
-                  "recommendationid": "231703102",
-                  "hours_at_review": 893.5,
-                  "voted_up": true,
-                  "date": "2026-07-30",
-                  "review_text": "Good game. i like the gameplay, farm and the character designs.\nfirst there was not so much to do. and build diversity was not very good.\nbut now, there are quite a few things to do. and build diversity is pretty good for each individual descendant.\ni take breaks from this game and come back after a while to check new stuff.\nlike that its more enjoyable and keeps it fresh, new things to explore and farm.\n\nthe \"microtransactions\" shop is pretty expensive, but not pay to win.\nif you like the game and want to support and get some skins and stuff,  the season pass has pretty value good overall. there are also login bonuses for ♥♥♥♥♥♥♥♥♥♥ and stuff.\nand every weekend there is a special vendor where you can buy inventory slots and other usefull stuff for ingame, farmable currency.\n\nyou can enjoy the game without spending any money.\nalso, people that say this is just gooner slop or softporn are just stupid. the game has a lot more to offer.\ni hope the game will continue to exist. it has a lot of potential to become much better. the last patches where a good step in the right direction.\n\nso if you like grind heavy third person action games games with many different characters to lvl and build.\nthen you might like this.",
-                  "truncated": false,
-                  "minutes_at_review": 53608
-                },
-                {
-                  "recommendationid": "230516183",
-                  "hours_at_review": 143.2,
-                  "voted_up": true,
-                  "date": "2026-07-15",
-                  "review_text": "honestly its a gooner looter shooter and the skins cost WAY too much money but I love it",
-                  "truncated": false,
-                  "minutes_at_review": 8590
-                },
-                {
-                  "recommendationid": "229657401",
-                  "hours_at_review": 826.2,
-                  "voted_up": true,
-                  "date": "2026-07-05",
-                  "review_text": "3rd person sci-fi run-n-gun looter shooter.\r\n\r\nIt's addicting. Craft a crapton of guns and characters (descendants), and use them to kill a crapton of enemies. The descendants are all great, individual personalities, stories and combat styles. The scenery is gorgeous, the music is top-tier (every descendant has their own combat theme that plays while you're fighting during most missions), and the combat in general is super satisfying. And the storyline has been getting better and better every patch.\r\n\r\nCosmetics might be a mixed bag for most people. Store outfits are very expensive, but it's how the game keeps the lights on. Crossover events are only shop updates, But there is some amount of cosmetic rewards from all the events constantly going on, as well as the battlepasses, which are a bit better than the usual industry standard, so you will have outfits and skins to play with even as a free player.\r\n\r\nThe endgame is improving, bit by bit. Various missions types, and more being introduced every patch. You'll be happier if you enjoy collecting new weapons and descendants, and building them in various ways depending on the mission and enemy type. There is a playstyle for everyone, and the systems used to gather the blueprints and materials to make everything has been dramatically streamlined in recent patches, so nowadays it is more fun and less frustrating. And getting a new weapon or character is always exciting.\r\n\r\nSpeedrunning, farming, colossus fights, emoting in Albion, grinding achievements, changing your outfits and using the (admittedly slightly clunky and costly) dye systems, co-op, solo runs, testing builds in the laboratory, racing, training your doggo, decorating your private lounge and visiting others, and lots of other things to do in the game. There is actually a pretty huge amount of content for a new player.\r\n\r\nVeteran players will bemoan the endgame, but these players have done everything in the game a hundred times over and are just waiting for …",
-                  "truncated": true,
-                  "minutes_at_review": 49572
-                }
-              ]
-            },
-            {
-              "claim_id": "vet-20a232",
-              "claim": "Reviewers note that cosmetic items and skins sold in the in-game shop are very expensive.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 4,
-                "negative": 1
-              },
-              "citations": [
-                {
-                  "recommendationid": "231703102",
-                  "hours_at_review": 893.5,
-                  "voted_up": true,
-                  "date": "2026-07-30",
-                  "review_text": "Good game. i like the gameplay, farm and the character designs.\nfirst there was not so much to do. and build diversity was not very good.\nbut now, there are quite a few things to do. and build diversity is pretty good for each individual descendant.\ni take breaks from this game and come back after a while to check new stuff.\nlike that its more enjoyable and keeps it fresh, new things to explore and farm.\n\nthe \"microtransactions\" shop is pretty expensive, but not pay to win.\nif you like the game and want to support and get some skins and stuff,  the season pass has pretty value good overall. there are also login bonuses for ♥♥♥♥♥♥♥♥♥♥ and stuff.\nand every weekend there is a special vendor where you can buy inventory slots and other usefull stuff for ingame, farmable currency.\n\nyou can enjoy the game without spending any money.\nalso, people that say this is just gooner slop or softporn are just stupid. the game has a lot more to offer.\ni hope the game will continue to exist. it has a lot of potential to become much better. the last patches where a good step in the right direction.\n\nso if you like grind heavy third person action games games with many different characters to lvl and build.\nthen you might like this.",
-                  "truncated": false,
-                  "minutes_at_review": 53608
-                },
-                {
-                  "recommendationid": "230516183",
-                  "hours_at_review": 143.2,
-                  "voted_up": true,
-                  "date": "2026-07-15",
-                  "review_text": "honestly its a gooner looter shooter and the skins cost WAY too much money but I love it",
-                  "truncated": false,
-                  "minutes_at_review": 8590
-                },
-                {
-                  "recommendationid": "229657401",
-                  "hours_at_review": 826.2,
-                  "voted_up": true,
-                  "date": "2026-07-05",
-                  "review_text": "3rd person sci-fi run-n-gun looter shooter.\r\n\r\nIt's addicting. Craft a crapton of guns and characters (descendants), and use them to kill a crapton of enemies. The descendants are all great, individual personalities, stories and combat styles. The scenery is gorgeous, the music is top-tier (every descendant has their own combat theme that plays while you're fighting during most missions), and the combat in general is super satisfying. And the storyline has been getting better and better every patch.\r\n\r\nCosmetics might be a mixed bag for most people. Store outfits are very expensive, but it's how the game keeps the lights on. Crossover events are only shop updates, But there is some amount of cosmetic rewards from all the events constantly going on, as well as the battlepasses, which are a bit better than the usual industry standard, so you will have outfits and skins to play with even as a free player.\r\n\r\nThe endgame is improving, bit by bit. Various missions types, and more being introduced every patch. You'll be happier if you enjoy collecting new weapons and descendants, and building them in various ways depending on the mission and enemy type. There is a playstyle for everyone, and the systems used to gather the blueprints and materials to make everything has been dramatically streamlined in recent patches, so nowadays it is more fun and less frustrating. And getting a new weapon or character is always exciting.\r\n\r\nSpeedrunning, farming, colossus fights, emoting in Albion, grinding achievements, changing your outfits and using the (admittedly slightly clunky and costly) dye systems, co-op, solo runs, testing builds in the laboratory, racing, training your doggo, decorating your private lounge and visiting others, and lots of other things to do in the game. There is actually a pretty huge amount of content for a new player.\r\n\r\nVeteran players will bemoan the endgame, but these players have done everything in the game a hundred times over and are just waiting for …",
-                  "truncated": true,
-                  "minutes_at_review": 49572
-                },
-                {
-                  "recommendationid": "229604820",
-                  "hours_at_review": 775.7,
-                  "voted_up": true,
-                  "date": "2026-07-04",
-                  "review_text": "The game gets fairly regular updates, that always include a new dungeon, character, or weapon. Also the Devs have made huge strives to simplify crafting systems. So while you have the grind of games like warframe you don't have all the unnecessary complexity of crafting that comes with those games.\r\n\r\nNow the big elephant in the room, yes the paid skins are expensive. However, they give away a boatload of ♥♥♥♥♥♥♥♥♥♥ and items by just logging in, watching on twitch, or completing simple tasks. If you cant afford the ridiculously priced skins, dont buy them, it detracts nothing from the actual game.",
-                  "truncated": false,
-                  "minutes_at_review": 46540
-                },
-                {
-                  "recommendationid": "229785983",
-                  "hours_at_review": 396.2,
-                  "voted_up": false,
-                  "date": "2026-07-06",
-                  "review_text": "The gunplay is fun and so are the boss encounters, but I can't recommend this game because the devs don't respect the time of new players.\n\nTwo examples of what I'm referring to:\n\nThe Descendant Harris was once available from Eckert and his HQ missions. After doing some quick research, she hasn't been in the rotation list in a while. Yet the same items & Descendant's keep being rotated in-and-out. All through July and August it's the same rotation. No Harris. Same old stuff.\n\nAs a new player you have to grind for Harris and one required item drops at about 6 or 7 per dungeon run and you need 300 of them. I've been playing regularly for the last two months. If I hadn't logged in and played in the last 30 days I could unlock Harris by doing a stupidly easy task. \n\nSo those that haven't been playing have Descendant's and items thrown at them, while new players have to grind.\n\nThe final irritation for me is the new event that allows you to buy past cleaning outfits with attendance mementos. As a new player I only have a few coins, which means that I will have to spend real money on caliber. Each outfit is 800 caliber. Again, those outfits were given out for free in the past so this seems to be only for long term players that have acquired these coins over time and not for new players. \n\nThese outfits should be given out again for free to everyone. Give them to everyone and I'll change my review. Otherwise it stays to warn prospective players that the devs don't care about new players as much as they do the returning and OG players.",
-                  "truncated": false,
-                  "minutes_at_review": 23775
+                  "date": "2026-10-02",
+                  "review_text": "Been hoping for gameplay improvements, but all they do - is adding more skins. The game itself looks nice - the graphics, the characters, but the gameplay gets repetitive and boring pretty soon - stupid enemies, boring maps, repetitive tasks and shallow quests. The game can hold you for a while but soon you realize it has nothing to offer rather than its good looking characters.",
+                  "truncated": false
                 }
               ]
             }
@@ -1116,121 +845,242 @@
           "theme": "performance",
           "claims": [
             {
-              "claim_id": "vet-e82971",
-              "claim": "Players encounter technical issues where the game becomes stuck on loading screens or crashes upon startup following recent updates.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 3
-              },
-              "citations": [
-                {
-                  "recommendationid": "230791743",
-                  "hours_at_review": 539.1,
-                  "voted_up": false,
-                  "date": "2026-07-18",
-                  "review_text": "en la ultima 15,16 julio. actualizacion ya no paso de la pantalla de carga se crashea, y he probado de todo reinstalando drivers, verificando archivos, borrando shaders etc.. no puedo jugar y eso que le meti dinero xd\r\n----------\r\nSince the last update on July 15th and 16th, it's stuck on the loading screen and crashes. I've tried everything: reinstalling drivers, verifying files, deleting shaders, etc. I can't play, even though I spent money on it.  xd",
-                  "truncated": false,
-                  "minutes_at_review": 32345
-                },
-                {
-                  "recommendationid": "230578011",
-                  "hours_at_review": 481.7,
-                  "voted_up": false,
-                  "date": "2026-07-16",
-                  "review_text": "the game starts but then crashes without any error codes or messages after \"the first descendant\" logo appears & before it can even get to the main menu.. this just started after the latest update & now I've missed 2 login days..",
-                  "truncated": false,
-                  "minutes_at_review": 28902
-                },
-                {
-                  "recommendationid": "230530487",
-                  "hours_at_review": 637.8,
-                  "voted_up": false,
-                  "date": "2026-07-15",
-                  "review_text": "เล่นได้ตลอดจนเกม update วันที่ 15/7/2026\nเข้าเกมได้เ ลือกตัวละครได้ แล้วเกมก็ค้างloading\n5700x3d ram32gb 9070xt",
-                  "truncated": false,
-                  "minutes_at_review": 38265
-                }
-              ]
-            },
-            {
-              "claim_id": "vet-87f39d",
-              "claim": "Reviewers report technical issues on PC, including stuttering, freezing, and crashing during gameplay.",
-              "citation_verdict": "negative",
+              "claim_id": "mid-c79604",
+              "claim": "Reviewers experience server crashes and lag after initialization.",
+              "citation_verdict": "mixed",
               "citation_split": {
                 "positive": 1,
-                "negative": 4
+                "negative": 1
               },
               "citations": [
                 {
-                  "recommendationid": "232432577",
-                  "hours_at_review": 2332.9,
+                  "recommendationid": "240400844",
+                  "hours_at_review": 88.2,
+                  "minutes_at_review": 5294,
+                  "voted_up": false,
+                  "date": "2026-11-17",
+                  "review_text": "Being a returnee player, I was hoping many things have improved. I am quite disappointed with how things are right now. It seemed like there are no improvements, worse, server keeps crashing.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "238012905",
+                  "hours_at_review": 26.3,
+                  "minutes_at_review": 1578,
                   "voted_up": true,
-                  "date": "2026-08-09",
-                  "review_text": "The game is fun! \nGameplay: Great (mostly)   Graphics: Good   Music: Above average   Performance: Average (PC optimization seems rather poor, also occasional rubber banding and server issues)    Story: Mostly below average (in rare cases: Gore, including explicit depictions of dismemberment of the played character)\nI still have some concerns long term regarding Nexon's alleged tendency of discontinuing games that do not perform to their (sometimes high) expectations, or making sweeping changes to the monetization. So far they seem quite reasonable (so long as you dodge what some might describe as bait in their shop).",
-                  "truncated": false,
-                  "minutes_at_review": 139977
-                },
-                {
-                  "recommendationid": "231867169",
-                  "hours_at_review": 446.6,
-                  "voted_up": false,
-                  "date": "2026-08-02",
-                  "review_text": "How can you tell if a game is close to self-imploding? [spoiler]\"Gooner Skins\"[/spoiler]\r\n\r\nHad a long hiatus after the changes to Ines and Serena was released but before Dia was introduced to be the new Descendant. Came back a couple of days ago and found out the game went from 40-50gb up to 70gb not because of new content/DLC but because of the skins. The last time I played this game it was the summer skins Bikinis and whatnot. [spoiler]Now, its Tank top and panties, Bathrobes, some collabs, more panties, a camel toe, and some more semi NFSW,[/spoiler] Seriously Nexon, is this the best you can do at prolonging your downfall? Might as well tag this game as R18+ mature only coz I'm pretty sure kids aren't going to be allowed to play this. (So much for new descendants being added to the community). And what's with the Dominator?? Did you seriously just do that?? Where the heck is the originality gone.\r\n\r\nWhen I started playing the game back when it was great, didn't want to miss out a day without playing it. Now, all I see are descendants running around in skimpy skins (I don't hate it, but its a bit too much already).\r\n\r\nGame performance: My pc is struggling to keep up, It crashes or freezes mid fight. Compared to when Sigma Sector first came out it was like butter on a hot bread. Now its rugged sandpaper being rubbed on your skin kind of feel. Getting mobbed by enemies has you no way of getting out (not even the grappling hook can save you in the axium plains). Mind you all the settings are low or off.\r\n\r\nIts sad that the game keeps failing on improving its performance and mechanics when it already has it well structured but the devs decide to focus on the marketing side of things more. Ads after ads after ads of pop ups after logging in is crazy. Stop trying to copy a different game and just stick to what you already have, the descendants already have their identity, you just need to nurture it so more people can come back and play the game. WE KNOW THE FEMALES ar…",
-                  "truncated": true,
-                  "minutes_at_review": 26795
-                },
-                {
-                  "recommendationid": "230791743",
-                  "hours_at_review": 539.1,
-                  "voted_up": false,
-                  "date": "2026-07-18",
-                  "review_text": "en la ultima 15,16 julio. actualizacion ya no paso de la pantalla de carga se crashea, y he probado de todo reinstalando drivers, verificando archivos, borrando shaders etc.. no puedo jugar y eso que le meti dinero xd\r\n----------\r\nSince the last update on July 15th and 16th, it's stuck on the loading screen and crashes. I've tried everything: reinstalling drivers, verifying files, deleting shaders, etc. I can't play, even though I spent money on it.  xd",
-                  "truncated": false,
-                  "minutes_at_review": 32345
-                },
-                {
-                  "recommendationid": "230578011",
-                  "hours_at_review": 481.7,
-                  "voted_up": false,
-                  "date": "2026-07-16",
-                  "review_text": "the game starts but then crashes without any error codes or messages after \"the first descendant\" logo appears & before it can even get to the main menu.. this just started after the latest update & now I've missed 2 login days..",
-                  "truncated": false,
-                  "minutes_at_review": 28902
-                },
-                {
-                  "recommendationid": "229745687",
-                  "hours_at_review": 288.4,
-                  "voted_up": false,
-                  "date": "2026-07-06",
-                  "review_text": "Logged onto this game for the 2nd anniversary, after not playing it for over a year. I just uninstalled it. Why do I have a dog now? Why do I have a hover bike thing? I thought I had separate loadouts for my characters. Am I wrong? Why does it stutter so much? I thought developers optimized games over time, not made them worse.\n\nI've been playing Warframe, a similar game but with less butts and boobs for the past 12 years. I recently hit my 1000 day login. So, according to Warframe I've only played it for about 3 years. I can log into that game any day, and not be completely lost.",
-                  "truncated": false,
-                  "minutes_at_review": 17303
+                  "date": "2026-10-18",
+                  "review_text": "PROS -\r\n- Decent story\r\n- Great character designs\r\n- Fun gameplay\r\n\r\nCONS -\r\n- Very laggy post initialization\r\n- Bit Grindy\r\n- Complicated storage system\r\n- Very Limited capacity expansion which requires to spend real money",
+                  "truncated": false
                 }
               ]
             }
           ]
         }
       ],
+      "single_points": [],
       "sourcing": {
         "level": "baseline",
         "triggers": [],
-        "cited_reviews": 16,
+        "cited_reviews": 12,
         "cited_recommend": 5,
-        "divergence_p": 0.000776,
+        "divergence_p": 0.0474,
+        "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
+      }
+    },
+    {
+      "bucket": "veteran",
+      "label": "100h+",
+      "hours_range": "over 100 hours",
+      "pool_n": 583,
+      "pct_positive": 52.1,
+      "muted": false,
+      "n_note": null,
+      "summary": "Long-term players lean into the extensive farming grind while still facing persistent system crashes.",
+      "themes": [
+        {
+          "theme": "content",
+          "claims": [
+            {
+              "claim_id": "vet-a41215",
+              "claim": "Reviewers report that the game relies heavily on repetitive farming and grinding of the same missions.",
+              "citation_verdict": "positive",
+              "citation_split": {
+                "positive": 2,
+                "negative": 1
+              },
+              "citations": [
+                {
+                  "recommendationid": "240875181",
+                  "hours_at_review": 616.5,
+                  "minutes_at_review": 36989,
+                  "voted_up": true,
+                  "date": "2026-11-23",
+                  "review_text": "The shooting is still the strongest reason to try this free looter shooter; repetitive missions, monetization, balance churn, and uncertain long-term depth remain the reasons not to commit.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "239847333",
+                  "hours_at_review": 480.8,
+                  "minutes_at_review": 28847,
+                  "voted_up": false,
+                  "date": "2026-11-10",
+                  "review_text": "Layers upon layers of rng, p2w with the battle pass increasing the chances of dropping transcendant weapons (and good luck dropping any if you don't buy it) , which then you can trade for paid currency with other players, same mind numbing dungeons over and over every patch, move to this zone, kill 300 enemies, rinse and repeat. \n\nYou want the new ultimate descendant? cool you'll drop all the parts in 10 runs but then will have to do 50 more runs to drop the materials requried to build them, massive waste of time and a playerbase coping for the developers to learn from their mistakes which will never happen.\n\nAlso if you like male characters forget about even playing this game, this is like any gacha games, 99% of the attention is on the female characters while all the skins are skimpy to the point where it's ridiculous.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "239828491",
+                  "hours_at_review": 137.2,
+                  "minutes_at_review": 8230,
+                  "voted_up": true,
+                  "date": "2026-11-10",
+                  "review_text": "game is starting to get boring 137 hours on pc and about the same on console there is nothing to do farming the same mission over and over again gets boring and trying to grind them master ranks is god dam annoying what do you mean i have to use every gun in the game  and every descendant we need other maps",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "theme": "performance",
+          "claims": [
+            {
+              "claim_id": "vet-b4bf7e",
+              "claim": "Reviewers describe experiencing system crashes and hardware stability issues while playing.",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 0,
+                "negative": 2
+              },
+              "citations": [
+                {
+                  "recommendationid": "239242999",
+                  "hours_at_review": 725.9,
+                  "minutes_at_review": 43552,
+                  "voted_up": false,
+                  "date": "2026-11-03",
+                  "review_text": "After many hours in the game I have enjoyed, It has however reach a point that my system has reached it limit with the game running everything on medium setting it is crashing like a junkie. My pc was at one stage very well above the min spec but the specs seem to have adjusted for new systems with higher purchase price. My son and I enjoyed playing together but it has now killed both systems. \n\nThe game tends to be very very very grindy at times and the trading system needs a rework. My system meet the min spec but in all honesty running on low res after 500+ hours at Med tells me they are pushing for higher end PC",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "238926114",
+                  "hours_at_review": 735.0,
+                  "minutes_at_review": 44097,
+                  "voted_up": false,
+                  "date": "2026-10-30",
+                  "review_text": "I can forgive a lot. The brain-dead gameplay. The inability to figure out nylon shaders. The list goes on.\r\nWhere I draw the line is killing my system with your trash where I have to press reset. I waited and waited for this to get fixed. I wait no more.",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "vet-314de3",
+              "claim": "Technical issues cause the game to crash computer systems.",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 0,
+                "negative": 2
+              },
+              "citations": [
+                {
+                  "recommendationid": "239242999",
+                  "hours_at_review": 725.9,
+                  "minutes_at_review": 43552,
+                  "voted_up": false,
+                  "date": "2026-11-03",
+                  "review_text": "After many hours in the game I have enjoyed, It has however reach a point that my system has reached it limit with the game running everything on medium setting it is crashing like a junkie. My pc was at one stage very well above the min spec but the specs seem to have adjusted for new systems with higher purchase price. My son and I enjoyed playing together but it has now killed both systems. \n\nThe game tends to be very very very grindy at times and the trading system needs a rework. My system meet the min spec but in all honesty running on low res after 500+ hours at Med tells me they are pushing for higher end PC",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "238926114",
+                  "hours_at_review": 735.0,
+                  "minutes_at_review": 44097,
+                  "voted_up": false,
+                  "date": "2026-10-30",
+                  "review_text": "I can forgive a lot. The brain-dead gameplay. The inability to figure out nylon shaders. The list goes on.\r\nWhere I draw the line is killing my system with your trash where I have to press reset. I waited and waited for this to get fixed. I wait no more.",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "theme": "difficulty",
+          "claims": [
+            {
+              "claim_id": "vet-1678cc",
+              "claim": "Reviewers state that mastering descendants and weapons requires a significant investment of time and grinding.",
+              "citation_verdict": "positive",
+              "citation_split": {
+                "positive": 2,
+                "negative": 0
+              },
+              "citations": [
+                {
+                  "recommendationid": "242744957",
+                  "hours_at_review": 786.1,
+                  "minutes_at_review": 47164,
+                  "voted_up": true,
+                  "date": "2026-11-30",
+                  "review_text": "fun but requires time to proper lever you decendants",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "239828491",
+                  "hours_at_review": 137.2,
+                  "minutes_at_review": 8230,
+                  "voted_up": true,
+                  "date": "2026-11-10",
+                  "review_text": "game is starting to get boring 137 hours on pc and about the same on console there is nothing to do farming the same mission over and over again gets boring and trying to grind them master ranks is god dam annoying what do you mean i have to use every gun in the game  and every descendant we need other maps",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "single_points": [
+        {
+          "point_id": "one-d04a36a8",
+          "text": "One reviewer says same mind numbing dungeons over and over every patch, move to this zone, kill 300 enemies, rinse and repeat.",
+          "theme": "content",
+          "citation": {
+            "recommendationid": "239847333",
+            "hours_at_review": 480.8,
+            "minutes_at_review": 28847,
+            "voted_up": false,
+            "date": "2026-11-10",
+            "review_text": "Layers upon layers of rng, p2w with the battle pass increasing the chances of dropping transcendant weapons (and good luck dropping any if you don't buy it) , which then you can trade for paid currency with other players, same mind numbing dungeons over and over every patch, move to this zone, kill 300 enemies, rinse and repeat. \n\nYou want the new ultimate descendant? cool you'll drop all the parts in 10 runs but then will have to do 50 more runs to drop the materials requried to build them, massive waste of time and a playerbase coping for the developers to learn from their mistakes which will never happen.\n\nAlso if you like male characters forget about even playing this game, this is like any gacha games, 99% of the attention is on the female characters while all the skins are skimpy to the point where it's ridiculous.",
+            "truncated": false
+          }
+        },
+        {
+          "point_id": "one-106b32e7",
+          "text": "One reviewer says players who have already leveled up all available Descendants and weapons to Proficiency 40 are completely stuck on Mastery Rank progression.",
+          "theme": "difficulty",
+          "citation": {
+            "recommendationid": "240423188",
+            "hours_at_review": 836.4,
+            "minutes_at_review": 50184,
+            "voted_up": false,
+            "date": "2026-11-17",
+            "review_text": "First of all, I want to thank the developers for creating The First Descendant as a free-to-play game. I have invested over 830 hours into it and truly enjoy the core gameplay. However, as a dedicated veteran player currently at Mastery Rank 30, I want to share some honest feedback regarding several issues that are hurting the long-term experience:\n1. Mastery Rank Hard Cap & Lack of Endgame Progression: Players who have already leveled up all available Descendants and weapons to Proficiency 40 are completely stuck on Mastery Rank progression. We need either more frequent additions of new Descendants and weapons, or alternative ways to earn Mastery EXP (such as rewarding a small amount of EXP when investing Crystallization Catalysts).\n2. Bugs Costing Player Progress: Over time, various in-game bugs and visual glitches (including Mastery EXP tracking issues and mission bugs) have cost me valuable time, resources, and progress that I worked hard to earn.\n3. Unfair Regional Pricing for Greece: Living in Greece, the in-game shop prices (Caliber) are disproportionately high compared to our local economy and average wages. While I understand that regional adjustments for smaller markets can be challenging, introducing fairer regional pricing would allow many more loyal Greek players to support the game financially.\nAddressing these issues would make a huge difference for the dedicated community.",
+            "truncated": false
+          }
+        }
+      ],
+      "sourcing": {
+        "level": "baseline",
+        "triggers": [],
+        "cited_reviews": 6,
+        "cited_recommend": 3,
+        "divergence_p": 0.616,
         "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
       }
     }
   ],
   "footer": {
-    "pool_n": 1203,
-    "steam_total_reviews": 50641,
+    "pool_n": 1200,
+    "steam_total_reviews": 51431,
     "cohort_count": 4,
     "basis": "pre-quota pool swept at ingestion (a sample of Steam, not a census)"
-  },
-  "art": {
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2074920/dc8ac02c8328d66f2f78ea8b83472bdd7e281a62/header.jpg?t=1787211276",
-    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2074920/60eef59662d80f0b38492a8061e018c2613afefa/capsule_231x87.jpg?t=1787211276",
-    "grid": "https://cdn2.steamgriddb.com/grid/a42714ec747e619be50c63bbe376784d.png"
   }
 }

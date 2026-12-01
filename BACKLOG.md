@@ -62,6 +62,35 @@ before the case study is published.
 
 <!-- Append below. Format: date | item | source | why it's here and not in the code -->
 
+2026-12-01 | **It Takes Two Friend's Pass (2995920) is a duplicate of It Takes Two, and
+its refresh fails at ingest every night** | `evals/batch-2026-12-01.txt`,
+`data/refresh/2995920/data/cache/2995920/*.json` | Night 8 recorded it `stage_failed`
+at `ingest`, 0 calls, with **no stored error text**: the stage's stderr was empty, so
+the stderr capture (2026-11-25) does not cover this failure. The cause is proven from
+the cached Steam responses instead: `IUserReviewsService` returns `total_reviews: 0`
+("No user reviews") for this appid. The live page, dated 2026-08-13, was built from
+**It Takes Two's** reviews: the same `steam_total_reviews` 60,121, and 14 of its 22
+cited ids are also cited on It Takes Two's page. The old `appreviews` endpoint must have
+served the parent game's reviews for the companion appid, and the current endpoint does
+not. `stage_failed` is not terminal, so the title retries every night at 0 calls.
+Undecided: keep the duplicate page, record the title terminal like Far Cry 5, or
+take it out of the catalog. Also open: a failure that writes nothing to stderr still
+leaves no reason in the record.
+> **2026-12-01, owner decision: remove it, and keep it from coming back; it is a one-off.**
+> Done without code changes, using the existing duplicate-SKU list: appid added to
+> `pipeline/data/duplicate_editions.txt`, so `build_catalog.py` drops it before ingesting;
+> row moved from `titles` to `dropped_duplicate_edition` in `data/catalog.json` (counts
+> updated); `site/public/verdicts/2995920.json` deleted; the `batch_state` record annotated
+> `removed`/`manual`. Neither `run_batch.pending` nor `refresh_pending` returns it. Control:
+> re-adding the row to the catalog in memory brings it back, so the catalog removal does
+> the work and the state record is only the history. Absent from the `verdicts` branch too.
+> **Still open:** the appid is in `search-index-core.json` (the builder does not read the
+> duplicate list), and live generation is admitted for any indexed appid
+> (`site/lib/admission.ts`). It would fail at ingest today at 0 calls, because Steam returns
+> 0 reviews, but would publish a duplicate if Steam served the parent pool again. Proposed,
+> not built: `build_search_index.py` drops the duplicate-list appids. That also drops 900883
+> (Oblivion GOTY Deluxe), which is indexed today.
+
 2026-11-25 | **Night 6's failures are proven: Gemini 503 "high demand", all 8** |
 `evals/batch-2026-11-25.txt` from line 42, the records' `stderr` | It is the first
 night with the stored error text. All 8 failures read `ServerError: 503 UNAVAILABLE ...

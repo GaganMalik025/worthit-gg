@@ -1,0 +1,51 @@
+=== run_batch.py --refresh | started 2026-12-01T04:58:11Z ===
+live ledger: remote live_used=0 (remote ledger is from another quota day - counts 0), local=0 -> using 0 (persisted, so the per-title stop sees it too)
+catalog 2026-08-12T09:40:19Z | night all | 360 titles pending (REFRESH: published titles, fresh reviews)
+batch budget 400 of 400 remaining (live reserve 100 untouched, live used 0 today)
+pacer {"date": "2026-11-30", "ceiling_rpm": 12, "configured_rpm": 12, "narrowed": false, "in_flight_this_minute": 0, "requests_today": 0, "state_file": "/Users/gaganmalik/Downloads/worthit-gg/data/model_pacer.json"}
+worst-case fit: 26 titles at 15 calls each
+  [ok  ] Beat Saber                               102s  13 calls  
+  [ok  ] Elite Dangerous                          152s  12 calls  
+  [ok  ] Tomb Raider Game of the Year              71s   8 calls  
+  [ok  ] Resident Evil Requiem                    126s  11 calls  
+  [ok  ] STAR WARS™: The Old Republic™            116s  11 calls  
+  [ok  ] Stick Fight: The Game                    102s  12 calls  
+  [ok  ] STAR WARS™ Battlefront™ II               143s  15 calls  
+  [ok  ] Outer Wilds                               81s   7 calls  
+  [ok  ] Starbound                                 94s  11 calls  
+  [ok  ] Need for Speed™ Heat                     118s  10 calls  
+  [ok  ] Horizon Zero Dawn™ Complete Edition      100s  10 calls  
+  [ok  ] Batman™: Arkham Knight                   109s  12 calls  
+  [ok  ] Total War: WARHAMMER II                  140s  15 calls  
+  [ok  ] The First Descendant                     128s  14 calls  
+  [ok  ] DAVE THE DIVER                           120s  12 calls  
+  [ok  ] STAR WARS Jedi: Survivor™                126s  14 calls  
+  [ok  ] NieR:Automata™                           163s  15 calls  
+  [ok  ] WEBFISHING                               114s  11 calls  
+  [ok  ] Oxygen Not Included                       65s   7 calls  
+  [ok  ] Crusader Kings III                       133s  11 calls  
+  [ok  ] Blade and Sorcery                        170s  17 calls  
+  [ok  ] World of Warships                        127s  13 calls  
+  [ok  ] Yu-Gi-Oh! Master Duel                    154s  14 calls  
+  [ok  ] Limbus Company                           172s  14 calls  
+  [ok  ] Enshrouded                               111s   7 calls  
+  [ok  ] DARK SOULS™: REMASTERED                  133s  13 calls  
+  [FAIL] Crusader Kings II                        164s  12 calls  
+         extract: google.genai.errors.ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.'
+  [FAIL] It Takes Two Friend's Pass                 2s   0 calls  
+  [ok  ] The Elder Scrolls IV: Oblivion Remaste   219s  18 calls  
+  [FAIL] It Takes Two                             108s   8 calls  
+         extract: httpx.ReadError: [Errno 54] Connection reset by peer
+  [ok  ] PlanetSide 2                             104s  11 calls  
+  [ok  ] Scrap Mechanic                            67s   8 calls  
+  [ok  ] Dark and Darker                          123s  17 calls  
+
+327 titles queued past the budget were refused before starting (0 calls, not recorded); they stay pending
+
+33 attempted in 33.7 min: {"ok": 30, "stage_failed": 3}
+  published     : 30
+  model calls   : 383 (mean 11.6 per attempted title)
+  wall clock    : 61.2s mean per title
+  effective rate: 11.4 requests/min
+  batch budget  : 17 of 400 left, live reserve 100 untouched
+EXIT_RC=1  (run_batch.py, captured under pipefail + PIPESTATUS)

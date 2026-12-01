@@ -1,112 +1,198 @@
 {
   "appid": "570940",
   "game_name": "DARK SOULS™: REMASTERED",
-  "generated_at": "2026-08-13T09:45:25Z",
+  "generated_at": "2026-12-01T05:24:48Z",
+  "claims_verified": true,
+  "art": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570940/header.jpg?t=1778518110",
+    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570940/capsule_231x87.jpg?t=1778518110",
+    "grid": "https://cdn2.steamgriddb.com/grid/fa09649961c5c38096ee815c1084b2f0.png"
+  },
   "model": {
     "extraction": "gemini-3.5-flash-lite",
     "synthesis": "gemini-3.5-flash-lite"
   },
+  "cost": {
+    "model_calls": 13,
+    "basis": "gemini requests charged to this appid on this quota day, on the machine that generated it. equals this run's cost on a fresh CI runner; a same-day regeneration on a dev machine accumulates. pipeline diagnostic - never rendered."
+  },
   "verdict": {
     "word": "Buy",
-    "tagline": "Master a brutal, interconnected world of dark fantasy.",
+    "tagline": "Masterclass world design, though movement and later areas show their age.",
     "for_you_if": [
-      "you want a challenging world to explore",
-      "you enjoy figuring out mechanics without guidance"
+      "you love deeply interconnected level design",
+      "you want rewarding exploration without hand-holding",
+      "you appreciate foundational dark fantasy architecture"
     ],
     "not_for_you_if": [
-      "you demand fluid combat animations",
-      "you are bothered by cheaters in multiplayer",
-      "you dislike cryptic progression paths"
+      "you need modern fluid movement and rolling",
+      "you are frustrated by long boss runbacks",
+      "you dislike clunky multiplayer netcode and cheaters"
     ]
   },
   "split_bar": [
     {
       "bucket": "refund_window",
       "label": "<2h refund window",
-      "pool_n": 21,
-      "pct_positive": 76.2,
+      "pool_n": 30,
+      "pct_positive": 56.7,
       "muted": true
     },
     {
       "bucket": "early",
       "label": "2-20h",
-      "pool_n": 296,
-      "pct_positive": 83.4,
+      "pool_n": 338,
+      "pct_positive": 87.0,
       "muted": false
     },
     {
       "bucket": "mid",
       "label": "20-100h",
-      "pool_n": 722,
-      "pct_positive": 95.7,
+      "pool_n": 710,
+      "pct_positive": 94.6,
       "muted": false
     },
     {
       "bucket": "veteran",
       "label": "100h+",
-      "pool_n": 194,
-      "pct_positive": 94.3,
+      "pool_n": 122,
+      "pct_positive": 95.9,
       "muted": false
     }
   ],
-  "distortion_flags": [],
+  "distortion_flags": [
+    {
+      "flag_id": "cohort_divergence",
+      "type": "segmentation",
+      "direction": null,
+      "shape": "monotonic_increase",
+      "sentence": "Approval rates rise steadily the longer players spend in the game.",
+      "evidence": {
+        "sequence": [
+          {
+            "cohort": "refund_window",
+            "label": "under 2 hours",
+            "pct_positive": 56.7,
+            "pool_n": 30
+          },
+          {
+            "cohort": "early",
+            "label": "2-20 hours",
+            "pct_positive": 87.0,
+            "pool_n": 338
+          },
+          {
+            "cohort": "mid",
+            "label": "20-100 hours",
+            "pct_positive": 94.6,
+            "pool_n": 710
+          },
+          {
+            "cohort": "veteran",
+            "label": "over 100 hours",
+            "pct_positive": 95.9,
+            "pool_n": 122
+          }
+        ],
+        "shape": "monotonic_increase",
+        "low_cohort": "refund_window",
+        "low_cohort_label": "under 2 hours",
+        "low_pct_positive": 56.7,
+        "low_pool_n": 30,
+        "high_cohort": "veteran",
+        "high_cohort_label": "over 100 hours",
+        "high_pct_positive": 95.9,
+        "high_pool_n": 122,
+        "gap_pts": 39.2
+      }
+    }
+  ],
   "cohorts": [
     {
       "bucket": "refund_window",
       "label": "<2h refund window",
       "hours_range": "under 2 hours",
-      "pool_n": 21,
-      "pct_positive": 76.2,
+      "pool_n": 30,
+      "pct_positive": 56.7,
       "muted": true,
-      "n_note": "n=15 - too few reviews to call",
+      "n_note": "n=19 - too few reviews to call",
       "summary": null,
-      "themes": []
+      "themes": [],
+      "single_points": [],
+      "sourcing": null
     },
     {
       "bucket": "early",
       "label": "2-20h",
       "hours_range": "2-20 hours",
-      "pool_n": 296,
-      "pct_positive": 83.4,
+      "pool_n": 338,
+      "pct_positive": 87.0,
       "muted": false,
       "n_note": null,
-      "summary": "Reviewers highlight the interconnected level design and lack of fast travel, alongside slow animations and unclear paths.",
+      "summary": "Players praise the brilliant world design and shortcuts, though movement feels stiff and later areas lose their unique charm.",
       "themes": [
         {
           "theme": "content",
           "claims": [
             {
-              "claim_id": "ear-a3d83c",
-              "claim": "Reviewers report that the game lacks fast travel during the early and mid portions, making the interconnected level design stand out.",
+              "claim_id": "ear-a04814",
+              "claim": "Reviewers describe the world design as highly interconnected, featuring notable shortcuts and detailed environments, though some point out that later areas are less unique or weaker in quality.",
               "citation_verdict": "positive",
               "citation_split": {
-                "positive": 2,
+                "positive": 5,
                 "negative": 0
               },
               "citations": [
                 {
-                  "recommendationid": "232376127",
-                  "hours_at_review": 17.5,
+                  "recommendationid": "242450903",
+                  "hours_at_review": 11.8,
+                  "minutes_at_review": 705,
                   "voted_up": true,
-                  "date": "2026-08-08",
-                  "review_text": "After Elden Ring, Dark Souls 3, Sekiro, and a little bit of Bloodborne, I was hesitant to try this game. But after a few hours in, I was blown away by how well the levels were designed.\n\nIn later FS games, there are some areas that feel boring (large and empty) or overly complicated. This is the opposite, and by far, it was the best experience I've had with a Souls game. Almost every area is connected due to not having fast travel, and all of them are filled with something to do (enemies, loots, NPCs, hard but fun puzzles, etc.).\n\nThe game is old, and some of its systems are outdated and rigid, but for a classic masterpiece, it is still a game that everyone should play and enjoy.\n\n10/10\n",
-                  "truncated": false,
-                  "minutes_at_review": 1049
+                  "date": "2026-11-28",
+                  "review_text": "I never played DS. It appeared in recommendations after I finished Queen's Domain. So I gave it a try, while I do not like 3rd person view in general. Well, what can I say. It's very grindy game. You have to slowly level up and upgrade weapons and boringly revisit same areas, over and over again, since everyone respawns on death and you will die a lot. Nevertheless it's not bad. Level design and interconnectiveness of everything is pretty impressive. Tons of optional areas for pure exploring and lore complexity. So it's not bad at all. Not my cup of tea - too grindy, too many bosses, no manual savings - but still it's a good game, solid",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "231937508",
-                  "hours_at_review": 15.6,
+                  "recommendationid": "241828737",
+                  "hours_at_review": 18.2,
+                  "minutes_at_review": 1094,
                   "voted_up": true,
-                  "date": "2026-08-03",
-                  "review_text": "To be transparent, it took me a long time to get into DS1. Compared to titles like Elden Ring, DS3, and Sekiro, movement felt too slow and clunky, the world felt super confusing, and I felt lost all the time. However, one day it really clicked for me. As most others say, DS1's best trait is its level design and how every level is interconnected. Especially without fast travel in the early-mid game, you really come to appreciate the thought Fromsoft put into the design of the levels. Bosses are good generally, but defintely a tier below DS3 and Elden Ring, with a few exceptions that I won't spoil. Also, the DLC has some of my favourite bosses from the game so you should check it out if you get the game. Highly recommend!\r\n",
-                  "truncated": false,
-                  "minutes_at_review": 935
+                  "date": "2026-11-25",
+                  "review_text": "Love it to death but it has some flaws; Played it on Ps4 and now on PC.\n \nGood: It has amazing level-design - except for the [spoiler] Tomb of the Giants and Lost Izalith [/spoiler] - and to be honest I really like [spoiler]Blighttown[/spoiler], it plays and looks great for it's age and I love the lore - and the DLC is pretty much perfect.\n\nBad: Several bosses are just horrible ([spoiler] Bed of Chaos, Nito, Seath, the Hydras, Ceaseless, the Centipede Demon [/spoiler]), the boss-quality is pretty bad (with some exceptions ofc). Areas like the ones mentioned before make the game feel pretty tedious and not really fun at times.\n\nWorse than DS3; Better than Peak Souls 2.\n\n\n",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "241630255",
+                  "hours_at_review": 3.1,
+                  "minutes_at_review": 185,
+                  "voted_up": true,
+                  "date": "2026-11-25",
+                  "review_text": "Really janky mechanics but amazing lore and world design, the interconnected world is the best out of any souls game by far, ALSO THE GRIM REAPER BUILD IS SO GOOD AHHHHH",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "241095014",
+                  "hours_at_review": 3.3,
+                  "minutes_at_review": 196,
+                  "voted_up": true,
+                  "date": "2026-11-24",
+                  "review_text": "The first half of Dark Souls is among the best parts of any game I have ever played. The second half is still mostly good, but much less unique. \nGo in blind, don't look up anything, and fight through the jank and unfair BS the game throws at you. It's more than worth it, and by far the best dark souls game.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240784226",
+                  "hours_at_review": 8.8,
+                  "minutes_at_review": 527,
+                  "voted_up": true,
+                  "date": "2026-11-22",
+                  "review_text": "cool game second half sucks ass",
+                  "truncated": false
                 }
               ]
             },
             {
-              "claim_id": "ear-2be25c",
-              "claim": "Reviewers describe the level design as interconnected and praise the way areas link together without fast travel.",
+              "claim_id": "ear-80b59d",
+              "claim": "Reviewers describe the level design and interconnected world as impressive and a major highlight of exploration.",
               "citation_verdict": "positive",
               "citation_split": {
                 "positive": 2,
@@ -114,22 +200,51 @@
               },
               "citations": [
                 {
-                  "recommendationid": "232376127",
-                  "hours_at_review": 17.5,
+                  "recommendationid": "242450903",
+                  "hours_at_review": 11.8,
+                  "minutes_at_review": 705,
                   "voted_up": true,
-                  "date": "2026-08-08",
-                  "review_text": "After Elden Ring, Dark Souls 3, Sekiro, and a little bit of Bloodborne, I was hesitant to try this game. But after a few hours in, I was blown away by how well the levels were designed.\n\nIn later FS games, there are some areas that feel boring (large and empty) or overly complicated. This is the opposite, and by far, it was the best experience I've had with a Souls game. Almost every area is connected due to not having fast travel, and all of them are filled with something to do (enemies, loots, NPCs, hard but fun puzzles, etc.).\n\nThe game is old, and some of its systems are outdated and rigid, but for a classic masterpiece, it is still a game that everyone should play and enjoy.\n\n10/10\n",
-                  "truncated": false,
-                  "minutes_at_review": 1049
+                  "date": "2026-11-28",
+                  "review_text": "I never played DS. It appeared in recommendations after I finished Queen's Domain. So I gave it a try, while I do not like 3rd person view in general. Well, what can I say. It's very grindy game. You have to slowly level up and upgrade weapons and boringly revisit same areas, over and over again, since everyone respawns on death and you will die a lot. Nevertheless it's not bad. Level design and interconnectiveness of everything is pretty impressive. Tons of optional areas for pure exploring and lore complexity. So it's not bad at all. Not my cup of tea - too grindy, too many bosses, no manual savings - but still it's a good game, solid",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "231937508",
-                  "hours_at_review": 15.6,
+                  "recommendationid": "241630255",
+                  "hours_at_review": 3.1,
+                  "minutes_at_review": 185,
                   "voted_up": true,
-                  "date": "2026-08-03",
-                  "review_text": "To be transparent, it took me a long time to get into DS1. Compared to titles like Elden Ring, DS3, and Sekiro, movement felt too slow and clunky, the world felt super confusing, and I felt lost all the time. However, one day it really clicked for me. As most others say, DS1's best trait is its level design and how every level is interconnected. Especially without fast travel in the early-mid game, you really come to appreciate the thought Fromsoft put into the design of the levels. Bosses are good generally, but defintely a tier below DS3 and Elden Ring, with a few exceptions that I won't spoil. Also, the DLC has some of my favourite bosses from the game so you should check it out if you get the game. Highly recommend!\r\n",
-                  "truncated": false,
-                  "minutes_at_review": 935
+                  "date": "2026-11-25",
+                  "review_text": "Really janky mechanics but amazing lore and world design, the interconnected world is the best out of any souls game by far, ALSO THE GRIM REAPER BUILD IS SO GOOD AHHHHH",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "ear-f31e79",
+              "claim": "Reviewers find the second half of the game to be noticeably weaker or less unique compared to the first half.",
+              "citation_verdict": "positive",
+              "citation_split": {
+                "positive": 2,
+                "negative": 0
+              },
+              "citations": [
+                {
+                  "recommendationid": "241095014",
+                  "hours_at_review": 3.3,
+                  "minutes_at_review": 196,
+                  "voted_up": true,
+                  "date": "2026-11-24",
+                  "review_text": "The first half of Dark Souls is among the best parts of any game I have ever played. The second half is still mostly good, but much less unique. \nGo in blind, don't look up anything, and fight through the jank and unfair BS the game throws at you. It's more than worth it, and by far the best dark souls game.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240784226",
+                  "hours_at_review": 8.8,
+                  "minutes_at_review": 527,
+                  "voted_up": true,
+                  "date": "2026-11-22",
+                  "review_text": "cool game second half sucks ass",
+                  "truncated": false
                 }
               ]
             }
@@ -139,142 +254,77 @@
           "theme": "difficulty",
           "claims": [
             {
-              "claim_id": "ear-d7fb9a",
-              "claim": "Reviewers note that character movement, rolling, and healing animations feel slow, clunky, and rigid.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 1,
-                "negative": 4
-              },
-              "citations": [
-                {
-                  "recommendationid": "232137349",
-                  "hours_at_review": 14.6,
-                  "voted_up": false,
-                  "date": "2026-08-05",
-                  "review_text": "-High friction menus\n-Janky hitboxes\n-Not a single weapon move set I tried felt good\n-Combat is simplistic and strictly rewards patient counter play, not dynamic\n-Aiming is awful\n+Good level design\n+Good worldbuilding\n\nThe combat is too mediocre to boring/rote to justify the overall difficulty and jankiness.",
-                  "truncated": false,
-                  "minutes_at_review": 877
-                },
-                {
-                  "recommendationid": "231937508",
-                  "hours_at_review": 15.6,
-                  "voted_up": true,
-                  "date": "2026-08-03",
-                  "review_text": "To be transparent, it took me a long time to get into DS1. Compared to titles like Elden Ring, DS3, and Sekiro, movement felt too slow and clunky, the world felt super confusing, and I felt lost all the time. However, one day it really clicked for me. As most others say, DS1's best trait is its level design and how every level is interconnected. Especially without fast travel in the early-mid game, you really come to appreciate the thought Fromsoft put into the design of the levels. Bosses are good generally, but defintely a tier below DS3 and Elden Ring, with a few exceptions that I won't spoil. Also, the DLC has some of my favourite bosses from the game so you should check it out if you get the game. Highly recommend!\r\n",
-                  "truncated": false,
-                  "minutes_at_review": 935
-                },
-                {
-                  "recommendationid": "231772921",
-                  "hours_at_review": 16.3,
-                  "voted_up": false,
-                  "date": "2026-07-31",
-                  "review_text": "Character is a slowpoke and dragging his ass, rolls are a joke\nUnfortunately not worth suffering for 2-3 great legendary bosses",
-                  "truncated": false,
-                  "minutes_at_review": 976
-                },
-                {
-                  "recommendationid": "231579867",
-                  "hours_at_review": 9.4,
-                  "voted_up": false,
-                  "date": "2026-07-29",
-                  "review_text": "I've played other titles such as Bloodborne, DS3, and Elden Ring.\r\n\r\nTo be entirely honest, this game has its place in history but it definitely shows its age in terms of feeling, control and enemy/world design.\r\n\r\nThere is definitely a first half of the game that feels decent to playthrough despite the clunkiness, but later on it eventually becomes a copy and paste hell and is unusually difficult.\r\n\r\nDark Souls 1 is a good game for what it is, but I cannot recommend it strongly as further installments are more enjoyable and superior to play.",
-                  "truncated": false,
-                  "minutes_at_review": 562
-                },
-                {
-                  "recommendationid": "231060526",
-                  "hours_at_review": 4.5,
-                  "voted_up": false,
-                  "date": "2026-07-22",
-                  "review_text": "Feels like a game from the early 2000s.\n\nThe healing is the slowest animation I've seen in my entire life, and you can't move while... drinking? Getting up after being hit down feels like my character is 200kg, this is one of the most clunkiest games I've ever played in my entire life... There are games released around the same time that are way better. I wanted to like DS1, but it seems everyone is talking from nostalgia.",
-                  "truncated": false,
-                  "minutes_at_review": 272
-                }
-              ]
-            },
-            {
-              "claim_id": "ear-2986c7",
-              "claim": "Reviewers describe the path forward as unclear, with paths that leave players feeling lost and lacking direction during early progression.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 3,
-                "negative": 0
-              },
-              "citations": [
-                {
-                  "recommendationid": "231937508",
-                  "hours_at_review": 15.6,
-                  "voted_up": true,
-                  "date": "2026-08-03",
-                  "review_text": "To be transparent, it took me a long time to get into DS1. Compared to titles like Elden Ring, DS3, and Sekiro, movement felt too slow and clunky, the world felt super confusing, and I felt lost all the time. However, one day it really clicked for me. As most others say, DS1's best trait is its level design and how every level is interconnected. Especially without fast travel in the early-mid game, you really come to appreciate the thought Fromsoft put into the design of the levels. Bosses are good generally, but defintely a tier below DS3 and Elden Ring, with a few exceptions that I won't spoil. Also, the DLC has some of my favourite bosses from the game so you should check it out if you get the game. Highly recommend!\r\n",
-                  "truncated": false,
-                  "minutes_at_review": 935
-                },
-                {
-                  "recommendationid": "231745957",
-                  "hours_at_review": 12.3,
-                  "voted_up": true,
-                  "date": "2026-07-31",
-                  "review_text": "Progress in this game takes time because there's not a very clear path. But for those who want to explore and have a challenge I recommend you this game.",
-                  "truncated": false,
-                  "minutes_at_review": 736
-                },
-                {
-                  "recommendationid": "231808025",
-                  "hours_at_review": 5.9,
-                  "voted_up": true,
-                  "date": "2026-08-01",
-                  "review_text": "прям как в ряле - всегда кудато надо придти, а как туда придти непонятно ходишь чета там умираешь",
-                  "truncated": false,
-                  "minutes_at_review": 352
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "theme": "performance",
-          "claims": [
-            {
-              "claim_id": "ear-04d1c4",
-              "claim": "Reviewers report that the game runs well and performs smoothly on standard PCs and portable devices like the Steam Deck.",
-              "citation_verdict": "positive",
+              "claim_id": "ear-e906dd",
+              "claim": "Reviewers describe the mechanics as clunky or janky compared to newer titles, citing issues such as four-directional rolls and restrictive sprinting while locked on.",
+              "citation_verdict": "mixed",
               "citation_split": {
                 "positive": 2,
-                "negative": 0
+                "negative": 2
               },
               "citations": [
                 {
-                  "recommendationid": "231570989",
-                  "hours_at_review": 10.6,
-                  "voted_up": true,
-                  "date": "2026-07-29",
-                  "review_text": "I've played Elden Ring and Sekiro as my other Fromsoft games before I finally decided to pick up the OG. I'm very surprised by how well it holds up and would recommend it to any other person who has played a souls-borne/like game. \r\n\r\nAlso, you can play this on a dang potato, which is awesome for someone like me.",
-                  "truncated": false,
-                  "minutes_at_review": 634
+                  "recommendationid": "242646947",
+                  "hours_at_review": 10.3,
+                  "minutes_at_review": 616,
+                  "voted_up": false,
+                  "date": "2026-11-29",
+                  "review_text": "Absolutely butchered port. Buggy, changed random things for no reason, didn't fix other things that really needed fixing, graphically inferior. Can't recommend this at all except for the mod support, thumbs down because you can't even buy the original anymore.\r\n\r\nAlso, to be totally frank, the game overall isn't that good by modern standards. It's a classic, sure, and I do have nostalgia for it because I played the hell out of it back in 2012, but compared to any souls game after it the only area it excels in is basically vibes. If you like slow and deliberate, you'll like 2 more. If you want cool boss fights and action, you'll like 3 more. PvP? Play a real comp game dude, come on.\r\n\r\nStill if, you've never played it before, grab it on sale. Just don't be surprised if you find it intolerable, even if you've played the newer games. It's not just you, it really [i]is[/i] kind of shit, annoying to control (four-directional rolls and only forward sprint while locked, anyone?), and not even that hard once you know where all the ambushes are.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "230593089",
-                  "hours_at_review": 9.2,
+                  "recommendationid": "240568355",
+                  "hours_at_review": 13.7,
+                  "minutes_at_review": 824,
                   "voted_up": true,
-                  "date": "2026-07-16",
-                  "review_text": "Well it's Dark Souls, runs beautifully on my PC and even on my Steam Deck.\r\nBeen playing on a lot of platforms and now I got it on pc too.\r\n\"Stay safe, don't you dare go hollow...\"",
-                  "truncated": false,
-                  "minutes_at_review": 555
+                  "date": "2026-11-19",
+                  "review_text": "Peak level design, peak boss design (we don't talk about the Bed of Chaos), overall a timeless masterpiece. The only downside is probably the game might feel a bit clunky if you played latest souls-like title before this game because it is a pretty old game anyway.\r\n\r\n10/10, would plin plin plon again",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240453611",
+                  "hours_at_review": 8.0,
+                  "minutes_at_review": 481,
+                  "voted_up": true,
+                  "date": "2026-11-17",
+                  "review_text": "It's a fun game, but after being released so long ago it definitely shows its age compared to newer soulslikes. Lingering hitboxes are annoying, fights are much slower than newer releases, and everything feels less refined (obviously, it's the first game in the series). As much as people hate ds2, I honestly prefer it a lot more. Whilst the sheer number of enemies in ds2 is awful, the boss fights I enjoy 10x more and that's why I play soulslikes. In fact, DS1 is my least favorite out of the soulslikes I've played (DS1, DS2, Bloodborne, Demons Souls, and Elden Ring +SOTE). That doesn't mean I wouldn't recommend it, it still has the core essence I love, but if you want to get into soulslikes pick something else first.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240564140",
+                  "hours_at_review": 4.1,
+                  "minutes_at_review": 247,
+                  "voted_up": false,
+                  "date": "2026-11-19",
+                  "review_text": "Both looks and controls like shit for a game made in 2018.",
+                  "truncated": false
                 }
               ]
             }
           ]
         }
       ],
+      "single_points": [
+        {
+          "point_id": "one-b42cf8de",
+          "text": "One reviewer says it's a very grindy game where you have to slowly level up and upgrade weapons and boringly revisit same areas over and over again.",
+          "theme": "difficulty",
+          "citation": {
+            "recommendationid": "242450903",
+            "hours_at_review": 11.8,
+            "minutes_at_review": 705,
+            "voted_up": true,
+            "date": "2026-11-28",
+            "review_text": "I never played DS. It appeared in recommendations after I finished Queen's Domain. So I gave it a try, while I do not like 3rd person view in general. Well, what can I say. It's very grindy game. You have to slowly level up and upgrade weapons and boringly revisit same areas, over and over again, since everyone respawns on death and you will die a lot. Nevertheless it's not bad. Level design and interconnectiveness of everything is pretty impressive. Tons of optional areas for pure exploring and lore complexity. So it's not bad at all. Not my cup of tea - too grindy, too many bosses, no manual savings - but still it's a good game, solid",
+            "truncated": false
+          }
+        }
+      ],
       "sourcing": {
         "level": "baseline",
         "triggers": [],
-        "cited_reviews": 10,
-        "cited_recommend": 6,
-        "divergence_p": 0.0689,
+        "cited_reviews": 9,
+        "cited_recommend": 7,
+        "divergence_p": 0.33,
         "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
       }
     },
@@ -282,108 +332,97 @@
       "bucket": "mid",
       "label": "20-100h",
       "hours_range": "20-100 hours",
-      "pool_n": 722,
-      "pct_positive": 95.7,
+      "pool_n": 710,
+      "pct_positive": 94.6,
       "muted": false,
       "n_note": null,
-      "summary": "Players experience clunky combat, long boss runbacks, cheaters in multiplayer, and a noticeable drop in quality during the second half.",
+      "summary": "Explorers highlight clever map loops and shortcuts, while noting that movement remains rigid and late-game areas dip in quality alongside long runbacks.",
       "themes": [
         {
           "theme": "content",
           "claims": [
             {
-              "claim_id": "mid-524e73",
-              "claim": "Reviewers note that the second half of the game, including areas like Lost Izalith, the Duke's Archives, and Lord Soul encounters, drops significantly in quality compared to the acclaimed first half.",
+              "claim_id": "mid-c1bba1",
+              "claim": "Reviewers highlight the interconnected map and level design with shortcuts that loop back to earlier areas.",
+              "citation_verdict": "positive",
+              "citation_split": {
+                "positive": 4,
+                "negative": 0
+              },
+              "citations": [
+                {
+                  "recommendationid": "242824459",
+                  "hours_at_review": 30.9,
+                  "minutes_at_review": 1853,
+                  "voted_up": true,
+                  "date": "2026-12-01",
+                  "review_text": "a lot of people say that dark souls 3 is the best in the trilogy. but for me i like dark souls 1 more. i played ds3 as my first of the trilogy, and i regret not playing ds1 first. the lore and the map in ds1 is better imo. even though it sometimes makes me frutrating because how clunky it is and how long and full of enemies the boss runback is, but still without teleport thing it makes someone who played it remember how the environment is and use the shortcuts that connects the maps (ohh the \"aha!\" moment finding the first shortcut is mindblowing).\n\nits hard, its clunky, cant teleport in early game and sometimes runback is frustrating yes, but all of that + the lore is i think what makes ds1 is good and gives you reason why u should play it first before other dark souls",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "242731090",
+                  "hours_at_review": 60.5,
+                  "minutes_at_review": 3629,
+                  "voted_up": true,
+                  "date": "2026-11-30",
+                  "review_text": "This is one of the best linear games, rpgs, and action games. Despite being one of the earliest souls like it is still one of the best. \r\n\r\nOne of the things it does so well that makes it stand out from its more modern peers is its insanely well design levels that are interconnected by alot of short cuts. The way the map loops around firelink shows how a game over come a technical limititation with novel and competent design. Its like a 3d metroidvania.\r\n\r\nDespite the game being on of the easier entries as far as soulslike combat and having less items the game rpg elements have alot more meaningful choices for builds. DS1 is the only soulslike that seems like it was meant to be beaten with builds that are very limited and wouldn't work in future entries like builds that fat roll, block only, parry with positioning only, face tanking, and almost no health high damage. Though a big reason its kind of simple to make a viable build is that the bosses in this game are alot weaker and more gimmick than other from soft games it is not the games strong suit. \r\n\r\nThe games setting, npcs, and atmosphere is one of the best in fromsoft's catalogue. Since there are very few npcs and its really simple to complete there quests when beating the levels in order it isn't to difficult to complete them. Oscar, Solaire, Sigmeyer, and Laurentius add a lot to game fantasy feel by having alot of the feel like they getting explored by other adventurers or making firelink feel more occupied. Lordran is also alot more colorful and magical looking than other settings despite it being a dark fantasy. \r\n",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "241930511",
+                  "hours_at_review": 44.2,
+                  "minutes_at_review": 2651,
+                  "voted_up": true,
+                  "date": "2026-11-26",
+                  "review_text": "love the interconnected world design. getting lost with no map or objective markers and realise youve spent 3 hours going the wrong direction in blighttown is absolute cinema.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240695216",
+                  "hours_at_review": 66.1,
+                  "minutes_at_review": 3965,
+                  "voted_up": true,
+                  "date": "2026-11-21",
+                  "review_text": "Ben çok sevdim. \r\n\r\nBölüm dizaynı başka hiçbir oyunda görmediğim kadar müthiş. Oyunun içerisindeki haritalar hiç beklemediğim şekilde birbirine bağlı. Çok güzel. \r\n\r\nDövüş mekanikleri zamanına göre çok iyi. Şu zamanda fazla  hantal. Hızlı silahlar bile yavaşlıktan biraz yoruyor. \r\n\r\nBonfire mevzusu biraz tuhaf. Oyun bazen adama gereksiz ceza veriyor gibi hissediyorsunuz. Boşu boşuna bir  uğraş. Elimdeki soulları  kaybetmek stresli bir şey olsa bile onbinlerce soul kaybetsem de onu telafi edebileceğim bir sistemi var. Soulları kaybedince o kadar üzülmüyorum. Oynarken üzülen varsa da, ben söyleyim üzülmeyin. Bu FromSoftware oyunlarında oyunun sonuna doğru çok fazla souls kasabileceğiniz bir yer her zaman var. Bu oyunu ilk oynayan birisi souls kasmadan zor bitirir. Yani grinding yapmaya hazır olun. Çok uzun sürmez ama bence. En fazla 1 saat yaparsınız. Grinding yapmadan en çok souls veren anlar boss  savaşlarını yenmek oluyor. Boss savaşları en çok souls veren düşmanlar ve gerçekten seviye atlattıklarını hissediyorsunuz. Elden Ring ve Dark Souls 3 böyle değildi. Bu ikisinde bosslardan sonra elime düşen souls miktarı seviye atlama durumumla kıyaslayınca daha az. \r\n\r\nBu oyunda en büyük iki düşman:\r\n1. Yerçekimi\r\n2. Kamera\r\n\r\nOyunda düşmanlara kamerayı kilitleme mekaniği var. Devasa düşmanlarda sürekli olarak kullanmak bazen kötü bir alışkanlık olabiliyor. Bir de o anor londo'daki tavanlı yer. Hem kamera hem de yerçekimi bana bildiğin düşman oluyor. Ben bu oyunu 3 defa bitirdim. Dark Souls'lar Elden Ring hepsinin oynadım. Geri döndüm hala platformingde bu oyunda şaşırıyorum.\r\n\r\nŞu anki bilgisayarımda bir sıkıntı yok. Ama daha evvelki bilgisayarıjm çooook eski idi. Onda bu oyun 60fps çalışmıyordu. Fromsoftware de Allah razı olsun deltaTime ile çarpmayı unutmuşlar herhalde:D Çünkü oyun 60 fps çalışmıyorsa ağır çekime geçiyor. Öyle bir problem var.  45 fps alsanız bile oynanmıyor. Berbat  hissettiriyor.\r\n\r\nBu oyunun en büyük eksisi ise kriptik olması. Topluluktan insanların …",
+                  "truncated": true
+                }
+              ]
+            },
+            {
+              "claim_id": "mid-7a2b90",
+              "claim": "Reviewers note that the quality of the game drops off significantly in the second half, specifically mentioning areas like Lost Izalith, the Tomb of the Giants, and the Bed of Chaos boss.",
               "citation_verdict": "positive",
               "citation_split": {
                 "positive": 3,
-                "negative": 0
+                "negative": 1
               },
               "citations": [
                 {
-                  "recommendationid": "232628988",
-                  "hours_at_review": 72.2,
+                  "recommendationid": "242708383",
+                  "hours_at_review": 33.0,
+                  "minutes_at_review": 1978,
                   "voted_up": true,
-                  "date": "2026-08-12",
-                  "review_text": "Absolute cinema, this game's first half is the definition of perfection. Then the second half starts and for your first playthrough it does the job, However in subsequent playthroughs it falls off dramatically if I had to rate the first half 10/10 the second half gets a 4/10 everything could have been improved and  I really hope that this game gets a remake that fixes the problems with the second half. ps Ds3 sucks.",
-                  "truncated": false,
-                  "minutes_at_review": 4331
+                  "date": "2026-11-30",
+                  "review_text": "Yeah man, I mean... there is a reason this game spawned an entire genre. It's an absolute goated masterpiece. Playing in 2026 after having beaten Elden Ring and Sekiro. It definitely shows its age in a number of ways, and the Bed of Chaos is absolutely ridiculous, but my God what a fantastic game and experience. The world is masterfully crafted, I cant stress that enough. It is VERY difficult in comparison to Elden Ring and Sekiro, in my opinion (not counting boss fights, which are mostly dog shit in DSR), but actually getting through to the next shortcut or bonfire are crazy satisfying. Parrying is easy enough that a child can do it, and so is backstabbing. Dark Souls deserves all the praise it receives. I can't really say anything that hasn't been said before about this game. I tried to play it right after Elden Ring and could not stick with it, but I am SO glad I came back and experienced it from beginning to end. 10/10, might play NG+ one day.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "232059516",
-                  "hours_at_review": 31.8,
+                  "recommendationid": "242426796",
+                  "hours_at_review": 41.4,
+                  "minutes_at_review": 2485,
                   "voted_up": true,
-                  "date": "2026-08-04",
-                  "review_text": "Finishing my first ever playthrough of Dark Souls 1, I thought it was a good game. The world design is phenomenal. The atmosphere hits just right too! The first half of the game is just breathtaking and chef's kiss. \r\nNow what keeps me from saying this is a great game is primarily the Lord Souls in the second half of the game. The areas, the bosses, it felt like the quality that the first half of the game had lost its touch when doing each Lord Soul. But then the dlc hits, and it makes up for that loss of quality feel. Artorias was a phenomenal boss, Kalameet was my favorite dragon boss of the game, Manus felt like a great final boss for the dlc. Sif felt so much more impactful after doing the dlc, even making me cry with the boss fight. Then finally once all was done with dlc and Lord Souls, the journey of the Chosen Undead comes to an end and Gwyn, Lord of Cinder felt like a satisfying conclusion to the entire journey that led up to this very moment. \r\nI had fun with the game, it was challenging but it wasn't impossible and had me realize I should never downplay myself for nothing is impossible and you can do it no matter how hard it is. With patience, practice, calmness, and more you can conquer it all. This game is a journey that I feel people should experience at least once for it is a good game, a satisfying game. Remember, don't you dare go hollow.",
-                  "truncated": false,
-                  "minutes_at_review": 1910
+                  "date": "2026-11-28",
+                  "review_text": "Dark Souls is definitely one of the hardest games in the world, but the storytelling and world is well made. The moment when you understand the combat kicks in is extremely satisfying and fills you with elation. The second half of the game definitely falls off, especially in places like Lost Izalith and the Tomb of the Giants. The DLC definitely redeems the 2nd half and Manus is the most challenging boss in the whole game. Final verdict 10/10",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "226646083",
-                  "hours_at_review": 57.9,
-                  "voted_up": true,
-                  "date": "2026-05-28",
-                  "review_text": "Before picking this up, I used to say \"I'm never playing a soulslike.\" Now, it’s the first game of the genre I’ve ever finished and I 100%ed it. Let's be real, with a game that hides this many secrets, you haven't truly beaten it until you get the Platinum. 3 playthroughs later and I still feel like I haven't seen everything.\n\nThe gameplay is simple but addictive. The interconnected world delivers a unique atmosphere a blend of coziness and eeriness that I hadn't felt since RDR1. The real difficulty lies in exploration and surviving the map because the bosses are on the slower side (makes sense for an older entry), but they fit the vibe perfectly.\n\nThe DLC is fantastic, Solaire and Siegmeyer are absolute legends, and my only real complaints are the overly cryptic lore (wished it was a bit more accessible) and the Duke's Archives / Lost Izalith (along with the Bed of Chaos) areas which felt like a chore. Surprisingly, Tomb of the Giants didn't bother me at all.\n\nEven in 2026, Dark Souls Remastered stands tall as something fresh and revolutionary. It is the \"The Sopranos\" of video games. Praise the SUN! ☀️",
-                  "truncated": false,
-                  "minutes_at_review": 3475
-                }
-              ]
-            },
-            {
-              "claim_id": "mid-9385b7",
-              "claim": "Reviewers state that the game lacks early fast travel, requiring players to rely on walking and unlocking world interconnectivity until progressing to the second half.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 2,
-                "negative": 0
-              },
-              "citations": [
-                {
-                  "recommendationid": "232560735",
-                  "hours_at_review": 81.3,
-                  "voted_up": true,
-                  "date": "2026-08-11",
-                  "review_text": "i want early fast travel :(",
-                  "truncated": false,
-                  "minutes_at_review": 4878
-                },
-                {
-                  "recommendationid": "232342825",
-                  "hours_at_review": 70.1,
-                  "voted_up": true,
-                  "date": "2026-08-08",
-                  "review_text": "My first souls game being Elden Ring, coming to this game directly after was a completely different experience. Although it took a bit to get used to, with the clunkier movement, less bonfires, and fast travel limitations until the second half of the game, this is undoubtedly one of my favorite games of all time, for a plethora of reasons. \r\n\r\nThe characters are amazing, following Solaire's and Siegmeyer's questlines made me genuinely emotional, as well as the overall story being nothing like anything I had ever experienced before, earning a permanent place in my heart as a world I will probably carry with me for the rest of my life. \r\n\r\nComing from Elden Ring, the boss quality in this game is definitely worse on average, but the design and story of each boss makes up for their lacking gameplay, and almost all are memorable. The soundtrack that accompanies each boss is also amazing, with the soundtrack to the final boss being, in my opinion, the peak of gaming soundtracks, perfectly fitting the state of the Dark Souls world and the character it represents, begging you to break the cycle of fire.\r\n\r\nThe level design is probably the best of any game I have ever played, with each area feeling unique and memorable, (although there are a couple that kinda suck), and every level is interconnected with insane levels of detail and meticulous thought. \r\n\r\nIf you have not played this game, I would highly recommend it, as it is downright lifechanging, as cringe as it is to say, but the ~60 hours I put into my first playthrough were worth every minute.",
-                  "truncated": false,
-                  "minutes_at_review": 4208
-                }
-              ]
-            },
-            {
-              "claim_id": "mid-7b3b9c",
-              "claim": "Reviewers note that the second half of the game drops in quality compared to the first half.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 2,
-                "negative": 0
-              },
-              "citations": [
-                {
-                  "recommendationid": "232628988",
-                  "hours_at_review": 72.2,
-                  "voted_up": true,
-                  "date": "2026-08-12",
-                  "review_text": "Absolute cinema, this game's first half is the definition of perfection. Then the second half starts and for your first playthrough it does the job, However in subsequent playthroughs it falls off dramatically if I had to rate the first half 10/10 the second half gets a 4/10 everything could have been improved and  I really hope that this game gets a remake that fixes the problems with the second half. ps Ds3 sucks.",
-                  "truncated": false,
-                  "minutes_at_review": 4331
-                },
-                {
-                  "recommendationid": "232059516",
-                  "hours_at_review": 31.8,
-                  "voted_up": true,
-                  "date": "2026-08-04",
-                  "review_text": "Finishing my first ever playthrough of Dark Souls 1, I thought it was a good game. The world design is phenomenal. The atmosphere hits just right too! The first half of the game is just breathtaking and chef's kiss. \r\nNow what keeps me from saying this is a great game is primarily the Lord Souls in the second half of the game. The areas, the bosses, it felt like the quality that the first half of the game had lost its touch when doing each Lord Soul. But then the dlc hits, and it makes up for that loss of quality feel. Artorias was a phenomenal boss, Kalameet was my favorite dragon boss of the game, Manus felt like a great final boss for the dlc. Sif felt so much more impactful after doing the dlc, even making me cry with the boss fight. Then finally once all was done with dlc and Lord Souls, the journey of the Chosen Undead comes to an end and Gwyn, Lord of Cinder felt like a satisfying conclusion to the entire journey that led up to this very moment. \r\nI had fun with the game, it was challenging but it wasn't impossible and had me realize I should never downplay myself for nothing is impossible and you can do it no matter how hard it is. With patience, practice, calmness, and more you can conquer it all. This game is a journey that I feel people should experience at least once for it is a good game, a satisfying game. Remember, don't you dare go hollow.",
-                  "truncated": false,
-                  "minutes_at_review": 1910
+                  "recommendationid": "240744740",
+                  "hours_at_review": 42.0,
+                  "minutes_at_review": 2519,
+                  "voted_up": false,
+                  "date": "2026-11-21",
+                  "review_text": "This game would be better if it was actually finished. I can't positively review any game with Bed Of Chaos in it.",
+                  "truncated": false
                 }
               ]
             }
@@ -393,8 +432,8 @@
           "theme": "difficulty",
           "claims": [
             {
-              "claim_id": "mid-3b432f",
-              "claim": "Reviewers report that boss runbacks feature long paths cluttered with enemies before reaching the fog door.",
+              "claim_id": "mid-51b6b4",
+              "claim": "Reviewers report that the absence of early-game fast travel leads to long and frustrating boss runbacks and backtracking through enemies.",
               "citation_verdict": "positive",
               "citation_split": {
                 "positive": 3,
@@ -402,109 +441,84 @@
               },
               "citations": [
                 {
-                  "recommendationid": "232370277",
-                  "hours_at_review": 38.1,
+                  "recommendationid": "242824459",
+                  "hours_at_review": 30.9,
+                  "minutes_at_review": 1853,
                   "voted_up": true,
-                  "date": "2026-08-08",
-                  "review_text": "So janky it hurts, the minute long runbacks are always cluttered with enemies, and the camera sucks. Still an amazing game. Don't you dare go hollow, praise the sun",
-                  "truncated": false,
-                  "minutes_at_review": 2289
+                  "date": "2026-12-01",
+                  "review_text": "a lot of people say that dark souls 3 is the best in the trilogy. but for me i like dark souls 1 more. i played ds3 as my first of the trilogy, and i regret not playing ds1 first. the lore and the map in ds1 is better imo. even though it sometimes makes me frutrating because how clunky it is and how long and full of enemies the boss runback is, but still without teleport thing it makes someone who played it remember how the environment is and use the shortcuts that connects the maps (ohh the \"aha!\" moment finding the first shortcut is mindblowing).\n\nits hard, its clunky, cant teleport in early game and sometimes runback is frustrating yes, but all of that + the lore is i think what makes ds1 is good and gives you reason why u should play it first before other dark souls",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "227701361",
-                  "hours_at_review": 61.0,
+                  "recommendationid": "242219522",
+                  "hours_at_review": 69.2,
+                  "minutes_at_review": 4150,
                   "voted_up": true,
-                  "date": "2026-06-11",
-                  "review_text": "This was my first Souls game, and I would say it was well worth it. I had never played any difficult games before Dark Souls 1, and it prepared me for my journey ahead as a gamer to tackle even greater challenges. After Dark Souls 1, I went on to play every Souls game.\nTalking about the game itself, it has some of the best level design you'll ever find. Everything connects with each other so well. You might not find the boss fights that challenging, but reaching each boss is a challenge on its own because the mobs will chase you all the way to the fog door, haha.The lore is amazing too, and interacting with the NPCs and getting to know them makes the journey even more special for me. It's a masterpiece, easily a 10/10.",
-                  "truncated": false,
-                  "minutes_at_review": 3663
+                  "date": "2026-11-27",
+                  "review_text": "I tentatively recommend this game. If you are a fan of the Souls series you're going to like this regardless so just buy it. For those less familiar this one appears to be the most frustrating/non linear with clunky combat compared to the later games so take that how you will. The end game feels rushed and rather than being frustrated beating my head against a wall for another 20 hours I decided to drop it at Seath The Scaleless. If I was a child with unlimited free time I wouldn't mind the ridiculously long boss runs and cheap enemy placement that requires memorization, but as an adult that just makes me want to stop playing. Still had a good time for 60+ hours.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "232149926",
-                  "hours_at_review": 51.6,
+                  "recommendationid": "241848765",
+                  "hours_at_review": 26.2,
+                  "minutes_at_review": 1574,
                   "voted_up": true,
-                  "date": "2026-08-05",
-                  "review_text": "Dark Souls.\n\nWhere it all started. Some of the boss runbacks in this game are quite literally atrocious, but the boss battles themselves are unforgettable.\n\nBe prepared to be unrelenting attempting to beat this game, as with all dark souls games. In my opinion, it's so worth it if you can persevere. Praise the sun!",
-                  "truncated": false,
-                  "minutes_at_review": 3097
+                  "date": "2026-11-25",
+                  "review_text": "I gotta give it props for this being the first out of the 3 but MAN this was disappointing, i almost ticked this to a negative review by the time i finished it\r\nThe way people were gassing it up i thought it was gonna be amazing but i ended up more frustrated and confused\r\nInitially dropped the game years ago when getting the lord souls and i can't say i missed much\r\nHalf the bosses have extremely bland movesets with 1-3 moves, the lack of teleporting gets really annoying with the amount of backtracking necessary (the lordvessel still doesn't fix this since not every bonfire can be tpd to), the medium roll is almost useless and mechanics like curse are just ??? who the hell thought this was a good idea\r\nLike yeah lemme get halved health unless i can find one of the 3 sources of purging stones in the game\r\nAlso everything past the lordvessel (dlc aside) was extremely mediocre if not outright bad\r\nInterconnectivity was very cool but running through the areas a billion times wore off the magic for me\r\nIt's still a fine game, though i might have to update my DS2 review, was too harsh on that game it seems LOL\r\nThe steam 100% is gonna be a bit grueling",
+                  "truncated": false
                 }
               ]
             },
             {
-              "claim_id": "mid-8c324a",
-              "claim": "Reviewers report that the combat and movement feel clunky, slow, and sluggish, featuring long input buffering.",
+              "claim_id": "mid-17f76b",
+              "claim": "Reviewers describe the combat and movement as stiff, clunky, and slow compared to later entries in the series.",
               "citation_verdict": "positive",
               "citation_split": {
-                "positive": 2,
-                "negative": 1
+                "positive": 4,
+                "negative": 0
               },
               "citations": [
                 {
-                  "recommendationid": "232395791",
-                  "hours_at_review": 21.3,
-                  "voted_up": false,
-                  "date": "2026-08-09",
-                  "review_text": "this game sucks. its too clunky, the hitboxes are awful, the flask takes 40 minutes to drink, weapons suck, i can go on and on",
-                  "truncated": false,
-                  "minutes_at_review": 1280
+                  "recommendationid": "242824459",
+                  "hours_at_review": 30.9,
+                  "minutes_at_review": 1853,
+                  "voted_up": true,
+                  "date": "2026-12-01",
+                  "review_text": "a lot of people say that dark souls 3 is the best in the trilogy. but for me i like dark souls 1 more. i played ds3 as my first of the trilogy, and i regret not playing ds1 first. the lore and the map in ds1 is better imo. even though it sometimes makes me frutrating because how clunky it is and how long and full of enemies the boss runback is, but still without teleport thing it makes someone who played it remember how the environment is and use the shortcuts that connects the maps (ohh the \"aha!\" moment finding the first shortcut is mindblowing).\n\nits hard, its clunky, cant teleport in early game and sometimes runback is frustrating yes, but all of that + the lore is i think what makes ds1 is good and gives you reason why u should play it first before other dark souls",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "232343329",
-                  "hours_at_review": 65.2,
+                  "recommendationid": "242219522",
+                  "hours_at_review": 69.2,
+                  "minutes_at_review": 4150,
                   "voted_up": true,
-                  "date": "2026-08-08",
-                  "review_text": "One of the few \"must play games\" of all time. Dark Souls is a spectacular feat in almost every respect and one of the best games I've ever played. It's punishing, unforgiving, and intentionally confusing. It doesn't care if you get filtered by it. You'll just end up as one of the many hollows who bounced off of it. But if you keep pushing through and beat that next thing you got stuck on, it will feel amazing. The setting is that of a decaying, dark fantasy world. Everything is falling apart and there are barely any normal people left. They've all lost their minds - turned hollow. The game sets this vibe up amazingly with great level design, music, enemy design, and character design. The remaster does an amazing job of improving the presentation (same with DSfix).\n\nI really enjoy the combat and general gameplay (with the exception of a few sections). It's slow and sluggish, inputs are stored for a ridiculously long time. But that all adds to the fun of the challenge and mastering those irritating controls. There's a lot of build variety, encouraging repeat playthroughs (even if some of said builds are very unbalanced).\n\nThe first souls-game you play will generally be your favorite and this is true for me. Dark Souls 1 is my favorite FromSoft souls-like I've played (have not played Elden Ring at the time of writing). That said, the game is not perfect - there are a few bugs in the remaster albeit usually minor. Still not nearly as bad as base Dark Souls 1 on PC though. Camera is god awful too.\n\nIf you are constantly getting filtered by the game, keep pushing and \"git gud\", once you overcome the first major obstacle, it will feel otherworldly, you'll seek that feeling of accomplishment again and again, feeling it everytime you surpass another obstacle\n\n\"And be safe, friend. Don't you dare go hollow...\"",
-                  "truncated": false,
-                  "minutes_at_review": 3914
+                  "date": "2026-11-27",
+                  "review_text": "I tentatively recommend this game. If you are a fan of the Souls series you're going to like this regardless so just buy it. For those less familiar this one appears to be the most frustrating/non linear with clunky combat compared to the later games so take that how you will. The end game feels rushed and rather than being frustrated beating my head against a wall for another 20 hours I decided to drop it at Seath The Scaleless. If I was a child with unlimited free time I wouldn't mind the ridiculously long boss runs and cheap enemy placement that requires memorization, but as an adult that just makes me want to stop playing. Still had a good time for 60+ hours.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "226428936",
-                  "hours_at_review": 60.5,
+                  "recommendationid": "240854662",
+                  "hours_at_review": 45.8,
+                  "minutes_at_review": 2750,
                   "voted_up": true,
-                  "date": "2026-05-25",
-                  "review_text": "Dark Souls 1 definitely shows its age sometimes and can feel a little clunky compared to the newer games, but honestly that never stopped it from being amazing to me. Exploring Lordran for the first time is something I genuinely don’t think I’ll forget. It’s difficult, weird, lonely, and sometimes frustrating, but that’s also what makes it fun.",
-                  "truncated": false,
-                  "minutes_at_review": 3628
+                  "date": "2026-11-23",
+                  "review_text": "There's not much that can be said about Dark Souls that hasn't been said already, it's basically the best game ever made and if you haven't played it before then you should, if you haven't played it recently then you should play it again.\r\n\r\nIt's worth mentioning that this one can feel a little stiff compared to it's successors, so if you've played II, III and/or Elden Ring then you'll find the lock-on less universally useful compared with later games in the series. Otherwise it's a milestone in gaming history and absolutely worth playing especially if you're a fan of the series. Have fun and praise the sun!",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240695216",
+                  "hours_at_review": 66.1,
+                  "minutes_at_review": 3965,
+                  "voted_up": true,
+                  "date": "2026-11-21",
+                  "review_text": "Ben çok sevdim. \r\n\r\nBölüm dizaynı başka hiçbir oyunda görmediğim kadar müthiş. Oyunun içerisindeki haritalar hiç beklemediğim şekilde birbirine bağlı. Çok güzel. \r\n\r\nDövüş mekanikleri zamanına göre çok iyi. Şu zamanda fazla  hantal. Hızlı silahlar bile yavaşlıktan biraz yoruyor. \r\n\r\nBonfire mevzusu biraz tuhaf. Oyun bazen adama gereksiz ceza veriyor gibi hissediyorsunuz. Boşu boşuna bir  uğraş. Elimdeki soulları  kaybetmek stresli bir şey olsa bile onbinlerce soul kaybetsem de onu telafi edebileceğim bir sistemi var. Soulları kaybedince o kadar üzülmüyorum. Oynarken üzülen varsa da, ben söyleyim üzülmeyin. Bu FromSoftware oyunlarında oyunun sonuna doğru çok fazla souls kasabileceğiniz bir yer her zaman var. Bu oyunu ilk oynayan birisi souls kasmadan zor bitirir. Yani grinding yapmaya hazır olun. Çok uzun sürmez ama bence. En fazla 1 saat yaparsınız. Grinding yapmadan en çok souls veren anlar boss  savaşlarını yenmek oluyor. Boss savaşları en çok souls veren düşmanlar ve gerçekten seviye atlattıklarını hissediyorsunuz. Elden Ring ve Dark Souls 3 böyle değildi. Bu ikisinde bosslardan sonra elime düşen souls miktarı seviye atlama durumumla kıyaslayınca daha az. \r\n\r\nBu oyunda en büyük iki düşman:\r\n1. Yerçekimi\r\n2. Kamera\r\n\r\nOyunda düşmanlara kamerayı kilitleme mekaniği var. Devasa düşmanlarda sürekli olarak kullanmak bazen kötü bir alışkanlık olabiliyor. Bir de o anor londo'daki tavanlı yer. Hem kamera hem de yerçekimi bana bildiğin düşman oluyor. Ben bu oyunu 3 defa bitirdim. Dark Souls'lar Elden Ring hepsinin oynadım. Geri döndüm hala platformingde bu oyunda şaşırıyorum.\r\n\r\nŞu anki bilgisayarımda bir sıkıntı yok. Ama daha evvelki bilgisayarıjm çooook eski idi. Onda bu oyun 60fps çalışmıyordu. Fromsoftware de Allah razı olsun deltaTime ile çarpmayı unutmuşlar herhalde:D Çünkü oyun 60 fps çalışmıyorsa ağır çekime geçiyor. Öyle bir problem var.  45 fps alsanız bile oynanmıyor. Berbat  hissettiriyor.\r\n\r\nBu oyunun en büyük eksisi ise kriptik olması. Topluluktan insanların …",
+                  "truncated": true
                 }
               ]
             },
             {
-              "claim_id": "mid-f15996",
-              "claim": "Reviewers describe the combat and movement mechanics as clunky, slow, or sluggish.",
-              "citation_verdict": "mixed",
-              "citation_split": {
-                "positive": 1,
-                "negative": 1
-              },
-              "citations": [
-                {
-                  "recommendationid": "232343329",
-                  "hours_at_review": 65.2,
-                  "voted_up": true,
-                  "date": "2026-08-08",
-                  "review_text": "One of the few \"must play games\" of all time. Dark Souls is a spectacular feat in almost every respect and one of the best games I've ever played. It's punishing, unforgiving, and intentionally confusing. It doesn't care if you get filtered by it. You'll just end up as one of the many hollows who bounced off of it. But if you keep pushing through and beat that next thing you got stuck on, it will feel amazing. The setting is that of a decaying, dark fantasy world. Everything is falling apart and there are barely any normal people left. They've all lost their minds - turned hollow. The game sets this vibe up amazingly with great level design, music, enemy design, and character design. The remaster does an amazing job of improving the presentation (same with DSfix).\n\nI really enjoy the combat and general gameplay (with the exception of a few sections). It's slow and sluggish, inputs are stored for a ridiculously long time. But that all adds to the fun of the challenge and mastering those irritating controls. There's a lot of build variety, encouraging repeat playthroughs (even if some of said builds are very unbalanced).\n\nThe first souls-game you play will generally be your favorite and this is true for me. Dark Souls 1 is my favorite FromSoft souls-like I've played (have not played Elden Ring at the time of writing). That said, the game is not perfect - there are a few bugs in the remaster albeit usually minor. Still not nearly as bad as base Dark Souls 1 on PC though. Camera is god awful too.\n\nIf you are constantly getting filtered by the game, keep pushing and \"git gud\", once you overcome the first major obstacle, it will feel otherworldly, you'll seek that feeling of accomplishment again and again, feeling it everytime you surpass another obstacle\n\n\"And be safe, friend. Don't you dare go hollow...\"",
-                  "truncated": false,
-                  "minutes_at_review": 3914
-                },
-                {
-                  "recommendationid": "232395791",
-                  "hours_at_review": 21.3,
-                  "voted_up": false,
-                  "date": "2026-08-09",
-                  "review_text": "this game sucks. its too clunky, the hitboxes are awful, the flask takes 40 minutes to drink, weapons suck, i can go on and on",
-                  "truncated": false,
-                  "minutes_at_review": 1280
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "theme": "performance",
-          "claims": [
-            {
-              "claim_id": "mid-b9dc1b",
-              "claim": "Reviewers experience cheaters and hackers in online multiplayer sessions.",
+              "claim_id": "mid-b59dbe",
+              "claim": "Reviewers report that the game lacks fast travel during the early portions, requiring significant backtracking.",
               "citation_verdict": "positive",
               "citation_split": {
                 "positive": 2,
@@ -512,63 +526,35 @@
               },
               "citations": [
                 {
-                  "recommendationid": "232291518",
-                  "hours_at_review": 74.0,
+                  "recommendationid": "242824459",
+                  "hours_at_review": 30.9,
+                  "minutes_at_review": 1853,
                   "voted_up": true,
-                  "date": "2026-08-07",
-                  "review_text": "this game is amazing but unfortunately you can't really play online without some person hacking and invading you. certain people will straight up not take damage and just backstab you from across the map. like i'm just trying to play games with my friends bro leave us alone, can't believe some people actually get enjoyment from hacking this game the way they do. great for single player though.",
-                  "truncated": false,
-                  "minutes_at_review": 4440
+                  "date": "2026-12-01",
+                  "review_text": "a lot of people say that dark souls 3 is the best in the trilogy. but for me i like dark souls 1 more. i played ds3 as my first of the trilogy, and i regret not playing ds1 first. the lore and the map in ds1 is better imo. even though it sometimes makes me frutrating because how clunky it is and how long and full of enemies the boss runback is, but still without teleport thing it makes someone who played it remember how the environment is and use the shortcuts that connects the maps (ohh the \"aha!\" moment finding the first shortcut is mindblowing).\n\nits hard, its clunky, cant teleport in early game and sometimes runback is frustrating yes, but all of that + the lore is i think what makes ds1 is good and gives you reason why u should play it first before other dark souls",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "227127049",
-                  "hours_at_review": 25.0,
+                  "recommendationid": "241848765",
+                  "hours_at_review": 26.2,
+                  "minutes_at_review": 1574,
                   "voted_up": true,
-                  "date": "2026-06-04",
-                  "review_text": "\"Is dark souls good?\" Is like asking if my wife would stop cheating on me. The answer is yes, if you are willing to forgive. The lore is simply poetry and the world is beautifully crafted. I bought this game for Xbox and steam so there seems to be a few differences but I feel like they are obvious. Looks better on pc, less cheaters on console. I wouldn't let cheaters ruin my experience though or deter the fact that I've bought the same game multiple times so hopefully it doesn't with others either. I've really only ran into one but other comments with more playtime make it seem more common than it is. Nonetheless, the characters they have are some of the best. Whether it means dying to save your best friend or being driven mad by a parasite while trying to shine some light on such a dark world. I just wish there was more cutscenes that explains it better because you have to search and pay attention otherwise you might not know that you offer the souls to Gwyn when you level up or other aspects of the lore. Captivating poetry that you can explore is the best way to describe the entire series and highly recommend for anyone trying to \"Git Gud\".  --BogDog",
-                  "truncated": false,
-                  "minutes_at_review": 1502
-                }
-              ]
-            },
-            {
-              "claim_id": "mid-0a1f6b",
-              "claim": "Reviewers note that online multiplayer suffers from hackers and cheaters who use invincibility and unnatural backstabs.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 2,
-                "negative": 0
-              },
-              "citations": [
-                {
-                  "recommendationid": "232291518",
-                  "hours_at_review": 74.0,
-                  "voted_up": true,
-                  "date": "2026-08-07",
-                  "review_text": "this game is amazing but unfortunately you can't really play online without some person hacking and invading you. certain people will straight up not take damage and just backstab you from across the map. like i'm just trying to play games with my friends bro leave us alone, can't believe some people actually get enjoyment from hacking this game the way they do. great for single player though.",
-                  "truncated": false,
-                  "minutes_at_review": 4440
-                },
-                {
-                  "recommendationid": "227127049",
-                  "hours_at_review": 25.0,
-                  "voted_up": true,
-                  "date": "2026-06-04",
-                  "review_text": "\"Is dark souls good?\" Is like asking if my wife would stop cheating on me. The answer is yes, if you are willing to forgive. The lore is simply poetry and the world is beautifully crafted. I bought this game for Xbox and steam so there seems to be a few differences but I feel like they are obvious. Looks better on pc, less cheaters on console. I wouldn't let cheaters ruin my experience though or deter the fact that I've bought the same game multiple times so hopefully it doesn't with others either. I've really only ran into one but other comments with more playtime make it seem more common than it is. Nonetheless, the characters they have are some of the best. Whether it means dying to save your best friend or being driven mad by a parasite while trying to shine some light on such a dark world. I just wish there was more cutscenes that explains it better because you have to search and pay attention otherwise you might not know that you offer the souls to Gwyn when you level up or other aspects of the lore. Captivating poetry that you can explore is the best way to describe the entire series and highly recommend for anyone trying to \"Git Gud\".  --BogDog",
-                  "truncated": false,
-                  "minutes_at_review": 1502
+                  "date": "2026-11-25",
+                  "review_text": "I gotta give it props for this being the first out of the 3 but MAN this was disappointing, i almost ticked this to a negative review by the time i finished it\r\nThe way people were gassing it up i thought it was gonna be amazing but i ended up more frustrated and confused\r\nInitially dropped the game years ago when getting the lord souls and i can't say i missed much\r\nHalf the bosses have extremely bland movesets with 1-3 moves, the lack of teleporting gets really annoying with the amount of backtracking necessary (the lordvessel still doesn't fix this since not every bonfire can be tpd to), the medium roll is almost useless and mechanics like curse are just ??? who the hell thought this was a good idea\r\nLike yeah lemme get halved health unless i can find one of the 3 sources of purging stones in the game\r\nAlso everything past the lordvessel (dlc aside) was extremely mediocre if not outright bad\r\nInterconnectivity was very cool but running through the areas a billion times wore off the magic for me\r\nIt's still a fine game, though i might have to update my DS2 review, was too harsh on that game it seems LOL\r\nThe steam 100% is gonna be a bit grueling",
+                  "truncated": false
                 }
               ]
             }
           ]
         }
       ],
+      "single_points": [],
       "sourcing": {
         "level": "baseline",
         "triggers": [],
-        "cited_reviews": 13,
-        "cited_recommend": 12,
-        "divergence_p": 0.435,
+        "cited_reviews": 10,
+        "cited_recommend": 9,
+        "divergence_p": 0.426,
         "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
       }
     },
@@ -576,41 +562,88 @@
       "bucket": "veteran",
       "label": "100h+",
       "hours_range": "over 100 hours",
-      "pool_n": 194,
-      "pct_positive": 94.3,
+      "pool_n": 122,
+      "pct_positive": 95.9,
       "muted": false,
       "n_note": null,
-      "summary": "Experienced players note the complete absence of hand-holding, guides, or tutorials, alongside input drops.",
+      "summary": "Long-term players celebrate the brilliant interconnected world, warning about restricted directional rolling, technical hiccups in multiplayer, and a rushed final stretch.",
       "themes": [
         {
-          "theme": "performance",
+          "theme": "content",
           "claims": [
             {
-              "claim_id": "vet-3458d4",
-              "claim": "Reviewers report that the game drops controller inputs, particularly when attempting to use a shield during combat.",
-              "citation_verdict": "mixed",
+              "claim_id": "vet-3feda0",
+              "claim": "Reviewers describe the world and map design as heavily interconnected, featuring shortcuts that loop back to previous areas before fast travel is unlocked.",
+              "citation_verdict": "positive",
               "citation_split": {
-                "positive": 1,
-                "negative": 1
+                "positive": 4,
+                "negative": 0
               },
               "citations": [
                 {
-                  "recommendationid": "230513155",
-                  "hours_at_review": 180.0,
-                  "voted_up": false,
-                  "date": "2026-07-15",
-                  "review_text": "Changed my review to negative because it's simply unforgivable to leave in the action queueing and the bug where you get a staggered and then dodge without pressing anything.\nIn a game that is known for it's difficult combat and boss fights, this is simply inexcuseable. You really notice in fights that come down to: hitting all your dodges/attacks/etc perfectly.\nIt sucks, I love the game to death. Beat it 3 more times directly after my blind playthrough. But these devs are really taking us through the ringer these days. It's a lazy PC port, simple as that. DS2 is WAY worse in this regard, they did NOTHING beyond making sure the game runs, you can't even use keyboard/mouse on the PC version.",
-                  "truncated": false,
-                  "minutes_at_review": 10801
+                  "recommendationid": "241872836",
+                  "hours_at_review": 369.9,
+                  "minutes_at_review": 22191,
+                  "voted_up": true,
+                  "date": "2026-11-26",
+                  "review_text": "The interconnected world and map design in this game are absolutely amazing. There are shortcuts everywhere, and discovering them before unlocking fast travel is one of the best parts of exploring the world. The dark atmosphere makes everything feel truly immersive, and the combat is both rewarding and challenging. Boss fights are generally memorable, and finally beating one after learning its attack patterns feels satisfying.\n\nI spent a lot of time experimenting with different builds, and my personal favourite is strength, using the biggest and hardest-hitting weapons I can find, combined with very light armor or no armor at all for fast rolls. Trying out magic and pyromancy was interesting too, though I have to admit that I find dexterity build users disgusting. The variety of weapons, spells and playstyles gives you plenty of reasons to experiment and replay the game.\n\nThe only things I can really complain about are the occasionally frustrating camera controls and the Bed of Chaos area, which feels unfinished and rushed. The boss itself is more of a gimmick than an actual fight, and the entire area feels like it didn't receive enough development time. Despite these issues, the replay value is incredible. I've spent nearly 400 hours experimenting with different weapons and playstyles, and there is still so much left to discover.\n\nI highly recommend this game. The interconnected world, challenging combat and incredible variety of weapons, armor and builds make it an experience worth coming back to again and again. Even after hundreds of hours, there's always another build to try or another way to play.\n",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "229740128",
-                  "hours_at_review": 411.6,
+                  "recommendationid": "240327664",
+                  "hours_at_review": 185.2,
+                  "minutes_at_review": 11114,
                   "voted_up": true,
-                  "date": "2026-07-06",
-                  "review_text": "This is a fantastic game and I absolutely recommend everyone play this game. It's reputation is deserved but it's not unbeatable, with perseverance, determination and willpower anyone can get through this. Dark Souls Remaster does play slower and different from it's later counterparts especially the combat so I suggest taking things slow and getting comfortable with your preferred method of combat. It does not explain mechanics and expects you to either figure it out or look up how the mechanics work, items do explain what they do in their description so I suggest reading all the items you pick up to see if they'll be useful to you or not. When i started playing this game it would crash often and the way I fixed this was going into the Nvidia control panel and forcing its FPS to 55, this is an old game and doesn't like higher FPS. I also had to switch from controller to M&K halfway through my playthrough due to the game dropping inputs for me especially when I was trying to shield. I did research and apparently this is a problem for a good amount of players, I did try the controller on other games and it worked just fine so it was an input issue with the game. I would suggest committing to M&K from the start, it's really not that bad especially when you get the hang of it and to be honest I actually prefer it, or, testing your controller inputs thoroughly before committing because it was very annoying switching halfway through the game. To finish this review off, this is an amazing game and in my opinion well worth the money.",
-                  "truncated": false,
-                  "minutes_at_review": 24698
+                  "date": "2026-11-16",
+                  "review_text": "[h1]PROs:[/h1]\n✅ Beautiful interconnected world\n✅ Mysterious & dark storytelling / lore\n✅ Fairly large gearing options\n✅ Some QoL that original didn’t have\n✅ Jolly Co-Op\n✅ Challenging world and combat\n✅ Epic Music and boss fights\n✅ Aimless exploration and discovery\n✅ Great NPCs\n\n[h1]CONs:[/h1]\n❌ Age is starting to show compared to newer titles in the franchise\n❌ 4-directional roll when locked on\n❌ Very punishing to die\n❌ Lot of grind needed if want to test various weapons maxed stat\n❌ Armor upgrading material grind\n❌ Bed Of Chaos vs gravity\n❌ Quest-lines hard to follow\n❌ PvP sucks balls\n❌ Magic kinda eh..\n❌ Traversal becomes eventually tedious\n❌ PvP invasions & cheaters (charming when no cheater or lag hopper invades)\n\n[h1]Comments:[/h1]\nFirst of all. At the time this game came out it was definitely a masterpiece and genre-defining. Over the years of sequels and similar games it still has its charm, but when it comes to visuals, combat, and especially QoL features, its age is starting to show. Nevertheless I still return to it now and then for different mod overhaul playthroughs. Also remember this is the remaster — PTDE would be even clunkier to play today. The remaster brought a lot of solid improvements. Still not as clunky as Demon’s Souls though.\n\nSadly it’s been a very long time so I don’t really remember my “first reactions / emotions” to this game. I’ve played the non-Steam PTDE version, steam version and the remaster with a total of roughly ~600 hours. Plenty of vanilla re-runs and mod re-runs.\n\nIt’s one of those games that reminded me why I like games. It was punishing as hell, but the awe of exploration and bosses was great fun. The oddly dark world with extremely confusing lore (I was watching a lot of lore videos back then just to understand the game better) was another big charm of it.\n\nCombat is one of the most satisfying experiences in this game. You get screwed over a lot, you learn enemy patterns, the terrain, your weapon and so on, and eventually …",
+                  "truncated": true
+                },
+                {
+                  "recommendationid": "238737590",
+                  "hours_at_review": 354.6,
+                  "minutes_at_review": 21277,
+                  "voted_up": true,
+                  "date": "2026-10-28",
+                  "review_text": "One of the best games I have ever played. Dark Soul's interconnected world is something I really enjoy, on a first playthrough running through an area, thinking I was miles away from any familiar location only to loop back to a previous area with a shortcut was one of the best feelings in the world.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "239478701",
+                  "hours_at_review": 124.2,
+                  "minutes_at_review": 7453,
+                  "voted_up": true,
+                  "date": "2026-11-06",
+                  "review_text": "Dark souls 1 is in my opinion one of the greatest games ever made. The first half of this game is without a doubt some of the best gameplay I have ever experienced in a video game. The lore is extremely well thought out and the environment does a lot of the talking in this game if you pay attention to it. The map is interconnected and you can navigate to some mid game areas within the first few minutes of the game, which I have not seen in many games and this is what sets it apart from many souls like games as well as dark souls 2, 3, and even Elden Ring. It is not a perfect game, though I would personally argue that the first half of the game is.\r\n\r\nGameplay:\r\nThe gameplay of dark souls 1 is overall not that difficult with a few exceptions and they are some of the best bosses ever made. The biggest difference between this games mechanics and others is the fact that you can only roll in the 4 cardinal directions, which makes the game feel a bit clunky at times but keep in mind that this game was made in 2011 and this is just a remaster of the game (though i think they should have updated it). You will be frustrated when you play this game, not just because of some long runbacks, but also because there will be times when you feel like the game has cheated you, and you would be correct most of the time (one boss does this a lot). One of the best parts about the boss mechanics in this game is the different ways you can approach a boss. Many of the arenas provide you with the ability to make use of mechanics that normally never get used against a boss and also teaches you to make use of the environment. Some boss arenas provide you with the ability to knock the boss of the edge for an instant kill and some bosses have arenas made so you can plunge onto them (though only a little). Every boss has a weakness (except for that one boss) and I believe that it sets this game apart from pretty much any other souls like on the market.\r\n\r\nfirst half of the game:\r\nthe first half …",
+                  "truncated": true
+                }
+              ]
+            },
+            {
+              "claim_id": "vet-8469a5",
+              "claim": "Reviewers note that the Bed of Chaos boss fight and surrounding area feel rushed, unfinished, and more like a gimmick than a proper encounter.",
+              "citation_verdict": "positive",
+              "citation_split": {
+                "positive": 2,
+                "negative": 0
+              },
+              "citations": [
+                {
+                  "recommendationid": "241872836",
+                  "hours_at_review": 369.9,
+                  "minutes_at_review": 22191,
+                  "voted_up": true,
+                  "date": "2026-11-26",
+                  "review_text": "The interconnected world and map design in this game are absolutely amazing. There are shortcuts everywhere, and discovering them before unlocking fast travel is one of the best parts of exploring the world. The dark atmosphere makes everything feel truly immersive, and the combat is both rewarding and challenging. Boss fights are generally memorable, and finally beating one after learning its attack patterns feels satisfying.\n\nI spent a lot of time experimenting with different builds, and my personal favourite is strength, using the biggest and hardest-hitting weapons I can find, combined with very light armor or no armor at all for fast rolls. Trying out magic and pyromancy was interesting too, though I have to admit that I find dexterity build users disgusting. The variety of weapons, spells and playstyles gives you plenty of reasons to experiment and replay the game.\n\nThe only things I can really complain about are the occasionally frustrating camera controls and the Bed of Chaos area, which feels unfinished and rushed. The boss itself is more of a gimmick than an actual fight, and the entire area feels like it didn't receive enough development time. Despite these issues, the replay value is incredible. I've spent nearly 400 hours experimenting with different weapons and playstyles, and there is still so much left to discover.\n\nI highly recommend this game. The interconnected world, challenging combat and incredible variety of weapons, armor and builds make it an experience worth coming back to again and again. Even after hundreds of hours, there's always another build to try or another way to play.\n",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240327664",
+                  "hours_at_review": 185.2,
+                  "minutes_at_review": 11114,
+                  "voted_up": true,
+                  "date": "2026-11-16",
+                  "review_text": "[h1]PROs:[/h1]\n✅ Beautiful interconnected world\n✅ Mysterious & dark storytelling / lore\n✅ Fairly large gearing options\n✅ Some QoL that original didn’t have\n✅ Jolly Co-Op\n✅ Challenging world and combat\n✅ Epic Music and boss fights\n✅ Aimless exploration and discovery\n✅ Great NPCs\n\n[h1]CONs:[/h1]\n❌ Age is starting to show compared to newer titles in the franchise\n❌ 4-directional roll when locked on\n❌ Very punishing to die\n❌ Lot of grind needed if want to test various weapons maxed stat\n❌ Armor upgrading material grind\n❌ Bed Of Chaos vs gravity\n❌ Quest-lines hard to follow\n❌ PvP sucks balls\n❌ Magic kinda eh..\n❌ Traversal becomes eventually tedious\n❌ PvP invasions & cheaters (charming when no cheater or lag hopper invades)\n\n[h1]Comments:[/h1]\nFirst of all. At the time this game came out it was definitely a masterpiece and genre-defining. Over the years of sequels and similar games it still has its charm, but when it comes to visuals, combat, and especially QoL features, its age is starting to show. Nevertheless I still return to it now and then for different mod overhaul playthroughs. Also remember this is the remaster — PTDE would be even clunkier to play today. The remaster brought a lot of solid improvements. Still not as clunky as Demon’s Souls though.\n\nSadly it’s been a very long time so I don’t really remember my “first reactions / emotions” to this game. I’ve played the non-Steam PTDE version, steam version and the remaster with a total of roughly ~600 hours. Plenty of vanilla re-runs and mod re-runs.\n\nIt’s one of those games that reminded me why I like games. It was punishing as hell, but the awe of exploration and bosses was great fun. The oddly dark world with extremely confusing lore (I was watching a lot of lore videos back then just to understand the game better) was another big charm of it.\n\nCombat is one of the most satisfying experiences in this game. You get screwed over a lot, you learn enemy patterns, the terrain, your weapon and so on, and eventually …",
+                  "truncated": true
                 }
               ]
             }
@@ -620,37 +653,8 @@
           "theme": "difficulty",
           "claims": [
             {
-              "claim_id": "vet-618ed9",
-              "claim": "Reviewers state that the game contains no quest markers, quest logs, or hand-holding guidance, requiring players to pay attention to dialogue and the environment to navigate.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 2,
-                "negative": 0
-              },
-              "citations": [
-                {
-                  "recommendationid": "232188679",
-                  "hours_at_review": 115.2,
-                  "voted_up": true,
-                  "date": "2026-08-06",
-                  "review_text": "Dark Souls is what I'd describe as a truly unique and unforgettable experience. It never holds your hand. There are no quest markers or quest logs telling you exactly where to go or what to do. Instead, you're encouraged to pay attention to the world, the dialogue, and the characters around you. Everything feels organic, drawing you deeper into the world instead of constantly reminding you that you're playing a game.\n\nIf you're playing for the first time, I highly recommend playing online. The messages left by other players add so much charm to the experience, especially the helpful \"Try jumping\" messages.\n\nThe environmental storytelling is phenomenal, and even the difficulty of the bosses is woven into the narrative. Their strength reflects their history, their condition, and their place in the world. The world itself is masterfully designed, with every area seamlessly connecting in a way that makes exploration feel natural and rewarding.\n\nIt can be frustrating, punishing, and even rage-inducing at times, but that's exactly what makes overcoming its challenges so rewarding. The game doesn't teach you that you're bad at it; it teaches you patience, perseverance, and the value of learning from your mistakes. By the time you reach the end, you're left with a genuine sense of accomplishment that very few games outside of the Soulslike genre can replicate. Every step of the journey feels earned, and every victory feels like it truly belongs to you.\n\nDon't go hollow out there. Persevere.\n",
-                  "truncated": false,
-                  "minutes_at_review": 6913
-                },
-                {
-                  "recommendationid": "230728820",
-                  "hours_at_review": 197.2,
-                  "voted_up": true,
-                  "date": "2026-07-18",
-                  "review_text": "This game will at times be unfair and frustrating, making you feel despair, rage, and elation. It's not usually the style of game that I play or enjoy...but these are some of the reasons why it might be worth your time to play it.\r\n\r\n1. The challenge. You can be level 100 and still get killed by the starting game enemies. This game will humble you and teach you to never take lightly any enemy great or small. You might have a boss down to \r\n1HP and think you can just phone it in and take him lightly...that's when you lose. You can't just level your way out of this game...you have to figure out the patterns, learn to dodge, block, parry, recharge stamina...there's a variety of ways you can play this game! All will require some skill!\r\n\r\n2. No guidance. Tired of games holding your hand and telling you what to do? Tired of explicit storytelling? Want to actually have to listen to what people say and explore? You see that difficult jump? We'll it's not just a challenge but pretty much essential to a branch of the game. Sure, I'll admit that some of the secrets are absolutely impossible to find on your own. And that's fine. That's for New Game+. But you can absolutely beat this game without a walkthrough or tutorial. I did, and I recommend you do that same! It will be time consuming and you'll die a lot but you'll assuredly git gud.\r\n\r\n3. It's a \"souls\" game. You ought to play at least one in this genre. I've heard Elden Ring is great but I'm glad I started with the OG.",
-                  "truncated": false,
-                  "minutes_at_review": 11833
-                }
-              ]
-            },
-            {
-              "claim_id": "vet-f813df",
-              "claim": "Reviewers note that the game does not provide a tutorial or explicit guidance, requiring players to figure out mechanics on their own or read item descriptions.",
+              "claim_id": "vet-ed970e",
+              "claim": "Reviewers report that the game limits rolling to four cardinal directions when locked onto a target, which makes the movement feel clunky compared to newer titles.",
               "citation_verdict": "positive",
               "citation_split": {
                 "positive": 3,
@@ -658,58 +662,171 @@
               },
               "citations": [
                 {
-                  "recommendationid": "232188679",
-                  "hours_at_review": 115.2,
+                  "recommendationid": "240327664",
+                  "hours_at_review": 185.2,
+                  "minutes_at_review": 11114,
                   "voted_up": true,
-                  "date": "2026-08-06",
-                  "review_text": "Dark Souls is what I'd describe as a truly unique and unforgettable experience. It never holds your hand. There are no quest markers or quest logs telling you exactly where to go or what to do. Instead, you're encouraged to pay attention to the world, the dialogue, and the characters around you. Everything feels organic, drawing you deeper into the world instead of constantly reminding you that you're playing a game.\n\nIf you're playing for the first time, I highly recommend playing online. The messages left by other players add so much charm to the experience, especially the helpful \"Try jumping\" messages.\n\nThe environmental storytelling is phenomenal, and even the difficulty of the bosses is woven into the narrative. Their strength reflects their history, their condition, and their place in the world. The world itself is masterfully designed, with every area seamlessly connecting in a way that makes exploration feel natural and rewarding.\n\nIt can be frustrating, punishing, and even rage-inducing at times, but that's exactly what makes overcoming its challenges so rewarding. The game doesn't teach you that you're bad at it; it teaches you patience, perseverance, and the value of learning from your mistakes. By the time you reach the end, you're left with a genuine sense of accomplishment that very few games outside of the Soulslike genre can replicate. Every step of the journey feels earned, and every victory feels like it truly belongs to you.\n\nDon't go hollow out there. Persevere.\n",
-                  "truncated": false,
-                  "minutes_at_review": 6913
+                  "date": "2026-11-16",
+                  "review_text": "[h1]PROs:[/h1]\n✅ Beautiful interconnected world\n✅ Mysterious & dark storytelling / lore\n✅ Fairly large gearing options\n✅ Some QoL that original didn’t have\n✅ Jolly Co-Op\n✅ Challenging world and combat\n✅ Epic Music and boss fights\n✅ Aimless exploration and discovery\n✅ Great NPCs\n\n[h1]CONs:[/h1]\n❌ Age is starting to show compared to newer titles in the franchise\n❌ 4-directional roll when locked on\n❌ Very punishing to die\n❌ Lot of grind needed if want to test various weapons maxed stat\n❌ Armor upgrading material grind\n❌ Bed Of Chaos vs gravity\n❌ Quest-lines hard to follow\n❌ PvP sucks balls\n❌ Magic kinda eh..\n❌ Traversal becomes eventually tedious\n❌ PvP invasions & cheaters (charming when no cheater or lag hopper invades)\n\n[h1]Comments:[/h1]\nFirst of all. At the time this game came out it was definitely a masterpiece and genre-defining. Over the years of sequels and similar games it still has its charm, but when it comes to visuals, combat, and especially QoL features, its age is starting to show. Nevertheless I still return to it now and then for different mod overhaul playthroughs. Also remember this is the remaster — PTDE would be even clunkier to play today. The remaster brought a lot of solid improvements. Still not as clunky as Demon’s Souls though.\n\nSadly it’s been a very long time so I don’t really remember my “first reactions / emotions” to this game. I’ve played the non-Steam PTDE version, steam version and the remaster with a total of roughly ~600 hours. Plenty of vanilla re-runs and mod re-runs.\n\nIt’s one of those games that reminded me why I like games. It was punishing as hell, but the awe of exploration and bosses was great fun. The oddly dark world with extremely confusing lore (I was watching a lot of lore videos back then just to understand the game better) was another big charm of it.\n\nCombat is one of the most satisfying experiences in this game. You get screwed over a lot, you learn enemy patterns, the terrain, your weapon and so on, and eventually …",
+                  "truncated": true
                 },
                 {
-                  "recommendationid": "230728820",
-                  "hours_at_review": 197.2,
+                  "recommendationid": "239935741",
+                  "hours_at_review": 102.7,
+                  "minutes_at_review": 6159,
                   "voted_up": true,
-                  "date": "2026-07-18",
-                  "review_text": "This game will at times be unfair and frustrating, making you feel despair, rage, and elation. It's not usually the style of game that I play or enjoy...but these are some of the reasons why it might be worth your time to play it.\r\n\r\n1. The challenge. You can be level 100 and still get killed by the starting game enemies. This game will humble you and teach you to never take lightly any enemy great or small. You might have a boss down to \r\n1HP and think you can just phone it in and take him lightly...that's when you lose. You can't just level your way out of this game...you have to figure out the patterns, learn to dodge, block, parry, recharge stamina...there's a variety of ways you can play this game! All will require some skill!\r\n\r\n2. No guidance. Tired of games holding your hand and telling you what to do? Tired of explicit storytelling? Want to actually have to listen to what people say and explore? You see that difficult jump? We'll it's not just a challenge but pretty much essential to a branch of the game. Sure, I'll admit that some of the secrets are absolutely impossible to find on your own. And that's fine. That's for New Game+. But you can absolutely beat this game without a walkthrough or tutorial. I did, and I recommend you do that same! It will be time consuming and you'll die a lot but you'll assuredly git gud.\r\n\r\n3. It's a \"souls\" game. You ought to play at least one in this genre. I've heard Elden Ring is great but I'm glad I started with the OG.",
-                  "truncated": false,
-                  "minutes_at_review": 11833
+                  "date": "2026-11-11",
+                  "review_text": "Beautiful art direction, great soundtrack, lots of lore. 4-directional controls have aged like fine milk and there's a lot of jank and pointless tedium, but without it we wouldn't have the sequels.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "229740128",
-                  "hours_at_review": 411.6,
+                  "recommendationid": "239478701",
+                  "hours_at_review": 124.2,
+                  "minutes_at_review": 7453,
                   "voted_up": true,
-                  "date": "2026-07-06",
-                  "review_text": "This is a fantastic game and I absolutely recommend everyone play this game. It's reputation is deserved but it's not unbeatable, with perseverance, determination and willpower anyone can get through this. Dark Souls Remaster does play slower and different from it's later counterparts especially the combat so I suggest taking things slow and getting comfortable with your preferred method of combat. It does not explain mechanics and expects you to either figure it out or look up how the mechanics work, items do explain what they do in their description so I suggest reading all the items you pick up to see if they'll be useful to you or not. When i started playing this game it would crash often and the way I fixed this was going into the Nvidia control panel and forcing its FPS to 55, this is an old game and doesn't like higher FPS. I also had to switch from controller to M&K halfway through my playthrough due to the game dropping inputs for me especially when I was trying to shield. I did research and apparently this is a problem for a good amount of players, I did try the controller on other games and it worked just fine so it was an input issue with the game. I would suggest committing to M&K from the start, it's really not that bad especially when you get the hang of it and to be honest I actually prefer it, or, testing your controller inputs thoroughly before committing because it was very annoying switching halfway through the game. To finish this review off, this is an amazing game and in my opinion well worth the money.",
-                  "truncated": false,
-                  "minutes_at_review": 24698
+                  "date": "2026-11-06",
+                  "review_text": "Dark souls 1 is in my opinion one of the greatest games ever made. The first half of this game is without a doubt some of the best gameplay I have ever experienced in a video game. The lore is extremely well thought out and the environment does a lot of the talking in this game if you pay attention to it. The map is interconnected and you can navigate to some mid game areas within the first few minutes of the game, which I have not seen in many games and this is what sets it apart from many souls like games as well as dark souls 2, 3, and even Elden Ring. It is not a perfect game, though I would personally argue that the first half of the game is.\r\n\r\nGameplay:\r\nThe gameplay of dark souls 1 is overall not that difficult with a few exceptions and they are some of the best bosses ever made. The biggest difference between this games mechanics and others is the fact that you can only roll in the 4 cardinal directions, which makes the game feel a bit clunky at times but keep in mind that this game was made in 2011 and this is just a remaster of the game (though i think they should have updated it). You will be frustrated when you play this game, not just because of some long runbacks, but also because there will be times when you feel like the game has cheated you, and you would be correct most of the time (one boss does this a lot). One of the best parts about the boss mechanics in this game is the different ways you can approach a boss. Many of the arenas provide you with the ability to make use of mechanics that normally never get used against a boss and also teaches you to make use of the environment. Some boss arenas provide you with the ability to knock the boss of the edge for an instant kill and some bosses have arenas made so you can plunge onto them (though only a little). Every boss has a weakness (except for that one boss) and I believe that it sets this game apart from pretty much any other souls like on the market.\r\n\r\nfirst half of the game:\r\nthe first half …",
+                  "truncated": true
+                }
+              ]
+            },
+            {
+              "claim_id": "vet-5effad",
+              "claim": "Reviewers state that the game offers very little hand-holding, lacks clear explanation of its mechanics, and leaves quests and upgrade paths opaque.",
+              "citation_verdict": "positive",
+              "citation_split": {
+                "positive": 3,
+                "negative": 1
+              },
+              "citations": [
+                {
+                  "recommendationid": "237966770",
+                  "hours_at_review": 156.5,
+                  "minutes_at_review": 9392,
+                  "voted_up": true,
+                  "date": "2026-10-17",
+                  "review_text": "I may have just cured my attention span playing this game!\r\n\r\nDark Souls Remastered does not care about your time, your build, or your feelings. It hands you a broken sword, a fading fire, and a world that will kill you for rolling half a second late. Then it waits. Most games lose me after a few hours. This one kept me for months, then pulled me back for a full 100% clear that took real time, patience, and more than one angry night staring at a blacksmith menu that refused to show the right weapon.\r\n\r\nThe combat is heavy and fair once you stop panicking. The world is dense and connected in ways that still feel clever years later. Bosses range from “fair duel” to “what am I even looking at,” and the sense of finally understanding a area you previously hated is better than most modern reward loops. It is also opaque, occasionally cruel with quests and upgrade paths, and perfectly happy to let you lock yourself out of an NPC if you kill the wrong thing at the wrong time. That is part of the design. You either learn to pay attention or you bounce off it.\r\n\r\nI bounced, came back, went hollow for months, and eventually finished every achievement. The last ones required planning across multiple cycles and double-checking which version of a same-named sword I actually held. It was frustrating. It was also the first game in a long time that made me slow down and actually read what was on the screen.\r\n\r\n10/10 would recommend to anyone willing to endure a proper challenge.\r\nIf you want a power fantasy that explains itself, look elsewhere. If you want something that treats your time and focus like they matter, this still delivers.\r\n\r\nBe safe friends, don't you dare go hollow.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "237833512",
+                  "hours_at_review": 104.0,
+                  "minutes_at_review": 6241,
+                  "voted_up": true,
+                  "date": "2026-10-16",
+                  "review_text": "Overall, I greatly enjoyed my experience with DS:R. For context, I never played the original release, nor any souls-like. However, I did have some media exposure to the series. The game was definitely frustrating initially, but not as difficult as some may have you believe & grew on me as I learned how to approach it! Though, were a handful I still did not find fun by the end.\n\nFirst, the controls for this game are terrible. (I played almost the entire game on a gamepad; though, I still preferred keyboard & mouse.) Auto-lock will miss point-blank targets & rotate weird directions, attacks can often whiff based on elevation, and small/low targets are stupidly hard to hit at times. Additionally, there's no ability to strafe & shield while outside auto-lock: your character can also often break auto-lock while shielding, exposing your back for critical damage. Second, a few zones were rather tedious due to either an overbearing platforming or gimmicks. Finally, I enjoyed the concept of PvP more than the mechanic itself. A combination of poor netcode or unlucky spawns led to some decidedly uninteractive experiences. I should also note that there were some bugs & bad terrain in places that caused me to get stuck in certain places, but fortunately the game has tools to get you unstuck- even if not ideal.\n\nThere were more elements that I found endearing than did not in DS:R. The grimdark setting and lack of straight-forward storytelling & direction were very compelling, and fostered my desire to be immersed & explore. Aside from the initial world-building exposition, the story is told through characters met & the environment- with nothing like quest logs recorded in menus. It was refreshing to play a game that forced me to be engaged & take my own notes! Additionally, I like that the paths to progress were mostly open and with few 'artificial' gates. There is a path of least resistance, but you're also free to forge your own! I appreciated how much flexibility there could b…",
+                  "truncated": true
+                },
+                {
+                  "recommendationid": "237342007",
+                  "hours_at_review": 169.6,
+                  "minutes_at_review": 10178,
+                  "voted_up": false,
+                  "date": "2026-10-10",
+                  "review_text": "Rather than actual difficulty much of the challenge of the game comes from the game not explaining its own mechanics and being incredibly punishing when you die. Once you know what you're doing the moment to moment gameplay is also just kind of basic and boring which you won't necessarily notice when you're exploring areas for the first time, but once you're familiar with things and especially when playing NG+ you'll basically just be avoiding as much of the combat as you can while you get to the next boss because it feels like a chore.\n\nIf it had an interesting story at least then the boring mechanics wouldn't matter so much. Diehard souls fans will screech about all the lore that's hidden in item descriptions, but lore is not story. You soon realise that the only thing that exists to motivate you to play through the game is the bragging right of saying you've beaten a hard game like Dark Souls. Except it's not even hard, it's all just marketing BS. It's a JRPG and like most other JRPGs if you're finding something difficult you don't *have* to spend 8 hours banging your head against a wall trying to kill a boss, you can absolutely just go and spend a fraction of that time grinding and then discover that the boss is only crazy difficult if you're underleveled or undergeared.\n\nDisappointing as an action game. Disappointing as an RPG. Completely overrated by people who need external validation of their gaming prowess. The only reason I got all the achievements was because I'm pathologically compelled to get all the achievements in a game once I've gotten one of them. I do not recommend this game.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "237338697",
+                  "hours_at_review": 181.1,
+                  "minutes_at_review": 10863,
+                  "voted_up": true,
+                  "date": "2026-10-10",
+                  "review_text": "Dark Souls 1 is an incredibly challenging game that offers brutal encounters with very little hand-holding. However, what makes it so rewarding is how it encourages you to overcome these challenges through patience, persistence, and learning from your mistakes. Death doesn't necessarily feel like a punishment, but rather an opportunity to better understand each boss, recognize their attack patterns, and improve with every attempt.\nHaving completed 100% of the game, I've come to appreciate just how much patience it demands, regardless of what you're trying to accomplish. There were plenty of frustrating moments, but finally overcoming something you've struggled with makes the experience all the more satisfying. Overall, Dark Souls 1 is an excellent game that I'd highly recommend to anyone looking for a genuine challenge and a rewarding sense of accomplishment.",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "theme": "performance",
+          "claims": [
+            {
+              "claim_id": "vet-146d85",
+              "claim": "Reviewers report technical issues with PvP, citing poor netcode, lag, and cheaters leading to uninteractive experiences.",
+              "citation_verdict": "positive",
+              "citation_split": {
+                "positive": 3,
+                "negative": 0
+              },
+              "citations": [
+                {
+                  "recommendationid": "240327664",
+                  "hours_at_review": 185.2,
+                  "minutes_at_review": 11114,
+                  "voted_up": true,
+                  "date": "2026-11-16",
+                  "review_text": "[h1]PROs:[/h1]\n✅ Beautiful interconnected world\n✅ Mysterious & dark storytelling / lore\n✅ Fairly large gearing options\n✅ Some QoL that original didn’t have\n✅ Jolly Co-Op\n✅ Challenging world and combat\n✅ Epic Music and boss fights\n✅ Aimless exploration and discovery\n✅ Great NPCs\n\n[h1]CONs:[/h1]\n❌ Age is starting to show compared to newer titles in the franchise\n❌ 4-directional roll when locked on\n❌ Very punishing to die\n❌ Lot of grind needed if want to test various weapons maxed stat\n❌ Armor upgrading material grind\n❌ Bed Of Chaos vs gravity\n❌ Quest-lines hard to follow\n❌ PvP sucks balls\n❌ Magic kinda eh..\n❌ Traversal becomes eventually tedious\n❌ PvP invasions & cheaters (charming when no cheater or lag hopper invades)\n\n[h1]Comments:[/h1]\nFirst of all. At the time this game came out it was definitely a masterpiece and genre-defining. Over the years of sequels and similar games it still has its charm, but when it comes to visuals, combat, and especially QoL features, its age is starting to show. Nevertheless I still return to it now and then for different mod overhaul playthroughs. Also remember this is the remaster — PTDE would be even clunkier to play today. The remaster brought a lot of solid improvements. Still not as clunky as Demon’s Souls though.\n\nSadly it’s been a very long time so I don’t really remember my “first reactions / emotions” to this game. I’ve played the non-Steam PTDE version, steam version and the remaster with a total of roughly ~600 hours. Plenty of vanilla re-runs and mod re-runs.\n\nIt’s one of those games that reminded me why I like games. It was punishing as hell, but the awe of exploration and bosses was great fun. The oddly dark world with extremely confusing lore (I was watching a lot of lore videos back then just to understand the game better) was another big charm of it.\n\nCombat is one of the most satisfying experiences in this game. You get screwed over a lot, you learn enemy patterns, the terrain, your weapon and so on, and eventually …",
+                  "truncated": true
+                },
+                {
+                  "recommendationid": "237833512",
+                  "hours_at_review": 104.0,
+                  "minutes_at_review": 6241,
+                  "voted_up": true,
+                  "date": "2026-10-16",
+                  "review_text": "Overall, I greatly enjoyed my experience with DS:R. For context, I never played the original release, nor any souls-like. However, I did have some media exposure to the series. The game was definitely frustrating initially, but not as difficult as some may have you believe & grew on me as I learned how to approach it! Though, were a handful I still did not find fun by the end.\n\nFirst, the controls for this game are terrible. (I played almost the entire game on a gamepad; though, I still preferred keyboard & mouse.) Auto-lock will miss point-blank targets & rotate weird directions, attacks can often whiff based on elevation, and small/low targets are stupidly hard to hit at times. Additionally, there's no ability to strafe & shield while outside auto-lock: your character can also often break auto-lock while shielding, exposing your back for critical damage. Second, a few zones were rather tedious due to either an overbearing platforming or gimmicks. Finally, I enjoyed the concept of PvP more than the mechanic itself. A combination of poor netcode or unlucky spawns led to some decidedly uninteractive experiences. I should also note that there were some bugs & bad terrain in places that caused me to get stuck in certain places, but fortunately the game has tools to get you unstuck- even if not ideal.\n\nThere were more elements that I found endearing than did not in DS:R. The grimdark setting and lack of straight-forward storytelling & direction were very compelling, and fostered my desire to be immersed & explore. Aside from the initial world-building exposition, the story is told through characters met & the environment- with nothing like quest logs recorded in menus. It was refreshing to play a game that forced me to be engaged & take my own notes! Additionally, I like that the paths to progress were mostly open and with few 'artificial' gates. There is a path of least resistance, but you're also free to forge your own! I appreciated how much flexibility there could b…",
+                  "truncated": true
+                },
+                {
+                  "recommendationid": "237083291",
+                  "hours_at_review": 133.6,
+                  "minutes_at_review": 8017,
+                  "voted_up": true,
+                  "date": "2026-10-06",
+                  "review_text": "i just got into a fight with a guy who was two handing his estus it was that laggy 10/10",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "vet-e74629",
+              "claim": "Reviewers mention encountering bugs and terrain issues that can cause the player or enemies to get stuck inside walls.",
+              "citation_verdict": "positive",
+              "citation_split": {
+                "positive": 2,
+                "negative": 0
+              },
+              "citations": [
+                {
+                  "recommendationid": "237833512",
+                  "hours_at_review": 104.0,
+                  "minutes_at_review": 6241,
+                  "voted_up": true,
+                  "date": "2026-10-16",
+                  "review_text": "Overall, I greatly enjoyed my experience with DS:R. For context, I never played the original release, nor any souls-like. However, I did have some media exposure to the series. The game was definitely frustrating initially, but not as difficult as some may have you believe & grew on me as I learned how to approach it! Though, were a handful I still did not find fun by the end.\n\nFirst, the controls for this game are terrible. (I played almost the entire game on a gamepad; though, I still preferred keyboard & mouse.) Auto-lock will miss point-blank targets & rotate weird directions, attacks can often whiff based on elevation, and small/low targets are stupidly hard to hit at times. Additionally, there's no ability to strafe & shield while outside auto-lock: your character can also often break auto-lock while shielding, exposing your back for critical damage. Second, a few zones were rather tedious due to either an overbearing platforming or gimmicks. Finally, I enjoyed the concept of PvP more than the mechanic itself. A combination of poor netcode or unlucky spawns led to some decidedly uninteractive experiences. I should also note that there were some bugs & bad terrain in places that caused me to get stuck in certain places, but fortunately the game has tools to get you unstuck- even if not ideal.\n\nThere were more elements that I found endearing than did not in DS:R. The grimdark setting and lack of straight-forward storytelling & direction were very compelling, and fostered my desire to be immersed & explore. Aside from the initial world-building exposition, the story is told through characters met & the environment- with nothing like quest logs recorded in menus. It was refreshing to play a game that forced me to be engaged & take my own notes! Additionally, I like that the paths to progress were mostly open and with few 'artificial' gates. There is a path of least resistance, but you're also free to forge your own! I appreciated how much flexibility there could b…",
+                  "truncated": true
+                },
+                {
+                  "recommendationid": "237527191",
+                  "hours_at_review": 147.2,
+                  "minutes_at_review": 8835,
+                  "voted_up": true,
+                  "date": "2026-10-12",
+                  "review_text": "The Classic FromSoftware Experience.\n\nDespite how old the game has become, the player will still be able to taste the ruthless difficulty (and some jankiness) from the combination of enemies, map layouts and enemy hitbox. (Looking at you, Titanite Demon.)\n\nAlso imagine my surprise when I couldn't find that one Necromancer who kept reviving Skeletons in The Catacombs because he was no-clipping into the wall the whole time I was looking for him. (Had to reload on that one.)\n\nEven with some rage-inducing moments, it was certainly a fun experience I was hoping for.",
+                  "truncated": false
                 }
               ]
             }
           ]
         }
       ],
+      "single_points": [],
       "sourcing": {
-        "level": "escalated",
-        "triggers": [
-          "thin"
-        ],
-        "cited_reviews": 4,
-        "cited_recommend": 3,
-        "divergence_p": 0.209,
+        "level": "baseline",
+        "triggers": [],
+        "cited_reviews": 11,
+        "cited_recommend": 10,
+        "divergence_p": 0.369,
         "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
       }
     }
   ],
   "footer": {
-    "pool_n": 1233,
-    "steam_total_reviews": 68212,
+    "pool_n": 1200,
+    "steam_total_reviews": 70202,
     "cohort_count": 3,
     "basis": "pre-quota pool swept at ingestion (a sample of Steam, not a census)"
-  },
-  "art": {
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570940/header.jpg?t=1778518110",
-    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570940/capsule_231x87.jpg?t=1778518110",
-    "grid": "https://cdn2.steamgriddb.com/grid/fa09649961c5c38096ee815c1084b2f0.png"
   }
 }

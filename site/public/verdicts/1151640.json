@@ -1,84 +1,184 @@
 {
   "appid": "1151640",
   "game_name": "Horizon Zero Dawn™ Complete Edition",
-  "generated_at": "2026-08-13T09:34:15Z",
+  "generated_at": "2026-12-01T05:08:37Z",
+  "claims_verified": true,
+  "art": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151640/header.jpg?t=1776465788",
+    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151640/capsule_231x87.jpg?t=1776465788",
+    "grid": "https://cdn2.steamgriddb.com/grid/eb607421d94ea054d3cf191ae493867a.png"
+  },
   "model": {
     "extraction": "gemini-3.5-flash-lite",
     "synthesis": "gemini-3.5-flash-lite"
   },
+  "cost": {
+    "model_calls": 10,
+    "basis": "gemini requests charged to this appid on this quota day, on the machine that generated it. equals this run's cost on a fresh CI runner; a same-day regeneration on a dev machine accumulates. pipeline diagnostic - never rendered."
+  },
   "verdict": {
     "word": "Wait",
-    "tagline": "Stiff animations and uneven performance hold back a vast mechanical hunt.",
+    "tagline": "Stunning wilds and deep fights, tangled in rough technical knots.",
     "for_you_if": [
-      "you want an expansive open world hunt",
-      "you prefer ranged combat over melee",
-      "you enjoy exploring sprawling wilderness settings"
+      "you want striking open world visuals",
+      "you enjoy targeting machine components in combat"
     ],
     "not_for_you_if": [
-      "you need stable frame rates and crash-free play",
-      "you are sensitive to stiff facial animations",
-      "you want refined mouse and keyboard controls"
+      "you experience crashing when tabbing out",
+      "you need reliable controller inputs on release",
+      "you are sensitive to repetitive side activities"
     ]
   },
   "split_bar": [
     {
       "bucket": "refund_window",
       "label": "<2h refund window",
-      "pool_n": 27,
-      "pct_positive": 44.4,
+      "pool_n": 30,
+      "pct_positive": 43.3,
       "muted": true
     },
     {
       "bucket": "early",
       "label": "2-20h",
-      "pool_n": 288,
-      "pct_positive": 75.3,
+      "pool_n": 297,
+      "pct_positive": 73.7,
       "muted": false
     },
     {
       "bucket": "mid",
       "label": "20-100h",
-      "pool_n": 684,
-      "pct_positive": 89.8,
+      "pool_n": 678,
+      "pct_positive": 87.6,
       "muted": false
     },
     {
       "bucket": "veteran",
       "label": "100h+",
-      "pool_n": 202,
-      "pct_positive": 95.0,
+      "pool_n": 195,
+      "pct_positive": 95.4,
       "muted": false
     }
   ],
-  "distortion_flags": [],
+  "distortion_flags": [
+    {
+      "flag_id": "cohort_divergence",
+      "type": "segmentation",
+      "direction": null,
+      "shape": "monotonic_increase",
+      "sentence": "Player positivity increases significantly as playtime increases from early hours to veteran status.",
+      "evidence": {
+        "sequence": [
+          {
+            "cohort": "refund_window",
+            "label": "under 2 hours",
+            "pct_positive": 43.3,
+            "pool_n": 30
+          },
+          {
+            "cohort": "early",
+            "label": "2-20 hours",
+            "pct_positive": 73.7,
+            "pool_n": 297
+          },
+          {
+            "cohort": "mid",
+            "label": "20-100 hours",
+            "pct_positive": 87.6,
+            "pool_n": 678
+          },
+          {
+            "cohort": "veteran",
+            "label": "over 100 hours",
+            "pct_positive": 95.4,
+            "pool_n": 195
+          }
+        ],
+        "shape": "monotonic_increase",
+        "low_cohort": "refund_window",
+        "low_cohort_label": "under 2 hours",
+        "low_pct_positive": 43.3,
+        "low_pool_n": 30,
+        "high_cohort": "veteran",
+        "high_cohort_label": "over 100 hours",
+        "high_pct_positive": 95.4,
+        "high_pool_n": 195,
+        "gap_pts": 52.1
+      }
+    }
+  ],
   "cohorts": [
     {
       "bucket": "refund_window",
       "label": "<2h refund window",
       "hours_range": "under 2 hours",
-      "pool_n": 27,
-      "pct_positive": 44.4,
+      "pool_n": 30,
+      "pct_positive": 43.3,
       "muted": true,
-      "n_note": "n=16 - too few reviews to call",
+      "n_note": "n=19 - too few reviews to call",
       "summary": null,
-      "themes": []
+      "themes": [],
+      "single_points": [],
+      "sourcing": null
     },
     {
       "bucket": "early",
       "label": "2-20h",
       "hours_range": "2-20 hours",
-      "pool_n": 288,
-      "pct_positive": 75.3,
+      "pool_n": 297,
+      "pct_positive": 73.7,
       "muted": false,
       "n_note": null,
-      "summary": "Early reviewers report performance issues alongside stiff animations and awkward control mappings.",
+      "summary": "Early players face major technical hurdles like crashing and broken controller inputs, though some report smooth performance.",
       "themes": [
+        {
+          "theme": "difficulty",
+          "claims": [
+            {
+              "claim_id": "ear-f6cbb9",
+              "claim": "Reviewers report that controller inputs are broken, unresponsive, or suffer from massive input lag.",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 0,
+                "negative": 3
+              },
+              "citations": [
+                {
+                  "recommendationid": "238706294",
+                  "hours_at_review": 15.4,
+                  "minutes_at_review": 925,
+                  "voted_up": false,
+                  "date": "2026-10-27",
+                  "review_text": "if you want to use a controller you are screwed",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "237897259",
+                  "hours_at_review": 13.6,
+                  "minutes_at_review": 815,
+                  "voted_up": false,
+                  "date": "2026-10-17",
+                  "review_text": "Controller imput entirely broken years later. \r\nMassive input lag....",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "237529797",
+                  "hours_at_review": 14.1,
+                  "minutes_at_review": 844,
+                  "voted_up": false,
+                  "date": "2026-10-12",
+                  "review_text": "Horrible. \ncontroller controls do not work or are unresponsive. don't waste your time\n",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        },
         {
           "theme": "performance",
           "claims": [
             {
-              "claim_id": "ear-80b11d",
-              "claim": "Reviewers report that the PC port runs very well with high performance and stability, even on older or lower-tier hardware like the Steam deck.",
+              "claim_id": "ear-8cb7dd",
+              "claim": "Reviewers note that the port runs well and performs smoothly on various hardware configurations, including the Steam Deck.",
               "citation_verdict": "positive",
               "citation_split": {
                 "positive": 3,
@@ -86,178 +186,88 @@
               },
               "citations": [
                 {
+                  "recommendationid": "239232190",
+                  "hours_at_review": 12.4,
+                  "minutes_at_review": 745,
+                  "voted_up": true,
+                  "date": "2026-11-03",
+                  "review_text": "I played it on the ps4 and was choppy, then I played it on my pc and got 60 fps on all high. i also get 40 fps on the steam deck mos o the time. (it has no graphic stopper from m pc to steam deck so boot it up on the steam deck to make i ez to get that 40 fps) played on the og game not the remake. good game. bows are good.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "237908498",
+                  "hours_at_review": 10.9,
+                  "minutes_at_review": 657,
+                  "voted_up": true,
+                  "date": "2026-10-17",
+                  "review_text": "Amazing game, looks good, runs great, seriously we need more games of this caliber.\r\n\r\nShould be playable on ANY gpu/cpu combo within the last 10+ years.\r\n\r\nRX580 8Gb/R5 1600AF (R5 2600) and RX 6600XT/R5 5600 both run flawlessly.\r\n\r\nEven ran it on a 980ti 6Gb/i5 6600k and a R9 Nano 4Gb/i5 6500 non-k at high/max settings @1080p no problems at all.",
+                  "truncated": false
+                },
+                {
                   "recommendationid": "232380547",
                   "hours_at_review": 14.4,
+                  "minutes_at_review": 864,
                   "voted_up": true,
                   "date": "2026-08-08",
                   "review_text": "The Sony Datacollecting is ofc. BS\r\n\r\nGenneral:\r\nThe Game runs really well, and I haven't had issues yet. Its allso not too taxing and I expect it will run pretty well on older hardware. I think this is one of the best ports i have seen in a long time.\r\nAt the same time the game is very pretty and it could really have come out yesterday. The only part of this that seems aged is the facial animations that are very stiff.\r\n\r\nStory:\r\nThe world building is great and the intro of the main protagainst Aloy i think is great.\r\nSadly at the end of the first act. She becomes \"The Choosen one\" and i really feel a little bit of a letdown on this, and there are some, for my part, eye rolling moments. But i guess it is not as bad as say the 3. new Tomb Raider game.\r\nThe voice acting is all in all good and allthough a bit on the forgetable side i do like the characters in genneral. \r\nAnd as i said in the beginning the facial animations are very stiff and the lip syncing really looks like a 2010 game, i dont normally care about this but its kinda dragging me out of the story \r\n\r\nGame play:\r\nWell its an action game like the new AC games, ill just list some examples of what i think could have been done better but in summary nothing here is a dealbreaker for me.\r\n- The char. controls are a bit \"stiff\"\r\n- I do not like the mount system its really bad, the game has a fast travel mechanic though.\r\n- The game uses \"boonfire\" saves, combined with quick saves so i do see a senario where you run out of resources in a nasty fight and will have to go way back to start again.\r\n- You get a \"medicine pouch\" as extra health that you can fill up x4 ( don't ask) and you have to get aprox 5 for each, so you have to find 20 healing plants to fill up, and then you get into a nasty fight and its all gone and you start over. I dont mind the idea but the execution is extremely tedious\r\n- You have to craft arrows fine i guess but you have to get the mats from machines so you have to use your small bow beca…",
-                  "truncated": true,
-                  "minutes_at_review": 864
-                },
-                {
-                  "recommendationid": "228979889",
-                  "hours_at_review": 18.9,
-                  "voted_up": true,
-                  "date": "2026-06-27",
-                  "review_text": "Absolutely great game. I beat it on the lowest tier of steam deck, and no performance issues. Has a great story, great combat, great graphics, and is a great game. I do not regret buying. 10/10",
-                  "truncated": false,
-                  "minutes_at_review": 1133
-                },
-                {
-                  "recommendationid": "222222992",
-                  "hours_at_review": 3.3,
-                  "voted_up": true,
-                  "date": "2026-04-01",
-                  "review_text": "Yes, yes, absolutely yes. The game plays perfectly fine, fast, nice and stable. The studio porting it to PC did an amazing job. It plays even better than the PS4 version of it. It feels like the game was meant for PC. I'm happy replaying this game now. You don't really need the remastered version upgrade to make it look a bit \"better\", the game has plenty of eyecandy on its own but if you don't like it, you can always upgrade. Highly recommended to play this.",
-                  "truncated": false,
-                  "minutes_at_review": 198
+                  "truncated": true
                 }
               ]
             },
             {
-              "claim_id": "ear-c6d380",
-              "claim": "Reviewers report technical stability issues ranging from random crashes to save files consistently crashing upon load.",
-              "citation_verdict": "mixed",
+              "claim_id": "ear-4f1702",
+              "claim": "Reviewers complain that the game crashes frequently or completely freezes when tabbing out to the desktop.",
+              "citation_verdict": "negative",
               "citation_split": {
-                "positive": 1,
-                "negative": 1
+                "positive": 0,
+                "negative": 2
               },
               "citations": [
+                {
+                  "recommendationid": "236220764",
+                  "hours_at_review": 14.9,
+                  "minutes_at_review": 895,
+                  "voted_up": false,
+                  "date": "2026-09-26",
+                  "review_text": "The game is not good, it lacks save anywhere ability which is really frustrating and makes you waste time in case you manage to find rare stuff and did some free roam progress then if you die by mistake after a while before saving in a campfire then the whole progress is lost.\n\nAlso it feels cheap to gather resources, perhaps its the not truly high quality feel of it or whatever, I played many games so I know when a game is truly high in quality and when it's not really, and this game gives the wrong vibes of a not truly high quality game, it feels cheap relative to other games of real high quality, \n\nAlso the game tends to sometimes freeze totally when going out to desktop and back in which also adds to the frustration, and I find the game a bit boring to be honest, I'd give it 3/5 at best, the graphics are not bad but they are also not the best I've seen, but is the game really fun at least somehow in the end of the day when action happens? honestly not, I regret buying it and may very well end up ditching it and eventually uninstalling it altogether.",
+                  "truncated": false
+                },
                 {
                   "recommendationid": "229072870",
                   "hours_at_review": 11.6,
+                  "minutes_at_review": 698,
                   "voted_up": false,
                   "date": "2026-06-28",
                   "review_text": "game was working fine, few crashes here and there. Now it crashes everytime I load up my save. Looked up multiple fixes, none worked.",
-                  "truncated": false,
-                  "minutes_at_review": 698
-                },
-                {
-                  "recommendationid": "232380547",
-                  "hours_at_review": 14.4,
-                  "voted_up": true,
-                  "date": "2026-08-08",
-                  "review_text": "The Sony Datacollecting is ofc. BS\r\n\r\nGenneral:\r\nThe Game runs really well, and I haven't had issues yet. Its allso not too taxing and I expect it will run pretty well on older hardware. I think this is one of the best ports i have seen in a long time.\r\nAt the same time the game is very pretty and it could really have come out yesterday. The only part of this that seems aged is the facial animations that are very stiff.\r\n\r\nStory:\r\nThe world building is great and the intro of the main protagainst Aloy i think is great.\r\nSadly at the end of the first act. She becomes \"The Choosen one\" and i really feel a little bit of a letdown on this, and there are some, for my part, eye rolling moments. But i guess it is not as bad as say the 3. new Tomb Raider game.\r\nThe voice acting is all in all good and allthough a bit on the forgetable side i do like the characters in genneral. \r\nAnd as i said in the beginning the facial animations are very stiff and the lip syncing really looks like a 2010 game, i dont normally care about this but its kinda dragging me out of the story \r\n\r\nGame play:\r\nWell its an action game like the new AC games, ill just list some examples of what i think could have been done better but in summary nothing here is a dealbreaker for me.\r\n- The char. controls are a bit \"stiff\"\r\n- I do not like the mount system its really bad, the game has a fast travel mechanic though.\r\n- The game uses \"boonfire\" saves, combined with quick saves so i do see a senario where you run out of resources in a nasty fight and will have to go way back to start again.\r\n- You get a \"medicine pouch\" as extra health that you can fill up x4 ( don't ask) and you have to get aprox 5 for each, so you have to find 20 healing plants to fill up, and then you get into a nasty fight and its all gone and you start over. I dont mind the idea but the execution is extremely tedious\r\n- You have to craft arrows fine i guess but you have to get the mats from machines so you have to use your small bow beca…",
-                  "truncated": true,
-                  "minutes_at_review": 864
-                }
-              ]
-            },
-            {
-              "claim_id": "ear-5e45f2",
-              "claim": "Reviewers describe encountering technical issues with audio, mentioning serious bugs or heavily compressed and robotic-sounding voices.",
-              "citation_verdict": "mixed",
-              "citation_split": {
-                "positive": 1,
-                "negative": 1
-              },
-              "citations": [
-                {
-                  "recommendationid": "226513883",
-                  "hours_at_review": 10.4,
-                  "voted_up": true,
-                  "date": "2026-05-26",
-                  "review_text": "audio has some serious bugs, but the game is solid even by todays standard.",
-                  "truncated": false,
-                  "minutes_at_review": 623
-                },
-                {
-                  "recommendationid": "224716702",
-                  "hours_at_review": 14.2,
-                  "voted_up": false,
-                  "date": "2026-05-03",
-                  "review_text": "Audio is abysmal. every character, cutscene or otherwise sound heavily compressed and robotic",
-                  "truncated": false,
-                  "minutes_at_review": 853
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "theme": "content",
-          "claims": [
-            {
-              "claim_id": "ear-ab532b",
-              "claim": "Reviewers note that character facial animations appear stiff and dated, which negatively impacts cutscenes and storytelling.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 2,
-                "negative": 1
-              },
-              "citations": [
-                {
-                  "recommendationid": "232380547",
-                  "hours_at_review": 14.4,
-                  "voted_up": true,
-                  "date": "2026-08-08",
-                  "review_text": "The Sony Datacollecting is ofc. BS\r\n\r\nGenneral:\r\nThe Game runs really well, and I haven't had issues yet. Its allso not too taxing and I expect it will run pretty well on older hardware. I think this is one of the best ports i have seen in a long time.\r\nAt the same time the game is very pretty and it could really have come out yesterday. The only part of this that seems aged is the facial animations that are very stiff.\r\n\r\nStory:\r\nThe world building is great and the intro of the main protagainst Aloy i think is great.\r\nSadly at the end of the first act. She becomes \"The Choosen one\" and i really feel a little bit of a letdown on this, and there are some, for my part, eye rolling moments. But i guess it is not as bad as say the 3. new Tomb Raider game.\r\nThe voice acting is all in all good and allthough a bit on the forgetable side i do like the characters in genneral. \r\nAnd as i said in the beginning the facial animations are very stiff and the lip syncing really looks like a 2010 game, i dont normally care about this but its kinda dragging me out of the story \r\n\r\nGame play:\r\nWell its an action game like the new AC games, ill just list some examples of what i think could have been done better but in summary nothing here is a dealbreaker for me.\r\n- The char. controls are a bit \"stiff\"\r\n- I do not like the mount system its really bad, the game has a fast travel mechanic though.\r\n- The game uses \"boonfire\" saves, combined with quick saves so i do see a senario where you run out of resources in a nasty fight and will have to go way back to start again.\r\n- You get a \"medicine pouch\" as extra health that you can fill up x4 ( don't ask) and you have to get aprox 5 for each, so you have to find 20 healing plants to fill up, and then you get into a nasty fight and its all gone and you start over. I dont mind the idea but the execution is extremely tedious\r\n- You have to craft arrows fine i guess but you have to get the mats from machines so you have to use your small bow beca…",
-                  "truncated": true,
-                  "minutes_at_review": 864
-                },
-                {
-                  "recommendationid": "227338034",
-                  "hours_at_review": 19.6,
-                  "voted_up": true,
-                  "date": "2026-06-06",
-                  "review_text": "The only thing that really bothers me is the eyeball movement. It's uncomfortable to look at 0_0\n\nOtherwise fantastic game. The story is 5/5 and keeps me hooked in. Main character isn't annoying and there is lots of shooting with a bow which is also enjoyable. What a masterpiece.",
-                  "truncated": false,
-                  "minutes_at_review": 1174
-                },
-                {
-                  "recommendationid": "223823355",
-                  "hours_at_review": 4.4,
-                  "voted_up": false,
-                  "date": "2026-04-22",
-                  "review_text": "kinda fun, but the characters faces are lifeless, like the games from the 2010's. i just can bring myself to keep playing this game",
-                  "truncated": false,
-                  "minutes_at_review": 262
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "theme": "difficulty",
-          "claims": [
-            {
-              "claim_id": "ear-c8c953",
-              "claim": "Reviewers describe mouse and keyboard controls as feeling lazy or poorly adapted, noting features like unmappable controls and having to cycle through items as if using a d-pad.",
-              "citation_verdict": "mixed",
-              "citation_split": {
-                "positive": 1,
-                "negative": 1
-              },
-              "citations": [
-                {
-                  "recommendationid": "230574405",
-                  "hours_at_review": 8.4,
-                  "voted_up": false,
-                  "date": "2026-07-16",
-                  "review_text": "Main complaint is I don't like the combat controls. Third person action games of this sort don't usually have a lot of aiming and shooting, but this one does. That creates a problem: use the gamepad or mouse and keyboard? For me, trying to aim in a shooter with a gamepad is frustrating and hard, even with time-slowdown. This is fixed if you play with a mouse and keyboard. However, now the melee is hard to manage. This is primarily because the mouse and keyboard implementation is lazy. Controls can't be remapped, and rather than design the controls for the mouse and keyboard it just substitutes for the gamepad. For example, rather than having the number keys directly map to items, you have to cycle left and right as if your keyboard was a d-pad.\r\n\r\nThe game is somewhat woke. How is it in a remote tribal village, somewhat themed on Viking culture, you   have every race represented for no apparent reason? And the developers noticeably went out of their way to make most of the leaders and heroes all minorities of some sort or another.\r\n\r\nIt's also hard to see the protagonist in a positive light once you start killing humans instead of machines. I can see killing people who clearly did wrong according to the story, or in games that present some kind of wartime situation. But are soon slaughtering people in the hundreds, all white men by the way. For some reason representation wasn't important suddenly. I understand bandits are bad people but the brutality gets ridiculous. You speak as if you were this kind-hearted girl, who just happened to be drenched in blood 10 minutes ago.",
-                  "truncated": false,
-                  "minutes_at_review": 507
-                },
-                {
-                  "recommendationid": "232380547",
-                  "hours_at_review": 14.4,
-                  "voted_up": true,
-                  "date": "2026-08-08",
-                  "review_text": "The Sony Datacollecting is ofc. BS\r\n\r\nGenneral:\r\nThe Game runs really well, and I haven't had issues yet. Its allso not too taxing and I expect it will run pretty well on older hardware. I think this is one of the best ports i have seen in a long time.\r\nAt the same time the game is very pretty and it could really have come out yesterday. The only part of this that seems aged is the facial animations that are very stiff.\r\n\r\nStory:\r\nThe world building is great and the intro of the main protagainst Aloy i think is great.\r\nSadly at the end of the first act. She becomes \"The Choosen one\" and i really feel a little bit of a letdown on this, and there are some, for my part, eye rolling moments. But i guess it is not as bad as say the 3. new Tomb Raider game.\r\nThe voice acting is all in all good and allthough a bit on the forgetable side i do like the characters in genneral. \r\nAnd as i said in the beginning the facial animations are very stiff and the lip syncing really looks like a 2010 game, i dont normally care about this but its kinda dragging me out of the story \r\n\r\nGame play:\r\nWell its an action game like the new AC games, ill just list some examples of what i think could have been done better but in summary nothing here is a dealbreaker for me.\r\n- The char. controls are a bit \"stiff\"\r\n- I do not like the mount system its really bad, the game has a fast travel mechanic though.\r\n- The game uses \"boonfire\" saves, combined with quick saves so i do see a senario where you run out of resources in a nasty fight and will have to go way back to start again.\r\n- You get a \"medicine pouch\" as extra health that you can fill up x4 ( don't ask) and you have to get aprox 5 for each, so you have to find 20 healing plants to fill up, and then you get into a nasty fight and its all gone and you start over. I dont mind the idea but the execution is extremely tedious\r\n- You have to craft arrows fine i guess but you have to get the mats from machines so you have to use your small bow beca…",
-                  "truncated": true,
-                  "minutes_at_review": 864
+                  "truncated": false
                 }
               ]
             }
           ]
         }
       ],
+      "single_points": [
+        {
+          "point_id": "one-c56881da",
+          "text": "One reviewer says the character controls are a bit stiff and dislikes the mount system.",
+          "theme": "difficulty",
+          "citation": {
+            "recommendationid": "232380547",
+            "hours_at_review": 14.4,
+            "minutes_at_review": 864,
+            "voted_up": true,
+            "date": "2026-08-08",
+            "review_text": "The Sony Datacollecting is ofc. BS\r\n\r\nGenneral:\r\nThe Game runs really well, and I haven't had issues yet. Its allso not too taxing and I expect it will run pretty well on older hardware. I think this is one of the best ports i have seen in a long time.\r\nAt the same time the game is very pretty and it could really have come out yesterday. The only part of this that seems aged is the facial animations that are very stiff.\r\n\r\nStory:\r\nThe world building is great and the intro of the main protagainst Aloy i think is great.\r\nSadly at the end of the first act. She becomes \"The Choosen one\" and i really feel a little bit of a letdown on this, and there are some, for my part, eye rolling moments. But i guess it is not as bad as say the 3. new Tomb Raider game.\r\nThe voice acting is all in all good and allthough a bit on the forgetable side i do like the characters in genneral. \r\nAnd as i said in the beginning the facial animations are very stiff and the lip syncing really looks like a 2010 game, i dont normally care about this but its kinda dragging me out of the story \r\n\r\nGame play:\r\nWell its an action game like the new AC games, ill just list some examples of what i think could have been done better but in summary nothing here is a dealbreaker for me.\r\n- The char. controls are a bit \"stiff\"\r\n- I do not like the mount system its really bad, the game has a fast travel mechanic though.\r\n- The game uses \"boonfire\" saves, combined with quick saves so i do see a senario where you run out of resources in a nasty fight and will have to go way back to start again.\r\n- You get a \"medicine pouch\" as extra health that you can fill up x4 ( don't ask) and you have to get aprox 5 for each, so you have to find 20 healing plants to fill up, and then you get into a nasty fight and its all gone and you start over. I dont mind the idea but the execution is extremely tedious\r\n- You have to craft arrows fine i guess but you have to get the mats from machines so you have to use your small bow beca…",
+            "truncated": true
+          }
+        }
+      ],
       "sourcing": {
         "level": "baseline",
         "triggers": [],
-        "cited_reviews": 9,
-        "cited_recommend": 5,
-        "divergence_p": 0.16,
+        "cited_reviews": 8,
+        "cited_recommend": 3,
+        "divergence_p": 0.0338,
         "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
       }
     },
@@ -265,76 +275,65 @@
       "bucket": "mid",
       "label": "20-100h",
       "hours_range": "20-100 hours",
-      "pool_n": 684,
-      "pct_positive": 89.8,
+      "pool_n": 678,
+      "pct_positive": 87.6,
       "muted": false,
       "n_note": null,
-      "summary": "Mid-game players highlight clumsy mount movement and rigid character expressions during dialogue.",
+      "summary": "Players diving deeper praise stunning visuals and combat mechanics, while noting repetitive side content, tedious inventory limits, and animation quirks.",
       "themes": [
         {
           "theme": "content",
           "claims": [
             {
-              "claim_id": "mid-6ca076",
-              "claim": "Reviewers report that facial animations during conversations look ridiculous.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 2,
-                "negative": 0
-              },
-              "citations": [
-                {
-                  "recommendationid": "232619818",
-                  "hours_at_review": 55.7,
-                  "voted_up": true,
-                  "date": "2026-08-11",
-                  "review_text": "Graphics is good, but the facial animations are ridiculous.  Combat is mostly good, but is repetitive against some of the bigger enemies.   Story is good at the beginning and near the end.  Didn't finish the DLC.  Someday. \"climbing\" is stupid.\n\n7/10",
-                  "truncated": false,
-                  "minutes_at_review": 3340
-                },
-                {
-                  "recommendationid": "231476706",
-                  "hours_at_review": 73.0,
-                  "voted_up": true,
-                  "date": "2026-07-27",
-                  "review_text": "This game (and series as a whole) definitely has a reputation of being behind the pack compared to other popular open-world RPGs made by other studios like CD PROJEKT RED, Bethesda, or FromSoftware. Most people agree that's it a good game but people don't sing it's praises as much.\r\n\r\nI'll get the strongest aspect of the game out of the way: its gameplay. More than most other non-FromSoftware open-world RPGs, this game relies on the player using tactics other than just running straight into combat. Even at higher levels, you're disincentivized to strike with just your spear or regular arrows, as you'll get two or three shot even at Normal difficulty. Instead, you're expected to rely on stealth or equipment you've crafted beforehand - specialized arrows, bombs, ropes, etc. Each enemy also have specific weaknesses that can be tough to exploit at first, but become a breeze as you get used to the game's satisfying movement and systems. It's a very satisfying game to play overall, one that rewards you for your preparation and thinking. The game looks great and sounds great, too.\r\n\r\nNow, unfortunately, the game's main issue is quite a big one - its story and world. It feels very impersonal, mostly due to how generic the main character, Aloy, is. An RPG lead being bland isn't an uncommon nor bad thing necessarily, but Aloy has just enough of a background in this world and dialogue in this story to be hard to project yourself unto while not having enough of a personality to be fun to follow around. This affects everything else, as well - because you don't identify with the main character, her interactions with NPCs and the world overall feels disconnected. On paper, the world of Horizon should be interesting - a post-apocalyptic world where hostile automatons roam it, and it is interesting sometimes with the robot designs and such. But it's kinda hard to really get into it 'cuz you're interacting with it through Aloy. Story is also overall kinda bland and predictable.\r\n\r\nIt…",
-                  "truncated": true,
-                  "minutes_at_review": 4378
-                }
-              ]
-            },
-            {
-              "claim_id": "mid-5e0496",
-              "claim": "Reviewers report that missing the power cell inside Mother's Watch before leaving requires waiting until later in the game to regain access to the area.",
+              "claim_id": "mid-08a97d",
+              "claim": "Reviewers report that the open world activities, side quests, and missions become repetitive over time.",
               "citation_verdict": "mixed",
               "citation_split": {
-                "positive": 1,
-                "negative": 1
+                "positive": 2,
+                "negative": 2
               },
               "citations": [
                 {
-                  "recommendationid": "231290271",
-                  "hours_at_review": 60.0,
-                  "voted_up": false,
-                  "date": "2026-07-25",
-                  "review_text": "forced cut scenes, game is slow to pickup if it does at all, needed to modify settings to keep from getting motion sickness. It is not a fast paced game.  Mounts are only useful in certain situations, better to just fast travel everywhere.\nIf you do play, work on increasing your bag space for resources, keep the weapons as you need them for different situations, only sell when you upgrade the exact weapon. Kill the small creatures as you need the items they drop to upgrade/craft and purchase items. \n\nNote: if you leave Mother's Watch before getting the power cell inside, you have to wait towards later in the game to gain access again. ",
-                  "truncated": false,
-                  "minutes_at_review": 3599
+                  "recommendationid": "242378025",
+                  "hours_at_review": 51.1,
+                  "minutes_at_review": 3066,
+                  "voted_up": true,
+                  "date": "2026-11-28",
+                  "review_text": "I was so ready to bounce off of Horizon even 10 hours in, which is more generous than I usually am for games to grab me. The opening felt cookie cutter, the side quests were generic and felt like ticking off boxes, the enemies felt just a bit too simple, it all just wasn't coming together and wasn't enjoyable.\n\nThen I left the Sacred Lands, almost got murked by a Thunderhawk outright, was fighting for my life for every inch until finally I made it to the city of Meridian and everything just started to click. I'll try to keep it condensed but on its whole Horizon is a very flawed game but I want to highlight some of the stuff I liked about it\n\n-HZD is fucking beautiful, this thing must have looked gorgeous even on the PS4 and this port delivers on all fronts\n-The combat is probably its best aspect, knocking off armor and components to weaken and damage the machine beasts is great and provides a challenge when you're learning new enemies as well as feeling satisfying as hell  \n-It is rare for a game to feel like as the protagonist, at least early on, am truly weak compared to a game's enemies but for a long time it really felt like that was the case and I think that's great actually. When you finally hit that point where you can effortlessly take out big beasts efficiently and/or without taking any damage feels amazing.\n-And there's so many weapons to choose from, I really came to enjoy the slings for explosive and elemental shots, the ropecaster to immobilize enemies and of course the multitude of bows. \n-I also like having a game that for once makes you have a resource in order to fast travel and especially one that reinforces the core systems of hunting and tracking, maybe even stealth to both craft or buy. Sure, later down the line you can get unlimited fast travel but by that point you've pretty much earned it\n-I'm a big sci-fi nut so I really enjoyed the theming of this post-apocalyptic world having been [spoiler] undone by mankind's own greed and ambition and Z…",
+                  "truncated": true
                 },
                 {
-                  "recommendationid": "228519852",
-                  "hours_at_review": 72.4,
+                  "recommendationid": "238890342",
+                  "hours_at_review": 26.2,
+                  "minutes_at_review": 1575,
                   "voted_up": true,
-                  "date": "2026-06-21",
-                  "review_text": "Loved this game. There are so many good things and a few bad things but overall would recommend this to people who like FarCry style games, killing baddies, taking over territories etc. The voice acting was superb in this game, the writing for the main story was also fantastic. I could have watched this as a movie instead of playing it, very well crafted. Loads of little tidbits you can pickup throughout the world. BUT after 72hrs it was getting old. The usual lets make a beautiful world, and drop poi's all over the map, we will make about 6 or 7 different types and just scatter them everywhere this will extend the gameplay of completionists. I am kind of funny where in the beginning I love this style of play because I think secretly I long to be a hoarder and this style of gaming allows me to collect without really taking up space. However after awhile it gets tedious especially when there is no real pay off for doing it other than to explore the world.\r\n\r\nThis brings me to my other point that I didn't like about this game. I am a wanderer so when I see an open map with fast travel checkpoints I think \"oh I should just go unlock all those so future missions will be easy\" Which led me to the part I didn't like which was the game felt unbalanced but only because I was jumping ahead. Once I went back to the main mission after realizing I had leveled up to 20 or so I realized the missions were only level 8. Once I stuck to the main missions the game felt better paced. But this is one of those games where yes it is an open world but it plays better when you follow the linear path the devs set out.\r\n\r\nThere were times too where the combat felt unbalanced, some machines were easy to take down and others were almost impossible. I also found the weapons system was a bit clunky, you had lots of options but once you leveled up enough you could just brute force your way through most situations.\r\n\r\nHaving said all that I really enjoyed this game and the story alone is worth a p…",
-                  "truncated": true,
-                  "minutes_at_review": 4342
+                  "date": "2026-10-30",
+                  "review_text": "Horizon Zero Dawn is honestly a good game, like it has its flaws don't get me wrong. I enjoyed it a lot and had fun playing it, but some things just felt a little too long to me.\n\nI can't say I absolutely loved this game, but I also can't say I hated it. There were definitely parts I enjoyed, and other parts where I just wanted to get through it already.\n\nFirst off, the story is pretty interesting. I liked learning about the world and finding out what happened to humanity. The whole idea of robots were going to remove everything to a point humans will be seen as extinct is honestly really cool. Aloy is also a pretty good main character, and some stuff was like slightly confusing, but made sense in the end. Like I can't say much there tbh. But like the robot desgins were absolutely peak and I loved them a lot. \n\nThe graphics and environment were okay, I have a pretty decent PC and some of the stuff looked a little funny. Yes I know, the game is more on the older side so I won't pull on that part too much. But, the world looks beautiful, and there's a lot to explore. The machines are also really cool to fight, but somethings pmo a little LOL, but it was cool\n\nBUT, I do have some issues with the game. Some missions felt repetitive, and there were times when the gameplay got a little boring. The story was interesting, but certain parts felt like they dragged on for way too long. Like I know some games are back and forth all the time but like this map was just too large to be doing that, and yes it does have fast travel, but you have to work for it and make the loot to do that. And also I don't know if its only a me thing, but sometimes the voice acting with the mic it would sound a lil low quality. . kinda threw me off at some points.\n\nOverall, I have slight mixed feelings about Horizon Zero Dawn. I enjoyed certain parts and can definitely see why people love this game, the things this game presents are fire. I don't regret playing it, but I wouldn't say it's one of MY …",
+                  "truncated": true
+                },
+                {
+                  "recommendationid": "236380035",
+                  "hours_at_review": 38.5,
+                  "minutes_at_review": 2312,
+                  "voted_up": false,
+                  "date": "2026-09-28",
+                  "review_text": "Honestly I wouldn't buy this game full price, the graphics and the scenery are beautiful, it has some interesting mechanics, but the gameplay gets repetitive even at the beginning and the side quests are boring. It feels like they wanted to make a very big map, but it has nothing special in it, so they just threw a bunch of collectibles and boring missions.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "237503126",
+                  "hours_at_review": 23.3,
+                  "minutes_at_review": 1398,
+                  "voted_up": false,
+                  "date": "2026-10-11",
+                  "review_text": "No matter how hard I tried, I just couldn't connect with this Sony game; it became repetitive for me after only two hours.\n\nAt first, you think you're in for a masterpiece, but then you realize everything has become repetitive.\n\nThe main missions are tedious, and the side missions are even worse.\n\nUnfortunately, I didn't like it.",
+                  "truncated": false
                 }
               ]
             },
             {
-              "claim_id": "mid-60d63b",
-              "claim": "Reviewers describe facial animations as ridiculous while praising the overall graphics.",
+              "claim_id": "mid-8b5a24",
+              "claim": "Reviewers note that character facial animations frequently fall out of sync with the voice acting or lack proper emotion.",
               "citation_verdict": "positive",
               "citation_split": {
                 "positive": 2,
@@ -342,22 +341,22 @@
               },
               "citations": [
                 {
-                  "recommendationid": "232619818",
-                  "hours_at_review": 55.7,
+                  "recommendationid": "238775660",
+                  "hours_at_review": 39.3,
+                  "minutes_at_review": 2360,
                   "voted_up": true,
-                  "date": "2026-08-11",
-                  "review_text": "Graphics is good, but the facial animations are ridiculous.  Combat is mostly good, but is repetitive against some of the bigger enemies.   Story is good at the beginning and near the end.  Didn't finish the DLC.  Someday. \"climbing\" is stupid.\n\n7/10",
-                  "truncated": false,
-                  "minutes_at_review": 3340
+                  "date": "2026-10-28",
+                  "review_text": "Brilliant lore, beautiful world, gorgeous artwork, lifeless animations\n\nHorizon Zero Dawn was genuinely entertaining. The storytelling, lore, artwork, and world are brilliant. You built a universe I actually want to spend more time in, and that's what makes the rest so frustrating.\n\nThe plastic animations, dull camera angles, and painfully lifeless voice acting drag the whole experience down. The character animations, facial expressions, and voice acting often feel completely disconnected from one another, making conversations awkward and lifeless. For a AAA game, the overall presentation falls disappointingly short. The characters often feel like puppets reading lines rather than people living in this world.\n\nThe clunky movement? I can forgive that. Handling Geralt in The Witcher 3 wasn't exactly a walk in the park either. Awkward controls are something I can live with. But the presentation and voice acting? No excuse.\n\nAnd then there's the remaster situation. I bought the original, yet I'm denied access to the remastered version. Meanwhile, Rockstar gave existing PC owners GTA V's Enhanced version for free. It's hard not to feel like a customer you see as another opportunity to squeeze money out of.\n\nHere's the irony: you made a world and a story good enough to make me want the sequel, but the experience and your business decisions have convinced me not to buy it.\n\nI want to know what happens next. I want to explore more of this world. But Forbidden West isn't getting my money until it hits $10.\n\nCredit where it's due: the lore and artwork are fantastic.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "232327089",
-                  "hours_at_review": 79.5,
+                  "recommendationid": "238691173",
+                  "hours_at_review": 89.0,
+                  "minutes_at_review": 5338,
                   "voted_up": true,
-                  "date": "2026-08-08",
-                  "review_text": "Horizon Zero Dawn Complete Edition is an absolute triumph of an open-world action RPG. The game pairs fantastic graphics, featuring vibrant post-apocalyptic landscapes and terrifyingly detailed machine creatures, with a very compelling storyline that keeps you hooked as you uncover the mystery of humanity's downfall alongside Aloy. Packed with satisfying tactical combat and the included The Frozen Wilds expansion, it offers incredible value and is an easy, highly recommended pickup for anyone who loves story-driven adventures.",
-                  "truncated": false,
-                  "minutes_at_review": 4769
+                  "date": "2026-10-27",
+                  "review_text": "Positives: \r\nGood music\r\nReally good story\r\nReally really cool fighting mechanics\r\nBeautiful landscapes \r\n\r\nNegatives: \r\nA bit repetitive after some time\r\nFace animations are often not proper synced and lack emotions\r\n\r\n",
+                  "truncated": false
                 }
               ]
             }
@@ -367,69 +366,87 @@
           "theme": "difficulty",
           "claims": [
             {
-              "claim_id": "mid-a4c666",
-              "claim": "Reviewers note that hand-to-machine combat with the spear is weak, making the game primarily a ranged combat experience.",
+              "claim_id": "mid-7245f1",
+              "claim": "Reviewers praise the combat system for allowing players to target and remove specific machine components and armor.",
               "citation_verdict": "positive",
               "citation_split": {
-                "positive": 2,
+                "positive": 3,
                 "negative": 0
               },
               "citations": [
                 {
-                  "recommendationid": "232423596",
-                  "hours_at_review": 81.1,
+                  "recommendationid": "242378025",
+                  "hours_at_review": 51.1,
+                  "minutes_at_review": 3066,
                   "voted_up": true,
-                  "date": "2026-08-09",
-                  "review_text": "Great engaging story, with lovely landscapes and locations. I would also recommend the DLC it adds some cool stuffs. The hand-to-machine combat could be improved however it is mainly a ranged game.",
-                  "truncated": false,
-                  "minutes_at_review": 4866
+                  "date": "2026-11-28",
+                  "review_text": "I was so ready to bounce off of Horizon even 10 hours in, which is more generous than I usually am for games to grab me. The opening felt cookie cutter, the side quests were generic and felt like ticking off boxes, the enemies felt just a bit too simple, it all just wasn't coming together and wasn't enjoyable.\n\nThen I left the Sacred Lands, almost got murked by a Thunderhawk outright, was fighting for my life for every inch until finally I made it to the city of Meridian and everything just started to click. I'll try to keep it condensed but on its whole Horizon is a very flawed game but I want to highlight some of the stuff I liked about it\n\n-HZD is fucking beautiful, this thing must have looked gorgeous even on the PS4 and this port delivers on all fronts\n-The combat is probably its best aspect, knocking off armor and components to weaken and damage the machine beasts is great and provides a challenge when you're learning new enemies as well as feeling satisfying as hell  \n-It is rare for a game to feel like as the protagonist, at least early on, am truly weak compared to a game's enemies but for a long time it really felt like that was the case and I think that's great actually. When you finally hit that point where you can effortlessly take out big beasts efficiently and/or without taking any damage feels amazing.\n-And there's so many weapons to choose from, I really came to enjoy the slings for explosive and elemental shots, the ropecaster to immobilize enemies and of course the multitude of bows. \n-I also like having a game that for once makes you have a resource in order to fast travel and especially one that reinforces the core systems of hunting and tracking, maybe even stealth to both craft or buy. Sure, later down the line you can get unlimited fast travel but by that point you've pretty much earned it\n-I'm a big sci-fi nut so I really enjoyed the theming of this post-apocalyptic world having been [spoiler] undone by mankind's own greed and ambition and Z…",
+                  "truncated": true
                 },
                 {
-                  "recommendationid": "231476706",
-                  "hours_at_review": 73.0,
+                  "recommendationid": "237684588",
+                  "hours_at_review": 57.8,
+                  "minutes_at_review": 3470,
                   "voted_up": true,
-                  "date": "2026-07-27",
-                  "review_text": "This game (and series as a whole) definitely has a reputation of being behind the pack compared to other popular open-world RPGs made by other studios like CD PROJEKT RED, Bethesda, or FromSoftware. Most people agree that's it a good game but people don't sing it's praises as much.\r\n\r\nI'll get the strongest aspect of the game out of the way: its gameplay. More than most other non-FromSoftware open-world RPGs, this game relies on the player using tactics other than just running straight into combat. Even at higher levels, you're disincentivized to strike with just your spear or regular arrows, as you'll get two or three shot even at Normal difficulty. Instead, you're expected to rely on stealth or equipment you've crafted beforehand - specialized arrows, bombs, ropes, etc. Each enemy also have specific weaknesses that can be tough to exploit at first, but become a breeze as you get used to the game's satisfying movement and systems. It's a very satisfying game to play overall, one that rewards you for your preparation and thinking. The game looks great and sounds great, too.\r\n\r\nNow, unfortunately, the game's main issue is quite a big one - its story and world. It feels very impersonal, mostly due to how generic the main character, Aloy, is. An RPG lead being bland isn't an uncommon nor bad thing necessarily, but Aloy has just enough of a background in this world and dialogue in this story to be hard to project yourself unto while not having enough of a personality to be fun to follow around. This affects everything else, as well - because you don't identify with the main character, her interactions with NPCs and the world overall feels disconnected. On paper, the world of Horizon should be interesting - a post-apocalyptic world where hostile automatons roam it, and it is interesting sometimes with the robot designs and such. But it's kinda hard to really get into it 'cuz you're interacting with it through Aloy. Story is also overall kinda bland and predictable.\r\n\r\nIt…",
-                  "truncated": true,
-                  "minutes_at_review": 4378
+                  "date": "2026-10-14",
+                  "review_text": "Recommended.\n\nMost games give you a giant enemy and tell you to hit it until its health bar disappears.\n\nHorizon Zero Dawn gives you a giant enemy and lets you remove its weapons, dismantle its armor, exploit its weaknesses, and then hit it with its own gun.\n\nThat is excellent customer service.\n\nThe combat turns every machine into a moving puzzle, the scenery constantly interrupts your plans, and the story takes a premise that sounds like a toy commercial—“woman fights robot dinosaurs”—and builds a surprisingly compelling mystery around it.\n\nHuman enemies are less interesting, and some open-world errands outstay their welcome. But when a carefully laid trap works and a massive machine crashes to the ground, those complaints feel very far away.\n\nThe Complete Edition also includes The Frozen Wilds, for anyone who thought, “This is great, but could the robots hurt my feelings in the snow?”\n\nI’ve finished the game and already started New Game+. Apparently, saving the world once wasn’t enough—I needed to return with better equipment and the same questionable survival instincts.\n\nA strong recommendation. Apparently the future belongs to machines, but their detachable parts belong to Aloy.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "238272103",
+                  "hours_at_review": 73.2,
+                  "minutes_at_review": 4389,
+                  "voted_up": true,
+                  "date": "2026-10-22",
+                  "review_text": "This game delivers an impressive third person action experience set in a post apocalyptic wilderness. Players control a skilled hunter exploring a world dominated by mechanical beasts. Uncovering the central mystery behind humanity's downfall provides strong narrative drive. Exploration reveals vibrant biomes ranging from snowy mountains to lush overgrown ruins. Environmental storytelling adds rich detail across all major regions.\n\nCombat mechanics emphasize tactical precision and resourcefulness during confrontations. Target component targeting allows players to strip armor and weapons from large threats. Traps, tripwires, and specialized bows offer varied approaches to encounters. Stealth mechanics allow strategic setup before initiating combat against hostile units. Resource collection rewards careful planning during prolonged engagements.\n\nVisual presentation stands out with high quality textures and lighting effects. Fluid animations bring mechanical creatures and natural wildlife to life. Audio design features distinct acoustic cues for threat detection and environmental ambience. Detailed character models enhance narrative scenes across all main missions. Performance remains stable across demanding open world sequences.\n\nCharacter progression features detailed skill trees catering to multiple playstyles. Upgrades enhance stealth efficiency, combat power, and resource harvesting capabilities. Crafting expanded pouches permits carrying larger ammunition reserves into battle. Gear modifications grant specific elemental resistances and damage bonuses. Equipment trading allows custom adjustments prior to venturing into dangerous territory.\n\nPackage content includes the expansion area featuring harsher climate challenges and dangerous encounters. Side quests provide meaningful background lore regarding local tribal cultures. Activity types include hunting grounds, corrupt zones, and ancient ruin exploration. Difficulty settings accommodate various skill levels seek…",
+                  "truncated": true
                 }
               ]
             },
             {
-              "claim_id": "mid-ff52ee",
-              "claim": "Reviewers note that mount riding movement feels poor on PC, leading players to rely on walking or fast traveling instead.",
-              "citation_verdict": "positive",
+              "claim_id": "mid-3b49a7",
+              "claim": "Reviewers state that inventory management and resource collection for crafting ammunition and upgrades feel tedious or limited by space.",
+              "citation_verdict": "negative",
               "citation_split": {
-                "positive": 2,
-                "negative": 1
+                "positive": 1,
+                "negative": 3
               },
               "citations": [
                 {
-                  "recommendationid": "231290271",
-                  "hours_at_review": 60.0,
+                  "recommendationid": "237568237",
+                  "hours_at_review": 84.5,
+                  "minutes_at_review": 5073,
+                  "voted_up": true,
+                  "date": "2026-10-12",
+                  "review_text": "It may be a bit like one of those 'Focus, M.' type of games that makes sure you never have to use too many neurons,  but it was still a very memorable and beautiful journey. You can't really go wrong with dinosaur robots, shamans and overgrown ruins full of advanced technology of the Old World. A bit of a time-waster with inventory management though.\nAlso surprisingly good at predicting the cause of the end of our civilization.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "236230447",
+                  "hours_at_review": 33.0,
+                  "minutes_at_review": 1980,
                   "voted_up": false,
-                  "date": "2026-07-25",
-                  "review_text": "forced cut scenes, game is slow to pickup if it does at all, needed to modify settings to keep from getting motion sickness. It is not a fast paced game.  Mounts are only useful in certain situations, better to just fast travel everywhere.\nIf you do play, work on increasing your bag space for resources, keep the weapons as you need them for different situations, only sell when you upgrade the exact weapon. Kill the small creatures as you need the items they drop to upgrade/craft and purchase items. \n\nNote: if you leave Mother's Watch before getting the power cell inside, you have to wait towards later in the game to gain access again. ",
-                  "truncated": false,
-                  "minutes_at_review": 3599
+                  "date": "2026-09-26",
+                  "review_text": "You need materials for everything but they wont give you enough inventory space for anything. Even with the ability to increase the space it just wasnt enough. Got very tedious to me.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "230637892",
-                  "hours_at_review": 44.1,
-                  "voted_up": true,
-                  "date": "2026-07-16",
-                  "review_text": "Combat allows you to go stealth, strat set-ups, or just run in guns ablazing. Story is good, kept me interested and excited for what was to come next. DLC was a bit underwhelming tbh. Overall I had fun with the game but I started feeling major burnout and decided I have no interest in finishing the DLC or chasing other achievements.  My honest thoughts about big open world games like this is sometimes less is more. Felt like there was too much to do and it killed the spark the game had for me early on.\r\n\r\nCombat woes.... I felt that my arrows would shoot through enemies, and this was happening frequently. Even when they were stunned or I was using slow mo, my arrows would straight up miss even though the crosshairs were centered.\r\n\r\nmovement woes.... Climbing and jumping ledges would not always connect. The pole jumps was notoriously the worst. This game was obviously designed for console, which is why i'm not too hell bent on this. But the mount riding experience was absolute ♥♥♥♥♥ on PC. The movement might have been one of the worst for a AAA game i've ever experienced.",
-                  "truncated": false,
-                  "minutes_at_review": 2648
+                  "recommendationid": "235805406",
+                  "hours_at_review": 64.6,
+                  "minutes_at_review": 3874,
+                  "voted_up": false,
+                  "date": "2026-09-22",
+                  "review_text": "The good: \r\nThe game is beautiful, and shooting stuff with arrows is always fun.\r\n\r\nThe bad: \r\n-Resource scarcity becomes a pain very quickly. I ended up installing some mods to address that.\r\n-A lot of enemies are total sponges, and some take way longer to take down than is really entertaining\r\n-Pretty much everything about the game feels like it was decided by a focus group. So despite them really trying to make the few relevant locations feel unique, it all just feels kind of generic, but with some characters in fancy headdresses. Their attempt at making the cultures believable falls right on its face, and made it hard to connect or care about any of the groups or characters other than the MC.\r\n-Also as a result of the focus-group feeling, the MC and the good guys feel way too perfect, and the bad guys too just comic book bad. I think there was one character that actually showed any development at all, and it was basic and predictable. \r\n-The MC, a basically uneducated wild child, always seems to be right about everything, know exactly how to respond, and is eager to tell people how they're supposed to feel. No actual character development. Your classic Mary Sue.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "229709289",
-                  "hours_at_review": 37.7,
-                  "voted_up": true,
-                  "date": "2026-07-05",
-                  "review_text": "Liked the story, world building and combat. Voice acting was good.\r\nOpen world seemed a little empty in places and I was expecting a bit more variety in the machines.\r\nTraveling on a mount did not feel great so I ended up walking everywhere.\r\nOverall a solid game.",
-                  "truncated": false,
-                  "minutes_at_review": 2264
+                  "recommendationid": "235779271",
+                  "hours_at_review": 47.8,
+                  "minutes_at_review": 2865,
+                  "voted_up": false,
+                  "date": "2026-09-21",
+                  "review_text": "This game is best described as a mediocre Assassins Creed knock off (w/emphasis on mediocre).\r\n\r\nThere are some things that are ok:\r\n    Enemy variety (the machines that is) and ranged weapon combat.\r\n\r\nWhat’s Bad:\r\n    Controls: Both laggy and sloppy (does not do what’s she’s told when she’s told).\r\n        Worse examples, vertical (up / down) traversals through stages and combat near water.\r\n\r\nStory / Dialog: Misandrist slop and they aren’t subtle about it.\r\n\r\nMelee combat:  Barely implemented, pushing you to use the ranged weapons.\r\n\r\nRewards: You are basically going to get EXP and random “loot boxes” that contain garbage like “rocks”.  \r\n    Several activities / missions in this game feel like they were added just to pad the playtime to “trick” people that the game is a good “value”.\r\n\r\nWhat’s missing - A vendor who sells wire in bulk (or anything in bulk but you’re going to be needing the wire).  How about a loot system as opposed to just collecting garbage to use in trading?\r\n\r\nWhat you’ll spend the most time doing in this game – Picking things up off the ground (sadly, this is not an exaggeration).  Secondly, crafting more arrows / ammunition.\r\n",
+                  "truncated": false
                 }
               ]
             }
@@ -439,43 +456,53 @@
           "theme": "performance",
           "claims": [
             {
-              "claim_id": "mid-792e9f",
-              "claim": "Reviewers state that arrows occasionally shoot straight through enemies or miss targets even when crosshairs are centered during slow motion or when enemies are stunned.",
+              "claim_id": "mid-2a522e",
+              "claim": "Reviewers describe visual and graphical performance as stunning, noting beautiful environments, landscapes, and lighting.",
               "citation_verdict": "positive",
               "citation_split": {
-                "positive": 2,
+                "positive": 4,
                 "negative": 0
               },
               "citations": [
                 {
-                  "recommendationid": "230637892",
-                  "hours_at_review": 44.1,
+                  "recommendationid": "242378025",
+                  "hours_at_review": 51.1,
+                  "minutes_at_review": 3066,
                   "voted_up": true,
-                  "date": "2026-07-16",
-                  "review_text": "Combat allows you to go stealth, strat set-ups, or just run in guns ablazing. Story is good, kept me interested and excited for what was to come next. DLC was a bit underwhelming tbh. Overall I had fun with the game but I started feeling major burnout and decided I have no interest in finishing the DLC or chasing other achievements.  My honest thoughts about big open world games like this is sometimes less is more. Felt like there was too much to do and it killed the spark the game had for me early on.\r\n\r\nCombat woes.... I felt that my arrows would shoot through enemies, and this was happening frequently. Even when they were stunned or I was using slow mo, my arrows would straight up miss even though the crosshairs were centered.\r\n\r\nmovement woes.... Climbing and jumping ledges would not always connect. The pole jumps was notoriously the worst. This game was obviously designed for console, which is why i'm not too hell bent on this. But the mount riding experience was absolute ♥♥♥♥♥ on PC. The movement might have been one of the worst for a AAA game i've ever experienced.",
-                  "truncated": false,
-                  "minutes_at_review": 2648
+                  "date": "2026-11-28",
+                  "review_text": "I was so ready to bounce off of Horizon even 10 hours in, which is more generous than I usually am for games to grab me. The opening felt cookie cutter, the side quests were generic and felt like ticking off boxes, the enemies felt just a bit too simple, it all just wasn't coming together and wasn't enjoyable.\n\nThen I left the Sacred Lands, almost got murked by a Thunderhawk outright, was fighting for my life for every inch until finally I made it to the city of Meridian and everything just started to click. I'll try to keep it condensed but on its whole Horizon is a very flawed game but I want to highlight some of the stuff I liked about it\n\n-HZD is fucking beautiful, this thing must have looked gorgeous even on the PS4 and this port delivers on all fronts\n-The combat is probably its best aspect, knocking off armor and components to weaken and damage the machine beasts is great and provides a challenge when you're learning new enemies as well as feeling satisfying as hell  \n-It is rare for a game to feel like as the protagonist, at least early on, am truly weak compared to a game's enemies but for a long time it really felt like that was the case and I think that's great actually. When you finally hit that point where you can effortlessly take out big beasts efficiently and/or without taking any damage feels amazing.\n-And there's so many weapons to choose from, I really came to enjoy the slings for explosive and elemental shots, the ropecaster to immobilize enemies and of course the multitude of bows. \n-I also like having a game that for once makes you have a resource in order to fast travel and especially one that reinforces the core systems of hunting and tracking, maybe even stealth to both craft or buy. Sure, later down the line you can get unlimited fast travel but by that point you've pretty much earned it\n-I'm a big sci-fi nut so I really enjoyed the theming of this post-apocalyptic world having been [spoiler] undone by mankind's own greed and ambition and Z…",
+                  "truncated": true
                 },
                 {
-                  "recommendationid": "231476706",
-                  "hours_at_review": 73.0,
+                  "recommendationid": "240697719",
+                  "hours_at_review": 86.9,
+                  "minutes_at_review": 5214,
                   "voted_up": true,
-                  "date": "2026-07-27",
-                  "review_text": "This game (and series as a whole) definitely has a reputation of being behind the pack compared to other popular open-world RPGs made by other studios like CD PROJEKT RED, Bethesda, or FromSoftware. Most people agree that's it a good game but people don't sing it's praises as much.\r\n\r\nI'll get the strongest aspect of the game out of the way: its gameplay. More than most other non-FromSoftware open-world RPGs, this game relies on the player using tactics other than just running straight into combat. Even at higher levels, you're disincentivized to strike with just your spear or regular arrows, as you'll get two or three shot even at Normal difficulty. Instead, you're expected to rely on stealth or equipment you've crafted beforehand - specialized arrows, bombs, ropes, etc. Each enemy also have specific weaknesses that can be tough to exploit at first, but become a breeze as you get used to the game's satisfying movement and systems. It's a very satisfying game to play overall, one that rewards you for your preparation and thinking. The game looks great and sounds great, too.\r\n\r\nNow, unfortunately, the game's main issue is quite a big one - its story and world. It feels very impersonal, mostly due to how generic the main character, Aloy, is. An RPG lead being bland isn't an uncommon nor bad thing necessarily, but Aloy has just enough of a background in this world and dialogue in this story to be hard to project yourself unto while not having enough of a personality to be fun to follow around. This affects everything else, as well - because you don't identify with the main character, her interactions with NPCs and the world overall feels disconnected. On paper, the world of Horizon should be interesting - a post-apocalyptic world where hostile automatons roam it, and it is interesting sometimes with the robot designs and such. But it's kinda hard to really get into it 'cuz you're interacting with it through Aloy. Story is also overall kinda bland and predictable.\r\n\r\nIt…",
-                  "truncated": true,
-                  "minutes_at_review": 4378
+                  "date": "2026-11-21",
+                  "review_text": "One of the best single player Open World RPG games I have played! Something about HZD just kept me pulling towards the game. The story is really compelling and shows what can be a radical future where AI takes over. I was so connected to Aloy and her journey like I haven't since MC journey in Halo. \r\n\r\nThe graphics are absolutely breathtaking for a game that was made almost a decade ago. The world looks incredible. I have taken over 500 screenshots of the game. There are times where I went astray and climbed a hill or a mountain just to take in the view. I have been gaming for a while and no other game has compelled me to do so. The facial expressions and voice over is top notch. \r\n\r\nThe combat is quite interesting, to use specific arrows for specific beasts and the satisfaction to bring giant beasts down is unexplainable. This is among the top single player games that I have played and i cant wait to play the next installment. \r\n\r\nIn the end I can say that I usually don't have the patience to sit through long hours of such games. Trust me, It has almost never happened that an RPG game was able to keep me interested for so long. I have tried Witcher 3 almost thrice, but got bored of it eventually, even after using trainers. But HZD is the only game of this type that made me didn't want to downloadd any trainer at all and just play and enjoy the experience. That is the highest complement I can give it!",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "238272103",
+                  "hours_at_review": 73.2,
+                  "minutes_at_review": 4389,
+                  "voted_up": true,
+                  "date": "2026-10-22",
+                  "review_text": "This game delivers an impressive third person action experience set in a post apocalyptic wilderness. Players control a skilled hunter exploring a world dominated by mechanical beasts. Uncovering the central mystery behind humanity's downfall provides strong narrative drive. Exploration reveals vibrant biomes ranging from snowy mountains to lush overgrown ruins. Environmental storytelling adds rich detail across all major regions.\n\nCombat mechanics emphasize tactical precision and resourcefulness during confrontations. Target component targeting allows players to strip armor and weapons from large threats. Traps, tripwires, and specialized bows offer varied approaches to encounters. Stealth mechanics allow strategic setup before initiating combat against hostile units. Resource collection rewards careful planning during prolonged engagements.\n\nVisual presentation stands out with high quality textures and lighting effects. Fluid animations bring mechanical creatures and natural wildlife to life. Audio design features distinct acoustic cues for threat detection and environmental ambience. Detailed character models enhance narrative scenes across all main missions. Performance remains stable across demanding open world sequences.\n\nCharacter progression features detailed skill trees catering to multiple playstyles. Upgrades enhance stealth efficiency, combat power, and resource harvesting capabilities. Crafting expanded pouches permits carrying larger ammunition reserves into battle. Gear modifications grant specific elemental resistances and damage bonuses. Equipment trading allows custom adjustments prior to venturing into dangerous territory.\n\nPackage content includes the expansion area featuring harsher climate challenges and dangerous encounters. Side quests provide meaningful background lore regarding local tribal cultures. Activity types include hunting grounds, corrupt zones, and ancient ruin exploration. Difficulty settings accommodate various skill levels seek…",
+                  "truncated": true
                 }
               ]
             }
           ]
         }
       ],
+      "single_points": [],
       "sourcing": {
         "level": "baseline",
         "triggers": [],
-        "cited_reviews": 8,
-        "cited_recommend": 7,
-        "divergence_p": 0.577,
+        "cited_reviews": 13,
+        "cited_recommend": 8,
+        "divergence_p": 0.0159,
         "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
       }
     },
@@ -483,250 +510,79 @@
       "bucket": "veteran",
       "label": "100h+",
       "hours_range": "over 100 hours",
-      "pool_n": 202,
-      "pct_positive": 95.0,
+      "pool_n": 195,
+      "pct_positive": 95.4,
       "muted": false,
       "n_note": null,
-      "summary": "Veterans note tedious upgrade grinds and quest tracking quirks despite smooth overall performance.",
+      "summary": "Long-term players point out minor tracking annoyances in tutorial quests.",
       "themes": [
-        {
-          "theme": "performance",
-          "claims": [
-            {
-              "claim_id": "vet-63d9d3",
-              "claim": "Reviewers report that the PC port runs well out of the box on Linux without needing Proton.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 2,
-                "negative": 0
-              },
-              "citations": [
-                {
-                  "recommendationid": "230808845",
-                  "hours_at_review": 101.7,
-                  "voted_up": true,
-                  "date": "2026-07-19",
-                  "review_text": "Just fired this back up again on CachyOS, coming from a long time Windows guy. It runs great, no proton, out of the box everything just works, and works really well.",
-                  "truncated": false,
-                  "minutes_at_review": 6104
-                },
-                {
-                  "recommendationid": "229597152",
-                  "hours_at_review": 926.8,
-                  "voted_up": true,
-                  "date": "2026-07-04",
-                  "review_text": "[h2]Horizon Zero Dawn – Complete Edition[/h2]\n\n[b]Keywords:[/b] Single Player • Open World • Action RPG • Exploration • Sci-Fi • Post-Apocalyptic • Combat • Story Driven • Hunting • Speedrun Community\n\n[b]Overview[/b]\n\n✔ Massive, beautifully designed open world\n✔ Unique machine-hunting combat system\n✔ Strong main story with engaging world mystery\n✔ Complete Edition includes full expansion content\n\n[b]What’s Good[/b]\n\n✔ Extremely satisfying combat focused on weak points and strategy\n✔ Incredible world design with varied and memorable regions\n✔ Great progression system with skills, gear, and upgrades\n✔ Strong replay value thanks to builds and challenge runs\n✔ Excellent speedrun community with active strategies and optimized routes\n\n[b]Exploration[/b]\n\n✔ Diverse environments from forests to deserts to ancient ruins\n✔ Hidden lore and collectibles that reward curiosity\n✔ Side quests that expand the world meaningfully\n\n[b]Game play Feel[/b]\n\nCombat is tactical and rewarding, especially when mastering different weapon types against machines. Exploration constantly feels worthwhile, and progression keeps the experience fresh from start to finish.\n\n[b]Final Verdict[/b]\n\nIf you enjoy open-world RPGs with deep combat systems, strong exploration, and a very active speedrun community, Horizon Zero Dawn – Complete Edition is an outstanding experience.\n\n[b]10/10 – A visually stunning and highly replayable open-world masterpiece with a great community.[/b]\n\n[b]Reviewer's PC Specs:[/b]\nLinux: Arch with Hyprland\nCPU: AMD Ryzen 5 3600X 6-Core Processor\nGPU: AMD Radeon RX 5700 XT\nVRAM: 8 GB\nRAM: 31 GB",
-                  "truncated": false,
-                  "minutes_at_review": 55606
-                }
-              ]
-            },
-            {
-              "claim_id": "vet-ee8325",
-              "claim": "Reviewers note that the game runs well out of the box with stable performance on Linux systems through proton or native setups.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 2,
-                "negative": 0
-              },
-              "citations": [
-                {
-                  "recommendationid": "230808845",
-                  "hours_at_review": 101.7,
-                  "voted_up": true,
-                  "date": "2026-07-19",
-                  "review_text": "Just fired this back up again on CachyOS, coming from a long time Windows guy. It runs great, no proton, out of the box everything just works, and works really well.",
-                  "truncated": false,
-                  "minutes_at_review": 6104
-                },
-                {
-                  "recommendationid": "229597152",
-                  "hours_at_review": 926.8,
-                  "voted_up": true,
-                  "date": "2026-07-04",
-                  "review_text": "[h2]Horizon Zero Dawn – Complete Edition[/h2]\n\n[b]Keywords:[/b] Single Player • Open World • Action RPG • Exploration • Sci-Fi • Post-Apocalyptic • Combat • Story Driven • Hunting • Speedrun Community\n\n[b]Overview[/b]\n\n✔ Massive, beautifully designed open world\n✔ Unique machine-hunting combat system\n✔ Strong main story with engaging world mystery\n✔ Complete Edition includes full expansion content\n\n[b]What’s Good[/b]\n\n✔ Extremely satisfying combat focused on weak points and strategy\n✔ Incredible world design with varied and memorable regions\n✔ Great progression system with skills, gear, and upgrades\n✔ Strong replay value thanks to builds and challenge runs\n✔ Excellent speedrun community with active strategies and optimized routes\n\n[b]Exploration[/b]\n\n✔ Diverse environments from forests to deserts to ancient ruins\n✔ Hidden lore and collectibles that reward curiosity\n✔ Side quests that expand the world meaningfully\n\n[b]Game play Feel[/b]\n\nCombat is tactical and rewarding, especially when mastering different weapon types against machines. Exploration constantly feels worthwhile, and progression keeps the experience fresh from start to finish.\n\n[b]Final Verdict[/b]\n\nIf you enjoy open-world RPGs with deep combat systems, strong exploration, and a very active speedrun community, Horizon Zero Dawn – Complete Edition is an outstanding experience.\n\n[b]10/10 – A visually stunning and highly replayable open-world masterpiece with a great community.[/b]\n\n[b]Reviewer's PC Specs:[/b]\nLinux: Arch with Hyprland\nCPU: AMD Ryzen 5 3600X 6-Core Processor\nGPU: AMD Radeon RX 5700 XT\nVRAM: 8 GB\nRAM: 31 GB",
-                  "truncated": false,
-                  "minutes_at_review": 55606
-                }
-              ]
-            }
-          ]
-        },
         {
           "theme": "difficulty",
           "claims": [
             {
-              "claim_id": "vet-2ebafc",
-              "claim": "Reviewers report that tutorial quests must be manually activated to track progress.",
+              "claim_id": "vet-e6a42c",
+              "claim": "Tutorial quests require manual activation in the log in order to track progress.",
               "citation_verdict": "positive",
               "citation_split": {
                 "positive": 2,
-                "negative": 0
+                "negative": 1
               },
               "citations": [
                 {
                   "recommendationid": "224729142",
                   "hours_at_review": 115.9,
+                  "minutes_at_review": 6956,
                   "voted_up": true,
                   "date": "2026-05-04",
                   "review_text": "Note: This version is delisted; you will need the Remastered version.\n\n[h2]Getting Started[/h2]\n\nThis game is a slow burn that took me three years and several attempts before it clicked. Master the systems early: if you just fire arrows at robo-dinosaurs they will kill you. The game wants you to use its toolkit. So do all the tutorials.\n\nNote: You must manually activate tutorial quests for them to track progress. A poor design decision.\n\n[h2]Story & Design [/h2]\n\nThe core sci-fi narrative is solid, featuring an affecting performance and animation for young Aloy. \n\nWhile the main arc builds real stakes, it culminates in a lackluster final confrontation. The world is also cluttered with \"busy-work\" fetch quests and errands for people I didn't care about, offering mostly worthless rewards. Sadly, they are required for 100% achievements.\n\nVisually, the world is incredible and vast, and the combat is addictive. The audio deserves every award it received. \n\nHowever, interiors are a disappointment, reusing drab, samey textures. Cutscene quality is variable.\n\nThe Remastered version addresses some of these issues.\n\n[h2]Performance[/h2]\n\nThis is a stellar PC port with only one crash in 110 hours. The Decima engine (also used by Death Stranding) renders vast distances with minimal pop-in even on moderate hardware. The lighting is superb, although weather and time-of-day transitions are often too abrupt.\n\n[h2]Ideology, Feminism, Poison[/h2]\n\nThe game is a deeply sexist, toxic feminist power fantasy wrapped in \"strong woman\" marketing.\n\nDespite depicting a matriarchal society where men are the primary defenders, the game regularly reminds us that women have it harder. Aloy feels less like a tribal outcast and more like a 21st-century asexual progressive in a man's role.\n\nThe game's core premise is that women create, nurture and heal while men destroy. \n\nWomen are portrayed as reliable and earnest,  their only \"flaws\" being stubbornness or over-zealousness. Meanwhile, men are fre…",
-                  "truncated": true,
-                  "minutes_at_review": 6956
+                  "truncated": true
                 },
                 {
                   "recommendationid": "224684240",
                   "hours_at_review": 130.0,
+                  "minutes_at_review": 7798,
                   "voted_up": true,
                   "date": "2026-05-03",
                   "review_text": "Thoroughly enjoyed the Complete Edition even when Remastered was just getting released.  Not sure why they're selling remastered editions only 7.5 years after the original!  Fight me but; as someone who played the OG DOOM + Half-Life, the original graphics are both great and easier on a graphics card I plan to keep for 10 years.  Either way, this game does a fantastic job of stealth into brute force while still having more strategy than reflex skill.\r\n\r\nAnyway, on to negligible spoiler tips for completionists:\r\nI played on Normal, supposedly you can lower it mid-game.  No urgency for any quests (despite them being like \"tomorrow night\" constantly).  Mild fall damage.\r\nGet Silent Strike and Lure skills ASAP.  Use it to lure the early enemies to tall grass where you get a free kill for shards.  Until I did this, I couldn't keep up making arrows fast enough!\r\nPulling back on your shot increases accuracy, not damage; quick fire when close.\r\nYou can upgrade your own capacity from the same menu as your inventory/quests/etc.  Just grind it all out from the starting areas!  On that note, do aim to carry around 1,000 ridgewood at all times (you can buy it cheap too), until you have finished upgrading storage capacity for all of the DLC weapons (then go down to 500 maximum).  Beyond that I think 5 stacks of anything (a full row) is usually enough (less for flowers, I swapped outfits more than used potions), leaving space for your loot.\r\nTutorial quests have to be active to progress, but can give a ton of experience if you can stand the tedium.  Of course, if you're hitting every quest, you'll max out at level 60 after finishing the DLC, before the Deep Secrets of the Earth quest.\r\n\r\nYou *do* need hunter's trials gold medals to get all of the achievements (and separately Ikrie's thing).  The difficulty is frankly inconsistent; there's usually a youtube video with something that will work for you (except the shell-crab thing was patched out, though still doable).  Upgrade the D…",
-                  "truncated": true,
-                  "minutes_at_review": 7798
-                }
-              ]
-            },
-            {
-              "claim_id": "vet-98f599",
-              "claim": "Reviewers describe specific tutorial quests glitching and failing to advance despite performing the required actions.",
-              "citation_verdict": "mixed",
-              "citation_split": {
-                "positive": 1,
-                "negative": 1
-              },
-              "citations": [
-                {
-                  "recommendationid": "227058762",
-                  "hours_at_review": 114.0,
-                  "voted_up": false,
-                  "date": "2026-06-03",
-                  "review_text": "This game had massive potential, with excellent stealth, but it was frankly ruined for me by the scripted fail, infinite enemies nonsense of the “Revenge of the Nora” mission, in which you are automatically detected, no matter what, no matter how perfectly stealthy you were, after killing a certain number of enemies.\n\nFrankly, being detected when I wasn't detected, ruins my immersion. I wouldn't recommend this game to anyone.\n\nAdditionally, the amount of unnatural, irrational roadblocks to platform climbing in Frozen Wilds is also immersion-breaking, and, frankly, stupidly unnecessary. It's really just there to make you walk the long way around, because it'll tell you that you 'cannot enter this location.'\n\nWhat is really means is 'we want you to walk 3,500 metres more than you have to because we hate you for being smart enough to figure out how to climb the wall instead.' It breaks my immersion for being on playing a protagonist who lived her whole life in the mountains.\n\nMore than that, the Frozen Wilds has tons of things THAT YOU ARE SUPPOSED TO CLIMB. So they're punishing you for being smart enough to climb without those things, in a lot of locations, but just having Sue Storm sit there blocking you pointlessly.\n\nAlso, certain tutorial quests can glitch and not advance despite performing the action instructed and with the weapon it is a tutorial for. The initial Rattler is a good example of this, but there are others, and it can be really annoying.",
-                  "truncated": false,
-                  "minutes_at_review": 6843
-                },
-                {
-                  "recommendationid": "224729142",
-                  "hours_at_review": 115.9,
-                  "voted_up": true,
-                  "date": "2026-05-04",
-                  "review_text": "Note: This version is delisted; you will need the Remastered version.\n\n[h2]Getting Started[/h2]\n\nThis game is a slow burn that took me three years and several attempts before it clicked. Master the systems early: if you just fire arrows at robo-dinosaurs they will kill you. The game wants you to use its toolkit. So do all the tutorials.\n\nNote: You must manually activate tutorial quests for them to track progress. A poor design decision.\n\n[h2]Story & Design [/h2]\n\nThe core sci-fi narrative is solid, featuring an affecting performance and animation for young Aloy. \n\nWhile the main arc builds real stakes, it culminates in a lackluster final confrontation. The world is also cluttered with \"busy-work\" fetch quests and errands for people I didn't care about, offering mostly worthless rewards. Sadly, they are required for 100% achievements.\n\nVisually, the world is incredible and vast, and the combat is addictive. The audio deserves every award it received. \n\nHowever, interiors are a disappointment, reusing drab, samey textures. Cutscene quality is variable.\n\nThe Remastered version addresses some of these issues.\n\n[h2]Performance[/h2]\n\nThis is a stellar PC port with only one crash in 110 hours. The Decima engine (also used by Death Stranding) renders vast distances with minimal pop-in even on moderate hardware. The lighting is superb, although weather and time-of-day transitions are often too abrupt.\n\n[h2]Ideology, Feminism, Poison[/h2]\n\nThe game is a deeply sexist, toxic feminist power fantasy wrapped in \"strong woman\" marketing.\n\nDespite depicting a matriarchal society where men are the primary defenders, the game regularly reminds us that women have it harder. Aloy feels less like a tribal outcast and more like a 21st-century asexual progressive in a man's role.\n\nThe game's core premise is that women create, nurture and heal while men destroy. \n\nWomen are portrayed as reliable and earnest,  their only \"flaws\" being stubbornness or over-zealousness. Meanwhile, men are fre…",
-                  "truncated": true,
-                  "minutes_at_review": 6956
-                }
-              ]
-            },
-            {
-              "claim_id": "vet-30f1c0",
-              "claim": "Reviewers state that hunting small animals to upgrade inventory pouches involves a tedious grind due to low drop rates.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 2,
-                "negative": 0
-              },
-              "citations": [
-                {
-                  "recommendationid": "216877812",
-                  "hours_at_review": 109.1,
-                  "voted_up": true,
-                  "date": "2026-01-26",
-                  "review_text": "It's a really enjoyable game and definitely worth playing!\r\nThe combat system is excellent and offers a variety of ways to destroy the machines.\r\n\r\nThere are some minor issues with the game:\r\n- The side quests are repetitive.\r\n- Hunting small animals to upgrade your pouches can be tedious. Some materials have a ridiculously low drop rate.\r\n\r\nDon't get me wrong. These issues are not decisive. Horizon is generally a very fun game, and I enjoyed completing all the side content.",
-                  "truncated": false,
-                  "minutes_at_review": 6547
-                },
-                {
-                  "recommendationid": "224684240",
-                  "hours_at_review": 130.0,
-                  "voted_up": true,
-                  "date": "2026-05-03",
-                  "review_text": "Thoroughly enjoyed the Complete Edition even when Remastered was just getting released.  Not sure why they're selling remastered editions only 7.5 years after the original!  Fight me but; as someone who played the OG DOOM + Half-Life, the original graphics are both great and easier on a graphics card I plan to keep for 10 years.  Either way, this game does a fantastic job of stealth into brute force while still having more strategy than reflex skill.\r\n\r\nAnyway, on to negligible spoiler tips for completionists:\r\nI played on Normal, supposedly you can lower it mid-game.  No urgency for any quests (despite them being like \"tomorrow night\" constantly).  Mild fall damage.\r\nGet Silent Strike and Lure skills ASAP.  Use it to lure the early enemies to tall grass where you get a free kill for shards.  Until I did this, I couldn't keep up making arrows fast enough!\r\nPulling back on your shot increases accuracy, not damage; quick fire when close.\r\nYou can upgrade your own capacity from the same menu as your inventory/quests/etc.  Just grind it all out from the starting areas!  On that note, do aim to carry around 1,000 ridgewood at all times (you can buy it cheap too), until you have finished upgrading storage capacity for all of the DLC weapons (then go down to 500 maximum).  Beyond that I think 5 stacks of anything (a full row) is usually enough (less for flowers, I swapped outfits more than used potions), leaving space for your loot.\r\nTutorial quests have to be active to progress, but can give a ton of experience if you can stand the tedium.  Of course, if you're hitting every quest, you'll max out at level 60 after finishing the DLC, before the Deep Secrets of the Earth quest.\r\n\r\nYou *do* need hunter's trials gold medals to get all of the achievements (and separately Ikrie's thing).  The difficulty is frankly inconsistent; there's usually a youtube video with something that will work for you (except the shell-crab thing was patched out, though still doable).  Upgrade the D…",
-                  "truncated": true,
-                  "minutes_at_review": 7798
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "theme": "content",
-          "claims": [
-            {
-              "claim_id": "vet-4c3493",
-              "claim": "Reviewers note that side quests feature repetitive content and reuse animation templates.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 2,
-                "negative": 0
-              },
-              "citations": [
-                {
-                  "recommendationid": "216877812",
-                  "hours_at_review": 109.1,
-                  "voted_up": true,
-                  "date": "2026-01-26",
-                  "review_text": "It's a really enjoyable game and definitely worth playing!\r\nThe combat system is excellent and offers a variety of ways to destroy the machines.\r\n\r\nThere are some minor issues with the game:\r\n- The side quests are repetitive.\r\n- Hunting small animals to upgrade your pouches can be tedious. Some materials have a ridiculously low drop rate.\r\n\r\nDon't get me wrong. These issues are not decisive. Horizon is generally a very fun game, and I enjoyed completing all the side content.",
-                  "truncated": false,
-                  "minutes_at_review": 6547
-                },
-                {
-                  "recommendationid": "217173729",
-                  "hours_at_review": 113.8,
-                  "voted_up": true,
-                  "date": "2026-01-30",
-                  "review_text": "With the DLC Frozen Wilds you have truly fun filled experience. I do agree with many others that once you completed Frozen wilds the world becomes bit spars. You do hit a level 60 cap, with only the one main encouragement is completing main or hunters quests to complete the addtional 12 skill points needed to max skill tree. I agree that the main story line is good, the dlc a little better, it is the side quests that feels bit repeated since many of the animations is reused from a template which is a cost saving approach. Overall the hunter challenges were the best since they teach you the weaknesses of each machine. The visuals are stunning.",
-                  "truncated": false,
-                  "minutes_at_review": 6825
-                }
-              ]
-            },
-            {
-              "claim_id": "vet-59e17d",
-              "claim": "Reviewers describe specific traversal limitations where invisible walls or blocked climbing paths prevent scaling certain cliffs and structures in the world and the Frozen Wilds expansion.",
-              "citation_verdict": "mixed",
-              "citation_split": {
-                "positive": 1,
-                "negative": 1
-              },
-              "citations": [
-                {
-                  "recommendationid": "227058762",
-                  "hours_at_review": 114.0,
-                  "voted_up": false,
-                  "date": "2026-06-03",
-                  "review_text": "This game had massive potential, with excellent stealth, but it was frankly ruined for me by the scripted fail, infinite enemies nonsense of the “Revenge of the Nora” mission, in which you are automatically detected, no matter what, no matter how perfectly stealthy you were, after killing a certain number of enemies.\n\nFrankly, being detected when I wasn't detected, ruins my immersion. I wouldn't recommend this game to anyone.\n\nAdditionally, the amount of unnatural, irrational roadblocks to platform climbing in Frozen Wilds is also immersion-breaking, and, frankly, stupidly unnecessary. It's really just there to make you walk the long way around, because it'll tell you that you 'cannot enter this location.'\n\nWhat is really means is 'we want you to walk 3,500 metres more than you have to because we hate you for being smart enough to figure out how to climb the wall instead.' It breaks my immersion for being on playing a protagonist who lived her whole life in the mountains.\n\nMore than that, the Frozen Wilds has tons of things THAT YOU ARE SUPPOSED TO CLIMB. So they're punishing you for being smart enough to climb without those things, in a lot of locations, but just having Sue Storm sit there blocking you pointlessly.\n\nAlso, certain tutorial quests can glitch and not advance despite performing the action instructed and with the weapon it is a tutorial for. The initial Rattler is a good example of this, but there are others, and it can be really annoying.",
-                  "truncated": false,
-                  "minutes_at_review": 6843
-                },
-                {
-                  "recommendationid": "218008235",
-                  "hours_at_review": 344.9,
-                  "voted_up": true,
-                  "date": "2026-02-10",
-                  "review_text": "Very fun game with an interesting story that keeps me wanting to find out more. The map is huge so there's lots to do. Trying to find the one place where you can actually climb certain structures or landscape features can be a bit tedious. They are marked, but sometimes difficult to spot.",
-                  "truncated": false,
-                  "minutes_at_review": 20696
+                  "truncated": true
                 }
               ]
             }
           ]
         }
       ],
+      "single_points": [
+        {
+          "point_id": "one-be2fb25e",
+          "text": "One reviewer says the game crashes a lot when you try to load or fast travel.",
+          "theme": "performance",
+          "citation": {
+            "recommendationid": "220616291",
+            "hours_at_review": 118.6,
+            "minutes_at_review": 7114,
+            "voted_up": false,
+            "date": "2026-03-14",
+            "review_text": "Great game, but crashes a lot when you try to load or fast travel. This appears to be a common issue with this game.",
+            "truncated": false
+          }
+        }
+      ],
       "sourcing": {
-        "level": "baseline",
-        "triggers": [],
-        "cited_reviews": 8,
-        "cited_recommend": 7,
-        "divergence_p": 0.337,
+        "level": "escalated",
+        "triggers": [
+          "thin"
+        ],
+        "cited_reviews": 2,
+        "cited_recommend": 2,
+        "divergence_p": 1.0,
         "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
       }
     }
   ],
   "footer": {
-    "pool_n": 1201,
-    "steam_total_reviews": 65956,
+    "pool_n": 1200,
+    "steam_total_reviews": 66137,
     "cohort_count": 3,
     "basis": "pre-quota pool swept at ingestion (a sample of Steam, not a census)"
-  },
-  "art": {
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151640/header.jpg?t=1776465788",
-    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151640/capsule_231x87.jpg?t=1776465788",
-    "grid": "https://cdn2.steamgriddb.com/grid/eb607421d94ea054d3cf191ae493867a.png"
   }
 }
