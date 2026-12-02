@@ -102,9 +102,16 @@ checked either. (1) `one-reviewer-points.contract.test.tsx` lists 379720 (DOOM 2
 verdict without one-reviewer points; its night-4 refresh has 7. Red since 920d460.
 (2) `citation-hours.contract.test.tsx` reads Arma 3 (107410) for citation 230637493, the
 118-minute example behind invariant 1's amendment; night 7's refresh no longer cites it.
-Red since 34d46d2. Not fixed. Proposed: drop 379720 from that test's list (the other five
-are seeds, which a refresh skips), and copy the Arma 3 citation from `34d46d2^` into a
-committed test fixture, so the example invariant 1 cites can no longer be refreshed away.
+Red since 34d46d2.
+> **Fixed 2026-12-01 (owner: "fix both tests")**: 379720 is off the no-points list, which
+> now holds the five seeds only (a refresh skips them). `citation-hours.contract.test.tsx`
+> reads `site/lib/__tests__/fixtures/107410-arma3-2026-08.json`, the 2026-08-12 Arma 3
+> page copied byte-for-byte from `34d46d2^`. That covers every check in the file, not only
+> the example. Local: `npm test` 235/235 (236 less the DOOM case), `tsc --noEmit` clean,
+> `npm run build` exit 0. Mutations: `evals/mutate-site-contract-fixtures-2026-12-01.txt`,
+> 5/5; sf03 points the test back at the live page and goes red. Other site contract tests
+> read live refreshable verdicts too (`as-of-date`, `verdict-render`, …); they pass today,
+> but a refresh can break any of them the same way. Not audited.
 
 2026-11-25 | **Night 6's failures are proven: Gemini 503 "high demand", all 8** |
 `evals/batch-2026-11-25.txt` from line 42, the records' `stderr` | It is the first

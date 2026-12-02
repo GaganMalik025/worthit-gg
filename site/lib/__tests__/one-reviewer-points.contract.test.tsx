@@ -32,7 +32,11 @@ import { loadVerdictProxied, loadVerdictStatic, normalizeVerdict, type Verdict }
 
 const REPO = path.resolve(__dirname, "../..");
 const APPID = 233860; // Kenshi - committed seed, real pipeline output
-const FIXTURES = [233860, 1091500, 379720, 413150, 553850, 1190460];
+// The five committed seeds only. A catalog refresh skips them (run_batch.py
+// SEED_APPIDS), so none can gain one-reviewer points under this test. DOOM 2016
+// (379720) used to be listed; its 2026-11-21 refresh gave it 7 points, and site CI
+// was red from that push on (BACKLOG 2026-12-01).
+const FIXTURES = [233860, 1091500, 413150, 553850, 1190460];
 const readRepoFile = (p: string) => readFile(path.join(REPO, p), "utf-8");
 const render = (v: Verdict) => renderToStaticMarkup(<VerdictPage verdict={v} />);
 

@@ -1,0 +1,14 @@
+mutate_site_contract_fixtures_2026-12-01.py --run
+
+  sf01  PASS             CONTROL: the two files green, unmutated
+  sf02  CAUGHT+NAMED     citationHours loses the upper-bound clamp (118 min shows 2.0)
+  sf03  CAUGHT+NAMED     the test reads the live Arma 3 page again, not the fixture
+  sf04  CAUGHT+NAMED     DOOM 2016 (379720) back on the no-points list
+  sf05  CAUGHT+NAMED     the one-reviewer section renders with no points
+
+restored byte-identical:
+  site/components/VerdictPage.tsx                         True (f42e5f1b7199)
+  site/lib/__tests__/citation-hours.contract.test.tsx     True (5b674a6b92b2)
+  site/lib/__tests__/one-reviewer-points.contract.test.tsx True (207960d92312)
+  site/lib/verdict.ts                                     True (128df86c39a8)
+5/5 as expected

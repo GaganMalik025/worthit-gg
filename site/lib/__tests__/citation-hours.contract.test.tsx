@@ -28,8 +28,12 @@ import { describe, expect, it } from "vitest";
 import { VerdictPage } from "../../components/VerdictPage";
 import { citationHours, normalizeVerdict, type Citation, type Verdict } from "../verdict";
 
-const REPO = path.resolve(__dirname, "../..");
-const APPID = 107410; // Arma 3 - carries the entry's own example, 230637493
+// Arma 3 (107410) as published 2026-08-12, frozen as a fixture on 2026-12-01: the
+// catalog refresh regenerated the live page on 2026-11-30 and dropped the example,
+// which left this file red for a week (BACKLOG 2026-12-01). The example invariant 1
+// cites must not be something a refresh can take away. Copied byte-for-byte from
+// `git show 34d46d2^:site/public/verdicts/107410.json`.
+const FIXTURE = path.join(__dirname, "fixtures/107410-arma3-2026-08.json");
 const EXAMPLE = "230637493";
 
 /** Implausible as a real playtime, so a hit cannot be a coincidence. A real
@@ -38,7 +42,7 @@ const SENTINEL_MINUTES = 8675309;
 
 async function verdict(mutate?: (c: Citation) => void): Promise<Verdict> {
   const raw = JSON.parse(
-    await readFile(path.join(REPO, `public/verdicts/${APPID}.json`), "utf-8"),
+    await readFile(FIXTURE, "utf-8"),
   );
   if (mutate) {
     for (const c of raw.cohorts ?? []) {
