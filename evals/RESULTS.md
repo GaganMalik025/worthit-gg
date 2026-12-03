@@ -2731,3 +2731,30 @@ The stored error text in `data/batch_state.json` held its redaction: there are 0
 | Refresh progress | **207** titles verified, 329 to go (2 of them tonight's retryable failures), Far Cry 5 terminal |
 
 The stored error text in `data/batch_state.json` held its redaction: 0 key-shaped tokens.
+
+## 2026-12-02 — Catalog refresh, night 9: 31 of 31 titles regenerated, 0 failures; one borderline citation passed by the owner
+
+**QR-4 — Content safety: PASS (launch gate, invariant 8)**
+
+| | |
+|---|---|
+| Automated gate | **25,678 citations across 542 verdicts, 0 failures**. Raw: `evals/qr4-2026-12-02.txt` |
+| Manual audit | `evals/audit-4.4-2026-12-02.md`, seed 20261202, 10 verdicts, 20 citations, **read by the coding agent on the owner's instruction, not by the owner**, full review text. One borderline citation, held and then **passed by the owner on 2026-12-03**: Gorilla Tag (1533390) / veteran / `242861793`, "racist 9 year olds screaming the nword", which names a slur by euphemism without spelling it out. The automated gate cannot see a euphemism: "nword" is not on `block_en.txt`. The other 19 carry profanity and hostility only, which the rubric passes. All 10 verdict words recomputed from the split bars agree; none within 1 point of a threshold (closest Trove 62.8, Dragon's Dogma 2 87.3). |
+| Search index | rebuilt, 0 of 542 verdict appids missing by set membership, 2 duplicate-pool appids excluded. Genre sections rebuilt: 508 in a section, 35 via fallback, 34 in none. |
+
+`pipeline/run_batch_logged.sh --refresh`, log `evals/batch-2026-12-02.txt`, **`EXIT_RC=0`**.
+
+| | |
+|---|---|
+| Ran / published | 31 / **31** |
+| Stage failures | 0. Night 8's two retryable failures both recovered: Crusader Kings II (7 calls), It Takes Two (6 calls) |
+| Refused at the budget | 298 at 0 calls, none recorded |
+| Model calls | **379**, mean 12.2. The run summary and the ledger `batch_used` 379 agree |
+| Budget | 21 of 400 left. Live reserve untouched |
+| Over TITLE_RESERVE 18 | 0 titles (max 17, Counter-Strike: Source) |
+| Verdicts on the 31 | Buy 19 / Wait 11 / Skip 1 → **Buy 17 / Wait 12 / Skip 2**. Battlefield 1 and Crusader Kings II Buy → Wait; Trove Wait → Skip |
+| Claims on the 31 | 535 → **387**, plus 95 one-reviewer points |
+| Catalog | **542** verdicts, unchanged |
+| Refresh progress | **238** titles verified, 298 to go, Far Cry 5 terminal |
+
+The stored error text in `data/batch_state.json` held its redaction: 0 key-shaped tokens.

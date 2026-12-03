@@ -1,7 +1,8 @@
 {
   "appid": "268500",
   "game_name": "XCOM® 2",
-  "generated_at": "2026-08-14T08:10:41Z",
+  "generated_at": "2026-12-02T02:57:21Z",
+  "claims_verified": true,
   "art": {
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/268500/header.jpg?t=1772813016",
     "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/268500/capsule_231x87.jpg?t=1772813016",
@@ -11,143 +12,153 @@
     "extraction": "gemini-3.5-flash-lite",
     "synthesis": "gemini-3.5-flash-lite"
   },
+  "cost": {
+    "model_calls": 12,
+    "basis": "gemini requests charged to this appid on this quota day, on the machine that generated it. equals this run's cost on a fresh CI runner; a same-day regeneration on a dev machine accumulates. pipeline diagnostic - never rendered."
+  },
   "verdict": {
     "word": "Wait",
-    "tagline": "Tactical brilliance wrapped in brutal odds and technical friction.",
+    "tagline": "Brilliant tactical depth trapped behind punishing difficulty and technical crashes.",
     "for_you_if": [
-      "you relish punishing turn-based strategy",
-      "you accept heavy reliance on random chance"
+      "you love deep turn-based tactical combat",
+      "you enjoy mastering punishing survival mechanics"
     ],
     "not_for_you_if": [
-      "you cannot tolerate corrupted save files and crashes",
-      "you despise strict mission turn timers",
-      "you want a gentle learning curve"
+      "you are sensitive to frequent game crashes",
+      "you dislike stressful mission timers",
+      "you want a gentle early learning curve"
     ]
   },
   "split_bar": [
     {
       "bucket": "refund_window",
       "label": "<2h refund window",
-      "pool_n": 18,
-      "pct_positive": 22.2,
+      "pool_n": 17,
+      "pct_positive": 11.8,
       "muted": true
     },
     {
       "bucket": "early",
       "label": "2-20h",
-      "pool_n": 248,
-      "pct_positive": 72.2,
+      "pool_n": 259,
+      "pct_positive": 69.5,
       "muted": false
     },
     {
       "bucket": "mid",
       "label": "20-100h",
-      "pool_n": 473,
-      "pct_positive": 87.9,
+      "pool_n": 472,
+      "pct_positive": 89.2,
       "muted": false
     },
     {
       "bucket": "veteran",
       "label": "100h+",
-      "pool_n": 463,
-      "pct_positive": 93.7,
+      "pool_n": 452,
+      "pct_positive": 95.1,
       "muted": false
     }
   ],
-  "distortion_flags": [],
+  "distortion_flags": [
+    {
+      "flag_id": "cohort_divergence",
+      "type": "segmentation",
+      "direction": null,
+      "shape": "monotonic_increase",
+      "sentence": "Player sentiment grows increasingly positive as playtime increases from the early hours through the veteran stage.",
+      "evidence": {
+        "sequence": [
+          {
+            "cohort": "early",
+            "label": "2-20 hours",
+            "pct_positive": 69.5,
+            "pool_n": 259
+          },
+          {
+            "cohort": "mid",
+            "label": "20-100 hours",
+            "pct_positive": 89.2,
+            "pool_n": 472
+          },
+          {
+            "cohort": "veteran",
+            "label": "over 100 hours",
+            "pct_positive": 95.1,
+            "pool_n": 452
+          }
+        ],
+        "shape": "monotonic_increase",
+        "low_cohort": "early",
+        "low_cohort_label": "2-20 hours",
+        "low_pct_positive": 69.5,
+        "low_pool_n": 259,
+        "high_cohort": "veteran",
+        "high_cohort_label": "over 100 hours",
+        "high_pct_positive": 95.1,
+        "high_pool_n": 452,
+        "gap_pts": 25.6
+      }
+    }
+  ],
   "cohorts": [
     {
       "bucket": "refund_window",
       "label": "<2h refund window",
       "hours_range": "under 2 hours",
-      "pool_n": 18,
-      "pct_positive": 22.2,
+      "pool_n": 17,
+      "pct_positive": 11.8,
       "muted": true,
-      "n_note": "n=14 - too few reviews to call",
+      "n_note": "n=13 - too few reviews to call",
       "summary": null,
-      "themes": []
+      "themes": [],
+      "single_points": [],
+      "sourcing": null
     },
     {
       "bucket": "early",
       "label": "2-20h",
       "hours_range": "2-20 hours",
-      "pool_n": 248,
-      "pct_positive": 72.2,
+      "pool_n": 259,
+      "pct_positive": 69.5,
       "muted": false,
       "n_note": null,
-      "summary": "Early tactical encounters test resolve as permanent loss strikes unpredictably.",
+      "summary": "Early players struggle with harsh difficulty, strict timers, clunky camera controls, and frequent technical crashes.",
       "themes": [
         {
           "theme": "difficulty",
           "claims": [
             {
-              "claim_id": "ear-776df6",
-              "claim": "Reviewers state that characters can die permanently and squad members are easily lost due to random chance and critical hits.",
-              "citation_verdict": "positive",
+              "claim_id": "ear-d7f1df",
+              "claim": "Reviewers describe the game as exceptionally challenging, with mechanics and RNG that can feel unforgiving or unfair even on lower difficulty settings.",
+              "citation_verdict": "mixed",
               "citation_split": {
-                "positive": 2,
+                "positive": 1,
                 "negative": 1
               },
               "citations": [
                 {
-                  "recommendationid": "232462009",
-                  "hours_at_review": 5.6,
+                  "recommendationid": "242254843",
+                  "hours_at_review": 9.8,
+                  "minutes_at_review": 591,
                   "voted_up": true,
-                  "date": "2026-08-09",
-                  "review_text": "Got mind controlled on my first mission and lost half my squad in one turn.",
-                  "truncated": false,
-                  "minutes_at_review": 337
+                  "date": "2026-11-27",
+                  "review_text": "[b]If you're HARDCORE, I totally RECOMMEND this![/b] Unless you watch guides beforehand or played similar games, this will be really challenging, random and unforgiving.\r\n\r\n[b]If you're a FILTHY CASUAL like me, AVOID this game.[/b] If you want to play for the story, AVOID this game! If you like being the hero of the story, YOU'RE NOT!! You're just a bug hiding and struggling for survival and don't know what the fuck is going on! You think good enough planning will reward you linearly? No dude, today you celebrate getting some scraps from a mission and next day you're fucked! Go back and feed your baby in Sims.\r\n\r\nMy experience with the game is:\r\nyes, I love playing on the lowest difficulty and getting soldiers killed in early to mid game and having to min max shit anyways\r\nyes, I love the jump from \"this game is cool and enjoyable\" to \"this game is too frustrating\" \"fuck this game\" and rage quit\r\nyes, I love garbage RNG\r\nyes, I love crap interface in battle that doesn't offer enough information to properly plan shots\r\nyes, I love my overwatches missing all the time [spoiler]even before some shit ass dark event modifier[/spoiler]\r\nyes, I love seeing vague descriptions of items and armor I'm about to build instead of actual stats\r\nyes, I love not seeing all the soldier's skills beforehand so I can attempt to optimize out of my misery\r\nyes, I love alt tabbing all the time to search the internet for actual info\r\nyes, I love my soldiers being continuously mind controlled from across the entire fucking map\r\n\r\nIf the masochist in me gives me the itches, I might play it again.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "231883159",
-                  "hours_at_review": 3.4,
+                  "recommendationid": "240607821",
+                  "hours_at_review": 12.0,
+                  "minutes_at_review": 722,
                   "voted_up": false,
-                  "date": "2026-08-02",
-                  "review_text": "The game seems great, it's just really not for me; this is a situation where I can't recommend it due to my own taste, nor do I want to tell fans of this genre to outright avoid it.\n\nIt's story telling within the small amount of time i've played, is spot on with lots of proper voice acting and world building- some parts doing a little too much \"telling\" rather than \"showing,\" that being a small gripe.\n\nXCOM 2 also includes a whole base/headquarters system where you can research, craft and manage resources, which in my opinion is a great touch and would have loved exploring the available possibilities that come a little later in the player's progression.\n\nMy main complaint:\nI came into this assuming it was a CRPG, considering the turn based mechanics and a team you build and control. It does showcase a lot of what makes it to be, but the main discrepancy being the characters you control, are all capable of dying permanently in 1 - 2 RNG shots (early on but could also be later on too?), as well as not being able to build them through a stat sheet. I don't mind the exclusion of a modifiable stat system, as it's mainly handled by equipment and levels, but I do dislike the fact that it can all disappear because of 1 simple mistake or bad RNG. It didn't seem like there was any counter play for when a member of your team dies other than continuing the game while recruiting another expendable character, restarting the mission, or save scumming.\n\nThere's a lot of praise for this game, I truly believe the experience is great and worthwhile due to the communities' opinion. Going into this expecting the possibility to create your own team that you could stick with the entire time, and that there would be counterplays to possible permadeath, ruined the experience for me. I can't refund it because I bought it long ago, but I'll most likely give this one another try later down the line, now knowing what to expect.",
-                  "truncated": false,
-                  "minutes_at_review": 202
-                },
-                {
-                  "recommendationid": "230065172",
-                  "hours_at_review": 11.5,
-                  "voted_up": true,
-                  "date": "2026-07-09",
-                  "review_text": "Great game. Sometimes get way too attached to my soldiers just for them to die mid mission.",
-                  "truncated": false,
-                  "minutes_at_review": 690
+                  "date": "2026-11-20",
+                  "review_text": "I'm about 20 hours in. So far, even on Rookie difficulty, the game is hard to the point of being unfair. It's designed in a way that some battles are unwinnable, even with perfect strategy. I get that some people really enjoy this kind of high-stakes difficulty, heavily determined by RNG, but for me it's stressful and un-fun.",
+                  "truncated": false
                 }
               ]
-            }
-          ]
-        }
-      ],
-      "sourcing": {
-        "level": "escalated",
-        "triggers": [
-          "thin"
-        ],
-        "cited_reviews": 3,
-        "cited_recommend": 2,
-        "divergence_p": 0.624,
-        "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
-      }
-    },
-    {
-      "bucket": "mid",
-      "label": "20-100h",
-      "hours_range": "20-100 hours",
-      "pool_n": 473,
-      "pct_positive": 87.9,
-      "muted": false,
-      "n_note": null,
-      "summary": "Mid-campaign missions strain patience through sudden crashes and strict turn limits.",
-      "themes": [
-        {
-          "theme": "performance",
-          "claims": [
+            },
             {
-              "claim_id": "mid-582de6",
-              "claim": "Reviewers report that the game suffers from crashes and corrupted save data that can erase hours of progress.",
+              "claim_id": "ear-6a1df7",
+              "claim": "Reviewers report that the game features timed missions and pressure mechanics that force players to rush through gameplay.",
               "citation_verdict": "negative",
               "citation_split": {
                 "positive": 0,
@@ -155,298 +166,225 @@
               },
               "citations": [
                 {
-                  "recommendationid": "232228975",
-                  "hours_at_review": 32.8,
+                  "recommendationid": "237797929",
+                  "hours_at_review": 17.9,
+                  "minutes_at_review": 1071,
                   "voted_up": false,
-                  "date": "2026-08-06",
-                  "review_text": "Fun game and all, but a crash set me back hours thanks to corrupted data. I doubt it's the games fault, but you know what is?\r\n\r\nThe game keeps deleting the saves that I manually do. Now when I loaded back to that uncorrupted ultra hard mission 2 hrs back, I can't load just 5 more minutes back to HQ and get upgrade my squad because the game deleted THAT save too.\r\n\r\nThis is the first time I had corrupted data, but it's not the first time the game has deleted my saves I needed it to keep.",
-                  "truncated": false,
-                  "minutes_at_review": 1970
+                  "date": "2026-10-15",
+                  "review_text": "It's genuinely impressive how a sequel can take everything that made its predecessor great and turn it into a masterclass in terrible game design.\r\n\r\nI have no idea who designed the mechanics, but judging by the results his IQ lees 80. I fully support giving everyone equal opportunities, but perhaps the next development team could include at least one person who passed schol.\r\n\r\nYou can lose all your progress simply by pressing a button, with absolutely no warning about the consequences. Brilliant design. Why bother explaining anything to players when you can just punish them for not being psychic?\r\n\r\nThe game balance is completely broken. The arbitrary time limits contribute absolutely nothing to the story or gameplay. They exist solely to create unnecessary stress, pointless rushing, and frustration, systematically removing everything that might otherwise make the game enjoyable.\r\n\r\nHere's a revolutionary concept: **a game can be challenging without being badly designed.** You can create genuinely hardcore gameplay without ridiculous, unjustified time restrictions. And if you insist on punishing players for their decisions, perhaps consider explaining the mechanics so they can actually understand what they're doing and why they're being punished.\r\n\r\nAs for the interface, it feels like someone's very first attempt at designing a video game",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "231991666",
-                  "hours_at_review": 73.6,
+                  "recommendationid": "237272684",
+                  "hours_at_review": 19.2,
+                  "minutes_at_review": 1153,
                   "voted_up": false,
-                  "date": "2026-08-03",
-                  "review_text": "Its a bit crashy and glitchy to give it a yes. It's a good game when it isnt crashing. Autosaves sometimes are corrupt so crashes instantly on reload. Have a character bleeding out (someone else posted they had problems if soldiers were unconcious but may just be a conincidence).  Its challenging on the esiest level, and with a luck based hit system be prepared to save constantly and reload constantly after misses or bad luck rolls of the RNG damage system. Level 3 out of 4 hardness I found impossible, and it was still frustrating at normal level. Only on easiest level do I believe this is playable without resorting to reloads to succeed so that's not really a game when you have to save and reload just to succeed imo.\r\n\r\nScale the luck more towards damage variation, or rebalance the difficulty. Then fix the crashing. Then the game gets \"recommend.\"",
-                  "truncated": false,
-                  "minutes_at_review": 4414
+                  "date": "2026-10-09",
+                  "review_text": "Cover is hopeless, AI doesn't make an rational decisions. Only way to get through missions is to brute force replay until everything works perfectly. The tutorial and advice given when you start is idiotic and misleading.\n\nNo replay mission function available so the only way to restart a mission once you have lost is wait for your whole squad to die and then it gives you the option.\n\nThe whole interface feels clunky. There is no way to skip the annoying narration when you are trying the mission for the gazillionth time due to running out of time on the bloody timed missions.\n\nAfter playing a while longer and really wanting to like it i've concluded; its hot garbage.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "230339681",
-                  "hours_at_review": 24.7,
+                  "recommendationid": "234897468",
+                  "hours_at_review": 11.3,
+                  "minutes_at_review": 681,
                   "voted_up": false,
-                  "date": "2026-07-12",
-                  "review_text": "Riddled with bugs, crashes constantly with only a couple temporary work arounds. 20 hours in and it crashes and wipes my saves at the same point every time. Unfortunately garbage game with tons of potential. But that's XCOM for ya.",
-                  "truncated": false,
-                  "minutes_at_review": 1482
+                  "date": "2026-09-10",
+                  "review_text": "Too challenging to the point of it being frustrating and unfun. Even on the rookie rank the game is still unfun garbage, and nothing will ever make the game NOT garbage.\n\n3 / 10 game\n\nDetails:\n- The game is full of these pressure mechanics that force you to rush the game.\n- Every character is permanently lost.\n- Annoying reoccurring bosses that wont go away and ruin your missions by spawning in every level you're in.\n- Disgusting and rude boss level design.\n- The game is clunky and plays very slow or has a very archaic button mapping\n\nThe game really isnt that good. Too stressful.",
+                  "truncated": false
                 }
               ]
             },
             {
-              "claim_id": "mid-a3ce1f",
-              "claim": "Reviewers experience bugs related to line-of-sight and camera movement during enemy turns.",
-              "citation_verdict": "mixed",
+              "claim_id": "ear-d526fb",
+              "claim": "Reviewers describe the user interface as clunky, noting difficulties with camera rotation controls and screen zooming.",
+              "citation_verdict": "negative",
               "citation_split": {
                 "positive": 1,
-                "negative": 1
+                "negative": 2
               },
               "citations": [
                 {
-                  "recommendationid": "232084696",
-                  "hours_at_review": 91.3,
-                  "voted_up": true,
-                  "date": "2026-08-05",
-                  "review_text": "Some line of sight bugs were absolutely terrible until I downloaded a bunch of mods. Now, the game is a ton of fun. Love it to death.  ",
-                  "truncated": false,
-                  "minutes_at_review": 5477
+                  "recommendationid": "236791899",
+                  "hours_at_review": 8.9,
+                  "minutes_at_review": 532,
+                  "voted_up": false,
+                  "date": "2026-10-03",
+                  "review_text": "I've played divinity sin on tactician, and other tactical games on the hardest level.\n\nXCOM2 is probably the most challenging game where you need luck to win, or force play stupid unrealistic build like whole team Grenadier.\n\nCut scenes are long and drawn out especially if you have to keep save scumming on commander.\n\nAlso, the game is glitchy. Sometimes characters will jump out of position and become invisible.\n\nThe UI/EX is bad, having to use \"e\" and \"q\" to rotate the screen instead of right click/middle wheel dragging. Zoom in/out buttons and floor level changing should be 1 thing.....\n\nI wanted to like this game but it is just clunky and difficult/RNG for no reason. I'd write a review explaining why, but not worth the time.\n\nIf you liked Divinity Sin, you probably WON'T like this game. Character customization is miniscule. Vanilla, this game gives you 5 faces to choose from, no variation, pretty racist as far as the facial feature options.\n\nDefinitely, disappointed, and do not understand the positive reviews on this game, luckily I bought this game for 2.99 on sale, as I've been debating to buy at it's full price for a while.\n\nI would definitely be mad after playing this game, if I paid full price. Luckily, $3 doesn't hurt the wallet too much.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "230252662",
-                  "hours_at_review": 28.4,
+                  "recommendationid": "234897468",
+                  "hours_at_review": 11.3,
+                  "minutes_at_review": 681,
                   "voted_up": false,
-                  "date": "2026-07-11",
-                  "review_text": "Waited a long time to play this game bc I loved the first one. I bought it with the War of the Chosen and I'm playing on normal and I must say, I'm not enjoining it so far. Yes there are a few cool new mechanics (like soldiers bond) and factions are cool but man there are a lot of cons.\nThe fighting system and the missions got worse compared to the first one...the percentage calculation is bonkers and everything feel off. The UI is buggy (I'm playing on a Mac atm), the camera, that used to be super cool is bugged as well and clunky; during opponents turns jumps around like crazy and a lot of time you will stare at a wall while an opponent overwatch shoots you through terrain and walls. In the first one I used to play without re-loading and just accept the losses but here, I've been reloading constantly because of the stupidity of some deaths. I'm still going to give it a chance and trying to finish the campaign but so far if I have to sum up the experience : TEDIOUS",
-                  "truncated": false,
-                  "minutes_at_review": 1705
+                  "date": "2026-09-10",
+                  "review_text": "Too challenging to the point of it being frustrating and unfun. Even on the rookie rank the game is still unfun garbage, and nothing will ever make the game NOT garbage.\n\n3 / 10 game\n\nDetails:\n- The game is full of these pressure mechanics that force you to rush the game.\n- Every character is permanently lost.\n- Annoying reoccurring bosses that wont go away and ruin your missions by spawning in every level you're in.\n- Disgusting and rude boss level design.\n- The game is clunky and plays very slow or has a very archaic button mapping\n\nThe game really isnt that good. Too stressful.",
+                  "truncated": false
                 }
               ]
             }
           ]
         },
         {
-          "theme": "difficulty",
+          "theme": "performance",
           "claims": [
             {
-              "claim_id": "mid-c6f3a2",
-              "claim": "Reviewers describe missing high-probability attack rolls as a recurring issue during tactical combat.",
+              "claim_id": "ear-61ba69",
+              "claim": "This cohort reports encountering technical issues such as game freezes, lockups, and crashes during play.",
               "citation_verdict": "negative",
               "citation_split": {
-                "positive": 1,
+                "positive": 0,
                 "negative": 2
               },
               "citations": [
                 {
-                  "recommendationid": "232285888",
-                  "hours_at_review": 20.6,
+                  "recommendationid": "240448503",
+                  "hours_at_review": 10.2,
+                  "minutes_at_review": 609,
                   "voted_up": false,
-                  "date": "2026-08-07",
-                  "review_text": "Flank the enemy, set up that perfect shot, and MISS the 95% chance. Don't worry, at least there's a sniper on overwatch that will MISS the 90% shot. Now the enemy has broken enemy lines and permakilled two of my best team members. Even if we succeed in the mission I now have to either train a rookie or pull from my good units to recoup a loss I theoretically had a low chance of messing up. \n\nSave scumming doesn't feel good when I can just repeat the same strategy and actually win because the RNG was in my favor this time.\n\nPersonally not my cup of tea.",
-                  "truncated": false,
-                  "minutes_at_review": 1236
+                  "date": "2026-11-17",
+                  "review_text": "keeps locking up on me freezing the screen, esc does nothing c does nothing it just locks up. on steam it just says stopping .....forever.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "232235177",
-                  "hours_at_review": 98.5,
+                  "recommendationid": "239176256",
+                  "hours_at_review": 7.9,
+                  "minutes_at_review": 473,
                   "voted_up": false,
-                  "date": "2026-08-07",
-                  "review_text": ">> This is not a strategy game <<\nI'm a big fan of strategy and tactics games. I grew up on turn-based strategy. I have almost 100 hours in this game and I'll probably still come around to it here and there due to sunken cost fallacy. I beat it more than once and have enjoyed messing around with some mods thereafter. \nBut I cannot in any capacity suggest or endorse this game. \n\nThere are three main things that make me say this game isn't worth, going in order importance:\n\n1 - RNG. \nA strategy game means making moves based on information given, a necessity being that the information is truthful. For example, in a typical strategy game there is HP, Def, Atk, etc. You make decisions on where to place your pieces and what they do based on those stats- you calculate, use your brain. That's the joy of strategy games. But any given stat for strategizing means ♥♥♥♥-all if RNG can decide that the stats don't matter. The trademark meme of XCOM is missing a shot when it's a 95% chance to hit (which indeed happens often), but that's just the first layer. \nThe second layer is that RNG also decides how much damage you do/don't do (example: 2-6 damage on a shot). The consistency of missed shots is the biggest issue, however, as it really is the game effectively deciding that you just don't have a turn- worse yet if you position yourself to get a better chance at landing the shot. Imagine if you were playing chess and an unseen hand decided that you don't get to do anything for a turn. \nThat's what it feels like. It's cheap, artificial difficulty. There isn't visible information about this happening before it happens, by design. It's a hidden dice roll of chance (which, by the way, is pre-locked, so if you save scum and do the exact same moves, you get the exact same results). It's not a strategy or tactics game, it's gambling. It's a slot machine. People like to gaslight about this and say it's the player's fault- Pay them no heed. It's purely sadistic self-righteousness.\nIn all s…",
-                  "truncated": true,
-                  "minutes_at_review": 5911
-                },
-                {
-                  "recommendationid": "231375233",
-                  "hours_at_review": 82.1,
-                  "voted_up": true,
-                  "date": "2026-07-26",
-                  "review_text": "Played it so many times. You can't beat it for squad, turn based combat. You will often miss 90% shots but its still one of the best.",
-                  "truncated": false,
-                  "minutes_at_review": 4927
+                  "date": "2026-11-02",
+                  "review_text": "In the 7 hours I played I have already experienced 2 crashes and 2 different game breaking bugs in a 10 year old game this is ridiculous",
+                  "truncated": false
                 }
               ]
             },
             {
-              "claim_id": "mid-d4362e",
-              "claim": "Reviewers report that missions include turn timers that pressure players to move quickly.",
+              "claim_id": "ear-9de251",
+              "claim": "Reviewers experience technical instability, including random computer freezes, crashes, and screen locks.",
               "citation_verdict": "negative",
               "citation_split": {
-                "positive": 1,
-                "negative": 2
+                "positive": 0,
+                "negative": 3
               },
               "citations": [
                 {
-                  "recommendationid": "232251132",
-                  "hours_at_review": 22.6,
+                  "recommendationid": "240448503",
+                  "hours_at_review": 10.2,
+                  "minutes_at_review": 609,
                   "voted_up": false,
-                  "date": "2026-08-07",
-                  "review_text": "Genuinely cannot recommend the game. The overwatch/reveal/concealment system is so inconsistent that it drives me nuts, as is the constant hurry in every single missions (all missions are on timer). Autosave is also one of the worst - whenever you load a game it overwrites your last autosave. This is incredibly frustrating. Yes, it's a good tactical game in itself, but it's not _fun_ to play. That's my biggest issue with it. First XCOM is worlds ahead of this game. I actually enjoyed and played through that one.",
-                  "truncated": false,
-                  "minutes_at_review": 1355
+                  "date": "2026-11-17",
+                  "review_text": "keeps locking up on me freezing the screen, esc does nothing c does nothing it just locks up. on steam it just says stopping .....forever.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "230675640",
-                  "hours_at_review": 21.1,
-                  "voted_up": true,
-                  "date": "2026-07-17",
-                  "review_text": "After hearing all the praise this game got I honestly expected much more. Good game sure, but the INSANE amount of downtime between everything that you do makes this game quite boring to play in long sessions 6/10.\r\n+ every enemy is a serious threat\r\n+ the base building is kinda neat (as well as the crafting and research...)\r\n+ the clock makes every decision count\r\n\r\n- since the enemies are such a threat, you have to kill them the moment they get into range\r\n- like I said: downtime everywhere, 10000 animations, waiting for crafting/research to finish, waiting for the time itself...\r\n- as the game progresses nothing really changes, your party is more powerful, the enemies have more heath, that's about it\r\n\r\nI have only played it once, but I'm 90% sure that most playstyles are simply not good enough and the highest difficulty is hard in all the unfun/boring ways (Just a hunch). Every time I have finished a mission I just wanted to quit and do something else, the exact opposite of what you would expect from a fun and engaging game (\"Just one more round, one more battle\"), it is only enjoyable in short bursts.\r\n",
-                  "truncated": false,
-                  "minutes_at_review": 1268
+                  "recommendationid": "239476863",
+                  "hours_at_review": 6.1,
+                  "minutes_at_review": 367,
+                  "voted_up": false,
+                  "date": "2026-11-06",
+                  "review_text": "All this game does is freeze my computer or force restart it.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "229540003",
-                  "hours_at_review": 39.5,
+                  "recommendationid": "239176256",
+                  "hours_at_review": 7.9,
+                  "minutes_at_review": 473,
                   "voted_up": false,
-                  "date": "2026-07-03",
-                  "review_text": "i have tried many times to like this game as i played the older ones on hard and enjoyed it. But this style of rushing you all the time is not fun but just simply fustrating. no time to just enjoy the game. i have a life i use games to unwine not causing me to have a heart attack. remember before fan boys say anything i did like and played the other games on hard and it was fun. what a reversal of this franchise. even with mods it still does not make the game fun and on easy. The first game where even on easy is not giving you time to understand the game play so maybe you can replay on harder difficulties. really research this game before you buy it. I bought the game and all dlc.s and i will never play it.",
-                  "truncated": false,
-                  "minutes_at_review": 2368
-                }
-              ]
-            },
-            {
-              "claim_id": "mid-9c4a31",
-              "claim": "Reviewers note that the game heavily relies on random number generation for hit chances and damage outputs, leading to missed high-percentage shots.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 1,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "232285888",
-                  "hours_at_review": 20.6,
-                  "voted_up": false,
-                  "date": "2026-08-07",
-                  "review_text": "Flank the enemy, set up that perfect shot, and MISS the 95% chance. Don't worry, at least there's a sniper on overwatch that will MISS the 90% shot. Now the enemy has broken enemy lines and permakilled two of my best team members. Even if we succeed in the mission I now have to either train a rookie or pull from my good units to recoup a loss I theoretically had a low chance of messing up. \n\nSave scumming doesn't feel good when I can just repeat the same strategy and actually win because the RNG was in my favor this time.\n\nPersonally not my cup of tea.",
-                  "truncated": false,
-                  "minutes_at_review": 1236
-                },
-                {
-                  "recommendationid": "232235177",
-                  "hours_at_review": 98.5,
-                  "voted_up": false,
-                  "date": "2026-08-07",
-                  "review_text": ">> This is not a strategy game <<\nI'm a big fan of strategy and tactics games. I grew up on turn-based strategy. I have almost 100 hours in this game and I'll probably still come around to it here and there due to sunken cost fallacy. I beat it more than once and have enjoyed messing around with some mods thereafter. \nBut I cannot in any capacity suggest or endorse this game. \n\nThere are three main things that make me say this game isn't worth, going in order importance:\n\n1 - RNG. \nA strategy game means making moves based on information given, a necessity being that the information is truthful. For example, in a typical strategy game there is HP, Def, Atk, etc. You make decisions on where to place your pieces and what they do based on those stats- you calculate, use your brain. That's the joy of strategy games. But any given stat for strategizing means ♥♥♥♥-all if RNG can decide that the stats don't matter. The trademark meme of XCOM is missing a shot when it's a 95% chance to hit (which indeed happens often), but that's just the first layer. \nThe second layer is that RNG also decides how much damage you do/don't do (example: 2-6 damage on a shot). The consistency of missed shots is the biggest issue, however, as it really is the game effectively deciding that you just don't have a turn- worse yet if you position yourself to get a better chance at landing the shot. Imagine if you were playing chess and an unseen hand decided that you don't get to do anything for a turn. \nThat's what it feels like. It's cheap, artificial difficulty. There isn't visible information about this happening before it happens, by design. It's a hidden dice roll of chance (which, by the way, is pre-locked, so if you save scum and do the exact same moves, you get the exact same results). It's not a strategy or tactics game, it's gambling. It's a slot machine. People like to gaslight about this and say it's the player's fault- Pay them no heed. It's purely sadistic self-righteousness.\nIn all s…",
-                  "truncated": true,
-                  "minutes_at_review": 5911
-                },
-                {
-                  "recommendationid": "231444918",
-                  "hours_at_review": 91.2,
-                  "voted_up": true,
-                  "date": "2026-07-27",
-                  "review_text": "The base game is already an incredible turn based strategy game. Every mission feels meaningful because every decision matters. Positioning, ability usage, resource management, and even a single missed 95% shot can completely change the outcome. (Yes, it will miss. It always misses.)\r\n\r\nWhat really makes it special is how attached you become to your squad. They're not just units on a battlefield. They're your sniper who's survived since the first month, your Ranger who somehow keeps carrying impossible missions, and your Specialist who always seems to be one turn away from disaster. When someone dies, it actually hurts because you know exactly what it took to get them there.\r\n\r\nThen there's War of the Chosen, which somehow takes an already fantastic game and makes it even better. The Chosen constantly keep you on your toes, the faction heroes introduce entirely new playstyles, covert actions make the strategy layer far more engaging, and the Bond system gives your soldiers even more personality. It doesn't feel like an expansion. It feels like the definitive version of the game. (Which it basically is since you have to launch it separately.)\r\n\r\nWhile the game is no longer receiving official support, you honestly don't notice because the modding community has kept it alive in a way very few games ever achieve. The Steam Workshop is absolutely packed with mods. Quality of life improvements, new classes, new enemies, new maps, cosmetic options, complete gameplay overhauls, and even entire new campaigns. You can tweak the experience just a little or completely reinvent it into an entirely different game. It's one of the strongest modding communities I've ever seen, and it's a huge reason why people are still playing years later.\r\n\r\nThe amount of replayability is ridiculous. Different squad compositions, research paths, campaign modifiers, and thousands of community mods mean no two campaigns ever feel exactly the same. Even after hundreds of hours, I still find myself s…",
-                  "truncated": true,
-                  "minutes_at_review": 5470
+                  "date": "2026-11-02",
+                  "review_text": "In the 7 hours I played I have already experienced 2 crashes and 2 different game breaking bugs in a 10 year old game this is ridiculous",
+                  "truncated": false
                 }
               ]
             }
           ]
         }
       ],
+      "single_points": [],
       "sourcing": {
-        "level": "escalated",
-        "triggers": [
-          "divergent"
-        ],
-        "cited_reviews": 12,
-        "cited_recommend": 4,
-        "divergence_p": 1.44e-05,
+        "level": "baseline",
+        "triggers": [],
+        "cited_reviews": 9,
+        "cited_recommend": 1,
+        "divergence_p": 0.000491,
         "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
       }
     },
     {
-      "bucket": "veteran",
-      "label": "100h+",
-      "hours_range": "over 100 hours",
-      "pool_n": 463,
-      "pct_positive": 93.7,
+      "bucket": "mid",
+      "label": "20-100h",
+      "hours_range": "20-100 hours",
+      "pool_n": 472,
+      "pct_positive": 89.2,
       "muted": false,
       "n_note": null,
-      "summary": "Long-term commanders navigate complex technical hurdles and steep learning curves.",
+      "summary": "Mid-campaign players balance base management and tactical choices against repetitive mission structures and persistent performance issues.",
       "themes": [
         {
           "theme": "performance",
           "claims": [
             {
-              "claim_id": "vet-31d18a",
-              "claim": "Reviewers describe experiencing technical issues including crashes, bugs, and corrupted save files.",
-              "citation_verdict": "mixed",
+              "claim_id": "mid-c04286",
+              "claim": "The game suffers from frequent crashes, particularly as campaigns progress or during specific levels.",
+              "citation_verdict": "negative",
               "citation_split": {
-                "positive": 1,
-                "negative": 1
+                "positive": 0,
+                "negative": 2
               },
               "citations": [
                 {
-                  "recommendationid": "232096679",
-                  "hours_at_review": 119.6,
-                  "voted_up": true,
-                  "date": "2026-08-05",
-                  "review_text": "I bought XCOM 2 collections years ago during a Steam sale, but my first experience was terrible. The game constantly crashed, was full of bugs, and even corrupted my save file, preventing me from progressing. After dozens of frustrating hours, I gave up and uninstalled it.\n\nFast forward a few years, after the 2K Launcher was removed, I decided to give it one more chance.\n\nI'm so glad I did.\n\nThis time, the game ran smoothly from start to finish with zero crash, and I finally got to experience what so many people had been praising for years. XCOM 2: WotC is an absolute masterpiece of turn-based strategy. Every mission kept me on the edge of my seat, every decision mattered, and losing a veteran soldier genuinely hurt. The expansion adds so much depth that it feels like the definitive way to play XCOM 2.\n\nIf you're a strategy fan and skipped this game because of the old technical issues, I'd say it's absolutely worth giving it another shot. Underneath those early problems is one of the greatest strategy games ever made.\n\nNow that I've finished it, I'm even more excited for **Star Wars Zero Company**, developed by Bit Reactor—a studio founded by many of the talented developers behind XCOM.\n\nAnd finally...\n\n**99% chance to hit is still not 100%.**\n",
-                  "truncated": false,
-                  "minutes_at_review": 7175
-                },
-                {
-                  "recommendationid": "229953705",
-                  "hours_at_review": 280.0,
+                  "recommendationid": "241853903",
+                  "hours_at_review": 44.0,
+                  "minutes_at_review": 2639,
                   "voted_up": false,
-                  "date": "2026-07-08",
-                  "review_text": "I really love this game but it has a nasty habit of waiting a few hours into a campaign to decide to screw you and your save file.",
-                  "truncated": false,
-                  "minutes_at_review": 16802
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "theme": "difficulty",
-          "claims": [
-            {
-              "claim_id": "vet-8f7162",
-              "claim": "Reviewers report that the user interface can feel clunky and difficult, prompting recommendations for UI mods such as icon color changes and resolution adjustments.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 2,
-                "negative": 0
-              },
-              "citations": [
-                {
-                  "recommendationid": "232371772",
-                  "hours_at_review": 316.2,
-                  "voted_up": true,
-                  "date": "2026-08-08",
-                  "review_text": "Great concept and content. User interface is clunky and difficult sometimes but overall great game!",
-                  "truncated": false,
-                  "minutes_at_review": 18970
+                  "date": "2026-11-25",
+                  "review_text": "trash game doesn't work. Crashes more and more common as I progressed the campaign, until eventually I hit a level that crashed 100% of the time, thus completely preventing me from playing the game.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "230182118",
-                  "hours_at_review": 241.7,
-                  "voted_up": true,
-                  "date": "2026-07-11",
-                  "review_text": "10/10 One of my top 5 games ever. One of my most proud gaming achievements is beating this game on Ironman Legend. The gameplay is extremely satisfying and rewards you for learning how to most optimally play. I almost gave up my Ironman run after a devastating loss, but picking yourself up and continuing on to beat the final mission by the skin of your teeth is a crazy experience. \n\nGreat tactics, great story, great gameplay. The WOTC DLC elevates this to an even better experience. I would also download some UI mods such as icon color changes and resolution/naming changes.",
-                  "truncated": false,
-                  "minutes_at_review": 14500
+                  "recommendationid": "238019374",
+                  "hours_at_review": 32.9,
+                  "minutes_at_review": 1974,
+                  "voted_up": false,
+                  "date": "2026-10-18",
+                  "review_text": "This game premise is awesome and so is the game play, I just wish it didnt crash every 45 min.",
+                  "truncated": false
                 }
               ]
             },
             {
-              "claim_id": "vet-48cf9a",
-              "claim": "Reviewers report that the initial learning phase is steep and that the game does a poor job of communicating mechanics and tutorializing systems to the player.",
-              "citation_verdict": "mixed",
+              "claim_id": "mid-f657b4",
+              "claim": "Reviewers report that the game suffers from frequent crashes, performance bugs, and technical instability that can disrupt or prevent progress.",
+              "citation_verdict": "negative",
               "citation_split": {
-                "positive": 1,
-                "negative": 1
+                "positive": 0,
+                "negative": 3
               },
               "citations": [
                 {
-                  "recommendationid": "231682558",
-                  "hours_at_review": 299.4,
-                  "voted_up": true,
-                  "date": "2026-07-30",
-                  "review_text": "X-Com 2 [WotC, as I've not played vanilla] is a very good game. It starts off very difficult, as the tutorial is... lacking, and the difficulty is the highest when you don't know the enemy, don't have many options to recover from mistakes and most importantly lack the experience to exercise proper judgment. Once you learn it a little, the game becomes easier, though the game does love throwing surprises at you at first encounters with an enemy (like the Muton counterattack, Andromedon suit revival or Sectopod explosion). Once you learn it more, the game gets quite a bit of depth, mostly due to the destructible environment. Block one ladder and destroy another, force a Hunter to break his legs repeatedly, Remote Detonate a train to cause a nuclear explosion after the enemy used it for cover, blow up the walls of a facility to access it easier, the possibilities are varied. Additionally, late in the game, there are just more tools available for tactical flexibility than earlier, like grapples, death from above, inspire, stasis and more, compared to just using a grenade to blow up a tree early on.\n\nThe Chosen are decently fun to fight. Knowing that they don't start their attacks until they're in actual fighting range is integral and, of course, not mentioned anywhere in the game. Spamming Mind Control is annoying, getting crit-bonked or bled out is also annoying, but not uncounterable... usually. The Rulers are bosses in every sense, when they actually attack, they deal the damage of a medium-high threat enemy, but with one action taken for every nearly one of XCOM's actions (Including ones that are not offensive or straight up miss). Devastate and Quake are ♥♥♥♥♥♥♥♥, Icarus Kidnap or whatever it's called is difficult to counter and why the hell do bosses that don't take cover have such high defense? I'd still recommend turning on the random mission Rulers, they make the game significantly more varied. The Lost, I could do without, honestly. Being punished for explosio…",
-                  "truncated": true,
-                  "minutes_at_review": 17964
+                  "recommendationid": "241853903",
+                  "hours_at_review": 44.0,
+                  "minutes_at_review": 2639,
+                  "voted_up": false,
+                  "date": "2026-11-25",
+                  "review_text": "trash game doesn't work. Crashes more and more common as I progressed the campaign, until eventually I hit a level that crashed 100% of the time, thus completely preventing me from playing the game.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "230999758",
-                  "hours_at_review": 100.2,
+                  "recommendationid": "239158237",
+                  "hours_at_review": 22.4,
+                  "minutes_at_review": 1347,
                   "voted_up": false,
-                  "date": "2026-07-21",
-                  "review_text": "Edit: TLDR: XCOM 2 isn't remotely difficult, it's merely punishing. And the things it punishes the player for feel completely arbitrary in a game that is entirely balanced around the AI being utterly incompetent.\n\nAstoundingly sloppy. I considered this a well-regarded series, but I'm a bit surprised that people are willing to settle for this. The writing is utilitarian genre drivel, though that's typically what you might expect for a tactical game like this. The gameplay is the real focus. Unfortunately, XCOM 2 really ♥♥♥♥♥ the bed in this regard as well.\n\nDepending on who you ask about it, you will hear both that XCOM 2 is brutally difficult and laughably easy. The latter is probably more true given enough experience with the thing. Because the game is dependent on a random number generator (RNG) to determine the outcomes of actions, the combat is incredibly swingy. Whether an attack hits or misses has a huge impact on the rest of the encounter (and the overarching campaign by extension). Therefore, it is paramount to mitigate the RNG whenever possible, generally resulting in one specific course of action being optimal. This won't prevent extremely frustrating outcomes, but \"That's XCOM, baby!\" The gameplay is actually pretty fun (for a time) once you get past the initial hurdle of the game doing an incredibly poor job of communicating things to the player. There are a lot of factors to keep track of, and Firaxis' methods of tutorializing are at once egregiously tedious and yet somehow insufficient.\n\nThe real issues arise as you become more and more aware of how badly implemented most of the gameplay is. AI behavior is extremely predictable given even the blandest of circumstances. Enemies really only pay attention to whether you're in cover and whether they can hit more than one target with an AoE (area of effect) ability. As a result the game quickly becomes aggressively boring once you're familiar with each enemy type, and no amount of arbitrary difficulty can f…",
-                  "truncated": true,
-                  "minutes_at_review": 6011
+                  "date": "2026-11-02",
+                  "review_text": "Full of bugs. Hangs all the time.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "237511947",
+                  "hours_at_review": 59.4,
+                  "minutes_at_review": 3562,
+                  "voted_up": false,
+                  "date": "2026-10-12",
+                  "review_text": "Every time I finally crave a decent modern tactical game, besides Xenonauts 2 which is far superior, I always go back to this game because it has had time to develop not only the DLC's, but also a healthy modding community. The modding community is something that this game desperately needs because most of the game is only half functional without the community intervening to write better implementations and bugfixes. Over the years I have repeatedly redownloaded and uninstalled it every time I finally became fed up with the bugs included in this game; Such as when it used to crash immediately upon finishing the final level. Finishing this game is something I still don't think I've technically accomplished. So imagine my surprise when I load it up again just to find out that none of the mods I installed and checked in the mod list in the launcher actually loaded. I found an extensive troubleshooting list online, but it simply is not worth the time to try and fix when there are better games out there like Xenonauts 1&2, and even the original Firaxis Xcom 1. Do not buy, play, or support this game. it simply does not work often enough to be fun. and I am sure that most of my hours have been spent troubleshooting or reloading to try and work around bugs.",
+                  "truncated": false
                 }
               ]
             }
@@ -456,8 +394,8 @@
           "theme": "content",
           "claims": [
             {
-              "claim_id": "vet-164e07",
-              "claim": "Reviewers mention that turn timers on missions restrict tactical pacing and discourage slow, cautious movement.",
+              "claim_id": "mid-aeed03",
+              "claim": "The campaign becomes repetitive in its final third after exhausting its ability to surprise the player.",
               "citation_verdict": "mixed",
               "citation_split": {
                 "positive": 1,
@@ -465,41 +403,352 @@
               },
               "citations": [
                 {
-                  "recommendationid": "231710988",
-                  "hours_at_review": 132.4,
-                  "voted_up": true,
-                  "date": "2026-07-31",
-                  "review_text": "love the game, the mad scientist is comically insane. love the battles, the pressure, difficulty.\nscored this on sale but totes worth it at full price. \nif you liked  any turn based tactics game, this is definitely a must buy.\noh- slightly buggy slightly frustrating, difficulty = possible to die even on the training mission.\n\nbugs= enemies can see you when they have no LOS, they can see you high ground low ground, around corners, whatever, they have xray vision.  But if YOU are on low ground.... you can't see them.\nthe only way to succeed in some fights is to exploit the bugs in the system whereas the enemy doesn't aggro you if YOU don't see them...  confusing but basically you Must exploit that to win.  \nAnd some fights you just can't win, you might get a bad rng and have 8 turns to run your troops a distance that is 9 turns distance away. or you might bug out and fail a mission even thought you finished all objectives. .. whatever still fun, oh and a  good fun combo is scouting with an invisible ranger, while your snipers shoot targets from 5 screens away with squadsight. =)",
-                  "truncated": false,
-                  "minutes_at_review": 7945
+                  "recommendationid": "241825127",
+                  "hours_at_review": 26.5,
+                  "minutes_at_review": 1588,
+                  "voted_up": false,
+                  "date": "2026-11-25",
+                  "review_text": "5/10\r\n\r\nIt doesn't quite measure up to the second XCOM; it's more like just another expansion for the first XCOM. \r\n\r\nThe gameplay changes are extremely minimal, and I'd even go so far as to say that, in my opinion, the gameplay has become less fun - the first game offered more freedom of action, and you could play aggressively without restriction. Here, though, you have to play as passively as possible so that, God forbid, you don’t send a single soldier too far ahead and have him wiped out in a single turn\r\n\r\nAnd never mind the gameplay - the game hasn’t improved in other aspects either: the interface is terrible and completely unintuitive. Okay, you could forgive that in the first game, but why didn’t they fix it? A ton of obvious quality-of-life improvements are glaringly obvious within the very first hour of play. Add to that the clunky animations that freeze for 10 seconds. Bugs and so on.\r\n\r\nAnd just like the first game, by the final third, it’s used up all its ability to surprise you and descends into utter repetition - you just want to finish it as quickly as possible.\r\n\r\nNo, overall the game isn’t terrible, but it’s not much different from the first one and has a lot of glaring flaws.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "229842511",
-                  "hours_at_review": 116.0,
+                  "recommendationid": "240855749",
+                  "hours_at_review": 79.4,
+                  "minutes_at_review": 4762,
+                  "voted_up": true,
+                  "date": "2026-11-23",
+                  "review_text": "Completed the game and overall enjoyed it. Quite a challenge sometimes to get the missions completed in the time given. Quite repetitive with a tepid story. You play this game for the combat and not much else.",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "mid-ddc08e",
+              "claim": "Reviewers describe the campaign as repetitive, noting that it can become formulaic or run out of surprises by the later stages.",
+              "citation_verdict": "mixed",
+              "citation_split": {
+                "positive": 1,
+                "negative": 1
+              },
+              "citations": [
+                {
+                  "recommendationid": "241825127",
+                  "hours_at_review": 26.5,
+                  "minutes_at_review": 1588,
                   "voted_up": false,
-                  "date": "2026-07-07",
-                  "review_text": "Every time I come back, I'm immediately reminded why I left it. The pacing and structure is obnoxious. It feels like browsing the internet without adblock. Having to move the entire base to a small remote area just to wait for some kind of supply, only to have a critical mission show up and force me to abandon it is just poor design.\n\nSoldiers panic at a gentle breeze. An enemy can shoot at someone, miss, and a completely different soldier runs away screaming.\n\nI like the idea of the stealth system, but having a turn timer on almost every mission makes it utterly pointless. I can't take it slow and outmaneuver the enemy because they're still magnetized towards my squad not matter how irregular my own movements are.\n\nOn top of all, the soldier's starting stats are far too low for the sheer volume of enemies encountered.",
-                  "truncated": false,
-                  "minutes_at_review": 6960
+                  "date": "2026-11-25",
+                  "review_text": "5/10\r\n\r\nIt doesn't quite measure up to the second XCOM; it's more like just another expansion for the first XCOM. \r\n\r\nThe gameplay changes are extremely minimal, and I'd even go so far as to say that, in my opinion, the gameplay has become less fun - the first game offered more freedom of action, and you could play aggressively without restriction. Here, though, you have to play as passively as possible so that, God forbid, you don’t send a single soldier too far ahead and have him wiped out in a single turn\r\n\r\nAnd never mind the gameplay - the game hasn’t improved in other aspects either: the interface is terrible and completely unintuitive. Okay, you could forgive that in the first game, but why didn’t they fix it? A ton of obvious quality-of-life improvements are glaringly obvious within the very first hour of play. Add to that the clunky animations that freeze for 10 seconds. Bugs and so on.\r\n\r\nAnd just like the first game, by the final third, it’s used up all its ability to surprise you and descends into utter repetition - you just want to finish it as quickly as possible.\r\n\r\nNo, overall the game isn’t terrible, but it’s not much different from the first one and has a lot of glaring flaws.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240855749",
+                  "hours_at_review": 79.4,
+                  "minutes_at_review": 4762,
+                  "voted_up": true,
+                  "date": "2026-11-23",
+                  "review_text": "Completed the game and overall enjoyed it. Quite a challenge sometimes to get the missions completed in the time given. Quite repetitive with a tepid story. You play this game for the combat and not much else.",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "theme": "difficulty",
+          "claims": [
+            {
+              "claim_id": "mid-3c3378",
+              "claim": "Reviewers mention that players must carefully manage resources, base building, and research timelines alongside tactical combat.",
+              "citation_verdict": "positive",
+              "citation_split": {
+                "positive": 2,
+                "negative": 0
+              },
+              "citations": [
+                {
+                  "recommendationid": "241326501",
+                  "hours_at_review": 92.5,
+                  "minutes_at_review": 5549,
+                  "voted_up": true,
+                  "date": "2026-11-24",
+                  "review_text": "Who would have thought that a 10 year old game could be so intricate and engaging.   I bought this game some time ago and failed miserably in my first run.  Years later I revisited XCOM2 to scratch the turn based itch.   With more time and a review of some how to videos the game mechanic became clearer.   Its a matter of not worrying when you fail a mission, its about the campaign and stringent resource management.\r\nI can see now why this game is held up as the gold standard,   Superb !",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "238322633",
+                  "hours_at_review": 99.1,
+                  "minutes_at_review": 5945,
+                  "voted_up": true,
+                  "date": "2026-10-22",
+                  "review_text": "This is a legend of the turn-based tactical genre. It is quite hard at the beginning, almost enough that I didn't bother continuing... But I was very glad I did. If you're not a wizard in this kind of game, just start on easy mode, experiment with all the different options they throw at you. It does require a bit of a balancing act between all the different research/supplies/intel aspect between fights, but it is worth it.",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "mid-8ade84",
+              "claim": "Reviewers describe tactical encounters where unactivated enemy groups suddenly detect the player's squad upon approach and receive a free turn of movement or attacks.",
+              "citation_verdict": "positive",
+              "citation_split": {
+                "positive": 2,
+                "negative": 0
+              },
+              "citations": [
+                {
+                  "recommendationid": "239829688",
+                  "hours_at_review": 45.1,
+                  "minutes_at_review": 2705,
+                  "voted_up": true,
+                  "date": "2026-11-10",
+                  "review_text": "The 'cream of the crop' of the turn-based strategy genre. This is no secret. It plays very well, and every mechanic flows into the experience of the game nicely. It is not however, a game without flaws.\n\n\nThe 'strategy' element is....unintuitive, in real life you can imagine clustering units up is a sure way of experiencing high losses.....but not in xcom, in this game, you have to march them single-lined through the map and keep them close in order to not activate enemy groups - for if they enter range of one of your soldiers who is detectable, they will be brought into the fight, which will undoubtedly lead to casualties should you do this often.\n\nDespite this, the game's strengths far outweigh this limitation",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "237433118",
+                  "hours_at_review": 93.6,
+                  "minutes_at_review": 5616,
+                  "voted_up": true,
+                  "date": "2026-10-11",
+                  "review_text": "I'm not a huge strategy game player, but IMO the modern XCOM games have the perfect level of tactical depth without requiring micromanagement. Minor points off because there's still the behavior where enemies are inactive until you get close, then suddenly know the location of everyone in your squad. Meaning if your last soldier stumbles on a group of enemies, they get a free round of attacks that you can't react to. But even with that gripe, still an amazing game.",
+                  "truncated": false
                 }
               ]
             }
           ]
         }
       ],
+      "single_points": [
+        {
+          "point_id": "one-7d31c96d",
+          "text": "One reviewer says clunky animations freeze for 10 seconds.",
+          "theme": "performance",
+          "citation": {
+            "recommendationid": "241825127",
+            "hours_at_review": 26.5,
+            "minutes_at_review": 1588,
+            "voted_up": false,
+            "date": "2026-11-25",
+            "review_text": "5/10\r\n\r\nIt doesn't quite measure up to the second XCOM; it's more like just another expansion for the first XCOM. \r\n\r\nThe gameplay changes are extremely minimal, and I'd even go so far as to say that, in my opinion, the gameplay has become less fun - the first game offered more freedom of action, and you could play aggressively without restriction. Here, though, you have to play as passively as possible so that, God forbid, you don’t send a single soldier too far ahead and have him wiped out in a single turn\r\n\r\nAnd never mind the gameplay - the game hasn’t improved in other aspects either: the interface is terrible and completely unintuitive. Okay, you could forgive that in the first game, but why didn’t they fix it? A ton of obvious quality-of-life improvements are glaringly obvious within the very first hour of play. Add to that the clunky animations that freeze for 10 seconds. Bugs and so on.\r\n\r\nAnd just like the first game, by the final third, it’s used up all its ability to surprise you and descends into utter repetition - you just want to finish it as quickly as possible.\r\n\r\nNo, overall the game isn’t terrible, but it’s not much different from the first one and has a lot of glaring flaws.",
+            "truncated": false
+          }
+        },
+        {
+          "point_id": "one-512ce9c8",
+          "text": "One reviewer says the game glitched a good troop so he could not go to the extraction point.",
+          "theme": "performance",
+          "citation": {
+            "recommendationid": "239525948",
+            "hours_at_review": 27.2,
+            "minutes_at_review": 1633,
+            "voted_up": false,
+            "date": "2026-11-06",
+            "review_text": "i had a perfect mission going an the game glitched one of my good troops so he couldnt go to the extraction point i lost a good trooper , an he was feet from the extrac an couldnt move if this continues i wont continue to play this game an will have felt like i got cheated out of my money",
+            "truncated": false
+          }
+        },
+        {
+          "point_id": "one-af847fc6",
+          "text": "One reviewer says the interface is terrible and completely unintuitive, lacking obvious quality-of-life improvements.",
+          "theme": "content",
+          "citation": {
+            "recommendationid": "241825127",
+            "hours_at_review": 26.5,
+            "minutes_at_review": 1588,
+            "voted_up": false,
+            "date": "2026-11-25",
+            "review_text": "5/10\r\n\r\nIt doesn't quite measure up to the second XCOM; it's more like just another expansion for the first XCOM. \r\n\r\nThe gameplay changes are extremely minimal, and I'd even go so far as to say that, in my opinion, the gameplay has become less fun - the first game offered more freedom of action, and you could play aggressively without restriction. Here, though, you have to play as passively as possible so that, God forbid, you don’t send a single soldier too far ahead and have him wiped out in a single turn\r\n\r\nAnd never mind the gameplay - the game hasn’t improved in other aspects either: the interface is terrible and completely unintuitive. Okay, you could forgive that in the first game, but why didn’t they fix it? A ton of obvious quality-of-life improvements are glaringly obvious within the very first hour of play. Add to that the clunky animations that freeze for 10 seconds. Bugs and so on.\r\n\r\nAnd just like the first game, by the final third, it’s used up all its ability to surprise you and descends into utter repetition - you just want to finish it as quickly as possible.\r\n\r\nNo, overall the game isn’t terrible, but it’s not much different from the first one and has a lot of glaring flaws.",
+            "truncated": false
+          }
+        },
+        {
+          "point_id": "one-ce178ed8",
+          "text": "One reviewer says panicked units sometimes attack friendlies.",
+          "theme": "difficulty",
+          "citation": {
+            "recommendationid": "240163634",
+            "hours_at_review": 33.1,
+            "minutes_at_review": 1986,
+            "voted_up": true,
+            "date": "2026-11-14",
+            "review_text": "My only gripe is that panicked units sometimes attack friendlies. It acts more like confusion or worse, just seems out of place. Otherwise its an incredible series and addicting gameplay loop.",
+            "truncated": false
+          }
+        }
+      ],
       "sourcing": {
         "level": "baseline",
         "triggers": [],
-        "cited_reviews": 8,
+        "cited_reviews": 10,
         "cited_recommend": 5,
-        "divergence_p": 0.011,
+        "divergence_p": 0.00232,
+        "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
+      }
+    },
+    {
+      "bucket": "veteran",
+      "label": "100h+",
+      "hours_range": "over 100 hours",
+      "pool_n": 452,
+      "pct_positive": 95.1,
+      "muted": false,
+      "n_note": null,
+      "summary": "Veterans master permadeath systems and embrace expansion content despite lingering unfixed bugs.",
+      "themes": [
+        {
+          "theme": "difficulty",
+          "claims": [
+            {
+              "claim_id": "vet-2224a5",
+              "claim": "Reviewers describe a front-loaded difficulty curve caused by a punishing permadeath mechanic combined with a lack of in-game explanations for core systems.",
+              "citation_verdict": "positive",
+              "citation_split": {
+                "positive": 2,
+                "negative": 0
+              },
+              "citations": [
+                {
+                  "recommendationid": "240275052",
+                  "hours_at_review": 106.2,
+                  "minutes_at_review": 6370,
+                  "voted_up": true,
+                  "date": "2026-11-15",
+                  "review_text": "Kinda late to the series, but this is the kind of game that pulls you in the moment it clicks. This game has a front-loaded difficulty curve, mostly due to the combination of punishing permadeath mechanic and how little the game actually tells you. Once you figure out that small casualty is not the end of the world, you'll treat it like a grand strategy and that's when it clicked for me personally. \r\n\r\nPositioning makes a lot of difference too.. so if you're struggling with the RNG, start using full covers, high grounds, and destructible objects to your advantage. Consumables are a godsend at dealing with certain enemies, even trivializing them if used correctly. The game does a really great job at making everything feels hopeless at times, but if you look closely, the enemies have a lot of \"achilles heels\". \r\n\r\nAlso take note that the battle doesn't start when the mission starts, no, the whole campaign is a single long battle. Knowing what research to prioritize (like magnetic/plasma weapon, mimic beacon, plasma grenade, etc) is the key to success, again, like a 4x game.\r\n\r\n",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "239593311",
+                  "hours_at_review": 121.8,
+                  "minutes_at_review": 7308,
+                  "voted_up": true,
+                  "date": "2026-11-07",
+                  "review_text": "I wish there was something in between yes and no, because it's very reluctantly that I recommend the game.\r\n\r\nOverall and compared to the average game, it's a great game, no doubt.\r\nCompared to the greatest game, like for me Darkest Dungeon, or to some lesser extent Slay the Spire, it's definitely not there. It got huge qualities, but overall, and similar to xcom 1, the opacity of the rules, the fact that you basically either have to reload like crazy or are required to look for info on the web or youtube even when playing lower difficulties (just completed it in Veteran) makes it more frustrating than enjoyable.\r\nOn a side note, also expected a deeper and more sophisticated story than xcom 1. Instead, the beginning especially with the tutorial is great, but mid game and late game is very boring and lacks surprises.\r\n\r\nSo I would say overall, if you got lots of time to spare and love the genre of this kind of game, sure, jump on it especially if the game is cheap.\r\n\r\nBut otherwise, it might bring you more frustration than enjoyment overall.",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "vet-93d2e6",
+              "claim": "Reviewers report that the game requires players to manage a punishing permadeath mechanic alongside an opaque ruleset that offers little initial instruction.",
+              "citation_verdict": "positive",
+              "citation_split": {
+                "positive": 2,
+                "negative": 0
+              },
+              "citations": [
+                {
+                  "recommendationid": "240275052",
+                  "hours_at_review": 106.2,
+                  "minutes_at_review": 6370,
+                  "voted_up": true,
+                  "date": "2026-11-15",
+                  "review_text": "Kinda late to the series, but this is the kind of game that pulls you in the moment it clicks. This game has a front-loaded difficulty curve, mostly due to the combination of punishing permadeath mechanic and how little the game actually tells you. Once you figure out that small casualty is not the end of the world, you'll treat it like a grand strategy and that's when it clicked for me personally. \r\n\r\nPositioning makes a lot of difference too.. so if you're struggling with the RNG, start using full covers, high grounds, and destructible objects to your advantage. Consumables are a godsend at dealing with certain enemies, even trivializing them if used correctly. The game does a really great job at making everything feels hopeless at times, but if you look closely, the enemies have a lot of \"achilles heels\". \r\n\r\nAlso take note that the battle doesn't start when the mission starts, no, the whole campaign is a single long battle. Knowing what research to prioritize (like magnetic/plasma weapon, mimic beacon, plasma grenade, etc) is the key to success, again, like a 4x game.\r\n\r\n",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "239593311",
+                  "hours_at_review": 121.8,
+                  "minutes_at_review": 7308,
+                  "voted_up": true,
+                  "date": "2026-11-07",
+                  "review_text": "I wish there was something in between yes and no, because it's very reluctantly that I recommend the game.\r\n\r\nOverall and compared to the average game, it's a great game, no doubt.\r\nCompared to the greatest game, like for me Darkest Dungeon, or to some lesser extent Slay the Spire, it's definitely not there. It got huge qualities, but overall, and similar to xcom 1, the opacity of the rules, the fact that you basically either have to reload like crazy or are required to look for info on the web or youtube even when playing lower difficulties (just completed it in Veteran) makes it more frustrating than enjoyable.\r\nOn a side note, also expected a deeper and more sophisticated story than xcom 1. Instead, the beginning especially with the tutorial is great, but mid game and late game is very boring and lacks surprises.\r\n\r\nSo I would say overall, if you got lots of time to spare and love the genre of this kind of game, sure, jump on it especially if the game is cheap.\r\n\r\nBut otherwise, it might bring you more frustration than enjoyment overall.",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "theme": "content",
+          "claims": [
+            {
+              "claim_id": "vet-71c4ae",
+              "claim": "Reviewers note that the War of the Chosen expansion significantly improves upon the base game.",
+              "citation_verdict": "positive",
+              "citation_split": {
+                "positive": 2,
+                "negative": 0
+              },
+              "citations": [
+                {
+                  "recommendationid": "240804246",
+                  "hours_at_review": 233.3,
+                  "minutes_at_review": 14000,
+                  "voted_up": true,
+                  "date": "2026-11-22",
+                  "review_text": "An outstanding Turn-Based Tactics game. War of the Chosen is the way to play this game. The base game feels a little underwhelming, WotC fleshes it all out really nicely.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "238785013",
+                  "hours_at_review": 374.5,
+                  "minutes_at_review": 22469,
+                  "voted_up": true,
+                  "date": "2026-10-29",
+                  "review_text": "As someone who has played XCom games from Enemy Unknown back in '94, this is a great addition. If you've never played and XCom game be prepared for a challenging time. I do suggest going right to the DLC  opposed to the vanilla version as it really gives some great improvements. You can play this game over and over and be constantly challenged. There is also a very active mod community even after 10 years of being out.",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "theme": "performance",
+          "claims": [
+            {
+              "claim_id": "vet-1d70db",
+              "claim": "Reviewers note that the game features existing bugs and crashes that never received a fix.",
+              "citation_verdict": "positive",
+              "citation_split": {
+                "positive": 2,
+                "negative": 1
+              },
+              "citations": [
+                {
+                  "recommendationid": "239653958",
+                  "hours_at_review": 124.1,
+                  "minutes_at_review": 7447,
+                  "voted_up": false,
+                  "date": "2026-11-07",
+                  "review_text": "The game is great, but it crashes (permentently) through steam on multiple occasions.   You need to fully install steam to get it to work again. 2K cannot resolve it.\r\n",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "237688652",
+                  "hours_at_review": 506.9,
+                  "minutes_at_review": 30415,
+                  "voted_up": true,
+                  "date": "2026-10-14",
+                  "review_text": "The workshop modders have done an outstanding job of making this one the best tactical games I've ever played. The base game with all dlc I'd rate a 7.5/10 but the modders have made this game 9.5/10 even with the existing bugs and crashes that never got a fix.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "238214950",
+                  "hours_at_review": 873.3,
+                  "minutes_at_review": 52400,
+                  "voted_up": true,
+                  "date": "2026-10-21",
+                  "review_text": "Bugs are the only thing to hate on - this game is brilliant.",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "single_points": [],
+      "sourcing": {
+        "level": "baseline",
+        "triggers": [],
+        "cited_reviews": 7,
+        "cited_recommend": 6,
+        "divergence_p": 0.297,
         "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
       }
     }
   ],
   "footer": {
-    "pool_n": 1202,
-    "steam_total_reviews": 61488,
+    "pool_n": 1200,
+    "steam_total_reviews": 62307,
     "cohort_count": 3,
     "basis": "pre-quota pool swept at ingestion (a sample of Steam, not a census)"
   }

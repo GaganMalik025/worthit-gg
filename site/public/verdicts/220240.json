@@ -1,7 +1,8 @@
 {
   "appid": "220240",
   "game_name": "Far Cry 3",
-  "generated_at": "2026-08-14T08:16:49Z",
+  "generated_at": "2026-12-02T03:03:59Z",
+  "claims_verified": true,
   "art": {
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/220240/3848aafeb6e5cff40cbf6210c34413f3034150da/header.jpg?t=1785282057",
     "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/220240/ba51d74a29dc4f6167ff9410d5fe8ae42235fd68/capsule_231x87.jpg?t=1785282057",
@@ -11,48 +12,51 @@
     "extraction": "gemini-3.5-flash-lite",
     "synthesis": "gemini-3.5-flash-lite"
   },
+  "cost": {
+    "model_calls": 9,
+    "basis": "gemini requests charged to this appid on this quota day, on the machine that generated it. equals this run's cost on a fresh CI runner; a same-day regeneration on a dev machine accumulates. pipeline diagnostic - never rendered."
+  },
   "verdict": {
     "word": "Wait",
-    "tagline": "A legendary open-world sandbox hidden behind a wall of technical hurdles.",
+    "tagline": "A legendary open world trapped behind severe modern technical hurdles.",
     "for_you_if": [
-      "you already know how to wrestle with legacy launchers",
-      "you can overlook broken achievements and save quirks",
-      "you want a sprawling tropical sandbox"
+      "you want a classic open-world shooter featuring a memorable villain",
+      "you can tolerate launcher friction for a strong campaign"
     ],
     "not_for_you_if": [
-      "you will not install a third-party launcher",
-      "you need stable performance on modern hardware",
-      "you want multiple save slots without hassle"
+      "you will not install a mandatory third-party launcher",
+      "you expect stable performance without community patches",
+      "you want to play active multiplayer modes"
     ]
   },
   "split_bar": [
     {
       "bucket": "refund_window",
       "label": "<2h refund window",
-      "pool_n": 168,
-      "pct_positive": 16.1,
+      "pool_n": 136,
+      "pct_positive": 22.8,
       "muted": false
     },
     {
       "bucket": "early",
       "label": "2-20h",
-      "pool_n": 611,
-      "pct_positive": 64.6,
+      "pool_n": 557,
+      "pct_positive": 70.2,
       "muted": false
     },
     {
       "bucket": "mid",
       "label": "20-100h",
-      "pool_n": 416,
-      "pct_positive": 81.5,
+      "pool_n": 463,
+      "pct_positive": 85.7,
       "muted": false
     },
     {
       "bucket": "veteran",
       "label": "100h+",
-      "pool_n": 21,
-      "pct_positive": 71.4,
-      "muted": true
+      "pool_n": 44,
+      "pct_positive": 81.8,
+      "muted": false
     }
   ],
   "distortion_flags": [
@@ -60,39 +64,50 @@
       "flag_id": "cohort_divergence",
       "type": "segmentation",
       "direction": null,
-      "shape": "monotonic_increase",
-      "sentence": "Positive review proportions increase the longer players spend with the game.",
+      "shape": "rise_then_fall",
+      "sentence": "Positive sentiment rises sharply after the opening hours before leveling off among long-term players.",
       "evidence": {
         "sequence": [
           {
             "cohort": "refund_window",
             "label": "under 2 hours",
-            "pct_positive": 16.1,
-            "pool_n": 168
+            "pct_positive": 22.8,
+            "pool_n": 136
           },
           {
             "cohort": "early",
             "label": "2-20 hours",
-            "pct_positive": 64.6,
-            "pool_n": 611
+            "pct_positive": 70.2,
+            "pool_n": 557
           },
           {
             "cohort": "mid",
             "label": "20-100 hours",
-            "pct_positive": 81.5,
-            "pool_n": 416
+            "pct_positive": 85.7,
+            "pool_n": 463
+          },
+          {
+            "cohort": "veteran",
+            "label": "over 100 hours",
+            "pct_positive": 81.8,
+            "pool_n": 44
           }
         ],
-        "shape": "monotonic_increase",
+        "shape": "rise_then_fall",
         "low_cohort": "refund_window",
         "low_cohort_label": "under 2 hours",
-        "low_pct_positive": 16.1,
-        "low_pool_n": 168,
+        "low_pct_positive": 22.8,
+        "low_pool_n": 136,
         "high_cohort": "mid",
         "high_cohort_label": "20-100 hours",
-        "high_pct_positive": 81.5,
-        "high_pool_n": 416,
-        "gap_pts": 65.4
+        "high_pct_positive": 85.7,
+        "high_pool_n": 463,
+        "gap_pts": 62.9,
+        "peak_cohort": "mid",
+        "peak_pct_positive": 85.7,
+        "post_peak_low_cohort": "veteran",
+        "post_peak_low_pct_positive": 81.8,
+        "drop_after_peak_pts": 3.9
       }
     },
     {
@@ -100,14 +115,14 @@
       "type": "recency",
       "direction": "declined",
       "shape": null,
-      "sentence": "Recent reviews reflect lower satisfaction scores compared to historical averages.",
+      "sentence": "Recent reviews lean less positive than the historical lifetime average.",
       "evidence": {
-        "recent_pool_pct_positive": 63.8,
-        "recent_pool_n": 1216,
+        "recent_pool_pct_positive": 71.2,
+        "recent_pool_n": 1200,
         "recent_window_days": 365,
-        "steam_lifetime_pct_positive": 84.1,
-        "steam_total_reviews": 47393,
-        "delta_pts": -20.3
+        "steam_lifetime_pct_positive": 83.7,
+        "steam_total_reviews": 48598,
+        "delta_pts": -12.5
       }
     }
   ],
@@ -116,65 +131,148 @@
       "bucket": "refund_window",
       "label": "<2h refund window",
       "hours_range": "under 2 hours",
-      "pool_n": 168,
-      "pct_positive": 16.1,
+      "pool_n": 136,
+      "pct_positive": 22.8,
       "muted": false,
       "n_note": null,
-      "summary": "Early players run into severe crashes and mandatory third-party launcher requirements that stop them from playing.",
+      "summary": "Players encounter immediate crashes, save errors, and mandatory launcher failures during the opening sequence.",
       "themes": [
         {
           "theme": "performance",
           "claims": [
             {
-              "claim_id": "ref-1f6194",
-              "claim": "Reviewers state that the game fails to launch or crashes on modern PC hardware and multi-core CPUs.",
+              "claim_id": "ref-6c851d",
+              "claim": "Reviewers report that the game suffers from frequent and repetitive crashing during the opening sequence and tutorial missions, preventing them from progressing.",
               "citation_verdict": "negative",
               "citation_split": {
                 "positive": 0,
-                "negative": 4
+                "negative": 6
               },
               "citations": [
                 {
-                  "recommendationid": "232270334",
-                  "hours_at_review": 0.3,
+                  "recommendationid": "242702877",
+                  "hours_at_review": 0.9,
+                  "minutes_at_review": 55,
                   "voted_up": false,
-                  "date": "2026-08-07",
-                  "review_text": "Not Good on Modern Hardware.\n\nIt seems as though if your CPU has more than 4 Cores and you have more than 2GB of RAM, you will very likely experience constant crashes. There are supposed fixes online, but nothing simple works. Shame, because the story does start out to be very interesting. The same thing happens on games like Prototype.",
-                  "truncated": false,
-                  "minutes_at_review": 20
+                  "date": "2026-11-30",
+                  "review_text": "it kept crashing when the continue loading screen is almost complete",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "231817269",
-                  "hours_at_review": 0.1,
+                  "recommendationid": "241975918",
+                  "hours_at_review": 0.4,
+                  "minutes_at_review": 22,
                   "voted_up": false,
-                  "date": "2026-08-01",
-                  "review_text": "Apparently, this game doesn't run on newer multy-core PCs . There seems to be a workaround with deactivating some of the cores but I gave up after trying a bit, I really don't want to fiddle around so long with system configurations before I can even start up a game. Ubisoft, stop selling this game if you're not providing patches for newer PCs, else it's just a scam.",
-                  "truncated": false,
-                  "minutes_at_review": 9
+                  "date": "2026-11-26",
+                  "review_text": "Ubisoft is selling a 14 year old game that's broken with no intention of fixing it ever. Mine crashes on the first mission. Apparently there is a 3rd party patch that use to fix it, but i refuse. Why should I have to work on a game that i paid money for? This company needs to go under.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "229971851",
-                  "hours_at_review": 0.7,
-                  "voted_up": false,
-                  "date": "2026-07-08",
-                  "review_text": "Be warned, if you are running Windows 11, you likely to have issues getting this game to run.  Truly, Ubisoft is the epitome of incompetency.  I'm requesting a refund.  Getting it to run is too big of a hassle.  You have to change your bootup settings so your CPU is only using 4 cores.  There are games built by 1 person that are more stable and run out of the box.  Ubisoft has thousands of employees yet sets the standard for incompetency.",
-                  "truncated": false,
-                  "minutes_at_review": 43
-                },
-                {
-                  "recommendationid": "229175121",
+                  "recommendationid": "240687418",
                   "hours_at_review": 0.8,
+                  "minutes_at_review": 49,
                   "voted_up": false,
-                  "date": "2026-06-29",
-                  "review_text": "Loved the game back in the day. Unfortunately got this on a discount and even though I managed to start the game(had to disable CPU cores for that to happen), then the sound stopped working and a black screen after the opening segment ended it for me. \n\nFinal verdict: This game is not compatible with modern CPUs, showcasing again the sad reality of a company like Ubisoft.",
-                  "truncated": false,
-                  "minutes_at_review": 45
+                  "date": "2026-11-21",
+                  "review_text": "i couldnt even finish the tutorial the game just kept crashing , if anyone has some tips to stop this issue pls do comment",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240670728",
+                  "hours_at_review": 1.7,
+                  "minutes_at_review": 103,
+                  "voted_up": false,
+                  "date": "2026-11-21",
+                  "review_text": "Can't even finish the game cause it keeps crashing.\n\nEdit\n\nI was able to FINALLY finish the game. Look... I like the story, i like Jason and his friends, it's a cool game but i will keep the negative review due to the amount of bugs/crashes. \nI spent 2 DAYS having to do the SAME MISSION over and over cause it kept crashing and that was so damn frustating.\nIt is truly a pity cause the game is good. Anyway, gonna go play Far Cry 4 now and i hope it's not broken like this one :/",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "239303624",
+                  "hours_at_review": 0.5,
+                  "minutes_at_review": 32,
+                  "voted_up": false,
+                  "date": "2026-11-03",
+                  "review_text": "Shameful behaviour all around. Without a doubt probably a dope game, but Ubisoft apparently did some patches somewhere around the last years cause of their nonsense launcher and always online bullcrap. This broke the game to just crash on apparently every current setup. For me it was pretty much every 5min, so I couldn't even get past the intro. Which is super fun cause the intro cutscene is unskippable so I sat there for 5-10 times, trying out online solutions to make this possible as nothing worked.\nThere seems to be a solution that works but it requires you to download and install extra setups to run this. I aint about this life. I had about 30min gametime and wanted a refund cause I literally can't play this game. \nSteam auto reviews said no every time. Horrible service from everyone here. \nThanks for nothing",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "235770282",
+                  "hours_at_review": 0.3,
+                  "minutes_at_review": 19,
+                  "voted_up": false,
+                  "date": "2026-09-21",
+                  "review_text": "I really loved this game after it's release but now, after it's purchase during the Ubisoft's discounted games, i expected for entertainment like before. \nBut sadly it's impossible right now, after i did start it's game, especially wanted to experience the maximum difficulty for challenge and fun, the game kept crashing during prologue where i had to run away from Vaas. After second attempt to play this game now it crashes on the menu after start. I really love it's Far Cry games, but i have no choice than refund it's game.",
+                  "truncated": false
                 }
               ]
             },
             {
-              "claim_id": "ref-e00570",
-              "claim": "Reviewers report that the game suffers from crashes and performance instability on modern hardware.",
+              "claim_id": "ref-8a9130",
+              "claim": "Reviewers describe encountering technical issues on modern hardware, including texture flickering, audio bugs, and failure to launch without external patches or community fixes.",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 0,
+                "negative": 6
+              },
+              "citations": [
+                {
+                  "recommendationid": "241604409",
+                  "hours_at_review": 1.1,
+                  "minutes_at_review": 66,
+                  "voted_up": false,
+                  "date": "2026-11-25",
+                  "review_text": "i have to give it a thumb down because the game can't run on modern hardware for some reasons and yes i did tried it and sadly not even 10-15 minutes in the game crash, every time.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240816393",
+                  "hours_at_review": 1.1,
+                  "minutes_at_review": 69,
+                  "voted_up": false,
+                  "date": "2026-11-22",
+                  "review_text": "there seems to be a lot of problems a lot of people are getting, for me it's black squares over buildings for some reason and the fixes I find didn't work.\n\n\nEdit: now it crashes and just has a black screen when starting up, legit unplayable",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "237579317",
+                  "hours_at_review": 0.7,
+                  "minutes_at_review": 40,
+                  "voted_up": false,
+                  "date": "2026-10-12",
+                  "review_text": "The game in it self is amazing, one of my favorites of the franchise in fact, but it is simply unplayable on modern systems (specs attached). If you have a CPU with more than 20 cores (tbf not many people do), you can't even launch the game without modding it. And even then, textures flicker, performance is bad, or the game just straight up crashes. Plus because it's considered an older title (which it is), Ubisoft Connect will ask you every single time you want to launch this game to enter your password. The only real way to experience this game today is either on console, or maxbe on an older system.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "235696714",
+                  "hours_at_review": 0.6,
+                  "minutes_at_review": 38,
+                  "voted_up": false,
+                  "date": "2026-09-20",
+                  "review_text": "Unfortunately, this game is unplayable on new PCs with the latest version of Windows. Therefore, I only recommend buying it if you're prepared to download software offered by people on the internet. It seems the developers, or rather the developers' bosses, aren't able to assign one or five developers to fix the problem. It's a real shame because the game itself is very good.\n\nI hope this review was helpful. I've personally decided to draw attention to this kind of issue with games.\n",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "235677182",
+                  "hours_at_review": 0.7,
+                  "minutes_at_review": 41,
+                  "voted_up": false,
+                  "date": "2026-09-20",
+                  "review_text": "badly optimized for newer Windows users (10 / 11), definitely don't buy it just crashes on launch or after 10-15 mins. Ubisoft dont gaf.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "235641996",
+                  "hours_at_review": 0.6,
+                  "minutes_at_review": 35,
+                  "voted_up": false,
+                  "date": "2026-09-19",
+                  "review_text": "game has been abandoned, you need to change the files and download mods if you want to play on a modern computer.",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "ref-f82025",
+              "claim": "Reviewers state that save files frequently fail to load properly or lose progress made during gameplay sessions.",
               "citation_verdict": "negative",
               "citation_split": {
                 "positive": 0,
@@ -182,40 +280,40 @@
               },
               "citations": [
                 {
-                  "recommendationid": "232270334",
-                  "hours_at_review": 0.3,
+                  "recommendationid": "240694543",
+                  "hours_at_review": 0.9,
+                  "minutes_at_review": 53,
                   "voted_up": false,
-                  "date": "2026-08-07",
-                  "review_text": "Not Good on Modern Hardware.\n\nIt seems as though if your CPU has more than 4 Cores and you have more than 2GB of RAM, you will very likely experience constant crashes. There are supposed fixes online, but nothing simple works. Shame, because the story does start out to be very interesting. The same thing happens on games like Prototype.",
-                  "truncated": false,
-                  "minutes_at_review": 20
+                  "date": "2026-11-21",
+                  "review_text": "Wanted to replay the game for the nostalgia, since i played it a long time ago. Well, it took 2 hours to even make the game start up, going through every troubleshooting there is online. Even than you have to wait 10 minutes for the game to actually open up. Came a day later because it was getting late after spending all that time fixing the game, and the game crashed every time i tried to run the save file. If you're gonna sell your game at least make sure it works. It really is a shame since i remember it as a good game.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "231929689",
-                  "hours_at_review": 1.2,
+                  "recommendationid": "240181902",
+                  "hours_at_review": 1.6,
+                  "minutes_at_review": 97,
                   "voted_up": false,
-                  "date": "2026-08-02",
-                  "review_text": "Unfortunately, it's unplayable on modern hardware due to constant crashing.\r\n\r\nWhen a game becomes as unstable as this, it should either be provided for free or completely delisted.",
-                  "truncated": false,
-                  "minutes_at_review": 73
+                  "date": "2026-11-14",
+                  "review_text": "If it works for you it's a great game. I played it back in Xbox 360 when it was released, and had a blast. But like so many things in the 21st century, it too is ruined by Ubisoft's incompetence (what an surprise). I got it for free with some other Far Cry game so at least didn't lose money for this. I hope my little \"walkthrough\" helps people either to steer away or navigate into making the game work properly.\n\n- First I had to spend an hour figuring out why the game doesn't save my settings, as there were no errors \n(You need to give the game permissions through Windows 11 settings, this could be mostly Microsoft issue though).\n- Then I spent 30 minutes trying to figure out how to change the motion blur etc. settings so that I could play the game without getting motion sickness (you have to find the file and add a code string to disable motion blur, chromatic aberration etc. as there are no in-game settings for it).\n- Went to play the game for twenty minutes, progressed the story mission, unlocked the first safehouse, save icon showed up and all, and decided to stop there.\n- Started the game today, load my save, and I'm back at the radio mast. The \"tatau man\" telling me I have to climb the tower. I already did. I also hunted the pigs and flowers too. Unlocked the safehouse. Nope. Save file shows it's missing an hour of gameplay.\n\nNeedless to say I'm NOT going to play a game that doesn't necessarily save my progress at any given time, without giving any indication if it didn't. Game that doesn't give you a 'manual save' button should have a working \"auto-save\" function. Apparently the developer gives a fix of \"manually backup the save file after each save\".. Yeah no, thanks.. I'll rather play something else entirely. What an shame, especially since 6 is such an major disappointment.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "231608166",
-                  "hours_at_review": 1.5,
+                  "recommendationid": "235680224",
+                  "hours_at_review": 1.9,
+                  "minutes_at_review": 116,
                   "voted_up": false,
-                  "date": "2026-07-29",
-                  "review_text": "F** king Dog$h!t ubisoft connect launcher. Have to enter password everytime to launch a fu**ing singleplayer game that struggles to run on modern hardware and doesn't launch in compatibility mode. So many visual bugs. I used to play a p!rated copy of this game like 6 years ago on a gt 1030 and a sh!tty i3 4130 and I still managed to get over 120 fps. How is it that now i struggle to run the game at ever stable 60fps. It has become a complete stutterfest no matter which setting you change. How did this singleplayer game get worse over a decade? I'm fu**ing fed up with ubish!t. Just p!rate the oldest repack you could find cuz this ♥♥♥♥ is not worth it. In the 1.2 hours it shows on my playtime, I haven't even managed to complete the first mission without crashing or epilepsy enducing graphical glitches.",
-                  "truncated": false,
-                  "minutes_at_review": 90
+                  "date": "2026-09-20",
+                  "review_text": "Best Far Cry game there is imo but it keeps crashing. Literally can't play the game after a few hours in and have lost all my progress because of it. Seems to be working less good at computers/laptops with good specs. It's a shame because I love the game. In the end a waste of money unfortunately.\n\nEdit: Playing it on Direct9 helps a bit. Still crashes though...",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "229195636",
-                  "hours_at_review": 1.2,
+                  "recommendationid": "235599906",
+                  "hours_at_review": 0.8,
+                  "minutes_at_review": 48,
                   "voted_up": false,
-                  "date": "2026-06-29",
-                  "review_text": "Game DOES NOT WORK on current hardware, if you buy, you CANNOT play this game.",
-                  "truncated": false,
-                  "minutes_at_review": 70
+                  "date": "2026-09-19",
+                  "review_text": "The game is death, and it didnt die naturally, it died cause ubisoft abandoned it entirely. I played it  9 years ago on my ps4 and seeing it on sale made me buy that game again. But after you first leaving the game you wont be able to go to the next mission when you log in again cause the game crashes. I tried to patch it somehow but that doesnt work. F''ck ubisoft.",
+                  "truncated": false
                 }
               ]
             }
@@ -225,55 +323,78 @@
           "theme": "access",
           "claims": [
             {
-              "claim_id": "ref-62e1d3",
-              "claim": "Reviewers experience issues with Ubisoft Connect servers failing or requiring an internet connection to play the single-player game.",
+              "claim_id": "ref-1a24ed",
+              "claim": "Reviewers note that the game requires signing into a mandatory third-party Ubisoft launcher even for single-player offline sessions, and that the login or account creation process frequently fails.",
               "citation_verdict": "negative",
               "citation_split": {
                 "positive": 0,
-                "negative": 4
+                "negative": 6
               },
               "citations": [
                 {
-                  "recommendationid": "231951889",
-                  "hours_at_review": 1.4,
-                  "voted_up": false,
-                  "date": "2026-08-03",
-                  "review_text": "good game but it needs ubisoft connect to play, which means if ubi servers go off you cant play it at all",
-                  "truncated": false,
-                  "minutes_at_review": 86
-                },
-                {
-                  "recommendationid": "230460066",
+                  "recommendationid": "242397859",
                   "hours_at_review": 0.1,
+                  "minutes_at_review": 5,
                   "voted_up": false,
-                  "date": "2026-07-14",
-                  "review_text": "Would probably be a great game if I could play it.  If there's no online play anymore, why does it matter if the Ubisoft servers are functioning?  \n\"A Ubisoft service is currently unavailable, please try again later.\"  \nWhat service??  The game I bought???\nI had to skip FC2 because the game was unlaunchable, now do I have to skip FC3 because Ubi won't let me play it?",
-                  "truncated": false,
-                  "minutes_at_review": 6
+                  "date": "2026-11-28",
+                  "review_text": "couldn't even lauch game due to errors with ubisoft launcher\n\nrather to pirate this game just to be able run it without any headache",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "230251816",
-                  "hours_at_review": 0.2,
+                  "recommendationid": "241695170",
+                  "hours_at_review": 0.1,
+                  "minutes_at_review": 8,
                   "voted_up": false,
-                  "date": "2026-07-11",
-                  "review_text": "Abysmal ♥♥♥♥♥♥♥ launcher that doesn't allow me to play this singleplayer game with optional multiplayer that was deactivated years ago, all because THEIR servers are down, you know? A PROBLEM ON THEIR END. I can't even start the game I just bought without loging in... DON'T MAKE ME REFUND AND PIRATE THE GAME SO I CAN ACTUALLY PLAY IT, this is a literal scam. \n\nIt's not a me problem because I have seen other reports, downdetector right now has more than 3k reports, I hate this unnecessary ♥♥♥♥♥♥♥♥ ubislop launcher. I will play far cry without the launcher, I know exactly how to and so should any player of singleplayer ubisoft games.\n\nWhat even is the point of online only drm if the game has been cracked since the stone age? Just go bankrupt already!\n\nedit: the servers are back and I can play far cry 4 now, but far cry 3 insists my account is suspended for some reason even though I have never played it on this account before????? It also said it couldn't verify if I own the game before... I will pirate it, go ♥♥♥♥ yourself ubisoft.",
-                  "truncated": false,
-                  "minutes_at_review": 14
+                  "date": "2026-11-25",
+                  "review_text": "Ubisoft Connect ruins this game for me. I want to play the game offline but it requires you to sign into ubisoft connect",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "229934190",
-                  "hours_at_review": 1.9,
+                  "recommendationid": "240931147",
+                  "hours_at_review": 0.3,
+                  "minutes_at_review": 20,
                   "voted_up": false,
-                  "date": "2026-07-08",
-                  "review_text": "It's my first time getting this game, as I have been a fan of it for awhile and wanted to get my first experience with it, but I can't enjoy this game...\n\nbecause this god ♥♥♥♥♥♥♥ awful Ubisoft Connect Launcher\n\nMost of the hour I spent on this game was just config, creating a ubi acc, and trying to make an old game work on new hardware, and even with all fixes and patches I put, this ♥♥♥♥♥♥♥ launcher keeps asking for the password\n\n[b] EVERY. [/b]\n\n[b] SINGLE. [/b]\n\n[b] TIME. [/b]\n\nand if I made just a few TYPO mistakes, my Ubisoft account gets suspended, and have to wait for an hour until I can play again.\n\nThis is just absurd, I bought this ♥♥♥♥♥♥♥ [u] 2012 game [/u], and I can't play it because I accidently typed the wrong password? Go ♥♥♥♥ yourself Ubisoft\n\nOn Top of that you have to be [b] always online [/b], and YET the game's server is already shut down. So why would I need to be always online for a game that is mainly Single-player is beyond me. \n\n\nLike I want to like this game, and I really do, and I think there's some good of it here, but unfortunately I can't. I can't play this game right without getting screwed over by a near-nonfunctioning launcher.\n\nYou better off just pirating the game, and you will have fun 1000x more than buying it on either steam or Ubisoft connect store.\n\nHate to make a negative review for something that doesn't deserve it, but it has to. Ubisoft Cannot sell a game with a broken ass DRM Launcher.\n\n[spoiler] Just Pirate It [/spoiler]",
-                  "truncated": false,
-                  "minutes_at_review": 112
+                  "date": "2026-11-23",
+                  "review_text": "what is the use if game doesnt let you craete an account or login one? cant access it . . .\nCrack is way better... wanted to play it, coudnt\n",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240844876",
+                  "hours_at_review": 0.7,
+                  "minutes_at_review": 43,
+                  "voted_up": false,
+                  "date": "2026-11-23",
+                  "review_text": "piece of trash GARBAGE\nDONT BUY THIS PIECE OF BROWN STINKY SAUSAGE YOU HAVE TO LOGIN TO UBISOFT TO PLAY SCREW YOU FAR CRY DEVS YOU SUCK",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "236213883",
+                  "hours_at_review": 0.4,
+                  "minutes_at_review": 25,
+                  "voted_up": false,
+                  "date": "2026-09-26",
+                  "review_text": "this game is mess right now don't buy it if you want to play. i bought the game like 4 days ago and couldn't lunched once because of the launcher (Ubisoft connect). it told me the password is wrong when I just changed it, and told me the server's is offline WHEN I WANT TO PLAY A SINGEL PLAYER GAME.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "235786907",
+                  "hours_at_review": 1.1,
+                  "minutes_at_review": 67,
+                  "voted_up": false,
+                  "date": "2026-09-21",
+                  "review_text": "One of the greatest games ever made, however DO NOT BUY!\nUbisoft Connect requires you to sign-in each time you want to play and the game crashes constantly due to their maliciously designed launcher.\n\nBlackbeard, Sextus Pompeius, Sir Francis Drake, all fine men.",
+                  "truncated": false
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "theme": "content",
+          "claims": [
             {
-              "claim_id": "ref-b4b27e",
-              "claim": "Reviewers note that the game requires launching through Ubisoft Connect and mandates logging into an external account.",
+              "claim_id": "ref-3db6d5",
+              "claim": "Reviewers point out that the game's multiplayer and cooperative features have been disabled or blocked.",
               "citation_verdict": "negative",
               "citation_split": {
                 "positive": 0,
@@ -281,43 +402,44 @@
               },
               "citations": [
                 {
-                  "recommendationid": "232195353",
-                  "hours_at_review": 1.8,
+                  "recommendationid": "240720134",
+                  "hours_at_review": 0.1,
+                  "minutes_at_review": 7,
                   "voted_up": false,
-                  "date": "2026-08-06",
-                  "review_text": "Due to being forced to connect to Ubisoft Connect and the Ubi account that was linked to my account no longer existing, it is not possible for me to play the game on steam.\r\nUbi support was no help.\r\n\r\nObjectively good game, but posting a negative review to voice my displeasure with Ubisoft and their ♥♥♥♥♥♥ support, who somehow can't unlink my steam key from the deleted ubi account",
-                  "truncated": false,
-                  "minutes_at_review": 108
+                  "date": "2026-11-21",
+                  "review_text": "best of the series but fuck ubisoft selling half a game. they shut the servers so u cant play coop lol. torrent the game dont pay these fuckers",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "232053286",
-                  "hours_at_review": 1.2,
-                  "voted_up": false,
-                  "date": "2026-08-04",
-                  "review_text": "The fact that you need an Ubisoft account to play a single player game is a crime against humanity.",
-                  "truncated": false,
-                  "minutes_at_review": 71
-                },
-                {
-                  "recommendationid": "231769762",
+                  "recommendationid": "236509937",
                   "hours_at_review": 0.2,
+                  "minutes_at_review": 14,
                   "voted_up": false,
-                  "date": "2026-07-31",
-                  "review_text": "Without prior knowledge, notification, heads-up, etc... we're required to have Ubisoft account to play your game. Okay, sure, but why not let me know beforehand? And somehow I received a Ubisoft launcher app on my PC WITHOUT being asked if I want to proceed to install it or not. AND I had to go through account creation TWICE, and then login 3 times in a row AND guess what... I was still not logged in after all that (maybe it's bugging or required me to relaunch everything together but I just lost the will to be bothered by all this shi so IDC anymore)\n\nWhy Ubisoft? I'm getting a feeling you're trying to copy Rockstar games so bad to prove yourself since you failed at buying/taking them as your new addition to the business\n\nWell Rockstar at least openly makes sure to inform us about accessibility and ASKS us to confirm if we want to install the launcher and puts their games as a single or bundle products to buy and play exclusively (ONLY) over the launcher, so there's no confusion and unnecessary hassle to go through...\n\nThis is not a review for the game itself because I remember it was pretty good but you know what: you're annoying AF Ubisoft and I lost the interest, bye!",
-                  "truncated": false,
-                  "minutes_at_review": 11
+                  "date": "2026-09-29",
+                  "review_text": "this game is no longer co-op",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "237181879",
+                  "hours_at_review": 0.3,
+                  "minutes_at_review": 19,
+                  "voted_up": false,
+                  "date": "2026-10-08",
+                  "review_text": "Se comprar essa merda pra jogar com amigo, Nem perde tempo a Bugsoft fez a boa de cancelar o multiplayer. eles poderia ter colocado a opcao para jogar com os amigos voce mesmo hostear mas nao ta bloqueado!",
+                  "truncated": false
                 }
               ]
             }
           ]
         }
       ],
+      "single_points": [],
       "sourcing": {
         "level": "baseline",
         "triggers": [],
-        "cited_reviews": 14,
+        "cited_reviews": 25,
         "cited_recommend": 0,
-        "divergence_p": 0.0856,
+        "divergence_p": 0.00155,
         "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
       }
     },
@@ -325,59 +447,77 @@
       "bucket": "early",
       "label": "2-20h",
       "hours_range": "2-20 hours",
-      "pool_n": 611,
-      "pct_positive": 64.6,
+      "pool_n": 557,
+      "pct_positive": 70.2,
       "muted": false,
       "n_note": null,
-      "summary": "Progress continues past initial launcher hurdles, though random crashes and credential loops interrupt sessions.",
+      "summary": "An open world of crafting and outpost clearing opens up, though technical instability continues.",
       "themes": [
         {
           "theme": "performance",
           "claims": [
             {
-              "claim_id": "ear-47b8e2",
-              "claim": "Reviewers note that the game experiences random crashes on modern hardware and requires community fixes or workarounds to run stably.",
-              "citation_verdict": "negative",
+              "claim_id": "ear-f3c61a",
+              "claim": "Reviewers report frequent crashes every few minutes during gameplay on modern systems, linked to the game's 32-bit architecture and memory limits.",
+              "citation_verdict": "mixed",
               "citation_split": {
-                "positive": 1,
+                "positive": 3,
                 "negative": 3
               },
               "citations": [
                 {
-                  "recommendationid": "232708852",
-                  "hours_at_review": 14.6,
+                  "recommendationid": "242823515",
+                  "hours_at_review": 16.2,
+                  "minutes_at_review": 974,
                   "voted_up": false,
-                  "date": "2026-08-13",
-                  "review_text": "MAKE NO MISTAKE, I LOVE THIS GAME. However, due to the passage of time, I cannot recommend it in the current year of 2026, UNLESS you have an older PC you can play it on that will play nice with the software. I beat this game on PS3 back in the day, got it on PC a few years later in like 2015 when I got a gaming laptop. 8GB of DDR3 and a GTA 960m. It ran great on that. However, even when trying to use community fixes, using process lasso to limit the cores for better FPS, and running on the \"more stable\" DX9, it crashes on my current rig after less than 5 minutes. Some other games from the same era don't have this problem, but anything on Dunia is absolutely horrid. I really do not like rereleases of games, but this needs a remaster to be reliably played. Too bad Ubisoft has been too busy ruining themselves as a company and destroying any credibility as a publisher and a developer for nearly a decade.",
-                  "truncated": false,
-                  "minutes_at_review": 873
+                  "date": "2026-12-01",
+                  "review_text": "TLDR: Do not purchase unless you are playing for nostalgic reasons. New players will be pushed away by constant crashing (roughly ever 2 hours).\r\n\r\nOverall it is a decent game. Writing is very obviously from early 2010s. I downloaded from Steam after playing it on console when it came out and several times later to replay it. The crashing reports are very realistic, however, I noticed there were several guides on Steam with supposed \"fixes,\" (have not tested personally). \r\n\r\nPersonally, I would recommend you buy if it is a nostalgic game for you. Otherwise, the crashing will push away first time players (assuming fixes posted do not resolve issues). I 100% completed the game in 16 hours with the crashing; which I would say happened roughly every 2 hours or so. \r\n\r\nOne other issue is that you have to launch via Ubisoft launcher. Any 3rd party services such as Playnite or launching from Steam will not work most of the time.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "232589180",
-                  "hours_at_review": 3.0,
-                  "voted_up": false,
-                  "date": "2026-08-11",
-                  "review_text": "The game itself is great, but the amount of research for fixing performance and prevent random crash, is just ridiculous, not to mention the bug that keep asking user to re-enter password every time",
-                  "truncated": false,
-                  "minutes_at_review": 183
-                },
-                {
-                  "recommendationid": "232535460",
-                  "hours_at_review": 13.8,
+                  "recommendationid": "242775947",
+                  "hours_at_review": 19.3,
+                  "minutes_at_review": 1160,
                   "voted_up": true,
-                  "date": "2026-08-10",
-                  "review_text": "love the game but get ready to go down a rabbit hole of fixes needed to make this game run on windows 11 without crashing , if it were not for that id say 10/10. if you are looking to actually enjoy playing and not have to deal with this i would highly recommend purchasing on console!\r\n",
-                  "truncated": false,
-                  "minutes_at_review": 825
+                  "date": "2026-11-30",
+                  "review_text": "A Great game. The things I really liked are 1. The art style is amazing and this game dosent feel like a nearly 14 year old game. 2. The villians and the story are really well written altough Vaas needed more screentime. 3. The game dosen't force you to do a given number of things to progress and having that creative freedom is important and is often missed in modern titles. My biggest issue with the game is that it constantly crashes 10-15mins into a play session due to it's 32-bit software causing issues with modern 64-bit systems. I recommend downloading a Large Adress Aware Extension for smoother gameplay on modern systems. Great game overall!",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "231842209",
-                  "hours_at_review": 18.2,
+                  "recommendationid": "242543402",
+                  "hours_at_review": 3.2,
+                  "minutes_at_review": 193,
                   "voted_up": false,
-                  "date": "2026-08-01",
-                  "review_text": "Before I talk about the game itself, I have to say: screw Ubisoft for the state of this game on modern PCs. Ubisoft Connect is easily one of the most frustrating launchers I've ever used. The game constantly crashed on startup, and I had to follow a community guide and apply the Large Address Aware (LAA) patch just to get it running properly. On top of that, Ubisoft Connect kept asking me to enter my password almost every time I launched the game. It's honestly baffling that one of Ubisoft's most iconic titles has such poor compatibility on modern systems.\n\nThat said, once I finally got everything working, I had an amazing time. The story is excellent, the gunplay is incredibly satisfying, and Vaas is one of the best-written villains in gaming. The tropical island setting and jungle warfare atmosphere make every encounter exciting, and I genuinely enjoyed every moment of the gameplay (except ubisoft connect)\n\n",
-                  "truncated": false,
-                  "minutes_at_review": 1091
+                  "date": "2026-11-29",
+                  "review_text": "DO NOT BUY - Amazing game with an amazing mechanics and story but it unfortunately is not optimized correctly to run on modern day systems which is truly a heartbreaker considering this is one of the only things Ubisoft ever produced that was actually worth anything in this franchise. While playing for 5-10 mins your game will crash, every time, no matter what graphic setting you change. - If you have a ThinkPad you can run it but I'd say windows 10 and up you're screwed.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "242191120",
+                  "hours_at_review": 5.7,
+                  "minutes_at_review": 342,
+                  "voted_up": false,
+                  "date": "2026-11-27",
+                  "review_text": "After 5 hours of gameplay it worked smoothly as intended. Now it crashes every 2 minutes and is virtually unplayable. Reading other reviews, this is a common occurrence and I cant recommend anyone buying or playing in this state.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240489527",
+                  "hours_at_review": 15.7,
+                  "minutes_at_review": 942,
+                  "voted_up": true,
+                  "date": "2026-11-18",
+                  "review_text": "It's a really great game story wise in 2026, and holds up with modern standards. One problem is that it is a 32bit application, meaning it can only access 2gb of ram at a time, anything above that and it'll crash. It is an easy fix, all you need is a Large Adress Awareness patch for the game, I suggest watching a tutorial, very simple proccess. I do wish Ubisoft would add a modern patch for that at least.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240328526",
+                  "hours_at_review": 9.3,
+                  "minutes_at_review": 557,
+                  "voted_up": true,
+                  "date": "2026-11-16",
+                  "review_text": "This is my first ever time experiencing and playing Far Cry 3, and from playing it the story of the game was phenonemoal.\r\n\r\nThroughout the time of me playing it I had experienced several instances of my game crashing and since this game is 13 years old, it couldn't run on modern PCs, so to fix the issue you had to use a third party software to have it patched (LAA)\r\n\r\nOther than having the game crashing issues, the story of the game is a solid 10/10",
+                  "truncated": false
                 }
               ]
             }
@@ -387,61 +527,114 @@
           "theme": "access",
           "claims": [
             {
-              "claim_id": "ear-8b3e94",
-              "claim": "Reviewers report that the Ubisoft Connect launcher requires entering account credentials and resetting passwords upon launch.",
+              "claim_id": "ear-fd5c15",
+              "claim": "Players are required to use the Ubisoft launcher, which frequently causes login loops, verification errors, or prevents the game from starting.",
               "citation_verdict": "negative",
               "citation_split": {
                 "positive": 0,
-                "negative": 4
+                "negative": 6
               },
               "citations": [
                 {
-                  "recommendationid": "232723314",
-                  "hours_at_review": 10.0,
+                  "recommendationid": "242823515",
+                  "hours_at_review": 16.2,
+                  "minutes_at_review": 974,
                   "voted_up": false,
-                  "date": "2026-08-13",
-                  "review_text": "Game: 5 Stars\r\nUbisoft connect: 0 star\r\nEvery time you have to enter password.\r\nCan't play when offline.\r\nIf there is a issue in Ubisoft server, it is you who suffer.\r\n",
-                  "truncated": false,
-                  "minutes_at_review": 598
+                  "date": "2026-12-01",
+                  "review_text": "TLDR: Do not purchase unless you are playing for nostalgic reasons. New players will be pushed away by constant crashing (roughly ever 2 hours).\r\n\r\nOverall it is a decent game. Writing is very obviously from early 2010s. I downloaded from Steam after playing it on console when it came out and several times later to replay it. The crashing reports are very realistic, however, I noticed there were several guides on Steam with supposed \"fixes,\" (have not tested personally). \r\n\r\nPersonally, I would recommend you buy if it is a nostalgic game for you. Otherwise, the crashing will push away first time players (assuming fixes posted do not resolve issues). I 100% completed the game in 16 hours with the crashing; which I would say happened roughly every 2 hours or so. \r\n\r\nOne other issue is that you have to launch via Ubisoft launcher. Any 3rd party services such as Playnite or launching from Steam will not work most of the time.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "232103269",
-                  "hours_at_review": 13.0,
+                  "recommendationid": "242769107",
+                  "hours_at_review": 5.0,
+                  "minutes_at_review": 303,
                   "voted_up": false,
-                  "date": "2026-08-05",
-                  "review_text": "Game is fun but, Ubisoft Connect is so annoying. \n\n-The launcher keeps asking me to reset my password almost everytime I stop playing the game. (I have resetted my password 4 times now, and you can't even used your old passwords.) It also keeps asking me to log in, every single time I open the game.\n\n-There is also times that I couldn't login, it keeps saying \"A Ubisoft service is currently unavailable. Please Try again later.\" The solution that I found is that you have to change your password, in which leads to the first problem that I mentioned.\n\n-Due to the launcher asking me to login everytime I play the game, there are times that it's not syncing properly with steam, thus I'm not able to get achievements, and as a completionist this is insanely annoying. I've tried some workaround and fixes and it does work but most of the time it just goes back to the same issue.",
-                  "truncated": false,
-                  "minutes_at_review": 781
+                  "date": "2026-11-30",
+                  "review_text": "having to re-enter the f cucksoft launcher password every damn time",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "231842209",
-                  "hours_at_review": 18.2,
+                  "recommendationid": "242626677",
+                  "hours_at_review": 14.7,
+                  "minutes_at_review": 884,
                   "voted_up": false,
-                  "date": "2026-08-01",
-                  "review_text": "Before I talk about the game itself, I have to say: screw Ubisoft for the state of this game on modern PCs. Ubisoft Connect is easily one of the most frustrating launchers I've ever used. The game constantly crashed on startup, and I had to follow a community guide and apply the Large Address Aware (LAA) patch just to get it running properly. On top of that, Ubisoft Connect kept asking me to enter my password almost every time I launched the game. It's honestly baffling that one of Ubisoft's most iconic titles has such poor compatibility on modern systems.\n\nThat said, once I finally got everything working, I had an amazing time. The story is excellent, the gunplay is incredibly satisfying, and Vaas is one of the best-written villains in gaming. The tropical island setting and jungle warfare atmosphere make every encounter exciting, and I genuinely enjoyed every moment of the gameplay (except ubisoft connect)\n\n",
-                  "truncated": false,
-                  "minutes_at_review": 1091
+                  "date": "2026-11-29",
+                  "review_text": "Far Cry 3 was a great game, but my experience replaying it on PC has been frustrating.\n\nThe game constantly crashes after just a few minutes of play. I wanted to get all the achievements, but the crashes wore me down enough that I gave up.\n\nRestarting the game is a hassle on its own. After a crash, Ubisoft Connect sometimes acts like it can’t verify that I own the game. I’ve had to sign back into my Ubisoft account and try launching it several times just to get back in.\n\nI still like Far Cry 3, but it’s hard to recommend the PC version when getting into the game and keeping it running takes this much effort.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "226008843",
-                  "hours_at_review": 4.4,
+                  "recommendationid": "242477421",
+                  "hours_at_review": 3.9,
+                  "minutes_at_review": 231,
                   "voted_up": false,
-                  "date": "2026-05-20",
-                  "review_text": "i don't hate this game because is not fun i hate it because every time i lunch the game Ubisoft is wanting to enter my password even if i enter it right its telling me my password is incorrect i contacted Ubisoft support but they said to change my password which  already did",
-                  "truncated": false,
-                  "minutes_at_review": 264
+                  "date": "2026-11-28",
+                  "review_text": "great game but unfunctional  on windows 11 and it suffers heavily from the ubisoft launcher",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "242063315",
+                  "hours_at_review": 8.6,
+                  "minutes_at_review": 516,
+                  "voted_up": false,
+                  "date": "2026-11-26",
+                  "review_text": "Crashes whenever you attempt to edit the screen resolution. Ubisoft launcher is also atrocious. Emulation would have been a better, less invasive option.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "241602946",
+                  "hours_at_review": 2.1,
+                  "minutes_at_review": 125,
+                  "voted_up": false,
+                  "date": "2026-11-25",
+                  "review_text": "Words cannot express how absolutely dog shit the ubisoft launcher is. How is a game that is 14 years old harder to play now then it was back then?\n\nSeriously; I just want to play a game I paid for and I have to navagate a condescending back and forth with the fucking launcher? \n\nThe development team that designed this has a sub saharan IQ. \n\nSo over this company. Foreclose immediately.",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "theme": "content",
+          "claims": [
+            {
+              "claim_id": "ear-faa5f2",
+              "claim": "The game features an open-world structure with radio towers to climb for map revelation, a crafting system utilizing hunted animals and plants, and base capturing.",
+              "citation_verdict": "mixed",
+              "citation_split": {
+                "positive": 1,
+                "negative": 1
+              },
+              "citations": [
+                {
+                  "recommendationid": "242684491",
+                  "hours_at_review": 10.3,
+                  "minutes_at_review": 619,
+                  "voted_up": false,
+                  "date": "2026-11-29",
+                  "review_text": "I've played Far Cry 1 before playing through this game. \r\n\r\nMy first impressions of Far Cry 3 have been that in terms of just difficulty and balance, this game is a significantly better experience than Far Cry 1. Far Cry 1 gets very difficult and frustrating on the second half. In comparison, Far Cry 3 does get spongy enemies, but they're still a lot more manageable compared to anything Far Cry 1 threw at you.\r\n\r\nIn terms of the level design, the game is a lot more simple compared to the first game in the series. A lot of the settlements in the game are also just very generic. But there was a lot of care put into the island with temples and other small details. But unfortunately these points of interest don't have much going for them beyond a few collectibles and sometimes just money. \r\n\r\nThe game's story and writing is okay. It didn't have the big impact on me that it may have for other people. The presentation of the story was very cool. But the actual story and the dialogue was nothing special. That being said, for a lot of people, the game's plot might be very memorable and enjoyable. It just wasn't for me.\r\n\r\nThe crafting system, the radio towers and capturing enemy bases was probably where the game was the most interesting for me. The game has radio towers you can climb up on with unique layouts. Every radio tower shows more of the game map for you. The crafting system involves you collecting plants and hunting different animals. And those animals can and will interact with the characters on the island. So a lot of chaotic hijinks can happen when you're hunting a tiger or when you're running after a goat and suddenly alert some pirates. There was a lot of interesting and funny moments happening when I was engaging with these aspects of the game. With capturing enemy bases, I was reminded of Far Cry 1's very fun moments. Lots of trying to do stealth or thinking of how to take out enemies to capture the enemy base. You also have the option to brute force your wa…",
+                  "truncated": true
+                },
+                {
+                  "recommendationid": "241665863",
+                  "hours_at_review": 17.9,
+                  "minutes_at_review": 1076,
+                  "voted_up": true,
+                  "date": "2026-11-25",
+                  "review_text": "This game is alright actually but this game doesnt feel like far cry. Its more to assassins creed, maybe its from ubisoft thats why. A lot of features from assassins creed such as destroying the towers to see farther regions. Gunplay was okay, stealth was better, oh and the hunting?..gorgeous. 9/10",
+                  "truncated": false
                 }
               ]
             }
           ]
         }
       ],
+      "single_points": [],
       "sourcing": {
         "level": "baseline",
         "triggers": [],
-        "cited_reviews": 7,
-        "cited_recommend": 1,
-        "divergence_p": 0.0096,
+        "cited_reviews": 13,
+        "cited_recommend": 4,
+        "divergence_p": 0.00383,
         "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
       }
     },
@@ -449,113 +642,59 @@
       "bucket": "mid",
       "label": "20-100h",
       "hours_range": "20-100 hours",
-      "pool_n": 416,
-      "pct_positive": 81.5,
+      "pool_n": 463,
+      "pct_positive": 85.7,
       "muted": false,
       "n_note": null,
-      "summary": "Long-term players enjoy the open world while managing cutscene crashes, save limitations, and bugged achievements.",
+      "summary": "Players highlight the standout villain and narrative while navigating ongoing crashes and missing multiplayer features.",
       "themes": [
         {
           "theme": "performance",
           "claims": [
             {
-              "claim_id": "mid-6d07c3",
-              "claim": "Reviewers report that some achievements are bugged and fail to unlock properly.",
-              "citation_verdict": "negative",
+              "claim_id": "mid-d60d34",
+              "claim": "Reviewers report that the game suffers from frequent crashes on modern systems and requires third-party patches or fixes to run properly.",
+              "citation_verdict": "mixed",
               "citation_split": {
-                "positive": 0,
+                "positive": 2,
                 "negative": 2
               },
               "citations": [
                 {
-                  "recommendationid": "232412532",
-                  "hours_at_review": 23.4,
+                  "recommendationid": "242774324",
+                  "hours_at_review": 21.0,
+                  "minutes_at_review": 1262,
                   "voted_up": false,
-                  "date": "2026-08-09",
-                  "review_text": "I am rating every single Ubisoft game down due to my hatred of the add on app of Ubisoft Connect for single player games for some reason and annoyance at buggy achievements not unlocking due to Ubisoft Connect server issues.",
-                  "truncated": false,
-                  "minutes_at_review": 1407
+                  "date": "2026-11-30",
+                  "review_text": "The game itself is a solid 6/10 and was fun to play for the most part. However, getting it to run is a solid 2/10, and for that, I really can't recommend it. The game crashes almost every hour, and sometimes when I try to launch it, it says I don't have the licensing agreement. I had to replay missions just because the game crashed halfway through.\r\n\r\nBesides that, the story is interesting, but the best part is the characters. The main antagonist is what truly makes the game worth playing. I also really enjoyed the drug-fuelled missions; their visuals and effects were super cool. Both endings sent me spiraling, definitely worth finishing the game just to check them out.\r\n\r\nThe gunplay and game mechanics are alright, but nothing special. The game surprisingly looks really good for when it actually came out.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "231846098",
-                  "hours_at_review": 37.5,
-                  "voted_up": false,
-                  "date": "2026-08-01",
-                  "review_text": "This is one of my favorite games from my childhood, I'm so nostalgic for it, but I cannot in good conscience recommend you buy it unless its on HEAVY discount. The game has frame rate issues, it crashes constantly, and there's major artificing from some textures. I 100%ed the game in just under 40 hours of play time, but some of the achievements are bugged, like the \"Improper Use\" achievement that requires you to burn someone with the repair tool taking 30+ seconds to take effect and the \"Heartless Pyro\" achievement not counting enemies you set on fire with the flame thrower, only the ones who die under the constant flame. While I love this game, there are too many issues and headaches with it for me to comfortably recommend in the year of our lord 2026",
-                  "truncated": false,
-                  "minutes_at_review": 2249
-                }
-              ]
-            },
-            {
-              "claim_id": "mid-b395ba",
-              "claim": "Reviewers report that the game suffers from crashes during cutscenes and gameplay.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 1,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "232443948",
-                  "hours_at_review": 28.4,
-                  "voted_up": false,
-                  "date": "2026-08-09",
-                  "review_text": "Game is nice, but overrated. It crashes way too often, especially during cutscenes (and I already did some ”patching” to reduce their number). I had to repeat 15-20 minutes missions 2-3 times because of crashes during cutscenes. Sometimes they happened during the last seconds of the mission's ending cutscene and that can be really frustrating. \n\nGame-saving is quite disfunctional, sometimes I'm losing progress (collectables not getting registered as collected for example). Furthermore, not having multiple save files feels like an unnecessary risk.\n\nHaving to log in to the Ubisoft account every time I play it also feels unnecessary.\n\nP.S. Oh, and the unskipable cutscenes... did I ever tell you the definition of insanity?",
-                  "truncated": false,
-                  "minutes_at_review": 1702
-                },
-                {
-                  "recommendationid": "231545152",
-                  "hours_at_review": 27.7,
+                  "recommendationid": "240045351",
+                  "hours_at_review": 40.0,
+                  "minutes_at_review": 2397,
                   "voted_up": true,
-                  "date": "2026-07-28",
-                  "review_text": "This is hands down THE best far cry game out there. The missions and storyline offer a fresh, rewarding perspective on the franchise. \r\n\r\nHowever, I will say a HUGE downside to this game is the struggles with Ubisoft Connect and game crashes. I hate Ubisoft Connect and it wasted several hours of my time trying to fix it. The game also likes to crash due to its outdated software, which took a bit to fix as well.\r\n\r\nLook, I would absolutely get this game, just be prepared to run into a million different operating issues that take forever to resolve.",
-                  "truncated": false,
-                  "minutes_at_review": 1662
+                  "date": "2026-11-12",
+                  "review_text": "Finishing the game on 100% after 40h for the THIRD TIMESSSS...\nThe game has a lot of bugs & crashes\nI used \"4GB_patch\" to fix the those problems...\nBut steel definitely underrated.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "232789807",
-                  "hours_at_review": 26.9,
+                  "recommendationid": "240669465",
+                  "hours_at_review": 21.1,
+                  "minutes_at_review": 1266,
                   "voted_up": false,
-                  "date": "2026-08-14",
-                  "review_text": "This Game keeps crashing. I didnt have this issue a year ago when i played. This never happens with any game but this. 5 minutes into gameplay the game crashes. Fix your game Ubisoft.",
-                  "truncated": false,
-                  "minutes_at_review": 1611
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "theme": "difficulty",
-          "claims": [
-            {
-              "claim_id": "mid-10e1b7",
-              "claim": "Reviewers highlight issues with saving progress, including lost progress and the limitation of not having multiple save files.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "232443948",
-                  "hours_at_review": 28.4,
-                  "voted_up": false,
-                  "date": "2026-08-09",
-                  "review_text": "Game is nice, but overrated. It crashes way too often, especially during cutscenes (and I already did some ”patching” to reduce their number). I had to repeat 15-20 minutes missions 2-3 times because of crashes during cutscenes. Sometimes they happened during the last seconds of the mission's ending cutscene and that can be really frustrating. \n\nGame-saving is quite disfunctional, sometimes I'm losing progress (collectables not getting registered as collected for example). Furthermore, not having multiple save files feels like an unnecessary risk.\n\nHaving to log in to the Ubisoft account every time I play it also feels unnecessary.\n\nP.S. Oh, and the unskipable cutscenes... did I ever tell you the definition of insanity?",
-                  "truncated": false,
-                  "minutes_at_review": 1702
+                  "date": "2026-11-20",
+                  "review_text": "I really want to give this game a positive review, but even with LAA, it crashes at least once an hour. Genuinely infuriating.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "231219768",
-                  "hours_at_review": 64.1,
-                  "voted_up": false,
-                  "date": "2026-07-24",
-                  "review_text": "I lost my saving Game",
-                  "truncated": false,
-                  "minutes_at_review": 3845
+                  "recommendationid": "240322348",
+                  "hours_at_review": 58.8,
+                  "minutes_at_review": 3529,
+                  "voted_up": true,
+                  "date": "2026-11-16",
+                  "review_text": "On Modern System you MUST play with DirectX9 and patched with third party software (LAA)\r\nor you will face constant crashes\r\n\r\nMulltiplayer is no longer available\r\n\r\nOtherwise the game is great it shows its age in many ways but its still a great game regardless\r\nthe ending wast thought out and make little sense",
+                  "truncated": false
                 }
               ]
             }
@@ -565,52 +704,143 @@
           "theme": "access",
           "claims": [
             {
-              "claim_id": "mid-52a19d",
-              "claim": "Reviewers note that the game requires signing into the Ubisoft Connect launcher to play.",
-              "citation_verdict": "negative",
+              "claim_id": "mid-6a323e",
+              "claim": "Reviewers note that the game requires signing into the Ubisoft launcher and creating an account before it can be played through Steam.",
+              "citation_verdict": "positive",
               "citation_split": {
-                "positive": 1,
-                "negative": 2
+                "positive": 3,
+                "negative": 1
               },
               "citations": [
                 {
-                  "recommendationid": "232443948",
-                  "hours_at_review": 28.4,
-                  "voted_up": false,
-                  "date": "2026-08-09",
-                  "review_text": "Game is nice, but overrated. It crashes way too often, especially during cutscenes (and I already did some ”patching” to reduce their number). I had to repeat 15-20 minutes missions 2-3 times because of crashes during cutscenes. Sometimes they happened during the last seconds of the mission's ending cutscene and that can be really frustrating. \n\nGame-saving is quite disfunctional, sometimes I'm losing progress (collectables not getting registered as collected for example). Furthermore, not having multiple save files feels like an unnecessary risk.\n\nHaving to log in to the Ubisoft account every time I play it also feels unnecessary.\n\nP.S. Oh, and the unskipable cutscenes... did I ever tell you the definition of insanity?",
-                  "truncated": false,
-                  "minutes_at_review": 1702
-                },
-                {
-                  "recommendationid": "231885490",
-                  "hours_at_review": 29.7,
-                  "voted_up": false,
-                  "date": "2026-08-02",
-                  "review_text": "I would recommend this game but you have to login to Ubisoft Connect EVERY TIME. It's a needless annoyance.",
-                  "truncated": false,
-                  "minutes_at_review": 1780
-                },
-                {
-                  "recommendationid": "231586257",
-                  "hours_at_review": 36.0,
+                  "recommendationid": "241908628",
+                  "hours_at_review": 33.3,
+                  "minutes_at_review": 1998,
                   "voted_up": true,
-                  "date": "2026-07-29",
-                  "review_text": "This game is literally THE Far Cry experience.\r\n\r\nFar Cry 3 is the first game in the franchise which I have played through to its entirerity. \r\n10/10 Story\r\n10/10 Missions\r\n10/10 Characters \r\nHowever the only thing that has disappointed me the most is Ubisoft Connect. Boy was it hard to get this game running. For starters, this game just won't run on my PC, even if my PC surpasses the minimum requirement. Secondly, Ubisoft Connect asks me to enter my password everytime I want to play. Thirdly, ever so often, the Ubisoft Authentication servers just decided that I can't play the game today and keeps telling me \"A Ubisoft service is not available currently. Please try again later.\" \r\n\r\nSo, Long story short, a really great game but God Awful service.",
-                  "truncated": false,
-                  "minutes_at_review": 2163
+                  "date": "2026-11-26",
+                  "review_text": "Playtime note: Well over 100 hours (around 2013-2014) before buying the game on Steam.\r\n[h2]Performance[/h2]\r\n100-200 FPS on Ryzen 5600 + RTX 3070 at 1440p, mostly max settings. CPU bound. Weak for a shooter, but still plenty enjoyable. NV Ultra Low Latency mode ON (more FPS without it likely).\r\n[h2]Hoops[/h2]\r\nYou have to jump through more hoops to get this running than most games 10+ years older:\r\nYou'll have to fix mouse issues like negative acceleration (turn speed limit), and stupid high minimum sens for higher-DPI mice, also random crashes (mostly later in the game), and disable SMT to notably improve framerate. See PCGamingWiki's FC3 page for instructions. Shouldn't take much more than 5 minutes.\r\n\r\nWorse than all of the above, you have to install ubisoft's STUPID LAUNCHER and make an account for that!\r\nSteam's game launch delay is already bad enough, let's add 10 more seconds of ????? bullshit to every startup, why not. The paying customers get the worse experience, THANK YOU UBISOFT :D\r\n\r\nNow that you've sold your soul, here's what you get:\r\n[h2]Good max difficulty mode[/h2]\r\nEnemies still die very quickly, but so do you! Many shooters increase enemy health at higher difficulty, hurting gameplay pacing. It's a simple thing, but getting this right is hugely appreciated :D\r\n[h2]Wonderfully dynamic gunfights![/h2]\r\nAt max difficulty, facing more than a couple alert enemies out in the open is suicide.\r\nThe need to use cover to survive is of course nothing new, but what's great is how enemy AI deals with it!\r\nThey'll try to flank you, throw grenades, even set foliage on fire to flush you out. They rarely sit still.\r\nThe best part is that even when they've all been alerted to your presence, making use of stealth is always an option! They don't just magically know where you are at all times - they'll keep suppressing your last known location, giving you opportunities to catch them by surprise repeatedly during the same fight.\r\nIt feels A LOT like flanking enemies …",
+                  "truncated": true
+                },
+                {
+                  "recommendationid": "242453030",
+                  "hours_at_review": 44.5,
+                  "minutes_at_review": 2673,
+                  "voted_up": true,
+                  "date": "2026-11-28",
+                  "review_text": "I had already 100%'d this epic before achievements were added. Today I tried starting it up just to test it and got nearly all the achievements unlocked, though I really don't like how ubisoft's online service forced a login before I could even launch the game. So I went into my endgame save and cleared few final silly achievements. This game has been a forever cult classic and playing for just 60 minutes was such a rush.\n\nMichael Mando really embodied that island boy insanity.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240397742",
+                  "hours_at_review": 22.1,
+                  "minutes_at_review": 1324,
+                  "voted_up": false,
+                  "date": "2026-11-17",
+                  "review_text": "Ubisoft play prevents me from playing the game I paid for.\n\nWhoever designed this, I hope you got laid off.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240384928",
+                  "hours_at_review": 21.0,
+                  "minutes_at_review": 1261,
+                  "voted_up": true,
+                  "date": "2026-11-16",
+                  "review_text": "I dont like ibisift nut game i goof i dont like it takes me to ubsogt lanvher everutime\r\nfuck u",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "theme": "content",
+          "claims": [
+            {
+              "claim_id": "mid-117892",
+              "claim": "Reviewers describe the narrative and characters, particularly the main villain Vaas, as standout highlights of the game.",
+              "citation_verdict": "positive",
+              "citation_split": {
+                "positive": 3,
+                "negative": 1
+              },
+              "citations": [
+                {
+                  "recommendationid": "242774324",
+                  "hours_at_review": 21.0,
+                  "minutes_at_review": 1262,
+                  "voted_up": false,
+                  "date": "2026-11-30",
+                  "review_text": "The game itself is a solid 6/10 and was fun to play for the most part. However, getting it to run is a solid 2/10, and for that, I really can't recommend it. The game crashes almost every hour, and sometimes when I try to launch it, it says I don't have the licensing agreement. I had to replay missions just because the game crashed halfway through.\r\n\r\nBesides that, the story is interesting, but the best part is the characters. The main antagonist is what truly makes the game worth playing. I also really enjoyed the drug-fuelled missions; their visuals and effects were super cool. Both endings sent me spiraling, definitely worth finishing the game just to check them out.\r\n\r\nThe gunplay and game mechanics are alright, but nothing special. The game surprisingly looks really good for when it actually came out.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "242691496",
+                  "hours_at_review": 56.4,
+                  "minutes_at_review": 3386,
+                  "voted_up": true,
+                  "date": "2026-11-30",
+                  "review_text": "Absolutely insane game. Story wise - Best FarCry I have played till now. \nSoundtrack, visuals, physics, gameplay everything is top notch. Vaas is a really good villain aswell. \n\nMy first gameplay, I booted the game after completing FC1 for like 10th time now and i was immediatly put off by the gameplay. The fact I had crafting and killing tigers and what not, it was not my thing and I uninstalled. Until I was bored one day and decided to give it another go and I am glad I did. \n\nVery immersive game if you give it a chance.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240005842",
+                  "hours_at_review": 24.6,
+                  "minutes_at_review": 1477,
+                  "voted_up": true,
+                  "date": "2026-11-12",
+                  "review_text": "One of the best games in my library. I had a wonderful gaming experience!\r\n\r\nThe most memorable part was the story: the interesting events, the change of the main character, the vivid and dynamic missions, the dialogue with allies and antagonists, and, of course, the encounter with the very charismatic main villain, Vaas Montenegro. Although the second part of the game on the second island may seem secondary, the whole story is filled with great missions right up to the end, so you won’t be bored.\r\n\r\nThe character controls are very convenient and easy to understand, there’s a lot of varied weaponry, enough vehicles for getting around, and good side missions that you can complete as you like, when you want a break from the dynamic main missions. Earning skills was enjoyable, cleverly done, and added more variety to the gameplay when the player was already used to the game and the earlier gameplay started to get boring. I noticed that as you progress, you have to go through different challenges, and when I mastered them, I was given skills that let me skip those stages of the game, so I could focus on something new, and so on in a cycle, which artificially improved the process each time. I consider this a positive aspect of the game and good game design. The game also provided various syringes with temporary boosts, but I didn’t use them.\r\n\r\nThe towers at the end got a little annoying, but activating them wasn’t mandatory. The outposts were a bit more boring, but the worst part was collecting various collectibles after finishing the story. Although there weren’t many of them in this game, nobody likes that in any game.\r\n\r\nAs for completing the game 100%, half of the achievements are tied to fun activities, and I was glad to do them. They aren’t difficult and are fun each time. Playing poker and long-distance bow kills are a good example.\r\n\r\nBefore you start the game, I’d recommend watching the 30-minute video “The Far Cry Experience.” It will help you get immersed in …",
+                  "truncated": true
+                },
+                {
+                  "recommendationid": "239703520",
+                  "hours_at_review": 26.3,
+                  "minutes_at_review": 1579,
+                  "voted_up": true,
+                  "date": "2026-11-08",
+                  "review_text": "Absolute masterpiece.. Rook Islands is such a beautiful place, you have so much to do, you can literally climb up the antenna tower and just look at the sunset and chill.. Not to mention that this game has one of the best villains ever written, Vaas.. And Jason going from scared tourist to absolute killing machine is incredible, having ur whole arm tattoed is such a good upgrading system.. I recommend this game to everyone. For new players don't just play the story mode, there is really fun side content also to do.",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "mid-12d9b4",
+              "claim": "Reviewers report that multiplayer servers are no longer available.",
+              "citation_verdict": "positive",
+              "citation_split": {
+                "positive": 2,
+                "negative": 0
+              },
+              "citations": [
+                {
+                  "recommendationid": "240322348",
+                  "hours_at_review": 58.8,
+                  "minutes_at_review": 3529,
+                  "voted_up": true,
+                  "date": "2026-11-16",
+                  "review_text": "On Modern System you MUST play with DirectX9 and patched with third party software (LAA)\r\nor you will face constant crashes\r\n\r\nMulltiplayer is no longer available\r\n\r\nOtherwise the game is great it shows its age in many ways but its still a great game regardless\r\nthe ending wast thought out and make little sense",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "239327857",
+                  "hours_at_review": 64.4,
+                  "minutes_at_review": 3863,
+                  "voted_up": true,
+                  "date": "2026-11-04",
+                  "review_text": "This has been a much better experience than I was expecting although I wish they still had the multiplayer servers online.  It looks like they shut them down a few years ago.",
+                  "truncated": false
                 }
               ]
             }
           ]
         }
       ],
+      "single_points": [],
       "sourcing": {
         "level": "baseline",
         "triggers": [],
-        "cited_reviews": 8,
-        "cited_recommend": 2,
-        "divergence_p": 0.000795,
+        "cited_reviews": 12,
+        "cited_recommend": 9,
+        "divergence_p": 0.24,
         "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
       }
     },
@@ -618,18 +848,113 @@
       "bucket": "veteran",
       "label": "100h+",
       "hours_range": "over 100 hours",
-      "pool_n": 21,
-      "pct_positive": 71.4,
-      "muted": true,
-      "n_note": "n=16 - too few reviews to call",
-      "summary": null,
-      "themes": []
+      "pool_n": 44,
+      "pct_positive": 81.8,
+      "muted": false,
+      "n_note": null,
+      "summary": "Long-term players still contend with random crashes and repetitive launcher logins.",
+      "themes": [
+        {
+          "theme": "performance",
+          "claims": [
+            {
+              "claim_id": "vet-a1e400",
+              "claim": "The game crashes randomly after 10 to 15 minutes of gameplay.",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 0,
+                "negative": 2
+              },
+              "citations": [
+                {
+                  "recommendationid": "240649700",
+                  "hours_at_review": 121.7,
+                  "minutes_at_review": 7302,
+                  "voted_up": false,
+                  "date": "2026-11-20",
+                  "review_text": "Great fun in the past. \nBut now not working anymore due to random crashes after 10 to 15min.\nI tried various things:\n- setting compatibility mode to win7/8 --> no change\n- checking \"run as administrator\" --> made it worse\n- using the directX9 version --> game GUI loads, but crashes when you start a mission\n\nTested the developer's suggestions, too.\nAt first, it seemed that the problem was in fact due to \"Ubisoft Connect\" being installed twice at different locations. However, playing an old save it crashed again after 15min.\nWhen starting a new Story, it crashed immediately now.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "235414772",
+                  "hours_at_review": 113.8,
+                  "minutes_at_review": 6830,
+                  "voted_up": false,
+                  "date": "2026-09-16",
+                  "review_text": "keeps crashing after 10 minutes of gameplay",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "theme": "access",
+          "claims": [
+            {
+              "claim_id": "vet-2bd7c0",
+              "claim": "The Ubisoft launcher requires entering a password every time the game is launched.",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 0,
+                "negative": 2
+              },
+              "citations": [
+                {
+                  "recommendationid": "239308590",
+                  "hours_at_review": 222.2,
+                  "minutes_at_review": 13331,
+                  "voted_up": false,
+                  "date": "2026-11-03",
+                  "review_text": "Playing this game is like finding a crystal Inside a box of sh*t. To get it, you gotta get your hands dirty. The game is an absolute masterpiece, but Ubisoft's tr*sh launcher asks for my password every single time. Even though I check \"remember me\", it still asks for it. To make things worse, Ubisoft's g*rbage system locks me out thinking it's not me, and I've already had to change my password like 3 times. So just know, Ubisoft, I am cursing you out with every name in the book in my thoughts. I h*te you, Ubisoft, I h*te you",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "239287188",
+                  "hours_at_review": 162.8,
+                  "minutes_at_review": 9771,
+                  "voted_up": false,
+                  "date": "2026-11-03",
+                  "review_text": "I often revisit the original trilogy of Far Cry games, and what lured me towards a more recent playthrough of FC3 was the addition of new achievements that were added in 2025. For this alone, it was good fun to explore the Rook Islands once more and to gather all achievements - none are missable through the campaign. \n\nSadly, this game has become an unoptimised mess. My more than capable rig struggles to hit high frames, along with having to turn my mouse polling down as it was causing consistent micro stuttering. After about ten hours, my save game then wouldn't load. Ironically, the highest rated guide amongst the community is for Windows crashes, and I was fortunate to carry on my save thanks to that guide. \n\nThen you have the plague that is the Ubisoft launcher, in whichever new form its decided to rebrand itself under. The initial login was fine, however Far Cry 3 requires you to enter your password every single time you want to play the game, despite the launcher linking with Steam. \n\nWhat used to be a fun trip down memory lane has surrendered itself to technical bloat and launcher headaches, ultimately making this island trip a hard one to recommend anymore.",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "single_points": [
+        {
+          "point_id": "one-159eea50",
+          "text": "One reviewer says no save in missions means you will waste an hour for nothing and get aggravation.",
+          "theme": "difficulty",
+          "citation": {
+            "recommendationid": "237607428",
+            "hours_at_review": 112.8,
+            "minutes_at_review": 6770,
+            "voted_up": true,
+            "date": "2026-10-13",
+            "review_text": "0k , but crap , no save in missions means you will waste hour for nothing but  get aggrivation, more pointless crap from ubisoft\r\n",
+            "truncated": false
+          }
+        }
+      ],
+      "sourcing": {
+        "level": "escalated",
+        "triggers": [
+          "thin"
+        ],
+        "cited_reviews": 4,
+        "cited_recommend": 0,
+        "divergence_p": 0.0011,
+        "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
+      }
     }
   ],
   "footer": {
-    "pool_n": 1216,
-    "steam_total_reviews": 47393,
-    "cohort_count": 3,
+    "pool_n": 1200,
+    "steam_total_reviews": 48598,
+    "cohort_count": 4,
     "basis": "pre-quota pool swept at ingestion (a sample of Steam, not a census)"
   }
 }
