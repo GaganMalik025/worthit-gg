@@ -1,7 +1,8 @@
 {
   "appid": "305620",
   "game_name": "The Long Dark",
-  "generated_at": "2026-08-14T08:29:04Z",
+  "generated_at": "2026-12-03T05:09:07Z",
+  "claims_verified": true,
   "art": {
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/305620/6c82ea1073946b0e83974a0ae6bd9d29d93911f9/header.jpg?t=1785448287",
     "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/305620/7fa23efb726ffea9f37217d4432fa87f5b9486b0/capsule_231x87.jpg?t=1785448287",
@@ -11,46 +12,49 @@
     "extraction": "gemini-3.5-flash-lite",
     "synthesis": "gemini-3.5-flash-lite"
   },
+  "cost": {
+    "model_calls": 15,
+    "basis": "gemini requests charged to this appid on this quota day, on the machine that generated it. equals this run's cost on a fresh CI runner; a same-day regeneration on a dev machine accumulates. pipeline diagnostic - never rendered."
+  },
   "verdict": {
     "word": "Wait",
-    "tagline": "Atmospheric survival hides punishing mechanics and a fractured story mode.",
+    "tagline": "Brutal wilderness survival where every step requires patience and adaptation.",
     "for_you_if": [
-      "you enjoy deep sandbox survival loops",
-      "you appreciate methodical resource management"
+      "you enjoy punishing survival loops against harsh elements",
+      "you prefer learning systems entirely through trial and error"
     ],
     "not_for_you_if": [
-      "you struggle with punishing early learning curves",
-      "you encounter technical issues with save files",
-      "you want fast-paced action"
+      "you expect an in-game jump mechanic to clear terrain",
+      "you want story episodes included with the base survival game"
     ]
   },
   "split_bar": [
     {
       "bucket": "refund_window",
       "label": "<2h refund window",
-      "pool_n": 47,
-      "pct_positive": 36.2,
+      "pool_n": 49,
+      "pct_positive": 49.0,
       "muted": false
     },
     {
       "bucket": "early",
       "label": "2-20h",
-      "pool_n": 257,
-      "pct_positive": 79.0,
+      "pool_n": 275,
+      "pct_positive": 76.4,
       "muted": false
     },
     {
       "bucket": "mid",
       "label": "20-100h",
-      "pool_n": 446,
-      "pct_positive": 74.7,
+      "pool_n": 405,
+      "pct_positive": 84.9,
       "muted": false
     },
     {
       "bucket": "veteran",
       "label": "100h+",
-      "pool_n": 452,
-      "pct_positive": 77.9,
+      "pool_n": 471,
+      "pct_positive": 87.5,
       "muted": false
     }
   ],
@@ -59,65 +63,45 @@
       "flag_id": "cohort_divergence",
       "type": "segmentation",
       "direction": null,
-      "shape": "rise_then_fall",
-      "sentence": "Initial players report steep friction before opinions stabilize among longer-term survivors.",
+      "shape": "monotonic_increase",
+      "sentence": "Review positivity increases steadily the longer players spend in the game.",
       "evidence": {
         "sequence": [
           {
             "cohort": "refund_window",
             "label": "under 2 hours",
-            "pct_positive": 36.2,
-            "pool_n": 47
+            "pct_positive": 49.0,
+            "pool_n": 49
           },
           {
             "cohort": "early",
             "label": "2-20 hours",
-            "pct_positive": 79.0,
-            "pool_n": 257
+            "pct_positive": 76.4,
+            "pool_n": 275
           },
           {
             "cohort": "mid",
             "label": "20-100 hours",
-            "pct_positive": 74.7,
-            "pool_n": 446
+            "pct_positive": 84.9,
+            "pool_n": 405
           },
           {
             "cohort": "veteran",
             "label": "over 100 hours",
-            "pct_positive": 77.9,
-            "pool_n": 452
+            "pct_positive": 87.5,
+            "pool_n": 471
           }
         ],
-        "shape": "rise_then_fall",
+        "shape": "monotonic_increase",
         "low_cohort": "refund_window",
         "low_cohort_label": "under 2 hours",
-        "low_pct_positive": 36.2,
-        "low_pool_n": 47,
-        "high_cohort": "early",
-        "high_cohort_label": "2-20 hours",
-        "high_pct_positive": 79.0,
-        "high_pool_n": 257,
-        "gap_pts": 42.8,
-        "peak_cohort": "early",
-        "peak_pct_positive": 79.0,
-        "post_peak_low_cohort": "mid",
-        "post_peak_low_pct_positive": 74.7,
-        "drop_after_peak_pts": 4.3
-      }
-    },
-    {
-      "flag_id": "recency_shift",
-      "type": "recency",
-      "direction": "declined",
-      "shape": null,
-      "sentence": "Recent reviews reflect a decline in sentiment compared to the lifetime average.",
-      "evidence": {
-        "recent_pool_pct_positive": 75.3,
-        "recent_pool_n": 1202,
-        "recent_window_days": 365,
-        "steam_lifetime_pct_positive": 87.6,
-        "steam_total_reviews": 46316,
-        "delta_pts": -12.3
+        "low_pct_positive": 49.0,
+        "low_pool_n": 49,
+        "high_cohort": "veteran",
+        "high_cohort_label": "over 100 hours",
+        "high_pct_positive": 87.5,
+        "high_pool_n": 471,
+        "gap_pts": 38.5
       }
     }
   ],
@@ -126,150 +110,18 @@
       "bucket": "refund_window",
       "label": "<2h refund window",
       "hours_range": "under 2 hours",
-      "pool_n": 47,
-      "pct_positive": 36.2,
+      "pool_n": 49,
+      "pct_positive": 49.0,
       "muted": false,
       "n_note": null,
-      "summary": "Initial players experience heavy friction from a lack of guidance, low stamina, and imprecise object interactions.",
+      "summary": "Early players struggle with the absence of a jump mechanic and discover narrative episodes require separate purchases.",
       "themes": [
         {
-          "theme": "difficulty",
+          "theme": "monetization",
           "claims": [
             {
-              "claim_id": "ref-98e7cb",
-              "claim": "Reviewers describe the game as lacking a jump button or climbing ability.",
-              "citation_verdict": "mixed",
-              "citation_split": {
-                "positive": 1,
-                "negative": 1
-              },
-              "citations": [
-                {
-                  "recommendationid": "226988912",
-                  "hours_at_review": 0.7,
-                  "voted_up": false,
-                  "date": "2026-06-02",
-                  "review_text": "no tutorial or jump button, dropped me in the middle of no where canada and my character just perma moaning about how cold he is. didnt give the game much of a chance but if the Devs are set on not telling you what the controls are as part of the \"hardcore experience\" then it is just not for me - couldnt even open the settings to see what controls are set to, just had to press each key on my keyboard and hope it did something",
-                  "truncated": false,
-                  "minutes_at_review": 40
-                },
-                {
-                  "recommendationid": "223255560",
-                  "hours_at_review": 0.8,
-                  "voted_up": true,
-                  "date": "2026-04-14",
-                  "review_text": "bro if your going for realism if i have a darn map its going to be a map not a blank piece of paper if you want to say I have a blank piece of paper and I can get navigation skills that will let me draw a map so be it but if you tell me i have a map even if it was a map of an area not where I am it should still have information fk unlocking things bro bought a map at some point it ruined emersion for me right away hypothermia doesn't set in in 2 minutes give the player a tad more time when being dropped in the snow no crashed plane in sight btw also my guy has worse cardio than a 300lbs hot dog eating champion like bru my guy looked like 180 and lean on the character select also give me a damn jump or climbish ability off rip its a survival game make it feel like I just survived that plane crash in northern Canada so much ♥♥♥♥ is just not available bc the devs don't want to have to limit a player who can move like an actual person there's a great game here but it doesn't feel like survival as much as a challenge game that has unnecessary inconveniences. also bro brought the full survival kit and forgot a compass.",
-                  "truncated": false,
-                  "minutes_at_review": 47
-                }
-              ]
-            },
-            {
-              "claim_id": "ref-727408",
-              "claim": "Reviewers state that the character has very low stamina and cannot run for long distances.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 1,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "230041515",
-                  "hours_at_review": 0.3,
-                  "voted_up": false,
-                  "date": "2026-07-09",
-                  "review_text": "Idk it's rated very high but I can already tell there's not that much to do. After having played the forest I think it looks kind of boring and janky. Probably will change this review, but you should never just drop into an empty map with a slow character and low stamina, run for a mile and waste 30 minutes just to find a book and an empty lake. Where's the story? What kind of game is this? No explanation, they gotta give you a little more of an Idea what is going on. No idea= waste of my time",
-                  "truncated": false,
-                  "minutes_at_review": 19
-                },
-                {
-                  "recommendationid": "226165963",
-                  "hours_at_review": 1.4,
-                  "voted_up": false,
-                  "date": "2026-05-22",
-                  "review_text": "Don't like it. The game assumes you are an obese and unfit american who can only run 10 meters and almost gets a heart attack from falling 0.5 meters and you are so heavy that you can't even jump, like what the hell man? You feel like a useless sloth with rabies in this game, NOT FUN! Play if you wanna suffer. -1/10",
-                  "truncated": false,
-                  "minutes_at_review": 87
-                },
-                {
-                  "recommendationid": "223255560",
-                  "hours_at_review": 0.8,
-                  "voted_up": true,
-                  "date": "2026-04-14",
-                  "review_text": "bro if your going for realism if i have a darn map its going to be a map not a blank piece of paper if you want to say I have a blank piece of paper and I can get navigation skills that will let me draw a map so be it but if you tell me i have a map even if it was a map of an area not where I am it should still have information fk unlocking things bro bought a map at some point it ruined emersion for me right away hypothermia doesn't set in in 2 minutes give the player a tad more time when being dropped in the snow no crashed plane in sight btw also my guy has worse cardio than a 300lbs hot dog eating champion like bru my guy looked like 180 and lean on the character select also give me a damn jump or climbish ability off rip its a survival game make it feel like I just survived that plane crash in northern Canada so much ♥♥♥♥ is just not available bc the devs don't want to have to limit a player who can move like an actual person there's a great game here but it doesn't feel like survival as much as a challenge game that has unnecessary inconveniences. also bro brought the full survival kit and forgot a compass.",
-                  "truncated": false,
-                  "minutes_at_review": 47
-                }
-              ]
-            },
-            {
-              "claim_id": "ref-6e23ec",
-              "claim": "Reviewers mention that the opening hours lack clear direction, tutorials, or explanations of controls and game systems.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 1,
-                "negative": 5
-              },
-              "citations": [
-                {
-                  "recommendationid": "230041515",
-                  "hours_at_review": 0.3,
-                  "voted_up": false,
-                  "date": "2026-07-09",
-                  "review_text": "Idk it's rated very high but I can already tell there's not that much to do. After having played the forest I think it looks kind of boring and janky. Probably will change this review, but you should never just drop into an empty map with a slow character and low stamina, run for a mile and waste 30 minutes just to find a book and an empty lake. Where's the story? What kind of game is this? No explanation, they gotta give you a little more of an Idea what is going on. No idea= waste of my time",
-                  "truncated": false,
-                  "minutes_at_review": 19
-                },
-                {
-                  "recommendationid": "226988912",
-                  "hours_at_review": 0.7,
-                  "voted_up": false,
-                  "date": "2026-06-02",
-                  "review_text": "no tutorial or jump button, dropped me in the middle of no where canada and my character just perma moaning about how cold he is. didnt give the game much of a chance but if the Devs are set on not telling you what the controls are as part of the \"hardcore experience\" then it is just not for me - couldnt even open the settings to see what controls are set to, just had to press each key on my keyboard and hope it did something",
-                  "truncated": false,
-                  "minutes_at_review": 40
-                },
-                {
-                  "recommendationid": "225067282",
-                  "hours_at_review": 0.7,
-                  "voted_up": false,
-                  "date": "2026-05-08",
-                  "review_text": "Too unintuitive and boring. Game wants me to cook some fruit but in order to find out how, I need to go through all menus until I randomly find it. Game mentions a \"status\" thing on the radial menu - there's no such button. Aside from that, it's just boring, I cba to slowly walk around trying to hit a rabbit with a stone. Story seems interesting but it's just no fun to play at all - I guess that's how people liked their survival games 12 years ago.",
-                  "truncated": false,
-                  "minutes_at_review": 41
-                },
-                {
-                  "recommendationid": "225051835",
-                  "hours_at_review": 1.2,
-                  "voted_up": false,
-                  "date": "2026-05-08",
-                  "review_text": "when a game can't tell the difference between difficulty through tough choices, delicate balance/management of ressources/status, skills and difficulty through \"I'm not telling you anything, I'm giving your zero clue about what action does what, how much time you actually have left, how much time that action will take, etc...\" and you just have to save scum and redo things again and again and again in the first hour of the game, there's a problem. I guess I could go google it but like... really? That's your game? \nI guess some players like it, idk, but as far as I'm concerned it's crap and fells pretty uninspired.\nNow add to that an overall feeling of clunkiness (which I would have been ok with if it was just that) and lack of precision in the interactions - which is particularly annoying when the it's same button between \"interact with\" and \"action/shoot\" and you end up throwing away a stone when what you actually wanted to do is pick up a ♥♥♥♥♥♥♥ stunned rabbit which litteraly goes back up right away and escapes when you don't have time for this sh*t.\nI wanted to love this game, story driven survival with a nice nostalgia vibe sounded really nice. But damn the gameplay is just bad and takes you out of it. Quite disapointed. :s",
-                  "truncated": false,
-                  "minutes_at_review": 74
-                },
-                {
-                  "recommendationid": "223683594",
-                  "hours_at_review": 0.2,
-                  "voted_up": false,
-                  "date": "2026-04-20",
-                  "review_text": "I think this game is basically a walking sim right of the bat spawn in die over and over on easy mode and no clear direction given.",
-                  "truncated": false,
-                  "minutes_at_review": 15
-                },
-                {
-                  "recommendationid": "223534847",
-                  "hours_at_review": 0.6,
-                  "voted_up": true,
-                  "date": "2026-04-18",
-                  "review_text": "Have you ever thought, \"Man, I wish Minecraft was super realistic, set in Canada, and was as difficult as DarkSouls\"?\n\nWell, The Long Dark thought that for you and made it happen.\n\nThis game hates you if you want it to and challenges you to survive with almost no guidance. Its the abusive relationship your friends and family try to get you out of, only for you to keep going back because \"it'll be different this time, I'll change my behavior and they'll do the same\". No, they wont. But do it anyway. The gameplay is awesome, smooth, and immersive. The mechanics are harsh but clear and straightforward. The world is vast and worth inching yourself through. Each accomplishment feels deeply satisfying and rewarding. I played the normal survival on like barely the lowest level and this game was relentlessly unforgiving until I got my ♥♥♥♥ together, and I loved it.\n\nIf you like the survival, solo games where you have to learn through trial and error, this is your shtick. If you're curious about the genre, get it and try it out. There's plenty of modes to accommodate any gamer play style and vibe.",
-                  "truncated": false,
-                  "minutes_at_review": 38
-                }
-              ]
-            },
-            {
-              "claim_id": "ref-5948e0",
-              "claim": "Reviewers point out that interacting with objects lacks precision, leading to unintended actions like throwing items instead of picking them up.",
+              "claim_id": "ref-453220",
+              "claim": "Reviewers note that the story mode requires a separate paid download or DLC purchase.",
               "citation_verdict": "negative",
               "citation_split": {
                 "positive": 0,
@@ -277,34 +129,198 @@
               },
               "citations": [
                 {
-                  "recommendationid": "225051835",
-                  "hours_at_review": 1.2,
+                  "recommendationid": "237888298",
+                  "hours_at_review": 0.5,
+                  "minutes_at_review": 28,
                   "voted_up": false,
-                  "date": "2026-05-08",
-                  "review_text": "when a game can't tell the difference between difficulty through tough choices, delicate balance/management of ressources/status, skills and difficulty through \"I'm not telling you anything, I'm giving your zero clue about what action does what, how much time you actually have left, how much time that action will take, etc...\" and you just have to save scum and redo things again and again and again in the first hour of the game, there's a problem. I guess I could go google it but like... really? That's your game? \nI guess some players like it, idk, but as far as I'm concerned it's crap and fells pretty uninspired.\nNow add to that an overall feeling of clunkiness (which I would have been ok with if it was just that) and lack of precision in the interactions - which is particularly annoying when the it's same button between \"interact with\" and \"action/shoot\" and you end up throwing away a stone when what you actually wanted to do is pick up a ♥♥♥♥♥♥♥ stunned rabbit which litteraly goes back up right away and escapes when you don't have time for this sh*t.\nI wanted to love this game, story driven survival with a nice nostalgia vibe sounded really nice. But damn the gameplay is just bad and takes you out of it. Quite disapointed. :s",
-                  "truncated": false,
-                  "minutes_at_review": 74
+                  "date": "2026-10-16",
+                  "review_text": "There is zero instruction on how to play the game. The story mode has that, except its a paid DLC... what? I walked around for 30min with no idea what i was supposed to do. If a game cant be bothered to teach new players, i cant be bothered to sink hours trying to figure it out or watching an hour long youtube.  IDK man. there are better things to do with my time.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "225067282",
-                  "hours_at_review": 0.7,
+                  "recommendationid": "234537573",
+                  "hours_at_review": 0.2,
+                  "minutes_at_review": 11,
                   "voted_up": false,
-                  "date": "2026-05-08",
-                  "review_text": "Too unintuitive and boring. Game wants me to cook some fruit but in order to find out how, I need to go through all menus until I randomly find it. Game mentions a \"status\" thing on the radial menu - there's no such button. Aside from that, it's just boring, I cba to slowly walk around trying to hit a rabbit with a stone. Story seems interesting but it's just no fun to play at all - I guess that's how people liked their survival games 12 years ago.",
-                  "truncated": false,
-                  "minutes_at_review": 41
+                  "date": "2026-09-05",
+                  "review_text": "Man im so dissapointed. I was really confused booting up the game and only having acces to a non-narrative survival mode. It turns out the story mode is a paid DLC. Even though they advertise the story mode right here on the store page (first trailer). I cant say wether the story mode DLC is worth it because i didnt bother after already seeing the mostly negative reviews. \r\n",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "ref-850409",
+              "claim": "Reviewers point out that the narrative story mode is sold separately as a paid DLC rather than being included with the base survival game.",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 0,
+                "negative": 2
+              },
+              "citations": [
+                {
+                  "recommendationid": "237888298",
+                  "hours_at_review": 0.5,
+                  "minutes_at_review": 28,
+                  "voted_up": false,
+                  "date": "2026-10-16",
+                  "review_text": "There is zero instruction on how to play the game. The story mode has that, except its a paid DLC... what? I walked around for 30min with no idea what i was supposed to do. If a game cant be bothered to teach new players, i cant be bothered to sink hours trying to figure it out or watching an hour long youtube.  IDK man. there are better things to do with my time.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "234537573",
+                  "hours_at_review": 0.2,
+                  "minutes_at_review": 11,
+                  "voted_up": false,
+                  "date": "2026-09-05",
+                  "review_text": "Man im so dissapointed. I was really confused booting up the game and only having acces to a non-narrative survival mode. It turns out the story mode is a paid DLC. Even though they advertise the story mode right here on the store page (first trailer). I cant say wether the story mode DLC is worth it because i didnt bother after already seeing the mostly negative reviews. \r\n",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "theme": "difficulty",
+          "claims": [
+            {
+              "claim_id": "ref-d26f6f",
+              "claim": "Reviewers state that characters cannot jump or climb, which can leave players trapped after dropping down elevation.",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 0,
+                "negative": 3
+              },
+              "citations": [
+                {
+                  "recommendationid": "238442949",
+                  "hours_at_review": 0.7,
+                  "minutes_at_review": 43,
+                  "voted_up": false,
+                  "date": "2026-10-24",
+                  "review_text": "You can't equip tools, there's no inventory bar, an axe won't chop down a tree, and you can't jump.\n\nIt misses the mark when it comes to the most basic expectations and requirements of gamers. I don't mind being thrown in at the deep end in a survival game, but I need the basic controls and mechanics to work as expected.\n\nAlso, there's no need to delay the start of the game with splash screens making statements against all forms of AI use or warning players about deforestation. It's just a game. Players shouldn't have to sit through your personal views before they can even start playing, whether relevant or not.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "237410228",
+                  "hours_at_review": 0.3,
+                  "minutes_at_review": 19,
+                  "voted_up": false,
+                  "date": "2026-10-10",
+                  "review_text": "You have no jump or climb actions. Any elevation losses incurred leaves you trapped wherever you are - who thought this was a good idea?",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "237398414",
+                  "hours_at_review": 1.1,
+                  "minutes_at_review": 69,
+                  "voted_up": false,
+                  "date": "2026-10-10",
+                  "review_text": "The game needs a jump button im stuck between ice and the dam",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "ref-e82100",
+              "claim": "Reviewers note the absence of a jump action or climbing mechanics, leaving players unable to clear elevation drops or becoming stuck between terrain features.",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 0,
+                "negative": 3
+              },
+              "citations": [
+                {
+                  "recommendationid": "238442949",
+                  "hours_at_review": 0.7,
+                  "minutes_at_review": 43,
+                  "voted_up": false,
+                  "date": "2026-10-24",
+                  "review_text": "You can't equip tools, there's no inventory bar, an axe won't chop down a tree, and you can't jump.\n\nIt misses the mark when it comes to the most basic expectations and requirements of gamers. I don't mind being thrown in at the deep end in a survival game, but I need the basic controls and mechanics to work as expected.\n\nAlso, there's no need to delay the start of the game with splash screens making statements against all forms of AI use or warning players about deforestation. It's just a game. Players shouldn't have to sit through your personal views before they can even start playing, whether relevant or not.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "237410228",
+                  "hours_at_review": 0.3,
+                  "minutes_at_review": 19,
+                  "voted_up": false,
+                  "date": "2026-10-10",
+                  "review_text": "You have no jump or climb actions. Any elevation losses incurred leaves you trapped wherever you are - who thought this was a good idea?",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "237398414",
+                  "hours_at_review": 1.1,
+                  "minutes_at_review": 69,
+                  "voted_up": false,
+                  "date": "2026-10-10",
+                  "review_text": "The game needs a jump button im stuck between ice and the dam",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "ref-50f05f",
+              "claim": "Reviewers report that the game lacks a jump mechanism and prevents players from climbing or recovering from certain elevation drops.",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 0,
+                "negative": 3
+              },
+              "citations": [
+                {
+                  "recommendationid": "238442949",
+                  "hours_at_review": 0.7,
+                  "minutes_at_review": 43,
+                  "voted_up": false,
+                  "date": "2026-10-24",
+                  "review_text": "You can't equip tools, there's no inventory bar, an axe won't chop down a tree, and you can't jump.\n\nIt misses the mark when it comes to the most basic expectations and requirements of gamers. I don't mind being thrown in at the deep end in a survival game, but I need the basic controls and mechanics to work as expected.\n\nAlso, there's no need to delay the start of the game with splash screens making statements against all forms of AI use or warning players about deforestation. It's just a game. Players shouldn't have to sit through your personal views before they can even start playing, whether relevant or not.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "237410228",
+                  "hours_at_review": 0.3,
+                  "minutes_at_review": 19,
+                  "voted_up": false,
+                  "date": "2026-10-10",
+                  "review_text": "You have no jump or climb actions. Any elevation losses incurred leaves you trapped wherever you are - who thought this was a good idea?",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "237398414",
+                  "hours_at_review": 1.1,
+                  "minutes_at_review": 69,
+                  "voted_up": false,
+                  "date": "2026-10-10",
+                  "review_text": "The game needs a jump button im stuck between ice and the dam",
+                  "truncated": false
                 }
               ]
             }
           ]
         }
       ],
+      "single_points": [
+        {
+          "point_id": "one-3f63bb88",
+          "text": "One reviewer states that after purchasing, the game continues to crash to desktop before even getting to the main menu.",
+          "theme": "performance",
+          "citation": {
+            "recommendationid": "237461360",
+            "hours_at_review": 0.1,
+            "minutes_at_review": 9,
+            "voted_up": false,
+            "date": "2026-10-11",
+            "review_text": "I was so excited to play this game but after purchasing, the game continues to crash to desktop before even getting to the main menu. I tried verifying game files etc. and this continued to happen. I tried this multiple times till I just gave up, uninstalled and refunded the game.",
+            "truncated": false
+          }
+        }
+      ],
       "sourcing": {
         "level": "baseline",
         "triggers": [],
-        "cited_reviews": 8,
-        "cited_recommend": 2,
-        "divergence_p": 0.4,
+        "cited_reviews": 5,
+        "cited_recommend": 0,
+        "divergence_p": 0.0345,
         "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
       }
     },
@@ -312,18 +328,18 @@
       "bucket": "early",
       "label": "2-20h",
       "hours_range": "2-20 hours",
-      "pool_n": 257,
-      "pct_positive": 79.0,
+      "pool_n": 275,
+      "pct_positive": 76.4,
       "muted": false,
       "n_note": null,
-      "summary": "Surviving requires managing vital stats through dark nights and harsh conditions, while the campaign introduces a structured narrative alongside the sandbox.",
+      "summary": "Players encounter rapid resource depletion, lengthy cutscenes, and unguided survival mechanics.",
       "themes": [
         {
-          "theme": "content",
+          "theme": "difficulty",
           "claims": [
             {
-              "claim_id": "ear-abbb6b",
-              "claim": "Reviewers describe the game world as dark at night, making it difficult to see or perform activities until morning.",
+              "claim_id": "ear-0afe90",
+              "claim": "Reviewers note that the game features no jumping mechanic, preventing the player from clearing small obstacles.",
               "citation_verdict": "negative",
               "citation_split": {
                 "positive": 0,
@@ -331,214 +347,28 @@
               },
               "citations": [
                 {
-                  "recommendationid": "229931661",
-                  "hours_at_review": 3.4,
+                  "recommendationid": "240208350",
+                  "hours_at_review": 6.2,
+                  "minutes_at_review": 370,
                   "voted_up": false,
-                  "date": "2026-07-08",
-                  "review_text": "Appropriately named title, I spent a LONG time sitting in the DARK waiting to be able to see anything in order to do any playing.",
-                  "truncated": false,
-                  "minutes_at_review": 205
+                  "date": "2026-11-14",
+                  "review_text": "loved the concept but honestly, its painful to play. Tried the \"easier\" scenario of surviving 3hrs in various locations.. I've spent 6hrs wandering around in circles of the same area. No jump feature which honestly breaks realism because you cant even get over a small fence. Areas of the map with a LONG period of being unable to find shelter/food/items so even if you do finally manage to set off in a direction to find new locations, get ready to die anyway! Very limited carry capacity...The map is basic and tedious to try and figure out where you are etc. I understand the wanting of 'survival' but I've definitely played better. I will no doubt keep trying this one, but likely very rarely.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "229580569",
-                  "hours_at_review": 7.3,
+                  "recommendationid": "237940557",
+                  "hours_at_review": 2.6,
+                  "minutes_at_review": 158,
                   "voted_up": false,
-                  "date": "2026-07-04",
-                  "review_text": "I really want to like this game. It has gotten great updates over the years and I have played some amount everytime hoping they would make it more fun to play. In nature survival games can be a bit boring to play but this has got so many great things going on that I am conflicted in my review. The scenery, graphics, music, sounds, mechanics are genuinely good. The major gripe I have with the game is night time. When its night you can not see anything, its pitch black. Which means until is morning you can not search for items, you can not make fires because you can not see anything. During daytime and when you have light the game feels great to play but during night time its so unbalanced and frustrating experience it turns me off everytime.",
-                  "truncated": false,
-                  "minutes_at_review": 437
+                  "date": "2026-10-17",
+                  "review_text": "Pros: \n- Beautiful and atmospheric art style.\n- Interesting story.\n\nCons:\n- Annoying and poor design of basic game mechanics.\nExample: The story starts with a plane crash and fire all around you. Despite that the introductory quest is to start a fire with wood and matches while literally being surrounded everywhere by flaming debris and burning pieces of wood. \nAnother example: Your character has to eat like 5 whole rabbits at a single seating time or he will die of hunger. \nAnother example: The target box to select and catch the rabbit is tiny. Instead of catching it, despite your crosshair being on the rabbit, when you click, your character just throws more rocks and in the meantime the rabbit starts running again. This is just bad game design and is incredibly annoying.\n- Frustrating and unintuitive controls on PC. Along with the aforementioned targeting issues, the default key mapping is also very weird.\n- No jumping. There is no jumping mechanic in the game. Your character cannot jump even over basic, tiny obstacles and has to go around them. Another frustrating and annoying detail.\n\nI really wanted to like the game and gave it multiple chances. Even after getting quite good at hitting the rabbits with rocks, I was still frustrated with the bad controls and poor mechanics design. I understand the creators wanted to make a challenging game, but personally I felt a lot more annoyed than challenged.\n\nIf you are like me, my advice is to skip this one.",
+                  "truncated": false
                 }
               ]
             },
             {
-              "claim_id": "ear-90aed2",
-              "claim": "Reviewers report that the story mode, Wintermute, declines in quality or has frustrating elements in its later episodes.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 2,
-                "negative": 1
-              },
-              "citations": [
-                {
-                  "recommendationid": "230355453",
-                  "hours_at_review": 10.5,
-                  "voted_up": true,
-                  "date": "2026-07-13",
-                  "review_text": "Been a fond enjoyer of the Long Dark game for quite a long time, having played mostly on Xbox. Survival Mode is of course great as always, and would recommend playing it. However, the WINTERMUTE Story Mode turned sour, and would very much not recommend it due to Episode 5. It was good in my opinion, for the first 3 episodes mainly. But somehow, after waiting all this time for Episode 5, it was a spit in the face. \nTake this as you will.",
-                  "truncated": false,
-                  "minutes_at_review": 629
-                },
-                {
-                  "recommendationid": "228476177",
-                  "hours_at_review": 12.3,
-                  "voted_up": false,
-                  "date": "2026-06-21",
-                  "review_text": "I started playing this game years ago, way back when storymode is not a thing. the story for episode 1 and 2 was really cool back then, it was really good. 3 and 4 was great too, but they stopped as \"personal beef\" between a group of convicts and some people trying hard to survive.\nThen episode 5 came, it was my most waited thing, i was so hyped for it, i bought this game on steam just to pay the dev some tribute. \nTurns out this episode has the most ♥♥♥♥ story ive ever played, devs said they need time to polish things, trying to deliver us the greatest experience, a grand boom. nah nah they are lying.\nSo so so many plot holes, from personal beefs all of a sudden expanded to a worldwide threat, molly and jeremiah all of a sudden appear in the scene, you yourself have a shotgun, a rifle, a revoler, a ballistic vest, basically a walking armory, then boom all of your stuff disappear in the final bits. devs really dont want us to kill the convicts, then someone we walk straight back to the lion's den to make a message that you arent sure if it will goes out or not. Reason? to have that tear jerking final scene between astrid and mackenzie (its so ass it just turned me off completely)\nSo many bugs unfixed in the story, so many unjustified \"take away your stuffs\". Atp i wont even buy TLD2 or Blackfrost, so many delay just to be served slop. \nSo much slop i have to went out of my way to write a review.\nPUT THE FRIES IN THE BAG ATP.",
-                  "truncated": false,
-                  "minutes_at_review": 736
-                },
-                {
-                  "recommendationid": "227326290",
-                  "hours_at_review": 18.4,
-                  "voted_up": true,
-                  "date": "2026-06-06",
-                  "review_text": "Survival mode is fantastic, im at 18 hours on pc, and 250 hours on xbox. wintermute on the other hand is garbage. dont waste your money or time",
-                  "truncated": false,
-                  "minutes_at_review": 1103
-                }
-              ]
-            },
-            {
-              "claim_id": "ear-58e67f",
-              "claim": "Reviewers note that the game features a story campaign titled Wintermute alongside the sandbox survival mode.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 3,
-                "negative": 0
-              },
-              "citations": [
-                {
-                  "recommendationid": "232053340",
-                  "hours_at_review": 4.7,
-                  "voted_up": true,
-                  "date": "2026-08-04",
-                  "review_text": "I like the survival mode a lot. I recently migrated from playing this game on console to playing on pc, so my hours are not accurate.\n\nThe base survival experience can get a bit dull after a while so I recommend looking into mods. There is a handful of amazing ones for this game.\n\nAlso I won't talk about story mode because it isn't my cup of tea. I tried it back on console and didn't enjoy it. I vastly prefer the sandbox survival experience instead.\n\nHere's hoping the upcoming sequel to this game is even better!",
-                  "truncated": false,
-                  "minutes_at_review": 281
-                },
-                {
-                  "recommendationid": "230355453",
-                  "hours_at_review": 10.5,
-                  "voted_up": true,
-                  "date": "2026-07-13",
-                  "review_text": "Been a fond enjoyer of the Long Dark game for quite a long time, having played mostly on Xbox. Survival Mode is of course great as always, and would recommend playing it. However, the WINTERMUTE Story Mode turned sour, and would very much not recommend it due to Episode 5. It was good in my opinion, for the first 3 episodes mainly. But somehow, after waiting all this time for Episode 5, it was a spit in the face. \nTake this as you will.",
-                  "truncated": false,
-                  "minutes_at_review": 629
-                },
-                {
-                  "recommendationid": "228258474",
-                  "hours_at_review": 3.1,
-                  "voted_up": true,
-                  "date": "2026-06-18",
-                  "review_text": "Score: 9/10\r\n\r\nThe Long Dark is one of the most immersive survival games ever made. Instead of zombies, mutants, or constant combat, the real enemy is the frozen Canadian wilderness. Every decision matters: finding food, staying warm, avoiding wolves, and managing limited supplies.\r\n\r\nWhat it does well\r\n\r\n✅ Atmosphere\r\n\r\nThe game excels at making you feel isolated and vulnerable.\r\nSnowstorms, howling winds, and abandoned cabins create a unique sense of loneliness.\r\n\r\n✅ Survival Mechanics\r\n\r\nHunger, thirst, fatigue, temperature, and injuries all need attention.\r\nResources are scarce, making every matchstick and can of food valuable.\r\n\r\n✅ Exploration\r\n\r\nLarge interconnected regions reward careful exploration.\r\nDiscovering a remote cabin after barely surviving a blizzard feels genuinely satisfying.\r\n\r\n✅ Art Style\r\n\r\nUses a stylized, painterly look rather than realistic graphics.\r\nThe visuals have aged very well because of this choice.\r\nWeaknesses\r\n\r\n❌ Slow Pace\r\n\r\nPlayers expecting action may find it boring.\r\nMuch of the game involves walking, planning, and resource management.\r\n\r\n❌ Learning Curve\r\n\r\nNew players often die repeatedly before understanding the survival systems.\r\n\r\n❌ Wildlife AI\r\n\r\nWolves and bears can sometimes feel predictable or frustrating rather than realistic.\r\nGame Modes\r\nSurvival Mode – The main sandbox experience where you survive as long as possible.\r\nWintermute – A story campaign with characters, quests, and narrative.\r\nChallenges – Special scenarios with unique objectives.\r\nWho will enjoy it?\r\n\r\nYou'll probably love The Long Dark if you enjoy:\r\n\r\nProject Zomboid\r\nGreen Hell\r\nSubnautica\r\nSlow, methodical survival gameplay\r\nExploration and resource management\r\n\r\nYou may not enjoy it if you prefer:\r\n\r\nFast-paced action\r\nFrequent combat\r\nMultiplayer (the game is primarily single-player)\r\nVerdict\r\n\r\nThe Long Dark creates stories naturally. Surviving a blizzard with no food, reaching a cabin just before freezing to death, or hearing wolves nearby whi…",
-                  "truncated": true,
-                  "minutes_at_review": 184
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "theme": "difficulty",
-          "claims": [
-            {
-              "claim_id": "ear-394977",
-              "claim": "Reviewers note that the game features a slow pace centered around walking, resource management, and survival mechanics.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 2,
-                "negative": 1
-              },
-              "citations": [
-                {
-                  "recommendationid": "231782777",
-                  "hours_at_review": 11.0,
-                  "voted_up": false,
-                  "date": "2026-08-01",
-                  "review_text": "If a slow death march to no where sounds like fun to you then this is your game. Not mine. I really wanted to like this game, but after several tries I felt cheated and honestly bored. I really like survival games, but this one is just certain pointless death with no interesting game. There should be some strategy or point to efforts, but there seems to be none. Everything hinges on finding a cooking pot which seems rare fro some reason. The last straw for me was when I finally had plenty of food, water and shelter, I just died for no apparent reason when I went to bed fed and hydrated. No saves without going to sleep is also a sad lack of feature for the game. Graphics are not good. You can't jump or climb so obstacles knee high end up being impassible barriers. Graphics are really bad. It's mostly a constant slog of a boring, boring march unless you're in the right location which there are few and then the game kills you randomly with no apparent cause anyway. And the graphics are absolutely terrible! Just abysmal.",
-                  "truncated": false,
-                  "minutes_at_review": 658
-                },
-                {
-                  "recommendationid": "230407779",
-                  "hours_at_review": 2.4,
-                  "voted_up": true,
-                  "date": "2026-07-13",
-                  "review_text": "It's classy and has great music, but... it's just so much work to do anything, I don't want to keep playing. Every move you make drains your heat, food and water, so you have to ♥♥♥♥ around taking care of that. It becomes one giant chore and combined with the slow movement, playing is a slog and not much fun. The story is intriguing, but everyone talks SO SLOWLY it takes forever to get anything worthwhile - and frankly it's just not good enough to endure the \"game\" to find out more. I'd rather just read a good book.\n\nI'm still giving it a thumbs up because of how well it's made, but you really need a high tolerance for survival mechanisms to actually enjoy it.",
-                  "truncated": false,
-                  "minutes_at_review": 142
-                },
-                {
-                  "recommendationid": "228258474",
-                  "hours_at_review": 3.1,
-                  "voted_up": true,
-                  "date": "2026-06-18",
-                  "review_text": "Score: 9/10\r\n\r\nThe Long Dark is one of the most immersive survival games ever made. Instead of zombies, mutants, or constant combat, the real enemy is the frozen Canadian wilderness. Every decision matters: finding food, staying warm, avoiding wolves, and managing limited supplies.\r\n\r\nWhat it does well\r\n\r\n✅ Atmosphere\r\n\r\nThe game excels at making you feel isolated and vulnerable.\r\nSnowstorms, howling winds, and abandoned cabins create a unique sense of loneliness.\r\n\r\n✅ Survival Mechanics\r\n\r\nHunger, thirst, fatigue, temperature, and injuries all need attention.\r\nResources are scarce, making every matchstick and can of food valuable.\r\n\r\n✅ Exploration\r\n\r\nLarge interconnected regions reward careful exploration.\r\nDiscovering a remote cabin after barely surviving a blizzard feels genuinely satisfying.\r\n\r\n✅ Art Style\r\n\r\nUses a stylized, painterly look rather than realistic graphics.\r\nThe visuals have aged very well because of this choice.\r\nWeaknesses\r\n\r\n❌ Slow Pace\r\n\r\nPlayers expecting action may find it boring.\r\nMuch of the game involves walking, planning, and resource management.\r\n\r\n❌ Learning Curve\r\n\r\nNew players often die repeatedly before understanding the survival systems.\r\n\r\n❌ Wildlife AI\r\n\r\nWolves and bears can sometimes feel predictable or frustrating rather than realistic.\r\nGame Modes\r\nSurvival Mode – The main sandbox experience where you survive as long as possible.\r\nWintermute – A story campaign with characters, quests, and narrative.\r\nChallenges – Special scenarios with unique objectives.\r\nWho will enjoy it?\r\n\r\nYou'll probably love The Long Dark if you enjoy:\r\n\r\nProject Zomboid\r\nGreen Hell\r\nSubnautica\r\nSlow, methodical survival gameplay\r\nExploration and resource management\r\n\r\nYou may not enjoy it if you prefer:\r\n\r\nFast-paced action\r\nFrequent combat\r\nMultiplayer (the game is primarily single-player)\r\nVerdict\r\n\r\nThe Long Dark creates stories naturally. Surviving a blizzard with no food, reaching a cabin just before freezing to death, or hearing wolves nearby whi…",
-                  "truncated": true,
-                  "minutes_at_review": 184
-                }
-              ]
-            },
-            {
-              "claim_id": "ear-20f20d",
-              "claim": "Reviewers report that survival involves managing needs such as temperature, food, water, and fatigue.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 2,
-                "negative": 1
-              },
-              "citations": [
-                {
-                  "recommendationid": "231782777",
-                  "hours_at_review": 11.0,
-                  "voted_up": false,
-                  "date": "2026-08-01",
-                  "review_text": "If a slow death march to no where sounds like fun to you then this is your game. Not mine. I really wanted to like this game, but after several tries I felt cheated and honestly bored. I really like survival games, but this one is just certain pointless death with no interesting game. There should be some strategy or point to efforts, but there seems to be none. Everything hinges on finding a cooking pot which seems rare fro some reason. The last straw for me was when I finally had plenty of food, water and shelter, I just died for no apparent reason when I went to bed fed and hydrated. No saves without going to sleep is also a sad lack of feature for the game. Graphics are not good. You can't jump or climb so obstacles knee high end up being impassible barriers. Graphics are really bad. It's mostly a constant slog of a boring, boring march unless you're in the right location which there are few and then the game kills you randomly with no apparent cause anyway. And the graphics are absolutely terrible! Just abysmal.",
-                  "truncated": false,
-                  "minutes_at_review": 658
-                },
-                {
-                  "recommendationid": "230407779",
-                  "hours_at_review": 2.4,
-                  "voted_up": true,
-                  "date": "2026-07-13",
-                  "review_text": "It's classy and has great music, but... it's just so much work to do anything, I don't want to keep playing. Every move you make drains your heat, food and water, so you have to ♥♥♥♥ around taking care of that. It becomes one giant chore and combined with the slow movement, playing is a slog and not much fun. The story is intriguing, but everyone talks SO SLOWLY it takes forever to get anything worthwhile - and frankly it's just not good enough to endure the \"game\" to find out more. I'd rather just read a good book.\n\nI'm still giving it a thumbs up because of how well it's made, but you really need a high tolerance for survival mechanisms to actually enjoy it.",
-                  "truncated": false,
-                  "minutes_at_review": 142
-                },
-                {
-                  "recommendationid": "228258474",
-                  "hours_at_review": 3.1,
-                  "voted_up": true,
-                  "date": "2026-06-18",
-                  "review_text": "Score: 9/10\r\n\r\nThe Long Dark is one of the most immersive survival games ever made. Instead of zombies, mutants, or constant combat, the real enemy is the frozen Canadian wilderness. Every decision matters: finding food, staying warm, avoiding wolves, and managing limited supplies.\r\n\r\nWhat it does well\r\n\r\n✅ Atmosphere\r\n\r\nThe game excels at making you feel isolated and vulnerable.\r\nSnowstorms, howling winds, and abandoned cabins create a unique sense of loneliness.\r\n\r\n✅ Survival Mechanics\r\n\r\nHunger, thirst, fatigue, temperature, and injuries all need attention.\r\nResources are scarce, making every matchstick and can of food valuable.\r\n\r\n✅ Exploration\r\n\r\nLarge interconnected regions reward careful exploration.\r\nDiscovering a remote cabin after barely surviving a blizzard feels genuinely satisfying.\r\n\r\n✅ Art Style\r\n\r\nUses a stylized, painterly look rather than realistic graphics.\r\nThe visuals have aged very well because of this choice.\r\nWeaknesses\r\n\r\n❌ Slow Pace\r\n\r\nPlayers expecting action may find it boring.\r\nMuch of the game involves walking, planning, and resource management.\r\n\r\n❌ Learning Curve\r\n\r\nNew players often die repeatedly before understanding the survival systems.\r\n\r\n❌ Wildlife AI\r\n\r\nWolves and bears can sometimes feel predictable or frustrating rather than realistic.\r\nGame Modes\r\nSurvival Mode – The main sandbox experience where you survive as long as possible.\r\nWintermute – A story campaign with characters, quests, and narrative.\r\nChallenges – Special scenarios with unique objectives.\r\nWho will enjoy it?\r\n\r\nYou'll probably love The Long Dark if you enjoy:\r\n\r\nProject Zomboid\r\nGreen Hell\r\nSubnautica\r\nSlow, methodical survival gameplay\r\nExploration and resource management\r\n\r\nYou may not enjoy it if you prefer:\r\n\r\nFast-paced action\r\nFrequent combat\r\nMultiplayer (the game is primarily single-player)\r\nVerdict\r\n\r\nThe Long Dark creates stories naturally. Surviving a blizzard with no food, reaching a cabin just before freezing to death, or hearing wolves nearby whi…",
-                  "truncated": true,
-                  "minutes_at_review": 184
-                }
-              ]
-            },
-            {
-              "claim_id": "ear-d0751e",
-              "claim": "Reviewers state that new players face a learning curve and will die while learning the survival systems.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 2,
-                "negative": 0
-              },
-              "citations": [
-                {
-                  "recommendationid": "228258474",
-                  "hours_at_review": 3.1,
-                  "voted_up": true,
-                  "date": "2026-06-18",
-                  "review_text": "Score: 9/10\r\n\r\nThe Long Dark is one of the most immersive survival games ever made. Instead of zombies, mutants, or constant combat, the real enemy is the frozen Canadian wilderness. Every decision matters: finding food, staying warm, avoiding wolves, and managing limited supplies.\r\n\r\nWhat it does well\r\n\r\n✅ Atmosphere\r\n\r\nThe game excels at making you feel isolated and vulnerable.\r\nSnowstorms, howling winds, and abandoned cabins create a unique sense of loneliness.\r\n\r\n✅ Survival Mechanics\r\n\r\nHunger, thirst, fatigue, temperature, and injuries all need attention.\r\nResources are scarce, making every matchstick and can of food valuable.\r\n\r\n✅ Exploration\r\n\r\nLarge interconnected regions reward careful exploration.\r\nDiscovering a remote cabin after barely surviving a blizzard feels genuinely satisfying.\r\n\r\n✅ Art Style\r\n\r\nUses a stylized, painterly look rather than realistic graphics.\r\nThe visuals have aged very well because of this choice.\r\nWeaknesses\r\n\r\n❌ Slow Pace\r\n\r\nPlayers expecting action may find it boring.\r\nMuch of the game involves walking, planning, and resource management.\r\n\r\n❌ Learning Curve\r\n\r\nNew players often die repeatedly before understanding the survival systems.\r\n\r\n❌ Wildlife AI\r\n\r\nWolves and bears can sometimes feel predictable or frustrating rather than realistic.\r\nGame Modes\r\nSurvival Mode – The main sandbox experience where you survive as long as possible.\r\nWintermute – A story campaign with characters, quests, and narrative.\r\nChallenges – Special scenarios with unique objectives.\r\nWho will enjoy it?\r\n\r\nYou'll probably love The Long Dark if you enjoy:\r\n\r\nProject Zomboid\r\nGreen Hell\r\nSubnautica\r\nSlow, methodical survival gameplay\r\nExploration and resource management\r\n\r\nYou may not enjoy it if you prefer:\r\n\r\nFast-paced action\r\nFrequent combat\r\nMultiplayer (the game is primarily single-player)\r\nVerdict\r\n\r\nThe Long Dark creates stories naturally. Surviving a blizzard with no food, reaching a cabin just before freezing to death, or hearing wolves nearby whi…",
-                  "truncated": true,
-                  "minutes_at_review": 184
-                },
-                {
-                  "recommendationid": "227417843",
-                  "hours_at_review": 15.0,
-                  "voted_up": true,
-                  "date": "2026-06-07",
-                  "review_text": "havent played too many hours, but it was very interesting and will be looking out for a #2 if that ever happens. really great environment, surviving the cold like you are les stroud himself.  really great survival , where you might have to fail a bunch of times before you get a good foothold",
-                  "truncated": false,
-                  "minutes_at_review": 899
-                }
-              ]
-            },
-            {
-              "claim_id": "ear-bfda93",
-              "claim": "Reviewers mention that nighttime visibility is extremely low, making it difficult to search for items or make fires.",
+              "claim_id": "ear-1346d9",
+              "claim": "Reviewers report that the survival mode lacks a tutorial or in-game instructions explaining core mechanics, requiring outside guides.",
               "citation_verdict": "negative",
               "citation_split": {
                 "positive": 1,
@@ -546,43 +376,160 @@
               },
               "citations": [
                 {
-                  "recommendationid": "229931661",
+                  "recommendationid": "239438592",
                   "hours_at_review": 3.4,
+                  "minutes_at_review": 201,
                   "voted_up": false,
-                  "date": "2026-07-08",
-                  "review_text": "Appropriately named title, I spent a LONG time sitting in the DARK waiting to be able to see anything in order to do any playing.",
-                  "truncated": false,
-                  "minutes_at_review": 205
+                  "date": "2026-11-05",
+                  "review_text": "I don't typically give a negative review to a game, as they take a very long time and lots of effort to make, but this time I believe it's deserved. First the good things, though: the graphical design and characters are interesting (why is everyone literally white? I can only guess stylistic choice), the music is nice and beasts aren't too punishing. \nFor the bad things: I hope you like walking around slowly because you'll be doing exactly that a good amount of time: running really tanks your thirst, hunger and condition (how tired you are) meters. If you're not walking around you're interacting: EVERY interaction requires holding down a button for a few moments or going through a few menus to say that you do indeed wish to break down a chair into wood. Everything takes times in real life or in game because your meters reduce over time, fire burns out, torches become extinguished and time passes, which is fine and cool if it wasn't everything. Survival mode explains absolutely nothing about the mechanics so you have to play the story mode to learn how to play the game. The first few hours are fine, walking from the crash site climbing, etc., but the first quest is downright horrendous. Granny requires 12 random things to make fire with (even though her fire never burns out), which can be as crappy an small as you wish: in my case granny will have to survive the winter with 3 newspapers, 2 tinders and a few branches. However that's a hungry woman, for she requires 8k units of food. In the span of 2 hours exploring the village and hunting down rabbits I gathered just 3k - while also feeding myself. An optimal day of hunting, harvesting, skinning and roasting yielded around 1k of food for her, and with all the walking, being careful of wolves and the sort, it wasn't enjoyable. Wolves are TYPICALLY scared of fire, and tossing a lit torch at them usually makes them flee, but I had one pounce on me while holding a torch and standing still staring at it all the same. The e…",
+                  "truncated": true
                 },
                 {
-                  "recommendationid": "229580569",
-                  "hours_at_review": 7.3,
-                  "voted_up": false,
-                  "date": "2026-07-04",
-                  "review_text": "I really want to like this game. It has gotten great updates over the years and I have played some amount everytime hoping they would make it more fun to play. In nature survival games can be a bit boring to play but this has got so many great things going on that I am conflicted in my review. The scenery, graphics, music, sounds, mechanics are genuinely good. The major gripe I have with the game is night time. When its night you can not see anything, its pitch black. Which means until is morning you can not search for items, you can not make fires because you can not see anything. During daytime and when you have light the game feels great to play but during night time its so unbalanced and frustrating experience it turns me off everytime.",
-                  "truncated": false,
-                  "minutes_at_review": 437
-                },
-                {
-                  "recommendationid": "228367972",
-                  "hours_at_review": 3.2,
+                  "recommendationid": "240330191",
+                  "hours_at_review": 12.6,
+                  "minutes_at_review": 755,
                   "voted_up": true,
-                  "date": "2026-06-19",
-                  "review_text": "its dark at night and its long.. oh wait thats why its called that",
-                  "truncated": false,
-                  "minutes_at_review": 191
+                  "date": "2026-11-16",
+                  "review_text": "good game but crashes frequently, should have discoverable maps ingame and sitting down, shouldnt have to go to a wiki to enjoy the game\r\n",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "238436745",
+                  "hours_at_review": 10.1,
+                  "minutes_at_review": 606,
+                  "voted_up": false,
+                  "date": "2026-10-24",
+                  "review_text": "Playing this game is only interesting for an hour approximately, when i bought this game, seeing the positive reviews i expected it to have detailed survival experience, all the details it had is trying to be \"realistic\", and failing at it spectacularly. I have no idea what thought processes lead to the logic of in-game mechanics half of my playtime, because the game is SO. DAMN. EMPTY. Theres iterally nothing to do, whats even the point of  making you investigate the map, if its basically always the same?? What for would i even need to discover anything, if most stuff can just be googled and walked to without a problem? And while i understand, that not all games should be procedurally generated, this entire game is about discovery, somehow lacking everything that makes discovering stuff interesting in the first place. Theres not even a tutorial on how to play this game, you have to look into keybind controls, watch youtube, google stuff. In conclusion id say if you wanna buy this game - please reconsider",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "ear-24dba3",
+              "claim": "Reviewers mention that character hunger and thirst meters deplete rapidly during gameplay.",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 0,
+                "negative": 3
+              },
+              "citations": [
+                {
+                  "recommendationid": "240293754",
+                  "hours_at_review": 2.4,
+                  "minutes_at_review": 144,
+                  "voted_up": false,
+                  "date": "2026-11-15",
+                  "review_text": "I'm sorry, but I didn't enjoy it at all. That's on me, of course. I like games that are rewarding, but this feels like pure suffering every second.\n\nThe map is relatively small and empty, so there's barely any time to relax. The character is almost always exhausted from carrying things, or hungry and thirsty. Can I just leave things downhill so I don't have to carry them back uphill and get exhausted? I guess that's probably by design, but honestly, it doesn't make the game enjoyable for me. Traversing the map isn't interesting, just challenging. And good luck if you run into a bear.\n\nI really wanted to like it, but it just feels shallow, empty, and unnecessarily punishing.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "239438592",
+                  "hours_at_review": 3.4,
+                  "minutes_at_review": 201,
+                  "voted_up": false,
+                  "date": "2026-11-05",
+                  "review_text": "I don't typically give a negative review to a game, as they take a very long time and lots of effort to make, but this time I believe it's deserved. First the good things, though: the graphical design and characters are interesting (why is everyone literally white? I can only guess stylistic choice), the music is nice and beasts aren't too punishing. \nFor the bad things: I hope you like walking around slowly because you'll be doing exactly that a good amount of time: running really tanks your thirst, hunger and condition (how tired you are) meters. If you're not walking around you're interacting: EVERY interaction requires holding down a button for a few moments or going through a few menus to say that you do indeed wish to break down a chair into wood. Everything takes times in real life or in game because your meters reduce over time, fire burns out, torches become extinguished and time passes, which is fine and cool if it wasn't everything. Survival mode explains absolutely nothing about the mechanics so you have to play the story mode to learn how to play the game. The first few hours are fine, walking from the crash site climbing, etc., but the first quest is downright horrendous. Granny requires 12 random things to make fire with (even though her fire never burns out), which can be as crappy an small as you wish: in my case granny will have to survive the winter with 3 newspapers, 2 tinders and a few branches. However that's a hungry woman, for she requires 8k units of food. In the span of 2 hours exploring the village and hunting down rabbits I gathered just 3k - while also feeding myself. An optimal day of hunting, harvesting, skinning and roasting yielded around 1k of food for her, and with all the walking, being careful of wolves and the sort, it wasn't enjoyable. Wolves are TYPICALLY scared of fire, and tossing a lit torch at them usually makes them flee, but I had one pounce on me while holding a torch and standing still staring at it all the same. The e…",
+                  "truncated": true
+                },
+                {
+                  "recommendationid": "238539485",
+                  "hours_at_review": 8.1,
+                  "minutes_at_review": 484,
+                  "voted_up": false,
+                  "date": "2026-10-25",
+                  "review_text": "Not enjoyable, it's like working & not getting paid, eating & drinking level drops too quickly. Boring.",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "ear-a33d81",
+              "claim": "Reviewers report that the game lacks an in-game jump mechanism.",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 0,
+                "negative": 2
+              },
+              "citations": [
+                {
+                  "recommendationid": "240208350",
+                  "hours_at_review": 6.2,
+                  "minutes_at_review": 370,
+                  "voted_up": false,
+                  "date": "2026-11-14",
+                  "review_text": "loved the concept but honestly, its painful to play. Tried the \"easier\" scenario of surviving 3hrs in various locations.. I've spent 6hrs wandering around in circles of the same area. No jump feature which honestly breaks realism because you cant even get over a small fence. Areas of the map with a LONG period of being unable to find shelter/food/items so even if you do finally manage to set off in a direction to find new locations, get ready to die anyway! Very limited carry capacity...The map is basic and tedious to try and figure out where you are etc. I understand the wanting of 'survival' but I've definitely played better. I will no doubt keep trying this one, but likely very rarely.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "237940557",
+                  "hours_at_review": 2.6,
+                  "minutes_at_review": 158,
+                  "voted_up": false,
+                  "date": "2026-10-17",
+                  "review_text": "Pros: \n- Beautiful and atmospheric art style.\n- Interesting story.\n\nCons:\n- Annoying and poor design of basic game mechanics.\nExample: The story starts with a plane crash and fire all around you. Despite that the introductory quest is to start a fire with wood and matches while literally being surrounded everywhere by flaming debris and burning pieces of wood. \nAnother example: Your character has to eat like 5 whole rabbits at a single seating time or he will die of hunger. \nAnother example: The target box to select and catch the rabbit is tiny. Instead of catching it, despite your crosshair being on the rabbit, when you click, your character just throws more rocks and in the meantime the rabbit starts running again. This is just bad game design and is incredibly annoying.\n- Frustrating and unintuitive controls on PC. Along with the aforementioned targeting issues, the default key mapping is also very weird.\n- No jumping. There is no jumping mechanic in the game. Your character cannot jump even over basic, tiny obstacles and has to go around them. Another frustrating and annoying detail.\n\nI really wanted to like the game and gave it multiple chances. Even after getting quite good at hitting the rabbits with rocks, I was still frustrated with the bad controls and poor mechanics design. I understand the creators wanted to make a challenging game, but personally I felt a lot more annoyed than challenged.\n\nIf you are like me, my advice is to skip this one.",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "theme": "content",
+          "claims": [
+            {
+              "claim_id": "ear-eff3c5",
+              "claim": "Reviewers describe the campaign's dialogue and cutscenes as lengthy and unskippable.",
+              "citation_verdict": "mixed",
+              "citation_split": {
+                "positive": 1,
+                "negative": 1
+              },
+              "citations": [
+                {
+                  "recommendationid": "240842402",
+                  "hours_at_review": 12.3,
+                  "minutes_at_review": 740,
+                  "voted_up": false,
+                  "date": "2026-11-23",
+                  "review_text": "a walking simulator that gets interrupted by long, boring dialogue every hour or so",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "239026050",
+                  "hours_at_review": 5.1,
+                  "minutes_at_review": 308,
+                  "voted_up": true,
+                  "date": "2026-10-31",
+                  "review_text": "Pretty good game but I wouldn't bother with the campaign unless you want a tutorial. the dialogue is trite and shallow and the people reading it from a script are obviously reading it from a script. there's also no skip button so get ready to watch like 10 minutes of unbearable short film before you get to do anything.",
+                  "truncated": false
                 }
               ]
             }
           ]
         }
       ],
+      "single_points": [
+        {
+          "point_id": "one-f58a7232",
+          "text": "One reviewer says there is no skip button so get ready to watch like 10 minutes of unbearable short film before you get to do anything.",
+          "theme": "content",
+          "citation": {
+            "recommendationid": "239026050",
+            "hours_at_review": 5.1,
+            "minutes_at_review": 308,
+            "voted_up": true,
+            "date": "2026-10-31",
+            "review_text": "Pretty good game but I wouldn't bother with the campaign unless you want a tutorial. the dialogue is trite and shallow and the people reading it from a script are obviously reading it from a script. there's also no skip button so get ready to watch like 10 minutes of unbearable short film before you get to do anything.",
+            "truncated": false
+          }
+        }
+      ],
       "sourcing": {
         "level": "baseline",
         "triggers": [],
-        "cited_reviews": 11,
-        "cited_recommend": 7,
-        "divergence_p": 0.184,
+        "cited_reviews": 9,
+        "cited_recommend": 2,
+        "divergence_p": 0.000925,
         "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
       }
     },
@@ -590,173 +537,65 @@
       "bucket": "mid",
       "label": "20-100h",
       "hours_range": "20-100 hours",
-      "pool_n": 446,
-      "pct_positive": 74.7,
+      "pool_n": 405,
+      "pct_positive": 84.9,
       "muted": false,
       "n_note": null,
-      "summary": "Extended playtime exposes demanding survival loops, terrain obstacles, and technical problems with save files alongside slow campaign pacing.",
+      "summary": "Mid-tier players navigate vast maps and steep learning curves, though narrative conclusions draw mixed reception.",
       "themes": [
-        {
-          "theme": "difficulty",
-          "claims": [
-            {
-              "claim_id": "mid-b32b9a",
-              "claim": "Reviewers report that the survival mode can feel slow, challenging, and punishing, requiring methodical planning and patience.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 2,
-                "negative": 0
-              },
-              "citations": [
-                {
-                  "recommendationid": "232705970",
-                  "hours_at_review": 63.5,
-                  "voted_up": true,
-                  "date": "2026-08-13",
-                  "review_text": "A survival game that I keep coming back to! Story mode is good for beginners and the story itself, although currently unfinished, keeps you hooked. Survival mode can be slow and challenging at first, but once you find your groove it's one of the best survival games out there, imo. It takes a lot of time and effort to craft the things you want to craft, do the things that you want to do, and survive. There are lots of different elements at play, interesting and unique game mechanics, and lots to keep track of. You truly feel alone in a vast, sometimes desolate winterscape, with only yourself, your supplies, and your skills to rely on. 10/10.",
-                  "truncated": false,
-                  "minutes_at_review": 3810
-                },
-                {
-                  "recommendationid": "232693754",
-                  "hours_at_review": 48.4,
-                  "voted_up": true,
-                  "date": "2026-08-13",
-                  "review_text": "This survival game has a special place in my heart over the others of its kind. Unlike many, it veers away from the idea of instant gratification or conventional \"drops\". Many materials must be properly treated or air dried for use, which means your advance often requires methodical planning. It rewards migration from several different areas to others in order to keep a reliable amount of supplies at hand. \r\n\r\nAlthough this kind of gameplay might be too \"slow\" for some, I greatly enjoy it. Mistakes are extremely punishing, and caution is often rewarded over risk-taking. It also gives a eeriely haunting experience to be in a snowy wasteland where you can tell people once lived, trapped in a winter that never ends.\r\n\r\ntldr; my favorite survival game. Highly recomended.  Instilled a deep seated fear of Moose in me.",
-                  "truncated": false,
-                  "minutes_at_review": 2904
-                }
-              ]
-            },
-            {
-              "claim_id": "mid-9a772d",
-              "claim": "Reviewers state that navigating terrain involves getting stuck on minor obstacles like tiny branches on the ground.",
-              "citation_verdict": "mixed",
-              "citation_split": {
-                "positive": 1,
-                "negative": 1
-              },
-              "citations": [
-                {
-                  "recommendationid": "231717595",
-                  "hours_at_review": 64.3,
-                  "voted_up": true,
-                  "date": "2026-07-31",
-                  "review_text": "Ill mostly focus on Wintermute episode 5\n\nignore to avoid spoilers\n\n\n\nEveryone bashing Episode 5 I think has some valid criticism, stuff cut like detail animations to dialogue being rushed sometimes and being cheesy/out of character is mostly due to the 3 team split between Hinterlands Survival, wintermute, and blackfrost teams. I enjoyed Part 1 even though there were no side quests because I was invested in the mystery at least, I know most people will whine and complain how linear it is. I DO NOT MIND IT at all, there were a lot of loose ends from Episode 4 that needed to be tied up as quickly as possible. The parts I do hate come in part two as soon as the cable car section hit. There were some stupid logic points over there, and the wintermute devs explaining it as \"its what it shows that mack will do anything to help people\" which has already been gone over in episode 1-2 and 4 is redundant. The mines were corny still, but when I got to szuki it was a breath of... slightly fresh air. The timed mission was stressful, and I think more time was needed fleshing it out but otherwise it was alright... The exposition, even if people bash it for being \"oooo this is how the lights workkkk ooo so scary\" exposition I don't really care. The explanation is needed for those who want answers, and for some bonus information, even in the monologue they know its too long and they cut it down slightly. I was invested in Wintermute's backstory and the dialogue between the two, it felt a return to connection between everyone there. \n\nThe rest I enjoyed pretty much as swell as I could. I know people complain about Jeremiah and Molly returning suddenly, but if you can at least piece it together and stop moping over the cable cart (like I did) you can realize that they moved on as quickly as they could from ML and PV due to Jeremiah's connection to Atwood, and Molly having a potential reason to follow them to PM. \n\nWhile I don't fully approve of the weird \"Mack running off with the pr…",
-                  "truncated": true,
-                  "minutes_at_review": 3859
-                },
-                {
-                  "recommendationid": "229941975",
-                  "hours_at_review": 35.3,
-                  "voted_up": false,
-                  "date": "2026-07-08",
-                  "review_text": "I couldn’t finish the second chapter. It’s insanely boring. Roughly 90% of it is just walking. I’d turn on auto-walk and sit there for tens of minutes, just watching the character trudge along. The first chapter had some momentum; the second one I couldn’t endure. Everything the protagonist does is painfully slow. The final straw was when I was walking at night with a lamp, got attacked by a wolf, tried to switch to a weapon, and while he took his sweet time turning off the light and drawing it, I got eaten.\n\nAfter you take damage — an injury, an incident — you have to open the menu and figure out how to treat it by the icon. I repeat, by the icon. You can’t simply apply a remedy from a list. You go to the status screen, look at the little icon indicating what’s wrong (bandage, antibiotics, painkillers, mushroom tea, whatever), then go into your inventory and manually select the item you think matches. It’s perfectly normal to accidentally take antibiotics instead of painkillers, or brew the wrong tea, only for the game to tell you “that didn’t do anything.”\n\nThe game is a pain. It’s interesting for a few hours, but then it becomes a constant battle with bad UI, bad UX, and endless walking. And the walking itself isn’t polished. Sometimes you don’t even know what’s stopping you — the protagonist gets caught on a tiny branch five centimetres high and can’t step over it.\n\nI haven’t even started on the plot, but I’ll give it this: I admire the main character’s self-reflection. I like that he realises nothing makes sense. I don’t like that he never acts on that understanding. He thinks nothing makes sense, yet behaves as if it does.\n\nVisuals: 7/10\nGameplay: 3/10\nPlot: 2/10\n\nI bought the game around 2017, right after it left early access, and it was okay-ish back then. Now, in 2026, it’s just outdated and boring. Don’t buy.\n\nSorry, Hinterland.",
-                  "truncated": false,
-                  "minutes_at_review": 2119
-                }
-              ]
-            }
-          ]
-        },
         {
           "theme": "content",
           "claims": [
             {
-              "claim_id": "mid-5b00b4",
-              "claim": "Reviewers note that the story mode features long cutscenes and slow pacing, with early episodes feeling drawn out or repetitive.",
-              "citation_verdict": "positive",
+              "claim_id": "mid-1a8dc4",
+              "claim": "Reviewers describe long stretches of traveling and walking across the map between settlements or quest destinations, which can feel tedious or like a walking simulator.",
+              "citation_verdict": "mixed",
               "citation_split": {
                 "positive": 2,
-                "negative": 0
-              },
-              "citations": [
-                {
-                  "recommendationid": "232492645",
-                  "hours_at_review": 52.7,
-                  "voted_up": true,
-                  "date": "2026-08-10",
-                  "review_text": "Questa recensione è su WINTERMUTE, la storymode. I primi 2-3 episodi sono molto densi, poi procede diventando più lineare con meno side, aumentano e si allungano le cutscene.\r\nI personaggi non sono particolarmente approfonditi ma è il contesto di fondo che la fa da padrone. Il mistero dell'aurora viene gradualmente ma non pienamente spiegato nell'ultimo episodio che chiude comunque l'arco narrativo in modo piacevole. \r\nPer un nuovo player completare prima Wintermute e poi giocare survival è sensato sia per come si chiude la storia sia perché nel corso delle attività coprite tutta la mappa, permettendo in survival di sapere almeno a grandi linee che tipo di troverete e quando distanti saranno rispetto a dove vi trovate.\r\nIl problema principale dello story mode è che dilatato in attività da ripetere praticamente tutte tre volte.\r\nDevi fare una determinata quest? E' splittata in tre attività uguali da ripetere in posti diversi, praticamente tutte così.\r\nA 'na certa magari uno si rompe pure il cazzo.\r\nIn story mode però il gioco aiuta molto, l'aspetto survival è limitato fondamentalmente alla gestione del vestiario, durabilità armi e sonno, per il resto ti tira dietro cibo preconfezionato, proiettili, oggetti, farmaci eccetera.\r\nConoscerete perfettamente la mappa ma la modalità survival è tutta un'altra bestia.\r\nVale comunque la pena completare lo story mode anche in relazione del futuro seguito, che mi auguro sarà meno ripetitivo ed abbia un crafting più avanzato rispetto a Wintermute.",
-                  "truncated": false,
-                  "minutes_at_review": 3164
-                },
-                {
-                  "recommendationid": "231927112",
-                  "hours_at_review": 58.9,
-                  "voted_up": true,
-                  "date": "2026-08-02",
-                  "review_text": "[i]This review was written with the help of AI, but all the points and opinions expressed are my own.[/i]\n[b][i]This review focuses on the 'story-mode' Wintermute[/i][/b]\n\n👍 [h1]Pros:[/h1]\n[b][i]Excellent soundtrack[/i][/b] – While underused outside of dialogue scenes, the music is well-crafted and enhances the atmosphere. \n[b][i]Strong storytelling[/i][/b] – The overall narrative is compelling, with well-developed characters that you feel connected to, despite limited interactions.\n[b][i]Immersive survival mechanics[/i][/b] – The scarcity of weapons and supplies forces thoughtful inventory management, which adds depth to the survival experience.\n[b][i]Memorable combat[/i][/b] – [spoiler]Especially the encounters with the old bear—tense and thrilling![/spoiler]\n[b][i]Unique segments[/i][/b] – [spoiler]The train sequence was a refreshing change of pace and stood out as a highlight.[/spoiler]\n[b][i]Artistic direction[/i][/b] – The graphics are average, but this is an intentional artistic choice. Some textures could have been more polished, but overall, it fits the game’s tone well.\n\n👎 [h1]Cons:[/h1]\n[b][i]Episodes 1 and 2 feel drawn out[/i][/b] – The pacing in these early chapters can be slow.\n[b][i]Episode 2’s map design[/i][/b] – [spoiler]The constant backtracking in this episode creates unnecessary length and nearly made me lose interest.[/spoiler]\n[b][i]Some characters interactions[/i][/b] – [spoiler]I wasn’t a fan of the 'prisonners' segments. While I understand they set the stage for future episodes, I would have preferred a more focused story.[/spoiler]\n[b][i]Overly hostile interactions in Episode 4[/i][/b] – The frequency of hostile encounters in this episode can disrupt the exploration experience.\n\n[b]Overall:[/b]\nThe Long Dark: Wintermute delivers a strong survival narrative with well-crafted characters and immersive mechanics. While some pacing issues and repetitive design choices hold it back, the story and survival elements make it a standout experience. …",
-                  "truncated": true,
-                  "minutes_at_review": 3532
-                }
-              ]
-            },
-            {
-              "claim_id": "mid-d0fcb4",
-              "claim": "Reviewers describe the game as heavily reliant on walking and traveling long distances across the map.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
                 "negative": 2
               },
               "citations": [
                 {
-                  "recommendationid": "232560268",
-                  "hours_at_review": 26.9,
+                  "recommendationid": "242879510",
+                  "hours_at_review": 40.4,
+                  "minutes_at_review": 2424,
                   "voted_up": false,
-                  "date": "2026-08-11",
-                  "review_text": "the game moves to slow for my liking, the long walk is not recommended for people who watches tiktok, your attention span is not gonna last on this game",
-                  "truncated": false,
-                  "minutes_at_review": 1617
+                  "date": "2026-12-01",
+                  "review_text": "The Long Dark is a survival crafting game set in the Canadian far north and intended to simulate survival in freezing, barren arctic conditions. The game has a variety of difficulty modes ranging from easy (story) mode to hardcore. It has a main quest and a few minor side quests. I disliked two things about this game: first, there is endless trudging through the snow navigating to/from quest destinations which takes hours and is quite dull. Second, the end of chapter 2 has a mandatory quest in which save controls are disabled and the player is required to fight a bear (having been dragged into its cave) and must find the special spear (only effective weapon despite having a rifle and cartridges). This involves onerous hours of sneaking around the bear cave, being caught and killed by the bear numerous times and (the most irritating part) forced to watch the bear attack animation each and every time without option to break out and respawn (really devs?). This may be fun for players who enjoy fight games and have fast reflexes, but not for me.  There apparently are mods that allow bypassing this part of the game (ghost/invisible mode) but I do not like installing mods so elected to uninstall and delete the game.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "229941975",
-                  "hours_at_review": 35.3,
+                  "recommendationid": "241836801",
+                  "hours_at_review": 42.3,
+                  "minutes_at_review": 2537,
                   "voted_up": false,
-                  "date": "2026-07-08",
-                  "review_text": "I couldn’t finish the second chapter. It’s insanely boring. Roughly 90% of it is just walking. I’d turn on auto-walk and sit there for tens of minutes, just watching the character trudge along. The first chapter had some momentum; the second one I couldn’t endure. Everything the protagonist does is painfully slow. The final straw was when I was walking at night with a lamp, got attacked by a wolf, tried to switch to a weapon, and while he took his sweet time turning off the light and drawing it, I got eaten.\n\nAfter you take damage — an injury, an incident — you have to open the menu and figure out how to treat it by the icon. I repeat, by the icon. You can’t simply apply a remedy from a list. You go to the status screen, look at the little icon indicating what’s wrong (bandage, antibiotics, painkillers, mushroom tea, whatever), then go into your inventory and manually select the item you think matches. It’s perfectly normal to accidentally take antibiotics instead of painkillers, or brew the wrong tea, only for the game to tell you “that didn’t do anything.”\n\nThe game is a pain. It’s interesting for a few hours, but then it becomes a constant battle with bad UI, bad UX, and endless walking. And the walking itself isn’t polished. Sometimes you don’t even know what’s stopping you — the protagonist gets caught on a tiny branch five centimetres high and can’t step over it.\n\nI haven’t even started on the plot, but I’ll give it this: I admire the main character’s self-reflection. I like that he realises nothing makes sense. I don’t like that he never acts on that understanding. He thinks nothing makes sense, yet behaves as if it does.\n\nVisuals: 7/10\nGameplay: 3/10\nPlot: 2/10\n\nI bought the game around 2017, right after it left early access, and it was okay-ish back then. Now, in 2026, it’s just outdated and boring. Don’t buy.\n\nSorry, Hinterland.",
-                  "truncated": false,
-                  "minutes_at_review": 2119
+                  "date": "2026-11-25",
+                  "review_text": "Well, I gave it the old college try. Put nearly 50 hours in it over the course of several years and I can say its not for me. It gets boring very quickly from how far you have to travel between settlements or shelters. that's for realism, right? Sure, it is realistic to trudge through hundred of kilometers pf snow in far northern Canada but is it fun? Is it interesting to do that? Also, why be so hard on realism when the wildlife don't behave realistically? Its for game balance sure but when I watch a wolf circle the same patch ice near my shelter for multiple DAYS it takes me out of the experience. Not to mention the writing which is the most video game writing I've ever heard.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240886288",
+                  "hours_at_review": 29.1,
+                  "minutes_at_review": 1744,
+                  "voted_up": true,
+                  "date": "2026-11-23",
+                  "review_text": "I get it. It's a survival game in which you have to crawl from point to point in order to progress, but this is silly. I honestly just gave up midway through the episode with the bear and switched to easy just to get on with it. Nothing attacks me anymore and that's it. Coming from Fallout or other role playing games in which you can hoard stuff, you'll quickly find out everything weigh a kilo and anything above 30 kilos will bog you down. Everything is essential. If you think you can toss out something, you WILL regret it 5 minutes later. And that's all there is to balancing out the game: either drag your feet and wonder why you're wasting your time or have an awful time playing this game ON EASY and you're back to wondering the same thing. Wish the world was packed with at least some interesting sites. You notice something in the distance, crawl towards it for half an hour and it's just some ruined hut and maybe one coal. Maybe. It's something forgotten though, it's something pure, it's almost the game of your dreams, almost. The story is fine, there's decent voice acting and the graphics are enchanting, I just wish it was... more. I like the challenge, but it's only fun when you make it fair and to make it fair it stops being fun... Does it make sense? Anyway, huge recommend and I'm glad these guys are still working on it after so many years.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240000845",
+                  "hours_at_review": 36.8,
+                  "minutes_at_review": 2205,
+                  "voted_up": true,
+                  "date": "2026-11-12",
+                  "review_text": "Overall, this game is worth playing. It's got some good and bad, of course, but I'll try to keep this relatively short and simple.\n\nHaven't played much of survival mode, but I really really liked the story of Wintermute. Keeps you on the edge of your seat. Without giving too much away, it explores something that we really should be more worried about IRL, something that not many people are aware of, it's really quite a fascinating take on the \"what if\" part. Pretty bittersweet at the end for sure, but something that's absolutely worth experiencing. \n\nGameplay wise, I will mention that it doesn't really explain much of anything when you first start out, it really is trial and error, which isn't the worst thing for a survival game such as this, but can be a bit annoying at first. Also, It's genuinely challenging. Sometimes its almost too challenging. Because of this it can be somewhat frustrating at times. But if it was easier it wouldn't be as enjoyable as it currently is when you come out the other side alive. I'd say the game is 40% survival/story, 60% walking sim, the latter is a bit tedious for sure. I'm talking like 20 minute walks with basically nothing going on to get to where you want to go, not including the many times you get turned around trying to figure out how to proceed through rough terrain or avoid thin ice. Sometimes you'll see a wolf or two that you have to avoid but that's about it when you're in those stretches.\n\nI really only played this for the story once I got into it, the survival mode is literally just... surviving. Obviously. With your literal only goal being staying alive with no real direction, wandering aimlessly was just not really for me personally, so i largely skipped that mode, but i did dabble. Not bad tho if you're fine with that. It does give you a lot of new areas to explore on the map too, places you don't get to see with Wintermute. So there's that.\n\nIf you like survival games with an actually decent story, this is a great gam…",
+                  "truncated": true
                 }
               ]
             },
             {
-              "claim_id": "mid-20de4d",
-              "claim": "Reviewers note that the campaign includes unskippable introductory studio credits and long cutscenes.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "231017641",
-                  "hours_at_review": 83.7,
-                  "voted_up": false,
-                  "date": "2026-07-22",
-                  "review_text": "the intro movie in the campaign is unbearable and no way to skip it. guys, i understand this is the accomplishment of your life, but being forced to stare for minutes at an endless list of collaborators and tech people is not what i am paying for. this is one of the hundreds of games in my library. i do not recall the name of any of the developers and engineers of any of them - the same way you do not recall the names of the studio staff of the evening news - it is there on the screen after each news segment.",
-                  "truncated": false,
-                  "minutes_at_review": 5022
-                },
-                {
-                  "recommendationid": "230155637",
-                  "hours_at_review": 54.5,
-                  "voted_up": false,
-                  "date": "2026-07-10",
-                  "review_text": "Wow, its finally finished. After over a decade of development, somehow a DLC storymode being finished first, and a lifecycle that can only be called dev-hell...... What do we have to show for it? Nothing more than we started with. This game is the definition of a neutral rating deserver. \n\nThe base survival elements are still good. They had better be after all, its the only thing that kept this game alive after making all these years. I mean this games dev cycle outlived many peoples dogs. But heres the issue, while it was a good survival game back in the day, today its one of many. So while it continues to be a great survival sandbox mode, its nothing special beyond that.\n\nSo that brings me to the coveted story mode, I held off playing chapters 2-5 for a decade after I learned it was episodic as a teenager(now a grown man closing in on 30). I have now binged the game over again to experience it and BOY HOWDY IT WAS NOT WORTH IT. I mean good lord, chapters 1-2 were decent writing, then I can only assume covid or something hit and they lost any ability to write at all. They also decided to remove the ability to skip dialogue, which is great when the characters go on 20 minute long tangents about utter nonsense. Why do I have to listen to this random person I just met talk about their dream for 10 minutes? And because of what I can only assume is a complete in ability to render proper cutscenes in engine, most of these stunningly unskippable cutscenes you are staring at a wall or a blank face. I literally walked my dog and got a cup of coffee and sometimes they still had not shut up. Not to mention every character was reduced to between 3-4 braincells the last 2 chapters. Without spoilers, I will just say these people are so stupid you will scream at the screen. They are genuinely lobotomized. Combine that with the gameplay sequences of the last chapter feeling like your pulling teeth, and you will start to lose your sanity. Then finally you reach the ending after all…",
-                  "truncated": true,
-                  "minutes_at_review": 3273
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "theme": "performance",
-          "claims": [
-            {
-              "claim_id": "mid-83e024",
-              "claim": "Reviewers mention encountering technical issues such as save files failing to load or games crashing and deleting saves.",
+              "claim_id": "mid-223f2a",
+              "claim": "Reviewers report that the final episode of the story mode (Wintermute) is linear, scripted, and features an unsatisfying ending.",
               "citation_verdict": "mixed",
               "citation_split": {
                 "positive": 1,
@@ -764,34 +603,69 @@
               },
               "citations": [
                 {
-                  "recommendationid": "232308355",
-                  "hours_at_review": 26.4,
+                  "recommendationid": "240858460",
+                  "hours_at_review": 75.3,
+                  "minutes_at_review": 4518,
                   "voted_up": false,
-                  "date": "2026-08-08",
-                  "review_text": "26 hours played and my save was unable to load. tried everything, not worth it.",
-                  "truncated": false,
-                  "minutes_at_review": 1585
+                  "date": "2026-11-23",
+                  "review_text": "The gameplay itself is GREAT, but i only recently found out 5th episode came out.\n\nAnd the episode is bad.\nFirst part is interesting, but after that - a scripted mess where you can't do ANYTHING, but progress the story, \nCan't sleep, can't pass time, you can't, God forbid, SURVIVE in a SURVIVAL game. \n\n2nd part of 5th episode is possibly the worst they ever made. Jace is annoying, her and Mackenzie exchanging marvel level, reddit quirky  humor, that was embarrassing to hear. [spoiler] (YOU'RE TRAPPED IN A CABLE CAR, AND YOU'RE BEIN ACTEVELY SHOT AT, SHUT THE F-CK UP AND REACT APPROPRIATELY) [/spoiler]\n\nThe lore dump at the end, scripted railroad (literally) story, annoying characters and dialogue - all of this left a very nasty aftertaste.\n\nBut the game is good, love the unique survival mechanics!",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "231848905",
-                  "hours_at_review": 84.4,
+                  "recommendationid": "240676861",
+                  "hours_at_review": 79.5,
+                  "minutes_at_review": 4768,
                   "voted_up": true,
-                  "date": "2026-08-01",
-                  "review_text": "Basic but fun until a crash deletes your save...",
-                  "truncated": false,
-                  "minutes_at_review": 5062
+                  "date": "2026-11-21",
+                  "review_text": "Just finished the Story. If I could I´d give it a \"meh\" I´d do it. \n\nThe first 4 Episodes are amazing. The Story just as much as the gameplay. \n\nEpisode 5 ist much more linear and focused on Storytelling. It kinda fells like the devs hurried up and ran out of time while developing. Even so, regarding how fun the other Episodes were, I would have been fine with chapter 5´s design, if it wasn´t for the ending. \nA big chunk of the Story even in EP 5 ist quite interesting and sheds light on the background of whats happening. But the ending is left very open, and not in the best way. The decisions of the characters are annoyingly dumb, and make this a pretty unsatisfying end. \nAnd regarding how long it took for the story to be finished (almost 10 years!), the choice to tease a continuation of the story in Blackfrost is a rather poor one. I do not think that there are too many people out there looking forward to  waiting another 10 years for the finished story. After 10 years of waiting, I think the players deserve a finished story.\n\nSo, I am begging the devs: Please don´t stretch the release of the main story over 10 Years again! Perhaps go for a full main story release. I don´t even care about it being sold seperately. \n\nJust don´t have us wait for 10 years, just to end the story like that!\n",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "theme": "difficulty",
+          "claims": [
+            {
+              "claim_id": "mid-c85ca8",
+              "claim": "The game features a steep learning curve with no hand-holding or tutorials explaining core systems, requiring players to learn through trial and error.",
+              "citation_verdict": "positive",
+              "citation_split": {
+                "positive": 4,
+                "negative": 0
+              },
+              "citations": [
+                {
+                  "recommendationid": "241902132",
+                  "hours_at_review": 42.6,
+                  "minutes_at_review": 2556,
+                  "voted_up": true,
+                  "date": "2026-11-26",
+                  "review_text": "I have been playing this game for years and I'm still coming back to it daily.  \n\nThis game is, in my personal opinion, the benchmark for the \"Survival\" genre.  There's a level of immersion to this game that I haven't found in any other.  There are multiple difficulty settings to choose from, along with the ability to craft your own custom settings.  Each difficulty creates a different feel and playstyle to the game that really allows you to have multiple different runs saved so you can play for whatever mood you're feeling.\n\nIf you don't like games that have permadeath, no tutorial and make you figure it out on your own, then this might not be the game for you.  It is challenging but immensely rewarding.  Make sure you listen to the sounds in the game, it's really where the game shines.\n \nThis game is slower paced but don't let that fool you!   There's not really any hand-holding and there's a pretty steep learning curve.  You will die.  A lot (mostly to weather.  Or wolves.  Maybe mostly wolves).  You have to manage your hunger, thirst, fatigue and warmth.\n\nI first purchased on the Switch, but when they released their first DLC, it wasn't available for a long time on that platform.  I had hundreds of hours so decided to purchase it again on the PS5.  Now after several hundreds of hours, here I am purchasing it again, on Steam, just so I can play the early access for their newest DLC they're working on!",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240000845",
+                  "hours_at_review": 36.8,
+                  "minutes_at_review": 2205,
+                  "voted_up": true,
+                  "date": "2026-11-12",
+                  "review_text": "Overall, this game is worth playing. It's got some good and bad, of course, but I'll try to keep this relatively short and simple.\n\nHaven't played much of survival mode, but I really really liked the story of Wintermute. Keeps you on the edge of your seat. Without giving too much away, it explores something that we really should be more worried about IRL, something that not many people are aware of, it's really quite a fascinating take on the \"what if\" part. Pretty bittersweet at the end for sure, but something that's absolutely worth experiencing. \n\nGameplay wise, I will mention that it doesn't really explain much of anything when you first start out, it really is trial and error, which isn't the worst thing for a survival game such as this, but can be a bit annoying at first. Also, It's genuinely challenging. Sometimes its almost too challenging. Because of this it can be somewhat frustrating at times. But if it was easier it wouldn't be as enjoyable as it currently is when you come out the other side alive. I'd say the game is 40% survival/story, 60% walking sim, the latter is a bit tedious for sure. I'm talking like 20 minute walks with basically nothing going on to get to where you want to go, not including the many times you get turned around trying to figure out how to proceed through rough terrain or avoid thin ice. Sometimes you'll see a wolf or two that you have to avoid but that's about it when you're in those stretches.\n\nI really only played this for the story once I got into it, the survival mode is literally just... surviving. Obviously. With your literal only goal being staying alive with no real direction, wandering aimlessly was just not really for me personally, so i largely skipped that mode, but i did dabble. Not bad tho if you're fine with that. It does give you a lot of new areas to explore on the map too, places you don't get to see with Wintermute. So there's that.\n\nIf you like survival games with an actually decent story, this is a great gam…",
+                  "truncated": true
                 }
               ]
             }
           ]
         }
       ],
+      "single_points": [],
       "sourcing": {
         "level": "baseline",
         "triggers": [],
-        "cited_reviews": 11,
-        "cited_recommend": 6,
-        "divergence_p": 0.12,
+        "cited_reviews": 7,
+        "cited_recommend": 4,
+        "divergence_p": 0.075,
         "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
       }
     },
@@ -799,181 +673,174 @@
       "bucket": "veteran",
       "label": "100h+",
       "hours_range": "over 100 hours",
-      "pool_n": 452,
-      "pct_positive": 77.9,
+      "pool_n": 471,
+      "pct_positive": 87.5,
       "muted": false,
       "n_note": null,
-      "summary": "Long-term players praise the atmospheric world and endless sandbox replayability, even as late-game story chapters draw criticism.",
+      "summary": "Long-term players master demanding survival loops despite ongoing disappointments with story endings and content states.",
       "themes": [
         {
           "theme": "content",
           "claims": [
             {
-              "claim_id": "vet-065f4a",
-              "claim": "Reviewers describe the survival mode sandbox as deep and endlessly replayable, offering customizable difficulty settings and a strong core gameplay loop focused on exploration and resource management.",
+              "claim_id": "vet-6d62a0",
+              "claim": "Reviewers describe the final story chapter and its ending as a major disappointment.",
               "citation_verdict": "positive",
               "citation_split": {
-                "positive": 4,
-                "negative": 0
+                "positive": 3,
+                "negative": 1
               },
               "citations": [
                 {
-                  "recommendationid": "232461480",
-                  "hours_at_review": 6481.7,
+                  "recommendationid": "242809121",
+                  "hours_at_review": 210.2,
+                  "minutes_at_review": 12610,
                   "voted_up": true,
-                  "date": "2026-08-09",
-                  "review_text": "A survival game that doesn't include zombies or cannibalistic humans. It's you against nature, the elements and wildlife. Beautiful graphics, amazing ambience. I found this game back in 2021, so I have both Survival and Story modes, and I bought the DLC. I prefer Survival with the DLC stories for my own gameplay as opposed to Story mode.",
-                  "truncated": false,
-                  "minutes_at_review": 388904
+                  "date": "2026-11-30",
+                  "review_text": "REVIEW FOR WINTERMUTE\r\n\r\nI've played the hell out of the Wintermute story, as you can see. I recommend the vast majority of Wintermute, as well as survival mode.\r\n\r\nGotta say tho, the last chapter was a HUGE disappointment. Took forever to come out, had a nonsensical ending that seemed more like an advert for the future release. It felt like the studio was taken over by some kind of private equity company. I went from being excited to replay this game each time a new chapter came out to probably never playing again. It was like the ending to Game of Thrones. Blergh.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "232335814",
-                  "hours_at_review": 1370.0,
+                  "recommendationid": "242207516",
+                  "hours_at_review": 146.3,
+                  "minutes_at_review": 8781,
                   "voted_up": true,
-                  "date": "2026-08-08",
-                  "review_text": "Get this game for: relief from a busy and stressful world, peace, beautiful art style, stunning music, endless Survival Mode gameplay possibilities, experiencing a game like no other.\n\nI was fortunate enough to buy The Long Dark early on when Wintermute, Survival Mode, and Tales from The Far Territories were all included. That said, would I buy the full bundle now, even thoigh more expensive? Yes.\n\nSurvival Mode is by far the best value for money because you can explore for hours (I'm on over 1000hrs and I've barely scratched the surface of what's possible) and create your own survival story and goals. The experience is massively enhanced by watching some of the most experienced TLD streamers and YouTubers (Bashrobe and Zaknafein are a good starting point) because you get an idea of what's possible. \n\nThe TLD world is somewhere you want to come back to. It's not hyperrealistic but that's what makes it beautiful and calming. You still feel exactly what you are supposed to feel, the colours aren't garish, the music is absolutely beautiful (recommend the soundtrack for Wintermute, also), the sounds are really good.\n\nThe solo play, the lack of NPCs, and the lack of zombies or similar, make it a unique and relaxing survival experience. And the difficulty is whatever you choose; it is possible to have a passive exploring experience, a harsher PVE experience, or a custom experience with the perfect mix for you.\n\nYes, this game has bugs. Most of the bugs are well known and, once you know about them, avoidable. Some are irritating enough for people to have rage quit and uninstalled but I have not had this issue myself. If you play the game, you have to be willing to accept it for what it is. What it is is a game over a decade old, which has become bigger than the devs even realised, and has been made available across multiple platforms, with many updates. Yes, there are bugs and issues. But, overall, it is above and beyond in terms of value for money and enjoyment and the de…",
-                  "truncated": true,
-                  "minutes_at_review": 82200
+                  "date": "2026-11-27",
+                  "review_text": "Survival Mode is amazing, and what I play. Its genuinely fun and engaging to migrate, slowly aquiring better clothing, deciding what is excess weight and what is essential. All the additional content added to Survival Mode really brought the game to a higher level for me.\n\nEven as a huge packrat, Its fun to manage the inventory. Its quite amazing the evolution of the game.\n\nHowever, Story Mode is now a disgrace. While most of the chapters were bearable, Chapter 5 is just an utter spit in the face to logic, rationality, and basic understanding of how a human works. The only good thing is you don't need to play any of the story mode to enjoy what the game has to offer.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "231905935",
-                  "hours_at_review": 220.6,
+                  "recommendationid": "240792697",
+                  "hours_at_review": 125.8,
+                  "minutes_at_review": 7549,
                   "voted_up": true,
-                  "date": "2026-08-02",
-                  "review_text": "The game closest to The Long Dark I've played so far is Project Zomboid. There are surprisingly many parallels I can think of. One being the same atmospheric, serene solitude. The gameplay is surprisingly similar as well, you spend early-game suffering the most as your skills and loot are all at the lowest point, but progressively as you accumulate gear and skills the game becomes easier and easier until you fully transition from surviving to thriving and then spend most of \"late-game\" base-building and collecting rare items. There is also a custom sandbox difficulty to craft your perfect world and there are many challenge scenarios for you to change up the gameplay with so a lot of ways to get out of the game what you are looking for.\r\n\r\nThere are many regions to explore, many resources to gather, many challenges to overcome and many beautiful sights to see. The Far Territories DLC also adds so much content it is absolutely worth the price IMO and the core gameplay loop is very enjoyable and doesn't get repetitive on me as of yet.\r\n\r\nThe only negatives for me personally are the optional Cougar's respawn mechanics & not earning badge/feat progress in Custom difficulties so until you unlock those you want to make progress towards you may not play the exact version of The Long Dark you'd enjoy the most until you unlock them.\r\n\r\nI haven't delved into mods yet so I can't say how easy/difficult it is, but without mods the game is exceptionally stable. No crashes, no freezes, no errors or bugs that I would have noticed so far, except for one - with the Far Territories DLC the cooking interface can sometimes softlock you and you will need to restart the game to fix it.\r\n\r\nIf I were to nit-pick I will also say I'd prefer the Custom difficulty sliders to be more descriptive in how much they change the game. I can't tell what difference is between \"High\" and \"Very High\" and some sliders such as Deer spawn-rate being set to \"Low\" also seems to not work properly as currently on…",
-                  "truncated": true,
-                  "minutes_at_review": 13236
+                  "date": "2026-11-22",
+                  "review_text": "They make one hell of a survival game, the sandbox mode is bloody brilliant, but they can't story tell to save their lives. The story line starts good, then it just deteriorates and gets progressively worse. Episode 5 was shocking.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "231366629",
-                  "hours_at_review": 206.1,
-                  "voted_up": true,
-                  "date": "2026-07-26",
-                  "review_text": "Warning: this will be a detailed review with pros, cons, and loads of text. Also some less obvious tips near the end.\n\nIt's righteously considered THE winter survival game, and even after 10 years, the survival mode holds up perfectly.\n\nLet me talk about Wintermute for a moment, then I'll get back to survival; I got both as a bundle on sale, played the first episode as a tutorial, went to survival and never looked back. What I did play was fun, but not for me, and even if you do like story-based games, I heavily recommend looking at Wintermute's reviews first because it seems to have gone off the deep end.\n\n\nNow, I offer you my impressions of the esteemed survival mode!\n\nPROS:\n\n- multiple difficulties that actually FEEL different, plus a completely custom mode (though you can't earn achievements there)\n\n- said custom mode has loads of customization options, from clothing/tool degradation, to weather, to animal behavior\n\n- many different-looking regions to explore, which, in a game that's mostly white snow and dark rocks, is an accomplishment\n\n- collectibles that keep the game interesting for hours after your character's basic needs have been met\n\n- also a few brutally difficult challenges\n\n- but also opportunities for beautiful screenshots in the calmer moments\n\n- the ability to customize interiors (in a limited way crafting-wise, but there are plenty of decorations you can \"borrow\")\n\n- AMAZING sound design: I mostly play with passive wildlife for realism, and the music still makes wandering through a snowy forest at night feel tense without even really trying to. There are subtle (and not so subtle) weather cues, animals might let you know if you're getting too close by growling, and you can hear blizzards from inside buildings\n\n- quite realistic animal tracks in the snow (and your own bootprints)\n\n- you can write notes for each day and potentially keep a journal as your survivor, and draw a map with charcoal (though the latter is executed very poorly)\n\n- \"cheating…",
-                  "truncated": true,
-                  "minutes_at_review": 12364
+                  "recommendationid": "240773317",
+                  "hours_at_review": 337.1,
+                  "minutes_at_review": 20223,
+                  "voted_up": false,
+                  "date": "2026-11-22",
+                  "review_text": "I Do not recommend the game.\n\nGame is atmospheric, outright beautiful, had plenty of free updates.\nIts slow, is brutal, somethimes so scary to walk alone in the snow, it feels like a proper survival.\nThe story is generic, and has some memorable characters tho. \nMechanics are steel cheesy this day, maps are just unforgiving, to take a trip you have to plan, and keep moving not to die, survival at its best. Sounds are 10/10! \nThe wild life will haunt you down, be prepared! Encounters will test your resolve!\nReal reason  of my rating is the so called last Episode and early access DLC (laughable).\nI keep it civil as possible:\nAfter the Episode 5 the community was very divided, lets put it that, the story ending was nothing short of a disaster. Mods and devs gone to full damage controll after that, cracking down on people who dare to raise their voice, or on fans who made any argument. They have done this in the past, outright ignoring the fans years, but when the flop finnacially hit them; they made videos for future plans on the Survival mode, where this game shines the best.\nI kept track with the game: more than 10 years. the brutal survival, the experience only you can live inside this beautiful game.\nThe community around this game is very toxic positive, not all of em' tho. Other forums are sanitized by power hungry mods. I got banned defending myself from a rage baiter on Steam, but the real reason was:  i dare to say my opinion  about Episode 5, they mask it if was  \"disrespectful\" and attacked someone, but that wasnt the case at all.\nI will not buying anything from Hinterland, I got discouraged like many others when we got silenced. If you treat your customers like that, I've got other games to play. (I'm not a mindless drone, just buying and shutting it up. )Even if I put money in your pockets all these years. \nYou will like this game I bet, but they only way you to play this game is to not read any into the \"support culture\" around it. Just read guides and ask …",
+                  "truncated": true
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "theme": "difficulty",
+          "claims": [
             {
-              "claim_id": "vet-39891b",
-              "claim": "Reviewers report that the final chapters and conclusion of the Wintermute story mode suffer from poor writing, frustrating pacing, and an overreliance on cutscenes and linear scripted sequences.",
-              "citation_verdict": "mixed",
+              "claim_id": "vet-e0b979",
+              "claim": "Reviewers report that the survival mode features demanding survival loops focused on managing hunger, thirst, temperature, and fatigue.",
+              "citation_verdict": "negative",
               "citation_split": {
-                "positive": 2,
+                "positive": 1,
+                "negative": 2
+              },
+              "citations": [
+                {
+                  "recommendationid": "242834842",
+                  "hours_at_review": 117.7,
+                  "minutes_at_review": 7064,
+                  "voted_up": false,
+                  "date": "2026-12-01",
+                  "review_text": "This game does something really well, that is creating an atmosphere where you really feel like you're out there in the cold. The loop of managing your hunger, temperature, sleep, etc, is superb and I've enjoyed the many hours I've put into this game but I can't recommend it as the devs decided to move away from what they did best and turn it into a chaotic mess of scripted chases, cheap timers, and hyper-aggressive wolves.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "242634903",
+                  "hours_at_review": 473.1,
+                  "minutes_at_review": 28386,
+                  "voted_up": true,
+                  "date": "2026-11-29",
+                  "review_text": "Quiet time. Lots of that in TLD.\n[hr] [/hr]\nJust the crunch of snow when you walk, going to gather firewood or check on your snares. Spending evenings cooking and fixing gear; studying. Going out the next morning to go check out that building you glimpsed yesterday. Suddenly the fog creeps in. You get lost as everything looks the same in the wall of grey in your face. Then the wind starts to pick up and blows the fog away. It starts to snow and the temperature starts to drop. Blizzard is coming.\n\nYou quickly gather sticks to build a snow shelter with the spare cloth you're carrying just for a situation like this. You're already freezing up as you crawl into the shelter and into your sleeping bag, clothes damp and not holding the cold out that well. The blizzard lasts for the whole night and you're barely staying warm enough, but you're getting hungry and thirsty. You sleep in short naps.\n\nThe wind dies down and the pink of dawn paints the snow outside the shelter. Crawling out and looking around, recognize where you are. You start a fire from the branches that the blizzard dropped. Gotta get some coffee to heat yourself up and get some energy in you so you can head back to the cabin you call home.\n[hr] [/hr]\n\nI still remember That experience. Made me tense and chilly even if it was Summer outside. A big part of TLD is getting into that quiet routine of surviving the environment one day at a time. It's really calming until bad things start to happen in a row. Having to balance what you carry with the risk is a big part of TLD, like most other survival games. Do you store several sets of clothing so when it's warmer you can have lighter clothes to be able to carry more and move faster. But what if something unexpected happens when you are out? If you use this now, are you going to need it more later?\n\nI love TLD. It's a game to calm down with and just enjoy the ambience and the routine. There's a story mode, if you want to buy it. It is a lot easier than the survival …",
+                  "truncated": true
+                },
+                {
+                  "recommendationid": "240472010",
+                  "hours_at_review": 104.4,
+                  "minutes_at_review": 6264,
+                  "voted_up": false,
+                  "date": "2026-11-18",
+                  "review_text": "Stomp, stomp, stomp slowly through plain white terrain. Gather sticks. Make a fire.\nStomp, stomp, stomp, stomp, stomp.\nFind a shelter with nothing in it. Rest an hour—if your calories allow it. Eat something. Drink something. Gather sticks. Make a fire.\nStomp, stomp, stomp through empty, vast snow. DO NOT SPRINT, or you will get fatigued, lose calories, lose water, and have to rest for an hour all over again.\nDo this completely alone, because there is no co-op and no NPCs. And before I forget: stomp, stomp, stomp, stomp, and eat endlessly. Your character apparently has the metabolism of a hummingbird and has to consume an entire moose every two days just to walk across a hill. Want to raise the difficulty? Congrats, you just have to eat even more.\nIt starts off promising, and then the developers completely lose focus. Instead of delivering The Long Dark 2 on time, they cut their team, push the sequel back, talk corporate nonsense about movies and AI, push overpriced merch, and try to squeeze loyal fans with unfinished DLCs at full-game prices to keep the lights on.\n10/10 walking, starving, and shivering simulator. Save your money,because these thievs (devs) are out there trying to rob you.",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "theme": "monetization",
+          "claims": [
+            {
+              "claim_id": "vet-01ef2b",
+              "claim": "Reviewers point out that newer downloadable content has been released in an unfinished or early access state.",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 1,
                 "negative": 3
               },
               "citations": [
                 {
-                  "recommendationid": "232613683",
-                  "hours_at_review": 602.0,
+                  "recommendationid": "242308333",
+                  "hours_at_review": 233.1,
+                  "minutes_at_review": 13985,
+                  "voted_up": true,
+                  "date": "2026-11-28",
+                  "review_text": "One of my favorite games. Been playing since release on various platforms and have loved every run. This game is drenched in atmosphere and tension. From the music to the wildlife to the environmental queues, the audio is top tier. The art style gave such a unique take to the Canadian wilderness. It is a beautiful game from top to bottom, artistically speaking. \n\nSurvival is the only way I play. Gameplay rewards methodical preparation, in terms of inventory management and route planning. On harder difficulties, a single error can easily end a run you may be deep into. It sounds harsh but you'll come to accept it and learn something new with each death. Do not get comfortable. Keep moving. Build routines that work and stick with them, or you will be punished; on lower difficulties, possibly even bored. This is not a game for those with low attention spans. Paying attention to detail is key to survival. \n\nDevs have released many dlc's over the years and I can recommend Tales from the Far Territory, which gives new regions, items, wildlife and quests in Survival. There's also Iron Road, which is in very EA, adding a train (mobile base) and new regions. For those new to TLD, I'd hold off on Iron Road until development is further along. I can not recommend the Wintermute dlc. I never could get into the story past Chapter 3. Survival is where it's at. \n\nStay warm.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240773317",
+                  "hours_at_review": 337.1,
+                  "minutes_at_review": 20223,
                   "voted_up": false,
-                  "date": "2026-08-11",
-                  "review_text": "Survival mode is fine, however I would not recommend the developers at all. It's taken over a decade to finally finish their game, and the final episode(s) are complete nonsense. The writing is something else, and I don't see this company's poor work ethic improving in the future. The Long Dark survival mode is worth the price, but I wouldn't bother with Wintermute due to the writing",
-                  "truncated": false,
-                  "minutes_at_review": 36117
+                  "date": "2026-11-22",
+                  "review_text": "I Do not recommend the game.\n\nGame is atmospheric, outright beautiful, had plenty of free updates.\nIts slow, is brutal, somethimes so scary to walk alone in the snow, it feels like a proper survival.\nThe story is generic, and has some memorable characters tho. \nMechanics are steel cheesy this day, maps are just unforgiving, to take a trip you have to plan, and keep moving not to die, survival at its best. Sounds are 10/10! \nThe wild life will haunt you down, be prepared! Encounters will test your resolve!\nReal reason  of my rating is the so called last Episode and early access DLC (laughable).\nI keep it civil as possible:\nAfter the Episode 5 the community was very divided, lets put it that, the story ending was nothing short of a disaster. Mods and devs gone to full damage controll after that, cracking down on people who dare to raise their voice, or on fans who made any argument. They have done this in the past, outright ignoring the fans years, but when the flop finnacially hit them; they made videos for future plans on the Survival mode, where this game shines the best.\nI kept track with the game: more than 10 years. the brutal survival, the experience only you can live inside this beautiful game.\nThe community around this game is very toxic positive, not all of em' tho. Other forums are sanitized by power hungry mods. I got banned defending myself from a rage baiter on Steam, but the real reason was:  i dare to say my opinion  about Episode 5, they mask it if was  \"disrespectful\" and attacked someone, but that wasnt the case at all.\nI will not buying anything from Hinterland, I got discouraged like many others when we got silenced. If you treat your customers like that, I've got other games to play. (I'm not a mindless drone, just buying and shutting it up. )Even if I put money in your pockets all these years. \nYou will like this game I bet, but they only way you to play this game is to not read any into the \"support culture\" around it. Just read guides and ask …",
+                  "truncated": true
                 },
                 {
-                  "recommendationid": "232209478",
-                  "hours_at_review": 113.6,
-                  "voted_up": true,
-                  "date": "2026-08-06",
-                  "review_text": "Ok, I certainly recommend this game. I've been playing it since early access in 2015 or so. Finally, I came back to it and finished Wintermute. I generally liked Episodes 1-3. Episode 4 was a bit questionable. But I didn't like Episode 5 at all. Ok, I get it - you need to wrap up the story, but it was like I played a totally different game. \n[spoiler] Cutscene after a cutscene after a cutscene and then QTE after a QTE on top of QTE \nYou collect inventory in one episode, its is gone in next one. And then again and again. Sometimes your inventory is even taken from you in the middle of episode :(\n[/spoiler]\n\nStill, you should play this game if you like story-rich survival games. \nCan't wait for TLD2!",
-                  "truncated": false,
-                  "minutes_at_review": 6817
-                },
-                {
-                  "recommendationid": "231978230",
-                  "hours_at_review": 121.6,
-                  "voted_up": true,
-                  "date": "2026-08-03",
-                  "review_text": "I can fully recommend the Survival mode of this game. It's very well fleshed out and offers interesting challenges and variety of different areas in the world to explore. If you're looking for a semi realistic crafting survival experience, I would say give that a try. In addition, there's also several challenge scenarios to do for shorter play sessions. I also have to mention that the soundtrack for the entire game is amazing. It does a really good job of making the player feel melancholic or uneasy during tense situations. \n\nThe story mode, Wintermute is a different experience all together. It still has the same survival mechanics but with a story and occasionally interesting and unique mechanics. Also, I'm not sure if it's because it took them years to finish writing the story (maybe writers changed?), but the final 2 chapters are just strangely written and has cutscenes that just annoy me. There's also a 10 minute exposition dump in the final chapter which was really needed but at the same time felt like a cop out way to explain the game (and even the next game's?) premise.\n\nSpoilers for the story: [spoiler] The antagonist, Mathis is a complete nut job that is armed with a hand axe. Multiple times, I've thought, Wow. I have a gun or even multiple guns. Yet we keep ending up in situations where he chokes or knocks our characters out. Or there would be situations where other characters could shoot him yet they don't. It's a bit baffling and in the end.. Mackenzie joins up with him? It's a really frustrating ending that just baffles me with how it was written. [/spoiler]\n\nDespite my gripes with the final chapter, I think the story mode is interesting enough with the mechanics they introduced and the intrigue of why the world is in it's current state.  I just wish the final chapter was written better.",
-                  "truncated": false,
-                  "minutes_at_review": 7296
-                },
-                {
-                  "recommendationid": "230392324",
-                  "hours_at_review": 108.4,
+                  "recommendationid": "240725670",
+                  "hours_at_review": 619.6,
+                  "minutes_at_review": 37179,
                   "voted_up": false,
-                  "date": "2026-07-13",
-                  "review_text": "Let's be clear: the survival mode and the first three seasons of Wintermute are the GOAT. Absolutely recommended.\n\nBut episodes 4 and 5? Not so much. Episode 5 is especially frustrating. There is literally nothing left of the survival aspect. It’s just a linear fetch-quest with points of interest on an empty map that isn't worth exploring.\n\nThe narrative consistency completely falls apart, too. NPCs basically teleport. Where MacKenzie spends days struggling to get somewhere, someone else just breezes through the distance in a couple of hours. The entire plot of the fifth episode, particularly the ending, relies on lazy writing, absurd coincidences, and a whole pantheon of deus ex machina.\n\nIt’s a shame, because the first three seasons and survival mode set the bar so high, making these final episodes an incredibly disappointing conclusion.",
-                  "truncated": false,
-                  "minutes_at_review": 6503
+                  "date": "2026-11-21",
+                  "review_text": "I love this game. I've played it for well over 500 hours. The romance is now over. Putting out an 'early access' DLC was a very poor decision, and when players try to express their displeasure on the official threads, comments are deleted and threads are locked. Don't buy into this. Don't settle for unfinished paid DLC. Don't settle for substandard experiences and controlled feedback. Don't pay to be their beta testers.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "230044384",
-                  "hours_at_review": 113.0,
+                  "recommendationid": "240472010",
+                  "hours_at_review": 104.4,
+                  "minutes_at_review": 6264,
                   "voted_up": false,
-                  "date": "2026-07-09",
-                  "review_text": "Survival Mode is great. The story mode, \"Wintermute\", however, was very much not worth the wait. It could have been great by just using the core gameplay loop of Survival Mode as a base and then putting a story and quests on top of it. Instead, it starts off using [i]some[/i] of the survival mechanics (that we are actually here for), but as it goes on it ditches more and more of them in favor of clichéd setpieces and cutscenes that feel like an eternity - with a total reset in between episodes. And in fact, they reuse so little that not only did they release Survival Mode as a stand-alone game, but each episode of Wintermute is essentially its own game, with subtle differences in code (which is certainly... a choice). Many of the quests are badly designed with unnecessary busywork and poor cluing (and have ever decreasing quality control - the objective description for one of the last quests is, even now, months after release, literally just [i]Lorem Ipsum[/i]).\n\nWell, despite that it could have at least pulled off a great narrative, right? Oh no. Towards the end the writing is [i]aggressively[/i] bad. Think \"everything that made the later seasons of [i]The Walking Dead[/i] unwatchable\" taken up to 11.\n\nSo don't buy the full game. Buy the stand-alone survival mode version of the game that they made. That version is well worth the money. This version isn't.",
-                  "truncated": false,
-                  "minutes_at_review": 6782
-                }
-              ]
-            },
-            {
-              "claim_id": "vet-fe1502",
-              "claim": "Reviewers note that the game features a distinctive watercolor-inspired art style paired with atmospheric sound design and music that creates a serene yet tense wilderness environment.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 4,
-                "negative": 0
-              },
-              "citations": [
-                {
-                  "recommendationid": "232335814",
-                  "hours_at_review": 1370.0,
-                  "voted_up": true,
-                  "date": "2026-08-08",
-                  "review_text": "Get this game for: relief from a busy and stressful world, peace, beautiful art style, stunning music, endless Survival Mode gameplay possibilities, experiencing a game like no other.\n\nI was fortunate enough to buy The Long Dark early on when Wintermute, Survival Mode, and Tales from The Far Territories were all included. That said, would I buy the full bundle now, even thoigh more expensive? Yes.\n\nSurvival Mode is by far the best value for money because you can explore for hours (I'm on over 1000hrs and I've barely scratched the surface of what's possible) and create your own survival story and goals. The experience is massively enhanced by watching some of the most experienced TLD streamers and YouTubers (Bashrobe and Zaknafein are a good starting point) because you get an idea of what's possible. \n\nThe TLD world is somewhere you want to come back to. It's not hyperrealistic but that's what makes it beautiful and calming. You still feel exactly what you are supposed to feel, the colours aren't garish, the music is absolutely beautiful (recommend the soundtrack for Wintermute, also), the sounds are really good.\n\nThe solo play, the lack of NPCs, and the lack of zombies or similar, make it a unique and relaxing survival experience. And the difficulty is whatever you choose; it is possible to have a passive exploring experience, a harsher PVE experience, or a custom experience with the perfect mix for you.\n\nYes, this game has bugs. Most of the bugs are well known and, once you know about them, avoidable. Some are irritating enough for people to have rage quit and uninstalled but I have not had this issue myself. If you play the game, you have to be willing to accept it for what it is. What it is is a game over a decade old, which has become bigger than the devs even realised, and has been made available across multiple platforms, with many updates. Yes, there are bugs and issues. But, overall, it is above and beyond in terms of value for money and enjoyment and the de…",
-                  "truncated": true,
-                  "minutes_at_review": 82200
-                },
-                {
-                  "recommendationid": "231916454",
-                  "hours_at_review": 242.7,
-                  "voted_up": true,
-                  "date": "2026-08-02",
-                  "review_text": "Super fun survival craft game! If you're getting bored, I recommend trying a higher difficulty. There is so much content and the watercolor-looking visuals are beautiful. Requires a decent graphics card. So many different things to do, hunt, fish, forage and explore. The walking speed in this game is somewhat slow.",
-                  "truncated": false,
-                  "minutes_at_review": 14559
-                },
-                {
-                  "recommendationid": "231366629",
-                  "hours_at_review": 206.1,
-                  "voted_up": true,
-                  "date": "2026-07-26",
-                  "review_text": "Warning: this will be a detailed review with pros, cons, and loads of text. Also some less obvious tips near the end.\n\nIt's righteously considered THE winter survival game, and even after 10 years, the survival mode holds up perfectly.\n\nLet me talk about Wintermute for a moment, then I'll get back to survival; I got both as a bundle on sale, played the first episode as a tutorial, went to survival and never looked back. What I did play was fun, but not for me, and even if you do like story-based games, I heavily recommend looking at Wintermute's reviews first because it seems to have gone off the deep end.\n\n\nNow, I offer you my impressions of the esteemed survival mode!\n\nPROS:\n\n- multiple difficulties that actually FEEL different, plus a completely custom mode (though you can't earn achievements there)\n\n- said custom mode has loads of customization options, from clothing/tool degradation, to weather, to animal behavior\n\n- many different-looking regions to explore, which, in a game that's mostly white snow and dark rocks, is an accomplishment\n\n- collectibles that keep the game interesting for hours after your character's basic needs have been met\n\n- also a few brutally difficult challenges\n\n- but also opportunities for beautiful screenshots in the calmer moments\n\n- the ability to customize interiors (in a limited way crafting-wise, but there are plenty of decorations you can \"borrow\")\n\n- AMAZING sound design: I mostly play with passive wildlife for realism, and the music still makes wandering through a snowy forest at night feel tense without even really trying to. There are subtle (and not so subtle) weather cues, animals might let you know if you're getting too close by growling, and you can hear blizzards from inside buildings\n\n- quite realistic animal tracks in the snow (and your own bootprints)\n\n- you can write notes for each day and potentially keep a journal as your survivor, and draw a map with charcoal (though the latter is executed very poorly)\n\n- \"cheating…",
-                  "truncated": true,
-                  "minutes_at_review": 12364
-                },
-                {
-                  "recommendationid": "229094481",
-                  "hours_at_review": 105.6,
-                  "voted_up": true,
-                  "date": "2026-06-28",
-                  "review_text": "Over many years of playing this game, I think it's become my favorite.\n\nI have been playing this game off and on for almost 10 years now. I originally played on the Xbox, where I spent hundreds of hours on survival mode. When I moved my gaming to PC, I bought the game again not only to play but to give Hinterland more of my money (which is a rare thing to want to do). They have given me so much enjoyment over the years for such little money, they are truly one of the few studios to still have heart and integrity.\n\nThe story mode is nice, especially the first 3 episodes. The reviews saying that episodes 4 and 5 are maybe not as good or felt rushed, I would agree with that. I also wouldn't say that it diminishes the overall substance of the game. Overall, the story is good. That's only half of the game though!\n\nMost of my hours have been spent in survival mode. This is such an addicting game mode that I continue to come back to it over and over again over almost a decade.\nThe art style is beautiful and has held up very well to time. Everything looks like a rustic oil painting, cold, quiet, serene. It's at the same time comforting and peaceful as well as lonely and foreboding. The music is really lovely and blends perfectly with the setting.\n\nSurvival mode has a dedicated following for the past 10 years for a reason. It offers so much complexity and variance in the way it can be played and the vibe you want to play in. It has varying difficulty modes from \"Pilgrim\" to \"Interloper\".\n\n\"Pilgrim\" gives a scenic, cozy experience. Spending time collecting, gathering, harvesting and exploring without the stress of hostile wildlife is what you get here. There are many many players who really don't enjoy the fear or stress of combat in videogames and this is perfect for that. Gather wood and make warm fires, pick berries and mushrooms for teas, and scour the landscape for unique cooking recipes. You can collect books and level survival skills, or spend your entire time explorin…",
-                  "truncated": true,
-                  "minutes_at_review": 6335
+                  "date": "2026-11-18",
+                  "review_text": "Stomp, stomp, stomp slowly through plain white terrain. Gather sticks. Make a fire.\nStomp, stomp, stomp, stomp, stomp.\nFind a shelter with nothing in it. Rest an hour—if your calories allow it. Eat something. Drink something. Gather sticks. Make a fire.\nStomp, stomp, stomp through empty, vast snow. DO NOT SPRINT, or you will get fatigued, lose calories, lose water, and have to rest for an hour all over again.\nDo this completely alone, because there is no co-op and no NPCs. And before I forget: stomp, stomp, stomp, stomp, and eat endlessly. Your character apparently has the metabolism of a hummingbird and has to consume an entire moose every two days just to walk across a hill. Want to raise the difficulty? Congrats, you just have to eat even more.\nIt starts off promising, and then the developers completely lose focus. Instead of delivering The Long Dark 2 on time, they cut their team, push the sequel back, talk corporate nonsense about movies and AI, push overpriced merch, and try to squeeze loyal fans with unfinished DLCs at full-game prices to keep the lights on.\n10/10 walking, starving, and shivering simulator. Save your money,because these thievs (devs) are out there trying to rob you.",
+                  "truncated": false
                 }
               ]
             }
           ]
         }
       ],
+      "single_points": [],
       "sourcing": {
         "level": "baseline",
         "triggers": [],
-        "cited_reviews": 11,
-        "cited_recommend": 8,
-        "divergence_p": 0.452,
+        "cited_reviews": 9,
+        "cited_recommend": 5,
+        "divergence_p": 0.0183,
         "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
       }
     }
   ],
   "footer": {
-    "pool_n": 1202,
-    "steam_total_reviews": 46316,
+    "pool_n": 1200,
+    "steam_total_reviews": 47297,
     "cohort_count": 4,
     "basis": "pre-quota pool swept at ingestion (a sample of Steam, not a census)"
   }

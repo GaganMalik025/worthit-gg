@@ -1,7 +1,8 @@
 {
   "appid": "240720",
   "game_name": "Getting Over It with Bennett Foddy",
-  "generated_at": "2026-08-14T08:24:49Z",
+  "generated_at": "2026-12-03T05:02:14Z",
+  "claims_verified": true,
   "art": {
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/240720/header.jpg?t=1666987027",
     "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/240720/capsule_231x87.jpg?t=1666987027",
@@ -11,144 +12,117 @@
     "extraction": "gemini-3.5-flash-lite",
     "synthesis": "gemini-3.5-flash-lite"
   },
+  "cost": {
+    "model_calls": 9,
+    "basis": "gemini requests charged to this appid on this quota day, on the machine that generated it. equals this run's cost on a fresh CI runner; a same-day regeneration on a dev machine accumulates. pipeline diagnostic - never rendered."
+  },
   "verdict": {
     "word": "Wait",
-    "tagline": "Brutal climbing physics hide broken controls beneath a punishing ascent.",
+    "tagline": "Climb, fall, and rage through an unforgiving mountain of frustration.",
     "for_you_if": [
-      "you want a grueling test of precision and patience",
-      "you enjoy mastering difficult movement systems over time"
+      "you enjoy punishing platformers that demand absolute mechanical precision",
+      "you find satisfaction in mastering awkward movement physics"
     ],
     "not_for_you_if": [
-      "you lack the patience for punishing platforming failures",
-      "you need working controller support and reliable physics",
-      "you expect endings and voice lines to function properly"
+      "you lose patience when a single mistake erases hours of progress",
+      "you get irritated by mocking audio commentary during failure",
+      "you cannot tolerate clunky controls requiring intense muscle memory"
     ]
   },
   "split_bar": [
     {
       "bucket": "refund_window",
       "label": "<2h refund window",
-      "pool_n": 225,
-      "pct_positive": 68.4,
+      "pool_n": 235,
+      "pct_positive": 67.7,
       "muted": false
     },
     {
       "bucket": "early",
       "label": "2-20h",
-      "pool_n": 686,
-      "pct_positive": 79.9,
+      "pool_n": 697,
+      "pct_positive": 80.8,
       "muted": false
     },
     {
       "bucket": "mid",
       "label": "20-100h",
-      "pool_n": 253,
-      "pct_positive": 90.9,
+      "pool_n": 238,
+      "pct_positive": 89.9,
       "muted": false
     },
     {
       "bucket": "veteran",
       "label": "100h+",
-      "pool_n": 35,
-      "pct_positive": 80.0,
+      "pool_n": 30,
+      "pct_positive": 93.3,
       "muted": true
     }
   ],
-  "distortion_flags": [],
+  "distortion_flags": [
+    {
+      "flag_id": "cohort_divergence",
+      "type": "segmentation",
+      "direction": null,
+      "shape": "monotonic_increase",
+      "sentence": "Approval ratings increase steadily the longer players spend with the game.",
+      "evidence": {
+        "sequence": [
+          {
+            "cohort": "refund_window",
+            "label": "under 2 hours",
+            "pct_positive": 67.7,
+            "pool_n": 235
+          },
+          {
+            "cohort": "early",
+            "label": "2-20 hours",
+            "pct_positive": 80.8,
+            "pool_n": 697
+          },
+          {
+            "cohort": "mid",
+            "label": "20-100 hours",
+            "pct_positive": 89.9,
+            "pool_n": 238
+          },
+          {
+            "cohort": "veteran",
+            "label": "over 100 hours",
+            "pct_positive": 93.3,
+            "pool_n": 30
+          }
+        ],
+        "shape": "monotonic_increase",
+        "low_cohort": "refund_window",
+        "low_cohort_label": "under 2 hours",
+        "low_pct_positive": 67.7,
+        "low_pool_n": 235,
+        "high_cohort": "veteran",
+        "high_cohort_label": "over 100 hours",
+        "high_pct_positive": 93.3,
+        "high_pool_n": 30,
+        "gap_pts": 25.6
+      }
+    }
+  ],
   "cohorts": [
     {
       "bucket": "refund_window",
       "label": "<2h refund window",
       "hours_range": "under 2 hours",
-      "pool_n": 225,
-      "pct_positive": 68.4,
+      "pool_n": 235,
+      "pct_positive": 67.7,
       "muted": false,
       "n_note": null,
-      "summary": "Early players encounter broken controller inputs and erratic physics interactions, though the voice narration stands out.",
+      "summary": "Early impressions highlight punishing setbacks and difficult hammer controls.",
       "themes": [
         {
-          "theme": "access",
+          "theme": "difficulty",
           "claims": [
             {
-              "claim_id": "ref-1b5b88",
-              "claim": "Reviewers report that the game lists controller support but does not register inputs or provide settings to enable them.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "231985819",
-                  "hours_at_review": 0.3,
-                  "voted_up": false,
-                  "date": "2026-08-03",
-                  "review_text": "lists controller support, but it doesnt actually support them. inputs not registered, and no setting to enable support.",
-                  "truncated": false,
-                  "minutes_at_review": 19
-                },
-                {
-                  "recommendationid": "229388911",
-                  "hours_at_review": 0.3,
-                  "voted_up": false,
-                  "date": "2026-07-02",
-                  "review_text": "[h1] Navigating this game in today's climate. [/h1]\nThis game is extremely hard. The controls are purposefully substandard and as a gay man, it is extremely hard to play a game of this caliber. They have this handsome shirtless man in a pot holding a giant hammer, Fighting the urge to rage when falling off the steep mountain and the urge to go to my bed and engage the sticky pistons is extremely arduous.\n\n[h1] My fix for this problem. [/h1]\nEnable a clothing mod for gay people such as myself, [spoiler] Bennet Foddy im gay. [/spoiler]",
-                  "truncated": false,
-                  "minutes_at_review": 19
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "theme": "performance",
-          "claims": [
-            {
-              "claim_id": "ref-928784",
-              "claim": "Reviewers describe technical issues where the hammer passes through the floor, gets stuck at the bottom, or moves unpredictably due to buggy physics and unintended surface interactions.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 1,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "231641718",
-                  "hours_at_review": 1.2,
-                  "voted_up": false,
-                  "date": "2026-07-30",
-                  "review_text": "The sledge hammer just goes through the floor sometimes( lags to the other side of your body) and moving mechanics r buggy. The way it follows the mouse is plainly bad. Weird physics, rock it slippery, then not. When u try to move sometimes u jest get caught on random pixels, and going straight down with ur mouse will cause u to be stuck because the game thinks ur moving right/left when ur not.",
-                  "truncated": false,
-                  "minutes_at_review": 73
-                },
-                {
-                  "recommendationid": "229669347",
-                  "hours_at_review": 1.3,
-                  "voted_up": true,
-                  "date": "2026-07-05",
-                  "review_text": "This game is very unfair, I have completed it just 55 minutes after playing it for the first time but I have noticed some kind of wired things like the hammer goes to the bottom an get stuck there no matter how much you move your mouse, there was also a time where I just touched my mouse but the game registered a move by which I went down to all the way bottom.",
-                  "truncated": false,
-                  "minutes_at_review": 76
-                },
-                {
-                  "recommendationid": "229292034",
-                  "hours_at_review": 0.7,
-                  "voted_up": false,
-                  "date": "2026-07-01",
-                  "review_text": "I don't know how to feel about this game. I really like the philosophy and the message but i found the gameplay disappointing. It is very obvious the the mechanics are designed to make yo fail and get frustrated or angry and this makes sense based of the message. However I found the it isn't really hard its just done in a lame way. you could do it right but then it just does something random and shoots you across the map or something like that and I feel like this hurts the message. I fell multiple times and not once did I feel even a little bit frustrated I just felt bored. I think that the messaging of failing and learning and retrying and succeeding are lost because I one, couldn't get invested in the gameplay, two you don't learn from mistakes because if you do it might just mess up because the kettle is super bouncy now or the hammer just slides on something it never slid on before so fixing your mistakes doesn't help you progress. Finally I feel that there is no real sense of accomplishment or satisfaction when you finally succeed. I feel like part of the message is that by trying again after failing over and over you will at some point succeed and it will be worth it but I didn't feel anything when i succeeded. I was just bored because the gameplay took me out of it and the loop was not interesting to me. I think Elden ring did a better job of portraying this message because I would fight the same boss 30 times and every time I learned and adapted and when I finally defeated them I felt an accomplishment. This is because it was my skill or my choices that affected the out come and not just some random event. Overall I like the message and I really wanted to like the game. I have wanted to Play it for so long but I found myself disappointed and bored. I don't want to say its a bad game but i didn't enjoy it the way I thought I would.",
-                  "truncated": false,
-                  "minutes_at_review": 40
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "theme": "content",
-          "claims": [
-            {
-              "claim_id": "ref-2d90db",
-              "claim": "Reviewers note that the game features voice narration and commentary that plays during gameplay.",
+              "claim_id": "ref-3224d0",
+              "claim": "Reviewers report that falling in the game can send the player all the way back to the very beginning of the climb.",
               "citation_verdict": "positive",
               "citation_split": {
                 "positive": 3,
@@ -156,43 +130,82 @@
               },
               "citations": [
                 {
-                  "recommendationid": "230266164",
-                  "hours_at_review": 0.6,
+                  "recommendationid": "238074292",
+                  "hours_at_review": 1.5,
+                  "minutes_at_review": 92,
                   "voted_up": true,
-                  "date": "2026-07-12",
-                  "review_text": "Getting Over It with Bennett Foddy is not a game about climbing a mountain. It is a game about controlling your emotions while climbing a mountain.\r\n\r\nThe concept is simple: use a hammer to climb higher and higher through a ridiculous obstacle course. The controls feel awkward on purpose, and every small mistake can send you falling all the way back down. 🏔️🔨\r\n\r\nWhat makes the game special is the psychological challenge. Every successful jump feels like a huge victory, while every fall tests your patience. Bennett Foddy's commentary somehow makes the experience even more frustrating and hilarious at the same time. 🎙️😂\r\n\r\nThe physics are unpredictable, the difficulty is intentionally brutal, and some sections can feel almost impossible at first. But when you finally master a difficult climb, the feeling of accomplishment is unmatched.\r\n\r\nIt is not a game for everyone. Many players will find the frustration overwhelming, and losing hours of progress can be painful. But if you enjoy challenging yourself, few games create the same emotional journey.\r\n\r\nI came here to climb a mountain. I left questioning every decision that led me to buy a game where falling is the main feature. 😭\r\n\r\n10% climbing. 90% psychological damage. 🪨💀",
-                  "truncated": false,
-                  "minutes_at_review": 38
+                  "date": "2026-10-19",
+                  "review_text": "Got stuck, did a little hop to unstuck, ended up falling back to the start. I did not think I could go through the stages of grief like that for games anymore... was streaming with my friends so I had to play it off cool. 10/10 recommend if you need to feel something.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "229742061",
-                  "hours_at_review": 2.0,
+                  "recommendationid": "238115945",
+                  "hours_at_review": 0.9,
+                  "minutes_at_review": 55,
                   "voted_up": true,
-                  "date": "2026-07-06",
-                  "review_text": "The most infuriating game I've ever played.  I've had it for years and never beaten it because I keep quitting. \n10/10 would recommend playing it, buy you will likely lose your sanity. The narration while you play is a nice touch and either makes it more bearable, or 10x more rage inducing, depending on the timing.",
-                  "truncated": false,
-                  "minutes_at_review": 118
+                  "date": "2026-10-19",
+                  "review_text": "If you hate yourself, then this is the perfect game for that where you can make a million mistakes causing you to fall all the way down to the very start causing you to hate yourself even more :)",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "229331880",
+                  "recommendationid": "237064079",
+                  "hours_at_review": 1.2,
+                  "minutes_at_review": 74,
+                  "voted_up": true,
+                  "date": "2026-10-06",
+                  "review_text": "This game fills me with a rage I never knew that I had inside of me. You climb a mountain, get to a certain point, and fall. Then get back up. Then fall. Then get back up. Then you fall.\nCalling this game \"infuriating\" is a light way to put it. It's a hell, even beyond the devil's comprehension.\nEvery time I finish a playing session of \"Getting Over It\" I call my therapist and cry to him on the phone, questioning my life choices. \nPlease, for the love of god and everything sweet in this cold and forsaken world that has been corrupted by this game, choose wisely before you buy it. You may end up regretting it for the rest of your life. When you are in your bed as a fragile old person, dying, surrounded by family, you will still be affected by the PTSD that this game has once brought you in your young years of gaming. As the final breath leaves your vessel, that haunting memory of how you rode the snake all the way back to the beginning, which meant you had to endure that hell again, will creep into your mind. And when your in heaven you still will not get any peace. Because Foddy will be there, to make your \"eternal paradise\" into a living nightmare.\n\n\n\n\n\n\n\n\n\n\n\n\n\nbut despite that, pretty cool game, i recommend getting it",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "ref-643f00",
+              "claim": "Reviewers describe the movement controls using the hammer as clunky and difficult to master consistently.",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 0,
+                "negative": 3
+              },
+              "citations": [
+                {
+                  "recommendationid": "237189704",
+                  "hours_at_review": 1.8,
+                  "minutes_at_review": 110,
+                  "voted_up": false,
+                  "date": "2026-10-08",
+                  "review_text": "one of the worst games i've ever played lol. the only thing guarding it from critics is that they say it's made to make you mad. the hammer is a mess, objects don't work, you can't save the game and the list goes on and on. even just for 0,8 cents on sale, the game couldn't be worth any less. don't bother tto buy this, it's just bad in general.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "236947980",
+                  "hours_at_review": 1.8,
+                  "minutes_at_review": 107,
+                  "voted_up": false,
+                  "date": "2026-10-05",
+                  "review_text": "Good concept but the physics are way too clanky and the game's too short, at least for it's base price.\n\nThe \"longevity\" is more arcade games type of longevity, not actual content, the game blocks you from 10 hours because it makes sure you'll have to start over atleast once, though the game may seem easier in places you've already visited has it's mostly mouse swing angles, once you get it it's the same all the time, that's why I say there's not much replayability.\n\nAnd there's no replayability unless you tryna speedrun the thing or feel that finishing the game 50 times is worth it.\n\nIf you wanna suffer, the game leaves up to the \"psychological horror\" tag and it's worth it for 1€ ish but don't buy it at it's full price, the game definitely accuses of it's aging physics.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "236887366",
                   "hours_at_review": 0.3,
-                  "voted_up": true,
-                  "date": "2026-07-01",
-                  "review_text": "[h3] ⭐ Frustrating, Brilliant, and Somehow Impossible to Quit [/h3]\n\n[code] [quote=Wendrex] 🇺🇸 Review (English)\n⭐ Frustrating, Brilliant, and Somehow Impossible to Quit\n\n🎮 First Impressions\nGetting Over It with Bennett Foddy looks deceptively simple, but within minutes it becomes clear that it's about much more than climbing obstacles. It's a game about patience, persistence, and learning from failure. Your first session will probably include equal parts curiosity, frustration, and the irresistible urge to give it one more try.\n\n🔥 Gameplay\nThe entire game revolves around controlling a hammer with nothing but your mouse. It feels awkward at first, but once you begin to understand the physics and how each movement affects your momentum, the controls become surprisingly satisfying.\n\nWhat truly sets the game apart is its commitment to consequences. A single mistake can erase several minutes of progress, yet it rarely feels random. Every successful climb is earned through practice, precision, and improved execution rather than luck.\n\n🎨 Graphics & Audio\nThe visuals are intentionally simple, allowing the obstacle design and physics to take center stage. Every object serves a purpose, making the environment easy to read while remaining surprisingly memorable.\n\nBennett Foddy's narration is one of the game's greatest strengths. His commentary often appears after setbacks, adding humor and thoughtful reflections that give the experience a unique personality. The minimal soundtrack also helps maintain the tension throughout the climb.\n\n⚖️ Difficulty & Progression\nThis is an unforgiving game, but it's remarkably fair. There are no upgrades, checkpoints, or shortcuts to rely on. Progress comes entirely from improving your own skill and understanding of the mechanics.\n\nOne of the most rewarding moments is realizing that sections which once seemed impossible eventually become routine through practice alone.\n\n🧩 Fun & Replayability\nThe satisfaction comes from mastering the mechanics …",
-                  "truncated": true,
-                  "minutes_at_review": 19
+                  "minutes_at_review": 17,
+                  "voted_up": false,
+                  "date": "2026-10-04",
+                  "review_text": "movement system is to clunky and every identical move does something different",
+                  "truncated": false
                 }
               ]
             }
           ]
         }
       ],
+      "single_points": [],
       "sourcing": {
         "level": "baseline",
         "triggers": [],
-        "cited_reviews": 8,
-        "cited_recommend": 4,
-        "divergence_p": 0.224,
+        "cited_reviews": 6,
+        "cited_recommend": 3,
+        "divergence_p": 0.299,
         "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
       }
     },
@@ -200,18 +213,18 @@
       "bucket": "early",
       "label": "2-20h",
       "hours_range": "2-20 hours",
-      "pool_n": 686,
-      "pct_positive": 79.9,
+      "pool_n": 697,
+      "pct_positive": 80.8,
       "muted": false,
       "n_note": null,
-      "summary": "Reaching higher segments delivers a strong sense of accomplishment.",
+      "summary": "Players adapt to the steep learning curve while philosophical narration accompanies their climbs.",
       "themes": [
         {
-          "theme": "content",
+          "theme": "difficulty",
           "claims": [
             {
-              "claim_id": "ear-21d8c1",
-              "claim": "Reviewers report that completing the game or reaching higher segments provides a strong sense of accomplishment and satisfaction.",
+              "claim_id": "ear-bc0d2e",
+              "claim": "Reviewers report that falling causes the player to lose significant progress and drop back to earlier sections of the mountain.",
               "citation_verdict": "positive",
               "citation_split": {
                 "positive": 3,
@@ -219,44 +232,168 @@
               },
               "citations": [
                 {
-                  "recommendationid": "232479295",
-                  "hours_at_review": 10.6,
+                  "recommendationid": "240760104",
+                  "hours_at_review": 18.0,
+                  "minutes_at_review": 1080,
                   "voted_up": true,
-                  "date": "2026-08-10",
-                  "review_text": "frustrating, but the euphoric moment when you get to the top is worth it",
-                  "truncated": false,
-                  "minutes_at_review": 637
+                  "date": "2026-11-22",
+                  "review_text": "I remember watching markiplier rage at this game 9 years ago when I didn't even have a computer yet. Since I built my gaming computer, I forgot all about this game's existence until I got recommended a markiplier video giving me some level of nostalgia for this game. After that, I decided to give this game a shot and found myself really enjoying this game, at least enough to get all 3 achievements which can be fully completed by completing the game 50 times. It was nice seeing the pot slowly get more and more gold when getting closer to the 50 win achievement. The main difficult part in the game for me was the \"orange hell\" section, especially when you fail you have to get back up to where you were. My first attempt at climbing the mountain took 3 hours and 20 minutes while my shortest time was 7 minutes and 43 seconds. All in all, I recommend this game to those that wish to overcome a challenge and are willing to deal with the frustration. P.S. throwing your mouse at the wall doesn't make you climb any faster",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "231791443",
-                  "hours_at_review": 6.1,
+                  "recommendationid": "240314136",
+                  "hours_at_review": 14.8,
+                  "minutes_at_review": 888,
                   "voted_up": true,
-                  "date": "2026-08-01",
-                  "review_text": "This is the game that I wanted to play for a long time, it is hard, no doubt there but when you complete a segment and move to the next one, the sense of accomplishment and dopamine spiking is inevitable. \r\nThe voice over feels annoying when you are locked in but hey, \"nothing can be perfect\". \r\nPlay it if you want or skip it if you want, it's totally upto you. ( I liked it )",
-                  "truncated": false,
-                  "minutes_at_review": 364
+                  "date": "2026-11-15",
+                  "review_text": "It's going to take me quite some time to fully process how I feel about this game. Yes, it's extremely challenging. Yes, there will be moments where you spend hours progressing, just to miss a jump and fall back to the beginning. It brings to mind the old, familiar quote by Thomas Edison - \"I have not failed, I've just found 10,000 ways that won't work.\" Deeply challenging, profoundly philosophical, this game is a true journey. And despite the hours of infuriating struggle, I surprise even myself by giving this journey a 10/10.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "231156725",
-                  "hours_at_review": 4.8,
+                  "recommendationid": "239920864",
+                  "hours_at_review": 6.6,
+                  "minutes_at_review": 395,
                   "voted_up": true,
-                  "date": "2026-07-23",
-                  "review_text": "Actually not that bad for $1.60. The satisfaction from completing the game is incredible.",
-                  "truncated": false,
-                  "minutes_at_review": 289
+                  "date": "2026-11-11",
+                  "review_text": "[h3]Getting Over It: Wanna Hurt Your Pride? Get Over Here![/h3]\n[hr][/hr]\nA simple concept, a hammer, a cauldron, and a seemingly impossible mountain to climb that's apparently determined to ruin my life.\n\nI've tried playing this one numerous times over the years, only to fail miserably, rage-quit, and uninstall it in frustration. And yet, I keep coming back to try my luck again. Clearly, I haven't learned my lesson!\n\nThe controls take some getting used to, and one wrong move can send hours of progress tumbling down. Meanwhile, the creator himself, [b]Mr. Bennett Foddy[/b], remains calm and composed while delivering some rather hilarious narration, occasionally offering philosophical life lessons while you're busy questioning your very existence.\n\nGreat concept, brilliant narration, and an unexpectedly good lesson in patience and perseverance.\n\n[b]Will I conquer this mountain? Probably not.\nWill I keep trying? DaMn right.[/b]\n[hr][/hr]\nhttps://steamcommunity.com/sharedfiles/filedetails/?id=3838965406\nhttps://steamcommunity.com/sharedfiles/filedetails/?id=3837758292\nhttps://steamcommunity.com/sharedfiles/filedetails/?id=3837758231\n[hr][/hr]",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "ear-62d47e",
+              "claim": "Reviewers state that completing the game multiple times makes subsequent runs significantly easier and faster once mechanics are learned.",
+              "citation_verdict": "positive",
+              "citation_split": {
+                "positive": 3,
+                "negative": 0
+              },
+              "citations": [
+                {
+                  "recommendationid": "242834430",
+                  "hours_at_review": 3.0,
+                  "minutes_at_review": 178,
+                  "voted_up": true,
+                  "date": "2026-12-01",
+                  "review_text": "Honestly, this game isn’t as tough as it seems. Once you beat it the first time, it clicks and becomes way easier.\r\n\r\nRating: 8/10",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "242461792",
+                  "hours_at_review": 10.8,
+                  "minutes_at_review": 648,
+                  "voted_up": true,
+                  "date": "2026-11-28",
+                  "review_text": "amma tell yall honestly this game becomes fun after doin 2-3 runs nd completing this game 50 times would feel so easy later. The hardest part of the game is not giving up and completing ur first run where most players quit.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "239139163",
+                  "hours_at_review": 15.4,
+                  "minutes_at_review": 922,
+                  "voted_up": true,
+                  "date": "2026-11-01",
+                  "review_text": "This game isn't actually that hard, its only a 15 minute stroll by itself but takes 12 hours because you start with unintuitive controlls and a narrator lecturing you with philosophical qoutes about failiure every time you fall down. The game is simply an anger menagment test, there are no upgrades, no RNG, and a liniar path with no sectrets other then minor short cut in the middle section. Although I described its controlls as unintuitive, I wouln'd call them unfair. Simply looking at the steam achievments, I can see only 9% of people actually beat it, and only 6% even bothered to beat it a second time. What I would recommend is. Don't try to bum rush through the game on your first go, you are going to spend hours on devils chimney or the orange. But after you beat the game, try playing it again the next day and notice just how much easier it is. It is all about mussle memory.\r\nYou are the only thing that changes on a second playthrough.",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "ear-57c2f0",
+              "claim": "Reviewers describe the controls as taking time to get used to and requiring muscle memory.",
+              "citation_verdict": "positive",
+              "citation_split": {
+                "positive": 2,
+                "negative": 0
+              },
+              "citations": [
+                {
+                  "recommendationid": "239920864",
+                  "hours_at_review": 6.6,
+                  "minutes_at_review": 395,
+                  "voted_up": true,
+                  "date": "2026-11-11",
+                  "review_text": "[h3]Getting Over It: Wanna Hurt Your Pride? Get Over Here![/h3]\n[hr][/hr]\nA simple concept, a hammer, a cauldron, and a seemingly impossible mountain to climb that's apparently determined to ruin my life.\n\nI've tried playing this one numerous times over the years, only to fail miserably, rage-quit, and uninstall it in frustration. And yet, I keep coming back to try my luck again. Clearly, I haven't learned my lesson!\n\nThe controls take some getting used to, and one wrong move can send hours of progress tumbling down. Meanwhile, the creator himself, [b]Mr. Bennett Foddy[/b], remains calm and composed while delivering some rather hilarious narration, occasionally offering philosophical life lessons while you're busy questioning your very existence.\n\nGreat concept, brilliant narration, and an unexpectedly good lesson in patience and perseverance.\n\n[b]Will I conquer this mountain? Probably not.\nWill I keep trying? DaMn right.[/b]\n[hr][/hr]\nhttps://steamcommunity.com/sharedfiles/filedetails/?id=3838965406\nhttps://steamcommunity.com/sharedfiles/filedetails/?id=3837758292\nhttps://steamcommunity.com/sharedfiles/filedetails/?id=3837758231\n[hr][/hr]",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "239139163",
+                  "hours_at_review": 15.4,
+                  "minutes_at_review": 922,
+                  "voted_up": true,
+                  "date": "2026-11-01",
+                  "review_text": "This game isn't actually that hard, its only a 15 minute stroll by itself but takes 12 hours because you start with unintuitive controlls and a narrator lecturing you with philosophical qoutes about failiure every time you fall down. The game is simply an anger menagment test, there are no upgrades, no RNG, and a liniar path with no sectrets other then minor short cut in the middle section. Although I described its controlls as unintuitive, I wouln'd call them unfair. Simply looking at the steam achievments, I can see only 9% of people actually beat it, and only 6% even bothered to beat it a second time. What I would recommend is. Don't try to bum rush through the game on your first go, you are going to spend hours on devils chimney or the orange. But after you beat the game, try playing it again the next day and notice just how much easier it is. It is all about mussle memory.\r\nYou are the only thing that changes on a second playthrough.",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "theme": "content",
+          "claims": [
+            {
+              "claim_id": "ear-17a253",
+              "claim": "Reviewers note that the game features narration that provides philosophical quotes and commentary while playing.",
+              "citation_verdict": "positive",
+              "citation_split": {
+                "positive": 3,
+                "negative": 0
+              },
+              "citations": [
+                {
+                  "recommendationid": "239920864",
+                  "hours_at_review": 6.6,
+                  "minutes_at_review": 395,
+                  "voted_up": true,
+                  "date": "2026-11-11",
+                  "review_text": "[h3]Getting Over It: Wanna Hurt Your Pride? Get Over Here![/h3]\n[hr][/hr]\nA simple concept, a hammer, a cauldron, and a seemingly impossible mountain to climb that's apparently determined to ruin my life.\n\nI've tried playing this one numerous times over the years, only to fail miserably, rage-quit, and uninstall it in frustration. And yet, I keep coming back to try my luck again. Clearly, I haven't learned my lesson!\n\nThe controls take some getting used to, and one wrong move can send hours of progress tumbling down. Meanwhile, the creator himself, [b]Mr. Bennett Foddy[/b], remains calm and composed while delivering some rather hilarious narration, occasionally offering philosophical life lessons while you're busy questioning your very existence.\n\nGreat concept, brilliant narration, and an unexpectedly good lesson in patience and perseverance.\n\n[b]Will I conquer this mountain? Probably not.\nWill I keep trying? DaMn right.[/b]\n[hr][/hr]\nhttps://steamcommunity.com/sharedfiles/filedetails/?id=3838965406\nhttps://steamcommunity.com/sharedfiles/filedetails/?id=3837758292\nhttps://steamcommunity.com/sharedfiles/filedetails/?id=3837758231\n[hr][/hr]",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "239823600",
+                  "hours_at_review": 6.0,
+                  "minutes_at_review": 363,
+                  "voted_up": true,
+                  "date": "2026-11-09",
+                  "review_text": "This game is as wonderfully frustrating as you've heard. all you have to do is move the mouse and try not to hate yourself.  The commentary and music are hilariously appropriate. Constantly asking myself why my arm is so tense, and why I can't use a mouse better than this. After 6 hours of gameplay, I'm back where I was after 1 minute of gameplay. 10/10.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "239139163",
+                  "hours_at_review": 15.4,
+                  "minutes_at_review": 922,
+                  "voted_up": true,
+                  "date": "2026-11-01",
+                  "review_text": "This game isn't actually that hard, its only a 15 minute stroll by itself but takes 12 hours because you start with unintuitive controlls and a narrator lecturing you with philosophical qoutes about failiure every time you fall down. The game is simply an anger menagment test, there are no upgrades, no RNG, and a liniar path with no sectrets other then minor short cut in the middle section. Although I described its controlls as unintuitive, I wouln'd call them unfair. Simply looking at the steam achievments, I can see only 9% of people actually beat it, and only 6% even bothered to beat it a second time. What I would recommend is. Don't try to bum rush through the game on your first go, you are going to spend hours on devils chimney or the orange. But after you beat the game, try playing it again the next day and notice just how much easier it is. It is all about mussle memory.\r\nYou are the only thing that changes on a second playthrough.",
+                  "truncated": false
                 }
               ]
             }
           ]
         }
       ],
+      "single_points": [
+        {
+          "point_id": "one-f06d248d",
+          "text": "One reviewer mentions encountering a bug on the Linux build where the Getting Over It achievement doesn't trigger on beating the game.",
+          "theme": "performance",
+          "citation": {
+            "recommendationid": "240511456",
+            "hours_at_review": 5.8,
+            "minutes_at_review": 349,
+            "voted_up": true,
+            "date": "2026-11-18",
+            "review_text": "There seems to be a bug with the Linux build where the Getting Over It achievement doesn't trigger on beating the game, and the only solution is to switch builds and beat it again, which is ironically fitting.\n\nIf you've ever zoned out on a drive, and another driver, ice or anything else makes you swerve to avoid an accident, you'll relive that feeling a few times. It's monotonous and tedious working your way up the same obstacle over and over, until you're almost past it or falling, and in a split second it demands all of your attention. An infuriating and wonderful ascent",
+            "truncated": false
+          }
+        }
+      ],
       "sourcing": {
-        "level": "escalated",
-        "triggers": [
-          "thin"
-        ],
-        "cited_reviews": 3,
-        "cited_recommend": 3,
+        "level": "baseline",
+        "triggers": [],
+        "cited_reviews": 7,
+        "cited_recommend": 7,
         "divergence_p": 1.0,
         "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
       }
@@ -265,77 +402,97 @@
       "bucket": "mid",
       "label": "20-100h",
       "hours_range": "20-100 hours",
-      "pool_n": 253,
-      "pct_positive": 90.9,
+      "pool_n": 238,
+      "pct_positive": 89.9,
       "muted": false,
       "n_note": null,
-      "summary": "Experienced players master the movement system despite frustrating initial hurdles, static voice lines, and broken secret endings.",
+      "summary": "Initial frustration eventually transforms into a more manageable experience during repeated runs.",
       "themes": [
         {
           "theme": "difficulty",
           "claims": [
             {
-              "claim_id": "mid-ef295a",
-              "claim": "The initial playthrough is described as very difficult and frustrating, but subsequent runs become significantly easier and faster once players learn the movement system.",
+              "claim_id": "mid-5bf308",
+              "claim": "Reviewers describe the game as exceptionally difficult and frustrating during initial playthroughs before becoming more manageable or relaxing on subsequent runs.",
               "citation_verdict": "positive",
               "citation_split": {
-                "positive": 6,
+                "positive": 5,
                 "negative": 0
               },
               "citations": [
                 {
-                  "recommendationid": "232521779",
-                  "hours_at_review": 55.8,
+                  "recommendationid": "241774086",
+                  "hours_at_review": 57.8,
+                  "minutes_at_review": 3465,
                   "voted_up": true,
-                  "date": "2026-08-10",
-                  "review_text": "This 'rage' game has a lot more depth than that label might suggest. Beating Getting Over It for the first time will most likely come with both satisfaction and a sense of relief that you're finally done. Therefore, if you often find yourself not willing to do repeat playthroughs, this game might not be worth your attention - it gets better the more time you invest in it.\n\nWhile your first playthrough is most certainly going to be a slog, it's absurd how much better the movement system feels after only a few completions. What made me like this game enough to beat it over 150 times is this movement system - it was very unintuitive at the beginning but now, with some practice, it is extremely freeing. It's a speedrunner's dream. \n\n[b] You [/b] dictate the pace of the game and thus, the more confident your movement is, the more fluid it feels. You learn how to beat sections, which previously took you minutes, in mere seconds, and leap over large gaps with bold movement you weren't ready for before.\n\nSetting a goal, achieving it, and trying to succeed at an even tougher goal is what Getting Over It boils down to for me, and if you think, this is an experience you are likely to share, try it out!",
-                  "truncated": false,
-                  "minutes_at_review": 3350
+                  "date": "2026-11-25",
+                  "review_text": "Despite its diabolical reputation as a creation of Satan (no shade to Bennett Foddy), Getting Over It is a beautifully made game with a genius narrative, which over time became my comfort game. When you are no longer afraid of falls, you find something soothing in this arthouse world and the voice of Bennett explaining his carefully crafted philosophy. Its also a great game for speedrunning, in my time I got down to below 5 minutes and am quite proud of that, overall I recommend the game to everyone seeking a challenge. But, don't get a false impression, everything I said above only applies after you've beaten the game at least once, because on your first time its mostly sweat, tears and screeches of sinners, the game's reputation of Devil's son is well earned, but in my opinion its worth it. As Bennett Foddy said himself, failure is not when you fall, but when you stop trying, as in my experience despair is what gets you. But no feeling is better than overcoming it, or, may I say, Getting over it. See you at the top of the mountain!",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "231390952",
-                  "hours_at_review": 24.9,
+                  "recommendationid": "241342612",
+                  "hours_at_review": 20.5,
+                  "minutes_at_review": 1230,
                   "voted_up": true,
-                  "date": "2026-07-26",
-                  "review_text": "getting over the mountain the first time feels impossible, second time feels a bit easier, everything past that is braindead easy somehow",
-                  "truncated": false,
-                  "minutes_at_review": 1497
+                  "date": "2026-11-24",
+                  "review_text": "The perfect game if you want to try and improve your mental fortitude, or shatter it. I feel like many people only see getting over it as that funny rage game where you fall and the dev/narrator taunts and mocks you, but that's not completely true. Getting over it is both a literal and philosophical/metaphorical game where getting over the mountain is both a test of your physical skills with your mouse and willingness to start over. The journey up the mountain is a moment for you to reflect on how you react to failure and how to learn from them. The suffering brings wisdom, but only if you get up and try again. Use what you learn and grow as a player and person, you can do it, if you keep trying.\n\nFor real though, this is a proper B game that makes you want to improve and speedrun it. You take things slowly and carefully at first, but then gradually learn how to approach each section of obstacles. The physics and controls feel wonky and awkward at first, but become manageable the more you play. The fun changes from a grueling and agonizing journey up, to the challenge of climbing the mountain quicker than before. The first journey up wasn't super frustrating for me, I got used to the idea of losing progress and saw the progress I lost as things to learn from. It was the later playthroughs, after I learned the layouts and controls, where the mistakes I did made me lose time on a good run, that made me salty. This is a game that I truly love and hate.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "230651514",
-                  "hours_at_review": 28.9,
+                  "recommendationid": "240457585",
+                  "hours_at_review": 67.3,
+                  "minutes_at_review": 4039,
                   "voted_up": true,
-                  "date": "2026-07-17",
-                  "review_text": "Ill be honest, you first run through is really rough. Once you complete it for the first time, it becomes less infuriating and more fun, especially when you find better ways to beat the game",
-                  "truncated": false,
-                  "minutes_at_review": 1736
+                  "date": "2026-11-17",
+                  "review_text": "Becomes relaxing after the first rageful climb. :D",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "229960976",
-                  "hours_at_review": 36.3,
+                  "recommendationid": "238116270",
+                  "hours_at_review": 68.2,
+                  "minutes_at_review": 4091,
                   "voted_up": true,
-                  "date": "2026-07-08",
-                  "review_text": "The first run is famously very hard and rage inducing. Took me 3 hours and 33 minutes on my first time getting over it. Now I've gotten over it 54 times and my fastest run is 4 minutes and 54 seconds, and I have no intent of stopping here. Very enjoyable game once you learn how to play properly, highly recommend this game.",
-                  "truncated": false,
-                  "minutes_at_review": 2178
+                  "date": "2026-10-19",
+                  "review_text": "Excruciating until you beat it once. Then if you wish, mastering it and climbing it in a revisit or 100, can be fun and relaxing as insane as that sounds.",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "mid-176967",
+              "claim": "Reviewers report that the physics and hammer controls feel awkward and take time to learn.",
+              "citation_verdict": "positive",
+              "citation_split": {
+                "positive": 2,
+                "negative": 1
+              },
+              "citations": [
+                {
+                  "recommendationid": "241342612",
+                  "hours_at_review": 20.5,
+                  "minutes_at_review": 1230,
+                  "voted_up": true,
+                  "date": "2026-11-24",
+                  "review_text": "The perfect game if you want to try and improve your mental fortitude, or shatter it. I feel like many people only see getting over it as that funny rage game where you fall and the dev/narrator taunts and mocks you, but that's not completely true. Getting over it is both a literal and philosophical/metaphorical game where getting over the mountain is both a test of your physical skills with your mouse and willingness to start over. The journey up the mountain is a moment for you to reflect on how you react to failure and how to learn from them. The suffering brings wisdom, but only if you get up and try again. Use what you learn and grow as a player and person, you can do it, if you keep trying.\n\nFor real though, this is a proper B game that makes you want to improve and speedrun it. You take things slowly and carefully at first, but then gradually learn how to approach each section of obstacles. The physics and controls feel wonky and awkward at first, but become manageable the more you play. The fun changes from a grueling and agonizing journey up, to the challenge of climbing the mountain quicker than before. The first journey up wasn't super frustrating for me, I got used to the idea of losing progress and saw the progress I lost as things to learn from. It was the later playthroughs, after I learned the layouts and controls, where the mistakes I did made me lose time on a good run, that made me salty. This is a game that I truly love and hate.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "229536304",
-                  "hours_at_review": 52.6,
+                  "recommendationid": "238653094",
+                  "hours_at_review": 66.8,
+                  "minutes_at_review": 4005,
                   "voted_up": true,
-                  "date": "2026-07-03",
-                  "review_text": "oddly relaxing after your second or so attempt. The skill floor on this game is what causes the majority of the rage you hear about, every attempt after my second took less than 20 minutes to reach the top.\n\nedit: just hit 50 summits, might play more, not masochism it just gets fun once you get through the begininng",
-                  "truncated": false,
-                  "minutes_at_review": 3156
+                  "date": "2026-10-27",
+                  "review_text": "You’re a guy in a cauldron climbing a mountain with a hammer, and it’s one of the most frustrating games I’ve ever played. The physics take a while to learn, and one bad swing can drop you all the way back down to where you started, which is brutal. The narration is a big part of the experience, since the commentary comes at exactly the wrong moments and somehow makes the whole thing funnier and more painful at once. It’s short if you don’t fall, but nobody that plays it seems to manage that. Not for everyone, but if you can handle the rage, finishing it feels really good.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "228558982",
-                  "hours_at_review": 24.4,
-                  "voted_up": true,
-                  "date": "2026-06-22",
-                  "review_text": "The learning curve is very steep with this game, especially in the beginning. Taking time and not panicking for sure helps. Would recommend, it is definetly worth the money, and a bit different from other games as well.\r\n\r\nCompleting the first run feels especially like an accomplishment, all the runs afterwards are much easier, setting a new PB time is then the new goal, feels nice though as well.\r\n\r\nTook me about 6.5 hours for the first attempt, at 24 hours playtime I have now scaled the mountain 50x times and got the golden pot (~10 min per run at the end).\r\nPretty sure I'm done playing this game though, can still be quite frustrating at times 😅\r\n",
-                  "truncated": false,
-                  "minutes_at_review": 1463
+                  "recommendationid": "235863037",
+                  "hours_at_review": 32.4,
+                  "minutes_at_review": 1941,
+                  "voted_up": false,
+                  "date": "2026-09-22",
+                  "review_text": "Love playing this game honestly, however its not the best. When i look back on it the only time i really look back on it, and think \"wow that wasn't good\" is just the existence of the \"so over it\" achievement in general. PERSONALLY, i really enjoy game design and movement of the game. It's very finicky and janky, BUT I still enjoyed myself. Looking at the whole map and how its designed, by any standard its not great. Very chokepoint oriented(that being, theres like 3-4 hard parts), youre MEANT to redo a lot of stuff and fail the same thing.\n\nMore on the \"meta\" side of the game(idk if thats the right word but youll get what i mean soon), theres obviously multiple ways to interpret it. This game is an experience in terms of discussion and wanting you to think, and not a story game where you should feel. theres more id talk about when it comes to other topics but i honestly dont.\n\nif youre looking for a good foddian game to get into the genre/play in general, dont play this. If youre curious about what i talked about in the second paragraph/want to try out a defining game of the foddian genre, by all means go ahead.",
+                  "truncated": false
                 }
               ]
             }
@@ -345,72 +502,59 @@
           "theme": "content",
           "claims": [
             {
-              "claim_id": "mid-661149",
-              "claim": "Reviewers report that the voiceover narration features commentary from the creator, but point out that the dialogue does not change or add new lines during repeat ascents.",
-              "citation_verdict": "mixed",
+              "claim_id": "mid-043648",
+              "claim": "Reviewers mention that the game features audio commentary and narration that plays during gameplay, which can feel mocking or irritating when failing.",
+              "citation_verdict": "positive",
               "citation_split": {
-                "positive": 1,
-                "negative": 1
+                "positive": 2,
+                "negative": 0
               },
               "citations": [
                 {
-                  "recommendationid": "230080702",
-                  "hours_at_review": 25.1,
-                  "voted_up": false,
-                  "date": "2026-07-10",
-                  "review_text": "I believe it's a lot more fun to watch someone play this game on youtube than to play it yourself, so I don't think I can recommend you to play it. I do recommend supporting the creator and his other work tho!\r\n\r\nThe game isn't really difficult if you analyze it, it is designed in a very frustrating way however. The obtacles you encounter aren't hard to get through by themselves (maybe with 1 or 2 exceptions), but it is hard to get through them due to lack of checkpoints and how much you lose focus overtime. It's kind of a brilliant design actually.\r\n\r\nI really wish there was more to the voiceover, some really intresting stuff gets brought up by the creator. If you play the game once you heard all of it unfortunately. There's no comment on you ascending the mountain again, no secret dialogue for speedrunning, nothing for getting all the achivements either. I think it'd really add to the experience if there was more. There's like... 6-8 minutes of it I think? Which is very little compared to the first playthrough you'll do.\r\n\r\nThe game is HORRIBLY optimized ♥♥♥♥♥♥♥♥♥, I think the whole map and all the props are loaded in at the same time or something?\r\n\r\nReaching the end is very cathartic, it's geniuently something you can be proud of if you managed to do it. The reward for it is cool too. (Or rather WAS cool beacuse it doesn't work since a while ago and over the few months I took to get 50 climbs it wasn't ever turned back on so I don't think it'll work again unfortunately).\r\n\r\nGood rage game I suppose, but don't play it. Watch your favourite youtuber instead, unless you'd like to support the creator or want to experience pain that ultimately leads to a lot of pride once you get over it.\r\n",
-                  "truncated": false,
-                  "minutes_at_review": 1509
+                  "recommendationid": "238653094",
+                  "hours_at_review": 66.8,
+                  "minutes_at_review": 4005,
+                  "voted_up": true,
+                  "date": "2026-10-27",
+                  "review_text": "You’re a guy in a cauldron climbing a mountain with a hammer, and it’s one of the most frustrating games I’ve ever played. The physics take a while to learn, and one bad swing can drop you all the way back down to where you started, which is brutal. The narration is a big part of the experience, since the commentary comes at exactly the wrong moments and somehow makes the whole thing funnier and more painful at once. It’s short if you don’t fall, but nobody that plays it seems to manage that. Not for everyone, but if you can handle the rage, finishing it feels really good.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "229469845",
-                  "hours_at_review": 52.8,
+                  "recommendationid": "237018258",
+                  "hours_at_review": 29.7,
+                  "minutes_at_review": 1781,
                   "voted_up": true,
-                  "date": "2026-07-03",
-                  "review_text": "Went from being afraid to move forward to appreciating the privilege of climb. The \"foddian\" style has been remade a hundred times but many miss the point of the climb without the guidance of Bennett's narration. It's a lesson well taught and personally significant. I couldn't ask for more.",
-                  "truncated": false,
-                  "minutes_at_review": 3165
-                }
-              ]
-            },
-            {
-              "claim_id": "mid-b6beed",
-              "claim": "Reviewers mention that the secret reward or ending feature at the conclusion of the game fails to work properly.",
-              "citation_verdict": "mixed",
-              "citation_split": {
-                "positive": 1,
-                "negative": 1
-              },
-              "citations": [
-                {
-                  "recommendationid": "230080702",
-                  "hours_at_review": 25.1,
-                  "voted_up": false,
-                  "date": "2026-07-10",
-                  "review_text": "I believe it's a lot more fun to watch someone play this game on youtube than to play it yourself, so I don't think I can recommend you to play it. I do recommend supporting the creator and his other work tho!\r\n\r\nThe game isn't really difficult if you analyze it, it is designed in a very frustrating way however. The obtacles you encounter aren't hard to get through by themselves (maybe with 1 or 2 exceptions), but it is hard to get through them due to lack of checkpoints and how much you lose focus overtime. It's kind of a brilliant design actually.\r\n\r\nI really wish there was more to the voiceover, some really intresting stuff gets brought up by the creator. If you play the game once you heard all of it unfortunately. There's no comment on you ascending the mountain again, no secret dialogue for speedrunning, nothing for getting all the achivements either. I think it'd really add to the experience if there was more. There's like... 6-8 minutes of it I think? Which is very little compared to the first playthrough you'll do.\r\n\r\nThe game is HORRIBLY optimized ♥♥♥♥♥♥♥♥♥, I think the whole map and all the props are loaded in at the same time or something?\r\n\r\nReaching the end is very cathartic, it's geniuently something you can be proud of if you managed to do it. The reward for it is cool too. (Or rather WAS cool beacuse it doesn't work since a while ago and over the few months I took to get 50 climbs it wasn't ever turned back on so I don't think it'll work again unfortunately).\r\n\r\nGood rage game I suppose, but don't play it. Watch your favourite youtuber instead, unless you'd like to support the creator or want to experience pain that ultimately leads to a lot of pride once you get over it.\r\n",
-                  "truncated": false,
-                  "minutes_at_review": 1509
-                },
-                {
-                  "recommendationid": "227982799",
-                  "hours_at_review": 36.6,
-                  "voted_up": true,
-                  "date": "2026-06-14",
-                  "review_text": "Beat this game 50 times only for the secret at the end of the game to not work every time. For the rest kind of fun game.",
-                  "truncated": false,
-                  "minutes_at_review": 2198
+                  "date": "2026-10-06",
+                  "review_text": "I wish that I could really explain how much this game has touched me. The game on the surface is a rage game. It wants to make you mad by playing music when you fall and making fun of you. But if you really listen to the monologue of the game you can begin to understand the real art. \n\nAs you climb Bennet talks about how everyone just wants a quick fix. Drive by entertainment if you will. There is no work, no meaning, just \"some tricks for the clicks of the feckless\" \n\nBut as you climb the mountain again and again, I thought that 50 times to the top seemed ridiculous. Why would I bother climbing that much? I already did it once. But I loaded again and then again and again. I've now beaten it 55 times. I can clear the game in 5 minutes now. Why do I keep playing? \n\nAt this point it is therapeutic. If something is really bothering me I can spend a few minutes getting over it. By the time I'm finished and at the top I honestly feel a little better. \n\nEvery time I listen to Bennet talk a different part sticks out to me. Video game worlds are like quick set cement, How games will be bought in a store and assembled into a world with no love or care for the process. How these things can only ever be B games, B music, or B philosophy because these things that have no heart and no intention and no process are trash. I could go on but I just can't put into words what this game really means to me.\n\nSo I'll just say this. Thank you Bennet. Thank you for teaching me to climb. Thank you for giving me a place at the top of the mountain. This game changed my life.",
+                  "truncated": false
                 }
               ]
             }
           ]
         }
       ],
+      "single_points": [
+        {
+          "point_id": "one-903e97d0",
+          "text": "One reviewer says one bad swing can drop you all the way back down to where you started.",
+          "theme": "difficulty",
+          "citation": {
+            "recommendationid": "238653094",
+            "hours_at_review": 66.8,
+            "minutes_at_review": 4005,
+            "voted_up": true,
+            "date": "2026-10-27",
+            "review_text": "You’re a guy in a cauldron climbing a mountain with a hammer, and it’s one of the most frustrating games I’ve ever played. The physics take a while to learn, and one bad swing can drop you all the way back down to where you started, which is brutal. The narration is a big part of the experience, since the commentary comes at exactly the wrong moments and somehow makes the whole thing funnier and more painful at once. It’s short if you don’t fall, but nobody that plays it seems to manage that. Not for everyone, but if you can handle the rage, finishing it feels really good.",
+            "truncated": false
+          }
+        }
+      ],
       "sourcing": {
         "level": "baseline",
         "triggers": [],
-        "cited_reviews": 9,
-        "cited_recommend": 8,
-        "divergence_p": 0.576,
+        "cited_reviews": 7,
+        "cited_recommend": 6,
+        "divergence_p": 0.525,
         "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
       }
     },
@@ -418,17 +562,19 @@
       "bucket": "veteran",
       "label": "100h+",
       "hours_range": "over 100 hours",
-      "pool_n": 35,
-      "pct_positive": 80.0,
+      "pool_n": 30,
+      "pct_positive": 93.3,
       "muted": true,
-      "n_note": "n=19 - too few reviews to call",
+      "n_note": "n=18 - too few reviews to call",
       "summary": null,
-      "themes": []
+      "themes": [],
+      "single_points": [],
+      "sourcing": null
     }
   ],
   "footer": {
-    "pool_n": 1199,
-    "steam_total_reviews": 45779,
+    "pool_n": 1200,
+    "steam_total_reviews": 46366,
     "cohort_count": 3,
     "basis": "pre-quota pool swept at ingestion (a sample of Steam, not a census)"
   }

@@ -62,6 +62,52 @@ before the case study is published.
 
 <!-- Append below. Format: date | item | source | why it's here and not in the code -->
 
+2026-12-03 | **German reviews reach published citations, though D4 keeps non-English
+out of scope** | night 10 audit, `evals/audit-4.4-2026-12-03.md` #6 | Ingestion asks
+Steam for `"languages": ["english"]` (`pipeline/fetch_reviews.py:204`), and that tag is
+the reviewer's own choice, so a German review tagged English passes. The night 10 audit
+drew one: Five Nights at Freddy's: Security Breach / mid / `240660237`. A scan of every
+citation in the catalog for German function words (at least 4 of und, nicht, ist, das, ich,
+sehr, aber, spiel) finds 7 German reviews in 7 verdicts, 8 citations: Sea of Thieves
+`240654276`, Starfield `240451237`, Far Cry 5 `231718733` (cited twice), PUBG
+`235544438`, FNaF Security Breach `240660237`, Farming Simulator 19 `232501304`, Hogwarts
+Legacy `238549032`. **Only German was scanned**, so other languages are not counted.
+Not a QR-4 matter. The content filter (invariant 7) has no language signal. A fix would
+be a language check in the filter, which drops reviews the filter cannot replace
+(invariant 12: cohorts are exhausted at ingestion). Not fixed.
+
+2026-12-03 | **A production page check read "claim absent" once, and the check cannot
+say why** | night 9 production verification, session transcript timestamps |
+After the night 9 push (deploy success 04:57:39Z, verdict JSON new at 04:57:43Z), one
+fetch of `/verdict/1533390` at 04:57:54Z (`curl -s … | grep -c`) found the new claim 0
+times. The next fetch, at 04:58:01Z, found it, and 15 fetches later all returned the
+same page: 51,893 bytes, one ETag, `x-vercel-cache: HIT`, claim present twice, first at
+byte 17,972. **Cause not determined.** Two explanations fit, and the evidence cannot
+separate them: (a) for a few seconds the CDN served the previous deployment's HTML for
+that path (the old page has no "young" at all), after the JSON path had flipped; (b)
+the response came back empty, or cut off before byte 17,972, and `curl -s` hid it.
+Supporting (b): that fetch took about 2.7 s against about 0.3 s for the rest, and one
+later fetch with no timeout hung for over 120 s without a header byte, while single
+fetches before and after it took 0.5 s. Not caused by a server render:
+`get_runtime_logs` shows 0 function logs since 04:55Z, so every response came from the
+CDN. Vercel observability data is not available on this plan (404). **The real defect is
+in the check:** `curl -s | grep -c` reports a failed fetch as "content absent". The
+documented check, the verdict JSON's `generated_at`, was unaffected. Proposed fix: fail
+on transport (`curl -sS -f -m 10`), record the HTTP code, byte count and ETag before
+grepping, and on the next deploy poll the page and the JSON together from the push, to
+settle (a) against (b).
+
+> **2026-12-03 follow-up: the first two are done, on the owner's instruction.**
+> `evals/check_production.sh <appid> [phrase ...]` is now the production check. It fails
+> on transport, prints code/bytes/ETag per fetch before searching, and exits 2 (fetch
+> failed, content not judged) apart from 1 (content wrong). Self-test
+> `evals/test_check_production.py`, output `evals/check-production-selftest-2026-12-03.txt`:
+> 7/7 fake-server cases (a cut-off body is curl rc 18, an HTTP 500 is rc 22, a stall is
+> rc 28 at 2 s, a refused connection is rc 7). The old `curl -s | grep -c` prints 0 on
+> all three failure cases it was given. Live production passes. 3/3 mutants caught (drop
+> `-f`, ignore curl's rc, drop `-m`). **Still open:** polling the page and the JSON
+> together from the next push, to settle (a) against (b).
+
 2026-12-01 | **It Takes Two Friend's Pass (2995920) is a duplicate of It Takes Two, and
 its refresh fails at ingest every night** | `evals/batch-2026-12-01.txt`,
 `data/refresh/2995920/data/cache/2995920/*.json` | Night 8 recorded it `stage_failed`

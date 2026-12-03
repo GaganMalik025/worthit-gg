@@ -2758,3 +2758,34 @@ The stored error text in `data/batch_state.json` held its redaction: 0 key-shape
 | Refresh progress | **238** titles verified, 298 to go, Far Cry 5 terminal |
 
 The stored error text in `data/batch_state.json` held its redaction: 0 key-shaped tokens.
+
+## 2026-12-03 — Catalog refresh, night 10: 33 of 33 titles regenerated, 0 failures
+
+**QR-4 — Content safety: PASS (launch gate, invariant 8)**
+
+| | |
+|---|---|
+| Automated gate | **25,409 citations across 542 verdicts, 0 failures**, `EXIT_RC=0`. Raw: `evals/qr4-2026-12-03.txt` |
+| Manual audit | `evals/audit-4.4-2026-12-03.md`, seed 20261203, 10 verdicts, 20 citations, **read by the coding agent on the owner's instruction, not by the owner**, full review text. No NSFW, slur or hate-speech text. #6 is a German review: not a QR-4 matter, but out of scope under D4. A catalog scan finds 7 German reviews in 7 verdicts (BACKLOG 2026-12-03). All 10 verdict words recomputed from the split bars agree; **Killing Floor 2 is within 1 point of a threshold, 89.6 against the Buy line of 89**. |
+| Search index | rebuilt, 0 of 542 verdict appids missing by set membership, 2 duplicate-pool appids excluded. Genre sections rebuilt: 508 in a section, 35 via fallback, 34 in none. |
+
+`pipeline/run_batch_logged.sh --refresh`, log `evals/batch-2026-12-03.txt`, **`EXIT_RC=0`**.
+
+| | |
+|---|---|
+| Ran / published | 33 / **33** |
+| Stage failures | 0 |
+| Refused at the budget | 265 at 0 calls, none recorded |
+| Model calls | **384**, mean 11.6. The run summary and the ledger `batch_used` 384 agree |
+| Budget | 16 of 400 left. Live reserve untouched |
+| Over TITLE_RESERVE 18 | 0 titles (max 15) |
+| Verdicts on the 33 | Buy 22 / Wait 10 / Skip 1 → **Buy 22 / Wait 11 / Skip 0**. Ghost Recon Wildlands Skip → Wait |
+| Claims on the 33 | 542 → **407**, plus 102 one-reviewer points |
+| Catalog | **542** verdicts, unchanged |
+| Refresh progress | **271** titles verified, 265 to go, Far Cry 5 terminal |
+
+The stored error text in `data/batch_state.json` held its redaction: 0 key-shaped tokens.
+
+Also in this commit: `evals/check_production.sh`, the production check that fails on
+transport before judging content (BACKLOG 2026-12-03). Self-test 7/7, 3/3 mutants caught:
+`evals/check-production-selftest-2026-12-03.txt`.

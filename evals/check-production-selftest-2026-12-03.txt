@@ -1,0 +1,64 @@
+check_production.sh against the fake server
+  ok         exit 0 (want 0)   0.0s  ok
+      | json  http://127.0.0.1:59737/ok/verdicts/1533390.json  http=200 bytes=14843 etag="fake-200"
+      |       generated_at 2026-12-02T02:43:13Z  MATCH
+      | page  http://127.0.0.1:59737/ok/verdict/1533390  http=200 bytes=47050 etag="fake-200"
+      |       phrase x1  "very young players using racial slurs"
+      | RESULT: served and matching
+  absent     exit 1 (want 1)   0.0s  ok
+      | json  http://127.0.0.1:59737/absent/verdicts/1533390.json  http=200 bytes=14843 etag="fake-200"
+      |       generated_at 2026-12-02T02:43:13Z  MATCH
+      | page  http://127.0.0.1:59737/absent/verdict/1533390  http=200 bytes=47050 etag="fake-200"
+      |       phrase ABSENT  "very young players using racial slurs"
+      | RESULT: CONTENT WRONG (every fetch succeeded)
+  stale      exit 1 (want 1)   0.0s  ok
+      | json  http://127.0.0.1:59737/stale/verdicts/1533390.json  http=200 bytes=14843 etag="fake-200"
+      |       generated_at live=2026-08-13T09:55:42Z local=2026-12-02T02:43:13Z  MISMATCH
+      | page  http://127.0.0.1:59737/stale/verdict/1533390  http=200 bytes=47050 etag="fake-200"
+      |       phrase x1  "very young players using racial slurs"
+      | RESULT: CONTENT WRONG (every fetch succeeded)
+  truncated  exit 2 (want 2)   0.0s  ok
+      | json  http://127.0.0.1:59737/truncated/verdicts/1533390.json  http=200 bytes=14843 etag="fake-200"
+      |       generated_at 2026-12-02T02:43:13Z  MATCH
+      | page  http://127.0.0.1:59737/truncated/verdict/1533390  http=200 bytes=10000 etag="fake-200"
+      |       FETCH FAILED: curl rc=18: curl: (18) transfer closed with 37050 bytes remaining to read 
+      | RESULT: FETCH FAILED - content not judged
+  http500    exit 2 (want 2)   0.0s  ok
+      | json  http://127.0.0.1:59737/http500/verdicts/1533390.json  http=200 bytes=14843 etag="fake-200"
+      |       generated_at 2026-12-02T02:43:13Z  MATCH
+      | page  http://127.0.0.1:59737/http500/verdict/1533390  http=500 bytes=0 etag="fake-500"
+      |       FETCH FAILED: curl rc=22: curl: (22) The requested URL returned error: 500 
+      | RESULT: FETCH FAILED - content not judged
+  stall      exit 2 (want 2)   2.1s  ok
+      | json  http://127.0.0.1:59737/stall/verdicts/1533390.json  http=200 bytes=14843 etag="fake-200"
+      |       generated_at 2026-12-02T02:43:13Z  MATCH
+      | page  http://127.0.0.1:59737/stall/verdict/1533390  http=000 bytes=0 etag=none
+      |       FETCH FAILED: curl rc=28: curl: (28) Operation timed out after 2006 milliseconds with 0 bytes received 
+      | RESULT: FETCH FAILED - content not judged
+  refused    exit 2 (want 2)   0.0s  ok
+      | json  http://127.0.0.1:59738/verdicts/1533390.json  http=000 bytes=0 etag=none
+      |       FETCH FAILED: curl rc=7: curl: (7) Failed to connect to 127.0.0.1 port 59738 after 0 ms: Couldn't connect to server 
+      | page  http://127.0.0.1:59738/verdict/1533390  http=000 bytes=0 etag=none
+      |       FETCH FAILED: curl rc=7: curl: (7) Failed to connect to 127.0.0.1 port 59738 after 0 ms: Couldn't connect to server 
+      | RESULT: FETCH FAILED - content not judged
+  all 7 cases as expected
+
+control: the old `curl -s | grep -c` on the failure cases
+  truncated  old check prints 0  -> reads as 'phrase absent' (the defect)
+  http500    old check prints 0  -> reads as 'phrase absent' (the defect)
+  refused    old check prints 0  -> reads as 'phrase absent' (the defect)
+
+live: production, 1533390
+      | json  https://worthit-gg.vercel.app/verdicts/1533390.json  http=200 bytes=21213 etag="d05b57da771233856ec338de3675c1ac"
+      |       generated_at 2026-12-02T02:43:13Z  MATCH
+      | page  https://worthit-gg.vercel.app/verdict/1533390  http=200 bytes=51893 etag="67a4129c5e8dec43ea4fe960c103f11c"
+      |       phrase x2  "very young players using racial slurs"
+      | RESULT: served and matching
+  live exit 0 ok
+
+mutations: each removes one protection and must break a case
+  m1 drop -f (HTTP errors pass)      caught: ['http500']
+  m2 ignore curl's exit code         caught: ['truncated', 'http500', 'stall', 'refused']
+  m3 drop -m (no timeout)            caught: ['stall']
+
+all checks passed
