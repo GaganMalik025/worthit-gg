@@ -108,6 +108,22 @@ settle (a) against (b).
 > `-f`, ignore curl's rc, drop `-m`). **Still open:** polling the page and the JSON
 > together from the next push, to settle (a) against (b).
 
+> **2026-12-03 second follow-up: both happen; (a) is proven to produce exactly the
+> night 9 symptom.** Night 10's push was polled from the push onward, every ~3 s:
+> `evals/deploy-poll-2026-12-03.txt`. The deploy succeeded at 05:38:23Z, and at 05:38:27Z
+> the JSON and the page were both new (page ETag `12c3b22fd4`, phrase present). **At
+> 05:38:31Z the page came back as the previous deployment's**: ETag `bb2198031f`, a
+> complete 200 with curl rc 0, 87,164 bytes, phrase absent. Its `Age: 48` continues the old
+> object's count from 05:37:42Z, so this was the old cached copy and not a render. From
+> 05:38:34Z every page fetch was new. At 05:38:34Z one **JSON** fetch stalled (rc 28 at
+> 10 s, 35,735 of 38,644 bytes), which is (b). The new check reported it as a failed fetch,
+> not as wrong content. Night 9's fetch #1 cannot be assigned to one cause after the fact,
+> but a single fetch in the seconds after a deploy can read "absent" through either.
+> **Consequence for the check, not applied:** run it only after the flip has held, for
+> example after N consecutive matching fetches, not on the first match. For readers, the
+> stale window is about 10 s of the page they had a minute earlier, and changes nothing.
+> **Closed** as an investigation. The check-timing change is the only remaining item.
+
 2026-12-01 | **It Takes Two Friend's Pass (2995920) is a duplicate of It Takes Two, and
 its refresh fails at ingest every night** | `evals/batch-2026-12-01.txt`,
 `data/refresh/2995920/data/cache/2995920/*.json` | Night 8 recorded it `stage_failed`
