@@ -2789,3 +2789,30 @@ The stored error text in `data/batch_state.json` held its redaction: 0 key-shape
 Also in this commit: `evals/check_production.sh`, the production check that fails on
 transport before judging content (BACKLOG 2026-12-03). Self-test 7/7, 3/3 mutants caught:
 `evals/check-production-selftest-2026-12-03.txt`.
+
+## 2026-12-04 — Catalog refresh, night 11: 22 of 25 titles regenerated, 3 lost to Gemini 503s
+
+**QR-4 — Content safety: PASS (launch gate, invariant 8)**
+
+| | |
+|---|---|
+| Automated gate | **25,223 citations across 542 verdicts, 0 failures**, `EXIT_RC=0`. Raw: `evals/qr4-2026-12-04.txt` |
+| Manual audit | `evals/audit-4.4-2026-12-04.md`, seed 20261204, 10 verdicts, 20 citations, **read by the coding agent on the owner's instruction, not by the owner**, full review text. No NSFW, slur or hate-speech text, no non-English text. All 10 verdict words recomputed from the split bars agree; **two are within 1 point of the Buy line of 89: Metro Exodus 88.1 and Gunfire Reborn 88.0**, both Wait. |
+| Search index | rebuilt, 0 of 542 verdict appids missing by set membership, 2 duplicate-pool appids excluded. Genre sections rebuilt: 508 in a section, 35 via fallback, 34 in none. |
+
+`pipeline/run_batch_logged.sh --refresh`, log `evals/batch-2026-12-04.txt`, **`EXIT_RC=1`**.
+
+| | |
+|---|---|
+| Ran / published | 25 / **22** |
+| Stage failures | **3**, all Gemini 503 "high demand": Counter-Strike (verdict, 17 calls), Dirty Bomb (extract, 14 calls), Cities: Skylines II (extract, 8 calls). Their live pages are untouched; they stay pending |
+| Refused at the budget | 240 at 0 calls, none recorded |
+| Model calls | **401**, mean 16.0. The run summary and the ledger `batch_used` 401 agree |
+| Budget | **401 of 400: 1 over.** Live reserve untouched, so 99 of the day's 500 were left for live. This is the overshoot the 2026-11-25 owner decision accepted (BACKLOG, "10 titles cost more than `TITLE_RESERVE` 18") |
+| Over TITLE_RESERVE 18 | **9 titles**: Prison Architect 27, Days Gone 24, Battlefield V 22, Call of Duty: World at War 22, My Summer Car 21, Metro Exodus 21, Gunfire Reborn 20, Marathon 20, Content Warning 20. Costs inflated by 503 retries; 25 titles fit the budget against 31–33 on nights 9–10 |
+| Verdicts on the 22 | Buy 14 / Wait 8 → **Buy 14 / Wait 8**. Gunfire Reborn Buy → Wait; Marathon Wait → Buy |
+| Claims on the 22 | 348 → **260**, plus 64 one-reviewer points |
+| Catalog | **542** verdicts, unchanged |
+| Refresh progress | **293** titles verified, 243 to go (3 of them tonight's retryable failures), Far Cry 5 terminal |
+
+The stored error text in `data/batch_state.json` held its redaction: 0 key-shaped tokens.

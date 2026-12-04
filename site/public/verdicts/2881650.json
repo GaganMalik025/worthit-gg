@@ -1,7 +1,8 @@
 {
   "appid": "2881650",
   "game_name": "Content Warning",
-  "generated_at": "2026-08-16T09:27:54Z",
+  "generated_at": "2026-12-04T13:34:39Z",
+  "claims_verified": true,
   "art": {
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2881650/header.jpg?t=1785137321",
     "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2881650/capsule_231x87.jpg?t=1785137321",
@@ -11,102 +12,111 @@
     "extraction": "gemini-3.5-flash-lite",
     "synthesis": "gemini-3.5-flash-lite"
   },
+  "cost": {
+    "model_calls": 20,
+    "basis": "gemini requests charged to this appid on this quota day, on the machine that generated it. equals this run's cost on a fresh CI runner; a same-day regeneration on a dev machine accumulates. pipeline diagnostic - never rendered."
+  },
   "verdict": {
     "word": "Buy",
-    "tagline": "Hilarious co-op antics shine despite technical rough edges.",
+    "tagline": "Hilarious cooperative horror hampered by stubborn technical hiccups.",
     "for_you_if": [
-      "you have friends to play with",
-      "you enjoy funny voice chat moments",
-      "you can laugh at sudden deaths"
+      "you want chaotic cooperative horror sessions with friends",
+      "you enjoy filming funny moments in dark spaces"
     ],
     "not_for_you_if": [
-      "you prefer playing solo",
-      "you need reliable voice chat hardware",
-      "you expect massive map variety"
+      "you need stable performance without random disconnections",
+      "you are easily frustrated by bugs and softlocks",
+      "you want deep content that expands rapidly"
     ]
   },
   "split_bar": [
     {
       "bucket": "refund_window",
       "label": "<2h refund window",
-      "pool_n": 110,
-      "pct_positive": 70.0,
+      "pool_n": 111,
+      "pct_positive": 64.0,
       "muted": false
     },
     {
       "bucket": "early",
       "label": "2-20h",
-      "pool_n": 933,
-      "pct_positive": 91.6,
+      "pool_n": 888,
+      "pct_positive": 91.3,
       "muted": false
     },
     {
       "bucket": "mid",
       "label": "20-100h",
-      "pool_n": 165,
-      "pct_positive": 94.5,
+      "pool_n": 190,
+      "pct_positive": 94.7,
       "muted": false
     },
     {
       "bucket": "veteran",
       "label": "100h+",
-      "pool_n": 15,
-      "pct_positive": 86.7,
+      "pool_n": 11,
+      "pct_positive": 90.9,
       "muted": true
     }
   ],
-  "distortion_flags": [],
+  "distortion_flags": [
+    {
+      "flag_id": "cohort_divergence",
+      "type": "segmentation",
+      "direction": null,
+      "shape": "monotonic_increase",
+      "sentence": "Satisfaction rises steadily as players move past their initial hours into longer play sessions.",
+      "evidence": {
+        "sequence": [
+          {
+            "cohort": "refund_window",
+            "label": "under 2 hours",
+            "pct_positive": 64.0,
+            "pool_n": 111
+          },
+          {
+            "cohort": "early",
+            "label": "2-20 hours",
+            "pct_positive": 91.3,
+            "pool_n": 888
+          },
+          {
+            "cohort": "mid",
+            "label": "20-100 hours",
+            "pct_positive": 94.7,
+            "pool_n": 190
+          }
+        ],
+        "shape": "monotonic_increase",
+        "low_cohort": "refund_window",
+        "low_cohort_label": "under 2 hours",
+        "low_pct_positive": 64.0,
+        "low_pool_n": 111,
+        "high_cohort": "mid",
+        "high_cohort_label": "20-100 hours",
+        "high_pct_positive": 94.7,
+        "high_pool_n": 190,
+        "gap_pts": 30.7
+      }
+    }
+  ],
   "cohorts": [
     {
       "bucket": "refund_window",
       "label": "<2h refund window",
       "hours_range": "under 2 hours",
-      "pool_n": 110,
-      "pct_positive": 70.0,
+      "pool_n": 111,
+      "pct_positive": 64.0,
       "muted": false,
       "n_note": null,
-      "summary": "Early players struggle with technical bugs and limited content.",
+      "summary": "Initial sessions are marred by recording failures, softlocks, and general instability.",
       "themes": [
         {
           "theme": "performance",
           "claims": [
             {
-              "claim_id": "ref-93a2c8",
-              "claim": "Reviewers note that the game suffers from various bugs, including microphone issues, audio cutting out completely, and settings randomly reverting.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "232799886",
-                  "hours_at_review": 2.0,
-                  "voted_up": false,
-                  "date": "2026-08-14",
-                  "review_text": "Let me start by saying that I know Landfall isn't a live service studio, which certainly isn't a problem and I should also say the amount of respect I have for Landfall is immense, but this has got to be the worst game they have ever released. The content is lackluster, microphone issues occur from time-to-time, and I have even had situations where my settings would revert for some dumb reason, amongst other issues. \"Well there are mods\" and to be honest with you — Even the mods for this game won't save the game from how boring it can get.\n\nThis feels like Landfall's middle child considering how fast the game got abandoned(I know, I speak from experience). In its current state I genuinely cannot recommend this which is a shame, and I do think the game is overpriced. I guess this will be my closer: It's an interesting concept with a decent execution.",
-                  "truncated": false,
-                  "minutes_at_review": 118
-                },
-                {
-                  "recommendationid": "230750033",
-                  "hours_at_review": 1.3,
-                  "voted_up": false,
-                  "date": "2026-07-18",
-                  "review_text": "I was recommended by a friend to play this game. The whole premise is unique, and the game has a lot of funny moments, but it was ruined by an issue that made the audio in the game completely mute. After doing some research, seems that this issue seems to happen to other people at random intervals. It's a shame, the game is fun, but it's hard to enjoy it when you can't hear the audio on a game that was built around the proximity chat feature.",
-                  "truncated": false,
-                  "minutes_at_review": 78
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "theme": "content",
-          "claims": [
-            {
-              "claim_id": "ref-57f062",
-              "claim": "Reviewers describe the gameplay as repetitive and lacking content due to a limited variety of maps and monsters.",
+              "claim_id": "ref-3bfffd",
+              "claim": "Reviewers report that the video extraction and recording features are buggy, failing to extract videos or causing softlocks when creating DVDs.",
               "citation_verdict": "negative",
               "citation_split": {
                 "positive": 0,
@@ -114,60 +124,142 @@
               },
               "citations": [
                 {
-                  "recommendationid": "230836352",
-                  "hours_at_review": 0.4,
+                  "recommendationid": "238267438",
+                  "hours_at_review": 1.9,
+                  "minutes_at_review": 117,
                   "voted_up": false,
-                  "date": "2026-07-19",
-                  "review_text": "solo unplayable, one map in some ugly tunnels over and over, online buggy, multiplayer option is through invite code to specific people if you know someone OR join random and if ure unlucky it will keep connecting you to same host, plays a lot of little children who have no clue whats going on i guess, no server browser. \nrefunding",
-                  "truncated": false,
-                  "minutes_at_review": 26
+                  "date": "2026-10-21",
+                  "review_text": "as much as i love the amount of potential this game has, it just barely manages to achieve a meager fraction of it. the game relies FAR too heavily on making on you or your friends making your own comedy rather than scripted or random events or other mechanics in the game for entertainment. and just to add salt to the wound, the main feature of this game, video extraction, is notoriously buggy with it either failing to extract videos, or even having them cut off after a successful extraction. oh! did i forget to mention that the developers are no longer supporting this game?\n\nABSOLUTELY not recommended, even on sale. save yourself the trouble and get something like REPO.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "230615261",
-                  "hours_at_review": 0.7,
-                  "voted_up": false,
-                  "date": "2026-07-16",
-                  "review_text": "REPO but worse. The slow movement makes it jarring to play multiple times in a row, and the map layout doesn't change (at least from what I saw), so it feels repetitive and boring after a few games.",
-                  "truncated": false,
-                  "minutes_at_review": 42
-                },
-                {
-                  "recommendationid": "228295124",
+                  "recommendationid": "237750646",
                   "hours_at_review": 1.4,
+                  "minutes_at_review": 86,
                   "voted_up": false,
-                  "date": "2026-06-19",
-                  "review_text": "Gets pretty boring after an hour. Maybe even less. You will need friends to play, which is the whole point of the game, Id say at least 4 people. If you aren't sober it can be more fun. Overall, I had fun for about half the time we played, and then the rest was spent trying to enjoy it. The main issue being the lack of monsters and variety to get genuine reactions. The point of the game is to get clips of funny moments during your trips to monster riddled maps. But without a large variety of things, reactions become dull as the gameplay loop becomes repetitive and the lack of new experiences directly translate into a lack of genuine moments to clip and enjoy. For the low price of the game I can still enjoy other things more than I did here.",
-                  "truncated": false,
-                  "minutes_at_review": 83
+                  "date": "2026-10-15",
+                  "review_text": "Played it for the first time on stream, and it was updated at the that time...The game was pretty buggy on my side. The videos wouldn't show up for me, but they would for my friend...Fun to play but that was frustrating to deal with :/",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "234649289",
+                  "hours_at_review": 1.1,
+                  "minutes_at_review": 64,
+                  "voted_up": false,
+                  "date": "2026-09-06",
+                  "review_text": "It’s what you make it. If roleplaying comes natural to you it’s more fun.\n\nWe experienced a game-breaking bug:\n\nWhen you return after a trip, you convert your recording into a DVD. After one trip the DVD got stuck in the getting created status and softlocked us.",
+                  "truncated": false
                 }
               ]
             },
             {
-              "claim_id": "ref-e621df",
-              "claim": "Reviewers state that the game lacks a single-player mode, forcing players to connect online or play with others.",
-              "citation_verdict": "mixed",
+              "claim_id": "ref-da82ee",
+              "claim": "Reviewers note that the game suffers from crashes and general bugginess during matches.",
+              "citation_verdict": "negative",
               "citation_split": {
-                "positive": 1,
-                "negative": 1
+                "positive": 0,
+                "negative": 2
               },
               "citations": [
                 {
-                  "recommendationid": "230960612",
-                  "hours_at_review": 1.4,
-                  "voted_up": true,
-                  "date": "2026-07-21",
-                  "review_text": "Great game, just needs single player so im not forced to play with an internet conection.",
-                  "truncated": false,
-                  "minutes_at_review": 83
+                  "recommendationid": "241036881",
+                  "hours_at_review": 1.7,
+                  "minutes_at_review": 100,
+                  "voted_up": false,
+                  "date": "2026-11-23",
+                  "review_text": "Bugged as hell, wish there were more maps too. Crashed like every game and gets boring fast...",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "230836352",
-                  "hours_at_review": 0.4,
+                  "recommendationid": "240393619",
+                  "hours_at_review": 1.8,
+                  "minutes_at_review": 109,
                   "voted_up": false,
-                  "date": "2026-07-19",
-                  "review_text": "solo unplayable, one map in some ugly tunnels over and over, online buggy, multiplayer option is through invite code to specific people if you know someone OR join random and if ure unlucky it will keep connecting you to same host, plays a lot of little children who have no clue whats going on i guess, no server browser. \nrefunding",
-                  "truncated": false,
-                  "minutes_at_review": 26
+                  "date": "2026-11-17",
+                  "review_text": "Woooo, I do NOT recommend This game has serious security problems and has been known since 2024 of people hacking into/joining private lobby's, it is also buggy, and over all unpolished.  It was a fun idea for a game but since it's been abandoned by the devs I can't recommend this game with how things stand.",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "single_points": [],
+      "sourcing": {
+        "level": "baseline",
+        "triggers": [],
+        "cited_reviews": 5,
+        "cited_recommend": 0,
+        "divergence_p": 0.00605,
+        "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
+      }
+    },
+    {
+      "bucket": "early",
+      "label": "2-20h",
+      "hours_range": "2-20 hours",
+      "pool_n": 888,
+      "pct_positive": 91.3,
+      "muted": false,
+      "n_note": null,
+      "summary": "Players face punishing monster encounters alongside repetitive loops and networking bugs.",
+      "themes": [
+        {
+          "theme": "content",
+          "claims": [
+            {
+              "claim_id": "ear-b4c7f5",
+              "claim": "Reviewers report that the game gets repetitive and lacks sufficient content over time.",
+              "citation_verdict": "mixed",
+              "citation_split": {
+                "positive": 3,
+                "negative": 2
+              },
+              "citations": [
+                {
+                  "recommendationid": "241839076",
+                  "hours_at_review": 2.6,
+                  "minutes_at_review": 155,
+                  "voted_up": true,
+                  "date": "2026-11-25",
+                  "review_text": "WHAT CAN I SAY REALLY GREAT GAME ESPECIALLY WITH FRIENDS  JUST WISH THEY WERE MORE ITEMS WE COULD BUY.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "242302104",
+                  "hours_at_review": 11.7,
+                  "minutes_at_review": 699,
+                  "voted_up": true,
+                  "date": "2026-11-28",
+                  "review_text": "Very fun, 10/10, but there isn't a bunch of content, but either way I would recommend. Also it's only fun with friends for the most part. Runs well for my specs too",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "242183117",
+                  "hours_at_review": 2.8,
+                  "minutes_at_review": 166,
+                  "voted_up": false,
+                  "date": "2026-11-27",
+                  "review_text": "TL:DR: Game ok if you are willing to only play a few hours (4 or 5) with friends and get bored of it. Otherwise, unbalanced, repetitive, boring. \n\n\nThis game has potential: exploring a spooky level with a camera to get some content for a video? Using the money you made from the views of your video to get some extra accessories? Fantastic. However, it becomes quite boring fast and is very unbalanced. \n\nYou can't learn anything from previous missions because the maps and the monsters spawn change. \nThe monsters one shot you, giving you very little chance to come back and film them, or just... escape. This hinders exploration. There is little motivation to go deeper and explore: you will get one shoted by a monster that spawned 2m away from you. Not exploring makes the monsters quite repetitive: you don't get to see more, because you have to stay near the diving bell in order to escape a fast running monster. Which makes getting lots of views complicated. Vicious circle.\n\nAlso when you die after achieving some success, you start from the beginning (get 3k views). Which sucks.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240684679",
+                  "hours_at_review": 10.1,
+                  "minutes_at_review": 605,
+                  "voted_up": false,
+                  "date": "2026-11-21",
+                  "review_text": "the concept is fun but there's so little content it gets super boring really quickly",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240663067",
+                  "hours_at_review": 8.8,
+                  "minutes_at_review": 530,
+                  "voted_up": true,
+                  "date": "2026-11-20",
+                  "review_text": "fun but gits boring after sum time",
+                  "truncated": false
                 }
               ]
             }
@@ -177,8 +269,8 @@
           "theme": "difficulty",
           "claims": [
             {
-              "claim_id": "ref-efcda5",
-              "claim": "Reviewers report that the game lacks a server browser, relying instead on invite codes or random matchmaking.",
+              "claim_id": "ear-842cda",
+              "claim": "Players report that monsters can one-shot or stun-lock you upon contact, limiting exploration and escape options.",
               "citation_verdict": "mixed",
               "citation_split": {
                 "positive": 1,
@@ -186,123 +278,22 @@
               },
               "citations": [
                 {
-                  "recommendationid": "230836352",
-                  "hours_at_review": 0.4,
+                  "recommendationid": "242183117",
+                  "hours_at_review": 2.8,
+                  "minutes_at_review": 166,
                   "voted_up": false,
-                  "date": "2026-07-19",
-                  "review_text": "solo unplayable, one map in some ugly tunnels over and over, online buggy, multiplayer option is through invite code to specific people if you know someone OR join random and if ure unlucky it will keep connecting you to same host, plays a lot of little children who have no clue whats going on i guess, no server browser. \nrefunding",
-                  "truncated": false,
-                  "minutes_at_review": 26
+                  "date": "2026-11-27",
+                  "review_text": "TL:DR: Game ok if you are willing to only play a few hours (4 or 5) with friends and get bored of it. Otherwise, unbalanced, repetitive, boring. \n\n\nThis game has potential: exploring a spooky level with a camera to get some content for a video? Using the money you made from the views of your video to get some extra accessories? Fantastic. However, it becomes quite boring fast and is very unbalanced. \n\nYou can't learn anything from previous missions because the maps and the monsters spawn change. \nThe monsters one shot you, giving you very little chance to come back and film them, or just... escape. This hinders exploration. There is little motivation to go deeper and explore: you will get one shoted by a monster that spawned 2m away from you. Not exploring makes the monsters quite repetitive: you don't get to see more, because you have to stay near the diving bell in order to escape a fast running monster. Which makes getting lots of views complicated. Vicious circle.\n\nAlso when you die after achieving some success, you start from the beginning (get 3k views). Which sucks.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "230991933",
-                  "hours_at_review": 1.6,
+                  "recommendationid": "240655008",
+                  "hours_at_review": 7.0,
+                  "minutes_at_review": 421,
                   "voted_up": true,
-                  "date": "2026-07-21",
-                  "review_text": "Game is really fun, but it has small number of players so playing with random takes a while. It's good if you're playing with friends.",
-                  "truncated": false,
-                  "minutes_at_review": 99
-                }
-              ]
-            },
-            {
-              "claim_id": "ref-676228",
-              "claim": "Reviewers mention that flashlight batteries deplete too quickly and stamina runs out after only a few seconds of sprinting.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "230733699",
-                  "hours_at_review": 1.9,
-                  "voted_up": false,
-                  "date": "2026-07-18",
-                  "review_text": "While I can't deny that this game might be worth it if you can get it on sale, I do think it gets a little boring after awhile. For one, it's hard finding people that actually want to enjoy the game as it is. It's better if you have friends to play with. If you join a random lobby, you'll either end up playing with a bunch of kids, or teenagers that will either kick you out or end up cussing the entire time. Honestly, it is some times better to be in a game with some of the kids.\n\nNothing you do carries over unless you're hosting a game. The flashlight battery doesn't last nearly as long as it should, and you're able to sprint for about 5 seconds before you run out of stamina. There are mods available for the game, but they only work if you're hosting and they seem to break as soon as random people join your game.\n\nLike I said, if you want to try this game out, wait until it's on sale.",
-                  "truncated": false,
-                  "minutes_at_review": 116
-                },
-                {
-                  "recommendationid": "230615261",
-                  "hours_at_review": 0.7,
-                  "voted_up": false,
-                  "date": "2026-07-16",
-                  "review_text": "REPO but worse. The slow movement makes it jarring to play multiple times in a row, and the map layout doesn't change (at least from what I saw), so it feels repetitive and boring after a few games.",
-                  "truncated": false,
-                  "minutes_at_review": 42
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "sourcing": {
-        "level": "baseline",
-        "triggers": [],
-        "cited_reviews": 8,
-        "cited_recommend": 2,
-        "divergence_p": 0.0113,
-        "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
-      }
-    },
-    {
-      "bucket": "early",
-      "label": "2-20h",
-      "hours_range": "2-20 hours",
-      "pool_n": 933,
-      "pct_positive": 91.6,
-      "muted": false,
-      "n_note": null,
-      "summary": "Players note repetition and matchmaking hurdles alongside fun moments.",
-      "themes": [
-        {
-          "theme": "content",
-          "claims": [
-            {
-              "claim_id": "ear-b79b4e",
-              "claim": "Reviewers report that the game lacks content, specifically noting a limited number of maps and gameplay that becomes repetitive after a few sessions.",
-              "citation_verdict": "mixed",
-              "citation_split": {
-                "positive": 2,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "232480271",
-                  "hours_at_review": 4.9,
-                  "voted_up": true,
-                  "date": "2026-08-10",
-                  "review_text": "Fun to play for one or two sessions with a few friends, after that you've seen it all.",
-                  "truncated": false,
-                  "minutes_at_review": 294
-                },
-                {
-                  "recommendationid": "232464299",
-                  "hours_at_review": 9.6,
-                  "voted_up": false,
-                  "date": "2026-08-09",
-                  "review_text": "Game HAD so much potential. It was genuinely really fun at first, especially playing with someone else, but there’s just not enough content. We only ever got two maps, so it gets repetitive pretty quickly.\r\nThe progression is also annoying. The game auto-saves, but if everyone dies, you lose that run and get sent straight back to the beginning. There’s no way to save your progress during a run and continue from where you got to, which gets frustrating when you’ve already put time into it.\r\nSuch a good and funny concept that could’ve been developed into so much more, but it feels like they barely did anything with it.\r\nGame HAD potential. Now it’s poo 💩",
-                  "truncated": false,
-                  "minutes_at_review": 575
-                },
-                {
-                  "recommendationid": "226519260",
-                  "hours_at_review": 5.7,
-                  "voted_up": true,
-                  "date": "2026-05-27",
-                  "review_text": "This game had a great idea going but just not enough content(haha get it). It only has like 2 maps, a lot of monsters which is good but you will get bored kinda quickly. If they added more maps and a few more mechanics it would have been peak, sad that they dropped this game a while ago.",
-                  "truncated": false,
-                  "minutes_at_review": 342
-                },
-                {
-                  "recommendationid": "227572643",
-                  "hours_at_review": 2.9,
-                  "voted_up": false,
-                  "date": "2026-06-09",
-                  "review_text": "not a lot of content in content warning. The first few games i played with my friends were really funny, but then there was nothing else, and it just became a pretty objectiveless game in my opinion. Hopefully they add more monsters and more map variety.",
-                  "truncated": false,
-                  "minutes_at_review": 173
+                  "date": "2026-11-20",
+                  "review_text": "Really funny game, but a lot of the enemies in the game basically stun locks you until you die if they catch you and that's not very fun",
+                  "truncated": false
                 }
               ]
             }
@@ -312,167 +303,59 @@
           "theme": "performance",
           "claims": [
             {
-              "claim_id": "ear-230710",
-              "claim": "Reviewers experience bugs such as players falling out of the map, missing cameras, randomized reset of progression, and purchased items disappearing.",
-              "citation_verdict": "negative",
+              "claim_id": "ear-1d36aa",
+              "claim": "Reviewers report encountering bugs such as being unable to pick up items, failing to see monsters, and non-host players getting stuck behind doors they cannot open while hosts walk through them.",
+              "citation_verdict": "mixed",
               "citation_split": {
-                "positive": 0,
-                "negative": 2
+                "positive": 1,
+                "negative": 1
               },
               "citations": [
                 {
-                  "recommendationid": "232586311",
-                  "hours_at_review": 9.3,
-                  "voted_up": false,
-                  "date": "2026-08-11",
-                  "review_text": "I really wanted to enjoy this game, but the amount of glitches and bugs we’ve encountered has made it extremely difficult to recommend.During one match, my friend literally **died and went out of the map**. The camera completely disappeared, and the game still counted it as a loss. Another friend was suddenly kicked out of the game for no apparent reason.The sponsor system also randomly reset, including the challenge where we had to deal 16k total damage and record it**. All that progress was suddenly gone.\r\nWe also spent our MC on the green screen and podcast booth**, only for the green screen to simply disappear during a gameplay session.And these are just a few examples. There are so many other glitches and bugs that I genuinely can't fit everything into a single review.I understand that bugs can happen, especially in a game that's still being developed, but when glitches are affecting progression, kicking players out, deleting purchased items, and turning matches into automatic losses, it becomes really frustrating.Currently, I cannot recommend this game. I hope the developers fix these issues because there is potential here, but right now the bugs are making the game more frustrating than fun.\r\n",
-                  "truncated": false,
-                  "minutes_at_review": 560
-                },
-                {
-                  "recommendationid": "232586298",
-                  "hours_at_review": 9.8,
-                  "voted_up": false,
-                  "date": "2026-08-11",
-                  "review_text": "The game is full of bugs. There has been no fixes and monster spawn rate exponentially increases from 128K. The players glitch constantly and sometimes fall off the map. I also cannot pick up any items sometimes. Yes it is fun to play with your friends but with the glitches constantly halt your progress. i would not personally recommend to play this game but if you can go past the glitches it can be \"potentially\" a good game.",
-                  "truncated": false,
-                  "minutes_at_review": 590
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "theme": "access",
-          "claims": [
-            {
-              "claim_id": "ear-730f03",
-              "claim": "Reviewers note that public matchmaking can be difficult to use, with issues joining or staying in functional lobbies.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 3,
-                "negative": 0
-              },
-              "citations": [
-                {
-                  "recommendationid": "232848660",
-                  "hours_at_review": 14.4,
-                  "voted_up": true,
-                  "date": "2026-08-15",
-                  "review_text": "Its an amazing fun game to play if you enjoy running screaming and videoing people getting snatched but it has lots of bug time to time and the matchmaking could use some work but other then that 10 out of 10 would get exploded by a walking landmine again :3",
-                  "truncated": false,
-                  "minutes_at_review": 864
-                },
-                {
-                  "recommendationid": "232540153",
-                  "hours_at_review": 10.2,
-                  "voted_up": true,
-                  "date": "2026-08-10",
-                  "review_text": "i do certainly recommend this game, although the match making in servers are finicky, this game is a great party game with friends!",
-                  "truncated": false,
-                  "minutes_at_review": 610
-                },
-                {
-                  "recommendationid": "232474582",
-                  "hours_at_review": 8.6,
-                  "voted_up": true,
-                  "date": "2026-08-10",
-                  "review_text": "love the game in itself, but it is so hard to get into a lobby. I tried to join a public game and it kept putting me in the same one which had a party leader who kept kicking everyone instantly for fun, I tried joining about an hour later and he was still making the game impossible to play. basically if you don't have friends its impossible to enjoy the game",
-                  "truncated": false,
-                  "minutes_at_review": 515
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "theme": "difficulty",
-          "claims": [
-            {
-              "claim_id": "ear-295043",
-              "claim": "Reviewers state that playing without a microphone or without friends makes the game significantly less enjoyable or difficult to play.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 4,
-                "negative": 0
-              },
-              "citations": [
-                {
-                  "recommendationid": "232907710",
-                  "hours_at_review": 6.7,
-                  "voted_up": true,
-                  "date": "2026-08-15",
-                  "review_text": "very good with friends and randoms however a mic is need but overall one of the best games i have played in a while",
-                  "truncated": false,
-                  "minutes_at_review": 401
-                },
-                {
-                  "recommendationid": "232537384",
-                  "hours_at_review": 3.5,
-                  "voted_up": true,
-                  "date": "2026-08-10",
-                  "review_text": "Good game, BUT MAKE SURE YOU HAVE FRIENDS THAT WANT TO PLAY WITH YOU!!!\r\nmy biggest problem..",
-                  "truncated": false,
-                  "minutes_at_review": 213
-                },
-                {
-                  "recommendationid": "232333222",
-                  "hours_at_review": 5.6,
-                  "voted_up": true,
-                  "date": "2026-08-08",
-                  "review_text": "I loved watching video about the game and when i bought it i really liked it. The problem is witouth friends the game is very boring",
-                  "truncated": false,
-                  "minutes_at_review": 337
-                },
-                {
-                  "recommendationid": "226514783",
-                  "hours_at_review": 10.2,
-                  "voted_up": true,
-                  "date": "2026-05-27",
-                  "review_text": "Content warning is super fun dont get me wrong but theres alot of downfalls. YOU NEED FRIENDS like 100% the game is fun and easy to goof around in but not personally enjoyable to play solo. The first couple matches feel wonderful but after time the map and few monsters become super repetitive and lose the danger [around 10 hours id say]. The game does have a really cool feature where you can see your lasts game footage from the cameras pov which helps the games funny-ness by alot. but overall not my favorite but good for the price of $8.",
-                  "truncated": false,
-                  "minutes_at_review": 611
-                }
-              ]
-            },
-            {
-              "claim_id": "ear-71c251",
-              "claim": "Reviewers mention that losing the camera during a run is disappointing and halts progress.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 2,
-                "negative": 0
-              },
-              "citations": [
-                {
-                  "recommendationid": "232629106",
-                  "hours_at_review": 16.9,
-                  "voted_up": true,
-                  "date": "2026-08-12",
-                  "review_text": "very enjoyable, bring your friends and film them getting punted by the big slap.. my only beef is the pathing for the entities does not seem to make them travel too far from where they spawn but thats fine so long as you dont lose your camera",
-                  "truncated": false,
-                  "minutes_at_review": 1017
-                },
-                {
-                  "recommendationid": "232533358",
+                  "recommendationid": "242642598",
                   "hours_at_review": 15.2,
+                  "minutes_at_review": 911,
                   "voted_up": true,
-                  "date": "2026-08-10",
-                  "review_text": "delightful fun to play with friends, while more fun with 3 or 4 its still a good time with just one friend! I've been playing it most evenings and it always ends with laughter and a bit of screaming. It's pretty disapointing when you lose a camera, but as you keep playing you get better at surviving and recovering them! Overall a fun time and I highly reccomend it!",
-                  "truncated": false,
-                  "minutes_at_review": 912
+                  "date": "2026-11-29",
+                  "review_text": "awesome game to play with friends. there are a few bugs that need fixing like being unable to pick up items and not seeing monsters. its a fun game and ive really enjoyed it but if landfall could just update it to fix a bunch of bugs that would be great.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240730695",
+                  "hours_at_review": 11.4,
+                  "minutes_at_review": 686,
+                  "voted_up": false,
+                  "date": "2026-11-21",
+                  "review_text": "Not Recommended (until the door bug is fixed).\nThis game could easily be the best in its genre—the atmosphere, physics, and watching footage with a crew are 10/10. However, a game-breaking bug in public lobbies ruins everything: non-host players cannot open doors and get completely stuck, while the host walks right through them. I see other players running into this exact same issue too. This bug is so infuriating that it kills any desire to keep playing the game. Leaving a negative review strictly due to this once it's fixed, I'll change it to positive.",
+                  "truncated": false
                 }
               ]
             }
           ]
         }
       ],
+      "single_points": [
+        {
+          "point_id": "one-381f0665",
+          "text": "One reviewer mentions that they wish the game allowed for more than 4 people to play because they often have groups of 5 to 8 people who cannot play together due to the player limit.",
+          "theme": "access",
+          "citation": {
+            "recommendationid": "240725984",
+            "hours_at_review": 8.5,
+            "minutes_at_review": 510,
+            "voted_up": true,
+            "date": "2026-11-21",
+            "review_text": "Love this game but wish it allowed for more than 4 people to play. theres been quite a few times when there is 5-8 of us but we cant play CT because of the player limit",
+            "truncated": false
+          }
+        }
+      ],
       "sourcing": {
         "level": "baseline",
         "triggers": [],
-        "cited_reviews": 15,
-        "cited_recommend": 11,
-        "divergence_p": 0.032,
+        "cited_reviews": 8,
+        "cited_recommend": 5,
+        "divergence_p": 0.0264,
         "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
       }
     },
@@ -480,64 +363,121 @@
       "bucket": "mid",
       "label": "20-100h",
       "hours_range": "20-100 hours",
-      "pool_n": 165,
-      "pct_positive": 94.5,
+      "pool_n": 190,
+      "pct_positive": 94.7,
       "muted": false,
       "n_note": null,
-      "summary": "Longer-term players hope for expanded content updates.",
+      "summary": "Long-term players note occasional disconnections and a slow pace of updates.",
       "themes": [
         {
           "theme": "content",
           "claims": [
             {
-              "claim_id": "mid-343e49",
-              "claim": "Reviewers express a desire for more content updates, including additional monsters, maps, items, and a bestiary.",
+              "claim_id": "mid-db33fe",
+              "claim": "Reviewers note that the game suffers from a lack of frequent updates and new content.",
               "citation_verdict": "positive",
               "citation_split": {
-                "positive": 3,
+                "positive": 4,
                 "negative": 0
               },
               "citations": [
                 {
-                  "recommendationid": "232691730",
-                  "hours_at_review": 32.0,
+                  "recommendationid": "242941305",
+                  "hours_at_review": 32.1,
+                  "minutes_at_review": 1929,
                   "voted_up": true,
-                  "date": "2026-08-12",
-                  "review_text": "Was a real fun game, just wish the game had a bit more content(😱) in it\nAlso had better mod support and was a bit less buggy in some areas\nOnly reason i recommend is because it was pretty fun and i really enjoyed it in its prime\n",
-                  "truncated": false,
-                  "minutes_at_review": 1923
+                  "date": "2026-12-02",
+                  "review_text": "6.45/10 ⭐'s\n\nWishhh this game got more attention from the devs, it has such potential!! \n\nInstead, in the meantime its a great novelty game to play with friends and something fun to revisit now and then. Definitely not a game to make one's main, as I'm sure you already know it is considered \"friendslop\" but definitely a high-grade game of its category.  Way better than Peak, with much less replay value than REPO. \n\nIF the devs come back and decide to keep up with the game (holiday events, new maps, new monsters, more customizations/upgrades) I could easily see this game being an absolutely top tier game.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "232224166",
-                  "hours_at_review": 46.1,
+                  "recommendationid": "241610546",
+                  "hours_at_review": 30.5,
+                  "minutes_at_review": 1830,
                   "voted_up": true,
-                  "date": "2026-08-06",
-                  "review_text": "Very good game with friends BUT\r\nDoes get very repetitive if played for 30 or more hours and the content that it has isn't enough for the price compared to other friendslop games (Peak). Basically my only complaint is that they NEED to add more content to this game whether it would be more monsters or a new map or new items it just needs it desperately. But other from that this game is good.",
-                  "truncated": false,
-                  "minutes_at_review": 2765
+                  "date": "2026-11-25",
+                  "review_text": "Content warning will always stay as my favorite coop horror game ever. Its so sad to see this game die due to the lack of content and updates. I still has some funny camera recordings on my desktop lol",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "230262612",
-                  "hours_at_review": 34.0,
+                  "recommendationid": "238673779",
+                  "hours_at_review": 76.8,
+                  "minutes_at_review": 4611,
                   "voted_up": true,
-                  "date": "2026-07-12",
-                  "review_text": "I absolutely love this fricking game. \n\nThe concept of risking your life just to film funny and scary moments is easily my favorite about it. Being able to watch back the exact footage your group captured, complete with everyone's voice chat and chaotic moments makes every run memorable and hilarious.\n\nI also really like the progression of it. Earning MCs to buy new equipment, upgrades, cosmetics, and other items gives you a reason to keep coming back, and the variety of monsters keeps each expedition feeling fresh and unpredictable.\n\nThings I think could improve the game a lot:\n\nA bestiary for each monster you capture on film\n\nAnd I guess that's about it",
-                  "truncated": false,
-                  "minutes_at_review": 2038
+                  "date": "2026-10-27",
+                  "review_text": "This game is about a four idiots who want to go viral on SpöökTube, and went to the old world to record 'spooky' monsters on camera.\r\n\r\nI've played more than 76 hours of this game, and I can tell how I feel about it. I love this game, this game is scary, and funny at the same time, especially when playing with friends. It's fun to record how friends are getting beated up by some monster, or die for dumb reason. And I love that you can save what you recorded to your desktop... Basically this game is scary, and stupid at the same time. However, this game is also slightly abandoned by the developers, there was no big updates for a long time. Recent update is a shutdown of workshop, because someone posted a virus addon :P\r\n\r\nShould you buy this game?\r\n> If you have friends that has this game, then sure. It's funnier to play with friends after all. if you're unsure, then wait for the sale.\r\n\r\nIs this game hard?\r\n> Depends on how you play this game. If you play solo, then it's harder to reach maximum quota, because if you die from something, no friends will rescue the camera. And you have to somehow retrieve it, or just give up. But if you play with friends, it would be slightly easier. But I wouldn't say it's hard, when you know all maps, and what to do for the views.\r\n\r\nIs this game buggy?\r\n> Well, not really. There can be a bug where you can't watch your own video. Or bug when for some reason video is playing on 3x speed. But it doesn't affect the views. There's also an bug, where you can clone a camera, and you with your friend can record together. It's probably a cheat rather than a bug, but hey, It's not a bug, but an feature!! Shortly, there a few bugs, so yeah. This game is not really buggy.\r\n\r\nShortly, I recommend buying this game. And I hope developers will return to this game, and do more updates.\r\n\r\n",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "236732385",
+                  "hours_at_review": 46.0,
+                  "minutes_at_review": 2763,
+                  "voted_up": true,
+                  "date": "2026-10-02",
+                  "review_text": "content warning is a fun game the monsters are really funny and scary but the game dos not get much updates but the base game is super fun and i totally  recmmend",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "theme": "performance",
+          "claims": [
+            {
+              "claim_id": "mid-f496d2",
+              "claim": "Reviewers note that players can experience random disconnections or getting kicked out during gameplay sessions.",
+              "citation_verdict": "mixed",
+              "citation_split": {
+                "positive": 1,
+                "negative": 1
+              },
+              "citations": [
+                {
+                  "recommendationid": "240445513",
+                  "hours_at_review": 22.8,
+                  "minutes_at_review": 1370,
+                  "voted_up": false,
+                  "date": "2026-11-17",
+                  "review_text": "this game started having lots of bugs, footage cuts short, the processing takes ages and it randomly kicks you out.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "236593610",
+                  "hours_at_review": 26.5,
+                  "minutes_at_review": 1589,
+                  "voted_up": true,
+                  "date": "2026-10-01",
+                  "review_text": "fun to play with friends. but i have noticed players get kicked from a game in the middle of diving",
+                  "truncated": false
                 }
               ]
             }
           ]
         }
       ],
+      "single_points": [
+        {
+          "point_id": "one-6315b908",
+          "text": "One reviewer says the game started having lots of bugs including footage cutting short, processing taking ages, and random kicks.",
+          "theme": "performance",
+          "citation": {
+            "recommendationid": "240445513",
+            "hours_at_review": 22.8,
+            "minutes_at_review": 1370,
+            "voted_up": false,
+            "date": "2026-11-17",
+            "review_text": "this game started having lots of bugs, footage cuts short, the processing takes ages and it randomly kicks you out.",
+            "truncated": false
+          }
+        }
+      ],
       "sourcing": {
-        "level": "escalated",
-        "triggers": [
-          "thin"
-        ],
-        "cited_reviews": 3,
-        "cited_recommend": 3,
-        "divergence_p": 1.0,
+        "level": "baseline",
+        "triggers": [],
+        "cited_reviews": 6,
+        "cited_recommend": 5,
+        "divergence_p": 0.279,
         "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
       }
     },
@@ -545,17 +485,19 @@
       "bucket": "veteran",
       "label": "100h+",
       "hours_range": "over 100 hours",
-      "pool_n": 15,
-      "pct_positive": 86.7,
+      "pool_n": 11,
+      "pct_positive": 90.9,
       "muted": true,
-      "n_note": "n=10 - too few reviews to call",
+      "n_note": "n=7 - too few reviews to call",
       "summary": null,
-      "themes": []
+      "themes": [],
+      "single_points": [],
+      "sourcing": null
     }
   ],
   "footer": {
-    "pool_n": 1223,
-    "steam_total_reviews": 74746,
+    "pool_n": 1200,
+    "steam_total_reviews": 75683,
     "cohort_count": 3,
     "basis": "pre-quota pool swept at ingestion (a sample of Steam, not a census)"
   }

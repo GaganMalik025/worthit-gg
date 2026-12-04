@@ -1,0 +1,44 @@
+=== run_batch.py --refresh | started 2026-12-04T13:14:54Z ===
+live ledger: remote live_used=0 (remote ledger is from another quota day - counts 0), local=0 -> using 0 (persisted, so the per-title stop sees it too)
+catalog 2026-08-12T09:40:19Z | night all | 265 titles pending (REFRESH: published titles, fresh reviews)
+batch budget 400 of 400 remaining (live reserve 100 untouched, live used 0 today)
+pacer {"date": "2026-12-04", "ceiling_rpm": 12, "configured_rpm": 12, "narrowed": false, "in_flight_this_minute": 0, "requests_today": 0, "state_file": "/Users/gaganmalik/Downloads/worthit-gg/data/model_pacer.json"}
+worst-case fit: 26 titles at 15 calls each
+  [ok  ] The Planet Crafter                        71s   7 calls  
+  [ok  ] My Summer Car                            230s  21 calls  
+  [ok  ] Days Gone                                248s  24 calls  
+  [ok  ] Age of Empires II (Retired)              119s  12 calls  
+  [ok  ] Assassin's Creed® Origins                173s  15 calls  
+  [ok  ] Gunfire Reborn                           203s  20 calls  
+  [ok  ] Middle-earth™: Shadow of War™            118s  13 calls  
+  [ok  ] Buckshot Roulette                        160s  13 calls  
+  [ok  ] Marathon                                 221s  20 calls  
+  [ok  ] Persona 5 Royal                          115s  10 calls  
+  [ok  ] Battlefield™ V                           228s  22 calls  
+  [FAIL] Counter-Strike                           179s  17 calls  
+         verdict: google.genai.errors.ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.'
+  [ok  ] Content Warning                          185s  20 calls  
+  [ok  ] STAR WARS™ Battlefront II (Classic, 20   139s  13 calls  
+  [ok  ] DARK SOULS™ II: Scholar of the First S   121s  11 calls  
+  [ok  ] Metro Exodus                             210s  21 calls  
+  [ok  ] Supermarket Together                     164s  17 calls  
+  [ok  ] MONSTER HUNTER RISE                      137s  14 calls  
+  [FAIL] Dirty Bomb®                              133s  14 calls  
+         extract: google.genai.errors.ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.'
+  [FAIL] Cities: Skylines II                       83s   8 calls  
+         extract: google.genai.errors.ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.'
+  [ok  ] Supermarket Simulator                    100s  11 calls  
+  [ok  ] Dota Underlords                          125s  13 calls  
+  [ok  ] Call of Duty: World at War               242s  22 calls  
+  [ok  ] Prison Architect                         238s  27 calls  
+  [ok  ] Middle-earth™: Shadow of Mordor™         127s  16 calls  
+
+240 titles queued past the budget were refused before starting (0 calls, not recorded); they stay pending
+
+25 attempted in 34.5 min: {"ok": 22, "stage_failed": 3}
+  published     : 22
+  model calls   : 401 (mean 16.0 per attempted title)
+  wall clock    : 82.8s mean per title
+  effective rate: 11.6 requests/min
+  batch budget  : 0 of 400 left, live reserve 100 untouched
+EXIT_RC=1  (run_batch.py, captured under pipefail + PIPESTATUS)
