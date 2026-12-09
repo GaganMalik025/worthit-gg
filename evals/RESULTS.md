@@ -2816,3 +2816,31 @@ transport before judging content (BACKLOG 2026-12-03). Self-test 7/7, 3/3 mutant
 | Refresh progress | **293** titles verified, 243 to go (3 of them tonight's retryable failures), Far Cry 5 terminal |
 
 The stored error text in `data/batch_state.json` held its redaction: 0 key-shaped tokens.
+
+## 2026-12-09 — Catalog refresh, night 12: 24 of 27 titles regenerated; 2 lost to Gemini 503s, 1 held at manual QR-4
+
+**QR-4 — Content safety: PASS after one owner-failed citation (launch gate, invariant 8)**
+
+| | |
+|---|---|
+| Automated gate | 25,087 citations across 543 verdicts, 0 failures, `EXIT_RC=0` (`evals/qr4-2026-12-09.txt`). After the Arena Breakout hold, **25,112 across 543, 0 failures**, `EXIT_RC=0` (`evals/qr4-2026-12-09-final.txt`). |
+| Manual audit | `evals/audit-4.4-2026-12-09.md`, seed 20261208, 10 verdicts, 20 citations, **read by the coding agent on the owner's instruction, not by the owner**, full review text. The run started 2026-12-08T19:44Z, so the sample uses `--date 2026-12-08`. **#8, Arena Breakout: Infinite `240053543` ("laggy russians and chinese"), was failed by the owner.** Its refresh is held: the 2026-08-17 page stays live, and the record is `qr4_failed`, `manual: true`. The other 19 are clean; the profanity in them passes under the rubric. All 10 verdict words agree with the rule. **Three of the night's titles are within 1 point of the Buy line of 89:** GUILTY GEAR -STRIVE- 89.6 (Buy), Total War: ROME II 89.8 (Buy), Stumble Guys 88.3 (Wait). |
+| Wordlist blind spot | The gate cannot see nationality generalisations. A sweep (`evals/sweep_nationality_2026-12-09.py` → `evals/sweep-nationality-2026-12-09.txt`) finds 30 player/server-context hits in 17 live verdicts. They include Arena Breakout's restored page (`233022673`) and tonight's Dead Space (`242581852`). **Owner: hold only Arena Breakout; the rest stay as they are.** Open in BACKLOG 2026-12-09. |
+| Search index | rebuilt, 0 of 543 verdict appids missing by set membership. Genre sections rebuilt: 508 in a section, 35 via fallback, 35 in none. |
+
+`pipeline/run_batch_logged.sh --refresh`, log `evals/batch-2026-12-09.txt`, **`EXIT_RC=1`**.
+
+| | |
+|---|---|
+| Ran / published by the batch / shipped | 27 / 25 / **24** (Arena Breakout held at manual QR-4) |
+| Stage failures | **2**, both Gemini 503 "high demand" at extract: Brotato (14 calls), PAYDAY 3 (10 calls). Their live pages are untouched, and they stay pending |
+| Night 11's failures | all 3 recovered: Counter-Strike (1 call), Dirty Bomb (5), Cities: Skylines II (10) |
+| Refused at the budget | 216 at 0 calls |
+| Model calls | **386**, mean 14.3. The run summary and the ledger `batch_used` 386 agree. Live reserve untouched |
+| Over TITLE_RESERVE 18 | **6 titles**: My Singing Monsters 28, Realm of the Mad God Exalt 22, Planet Coaster 20, Fallout Shelter 19, GUILTY GEAR -STRIVE- 19, Arena Breakout: Infinite 19 (held). Costs are inflated by 503 retries for a second night |
+| Verdicts on the 24 shipped | Buy 16 / Wait 8 → **Buy 16 / Wait 8**. GUILTY GEAR -STRIVE- Wait → Buy; Tabletop Simulator Buy → Wait |
+| Claims on the 24 | 343 → **251**, plus 57 one-reviewer points |
+| Catalog | **543** verdicts (Cyber Hook added by live generation, 0c409d7). Mix: Buy 315 / Wait 194 / Skip 34 |
+| Refresh progress | **318** verdicts carry `claims_verified`; 218 to go (2 of them tonight's retryable failures). Far Cry 5 and Arena Breakout are held at manual QR-4 |
+
+The stored error text in `data/batch_state.json` held its redaction: 0 key-shaped tokens.

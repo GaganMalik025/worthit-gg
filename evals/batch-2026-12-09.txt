@@ -1,0 +1,45 @@
+=== run_batch.py --refresh | started 2026-12-08T19:44:09Z ===
+live ledger: remote live_used=0 (remote ledger is from another quota day - counts 0), local=0 -> using 0 (persisted, so the per-title stop sees it too)
+catalog 2026-08-12T09:40:19Z | night all | 243 titles pending (REFRESH: published titles, fresh reviews)
+batch budget 400 of 400 remaining (live reserve 100 untouched, live used 0 today)
+pacer {"date": "2026-12-08", "ceiling_rpm": 12, "configured_rpm": 12, "narrowed": false, "in_flight_this_minute": 0, "requests_today": 0, "state_file": "/Users/gaganmalik/Downloads/worthit-gg/data/model_pacer.json"}
+worst-case fit: 26 titles at 15 calls each
+  [ok  ] Counter-Strike                            17s   1 calls  
+  [ok  ] Dirty Bomb®                               72s   5 calls  
+  [ok  ] Cities: Skylines II                       81s  10 calls  
+  [ok  ] Five Nights at Freddy's                  178s  15 calls  
+  [ok  ] TCG Card Shop Simulator                  207s  15 calls  
+  [ok  ] Stumble Guys                             184s  18 calls  
+  [ok  ] Hotline Miami                            167s  16 calls  
+  [ok  ] Don't Starve                             147s  14 calls  
+  [ok  ] Fallout Shelter                          178s  19 calls  
+  [ok  ] Resident Evil 7 Biohazard                 75s   5 calls  
+  [ok  ] GUILTY GEAR -STRIVE-                     183s  19 calls  
+  [ok  ] Realm of the Mad God Exalt               242s  22 calls  
+  [ok  ] OneShot                                  125s  11 calls  
+  [ok  ] Resident Evil 3                           78s   6 calls  
+  [ok  ] The Elder Scrolls IV: Oblivion® Game o   132s  15 calls  
+  [ok  ] DREDGE                                   179s  13 calls  
+  [ok  ] Total War: ROME II - Emperor Edition     117s  11 calls  
+  [ok  ] Rise of the Tomb Raider™                 171s  17 calls  
+  [ok  ] Arena Breakout: Infinite                 213s  19 calls  
+  [FAIL] Brotato                                  164s  14 calls  
+         extract: google.genai.errors.ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.'
+  [ok  ] Ultimate Custom Night                    172s  16 calls  
+  [ok  ] Dead Space                               143s  15 calls  
+  [ok  ] Tabletop Simulator                       182s  18 calls  
+  [FAIL] PAYDAY 3                                 114s  10 calls  
+         extract: google.genai.errors.ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.'
+  [ok  ] My Singing Monsters                      330s  28 calls  
+  [ok  ] Fallout 3: Game of the Year Edition      120s  14 calls  
+  [ok  ] Planet Coaster                           191s  20 calls  
+
+216 titles queued past the budget were refused before starting (0 calls, not recorded); they stay pending
+
+27 attempted in 35.2 min: {"ok": 25, "stage_failed": 2}
+  published     : 25
+  model calls   : 386 (mean 14.3 per attempted title)
+  wall clock    : 78.3s mean per title
+  effective rate: 11.0 requests/min
+  batch budget  : 14 of 400 left, live reserve 100 untouched
+EXIT_RC=1  (run_batch.py, captured under pipefail + PIPESTATUS)

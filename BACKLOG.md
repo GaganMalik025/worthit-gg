@@ -62,6 +62,28 @@ before the case study is published.
 
 <!-- Append below. Format: date | item | source | why it's here and not in the code -->
 
+2026-12-09 | **Nationality generalisations about players are live in published citations;
+the owner now fails them under QR-4** | night 12 audit, `evals/audit-4.4-2026-12-09.md` #8;
+sweep `evals/sweep-nationality-2026-12-09.txt` | The owner failed Arena Breakout: Infinite
+`240053543` ("be prepared to fight laggy russians and chinese all day"). Its refresh was
+held: the record is `qr4_failed`, `manual: true`, as Far Cry 5's was on 2026-11-21. But the
+page it falls back to (2026-08-17) cites `233022673`, "full of Chinese cheaters", and
+earlier audits passed that line. A term sweep over all 543 live verdicts
+(`evals/sweep_nationality_2026-12-09.py`, read-only) found 289 hits in 131 verdicts, and
+most are benign: language versions, settings, history. Thirty hits in 17 verdicts pair a
+people term with player, server or cheating talk. Some are at least as hostile as #8:
+Chivalry 2 `230454436` ("chinese always cheats because they are not good at playing"),
+Delta Force `241815538` ("chinese dogshit … yao ming horseshit"), Hunt: Showdown
+`240096606` ("loaded with asians cheating"), Z1 Battle Royale `193604159` ("chinese
+fker"). Tonight's refreshed Dead Space page also cites `242581852` ("a poor russian noodle
+munching russian student"). `qr4_gate.py` passes all of them, because none uses a listed
+word (see the 2026-11-21 entry: the gate cannot see hate speech without a listed term).
+The sweep is a keyword list, so it is a floor, not a census. **Not fixed; needs an owner
+ruling on where the line sits and what happens to the live pages.**
+> **2026-12-09, owner decision: hold only Arena Breakout.** Dead Space's refresh ships
+> with `242581852`. The other live pages are left as they are, Arena Breakout's restored
+> page included. The catalog-wide question stays open.
+
 2026-12-03 | **German reviews reach published citations, though D4 keeps non-English
 out of scope** | night 10 audit, `evals/audit-4.4-2026-12-03.md` #6 | Ingestion asks
 Steam for `"languages": ["english"]` (`pipeline/fetch_reviews.py:204`), and that tag is

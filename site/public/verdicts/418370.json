@@ -1,7 +1,8 @@
 {
   "appid": "418370",
   "game_name": "Resident Evil 7 Biohazard",
-  "generated_at": "2026-08-17T13:12:39Z",
+  "generated_at": "2026-12-08T19:55:06Z",
+  "claims_verified": true,
   "art": {
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/418370/header.jpg?t=1778464947",
     "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/418370/capsule_231x87.jpg?t=1778464947",
@@ -12,134 +13,223 @@
     "synthesis": "gemini-3.5-flash-lite"
   },
   "cost": {
-    "model_calls": 6,
+    "model_calls": 5,
     "basis": "gemini requests charged to this appid on this quota day, on the machine that generated it. equals this run's cost on a fresh CI runner; a same-day regeneration on a dev machine accumulates. pipeline diagnostic - never rendered."
   },
   "verdict": {
     "word": "Buy",
-    "tagline": "Terrifying return to roots, dragging slightly in the final stretch.",
+    "tagline": "A masterclass in modern horror that stumbles slightly toward the end.",
     "for_you_if": [
-      "you want a tense and cinematic survival horror experience",
-      "you expect smooth technical performance on PC"
+      "you want an intense atmospheric horror experience",
+      "you enjoy terrifying exploration and close-quarters tension"
     ],
     "not_for_you_if": [
-      "you dislike heavily scripted and linear gameplay",
-      "you lose patience with repetitive enemy types and lagging late sections"
+      "you find sluggish movement speeds and combat frustrating",
+      "you dislike repetitive enemy types and a weaker final act"
     ]
   },
   "split_bar": [
     {
       "bucket": "refund_window",
       "label": "<2h refund window",
-      "pool_n": 36,
-      "pct_positive": 83.3,
-      "muted": false
+      "pool_n": 34,
+      "pct_positive": 67.6,
+      "muted": true
     },
     {
       "bucket": "early",
       "label": "2-20h",
-      "pool_n": 965,
-      "pct_positive": 94.6,
+      "pool_n": 944,
+      "pct_positive": 94.1,
       "muted": false
     },
     {
       "bucket": "mid",
       "label": "20-100h",
-      "pool_n": 231,
-      "pct_positive": 95.7,
+      "pool_n": 215,
+      "pct_positive": 98.6,
       "muted": false
     },
     {
       "bucket": "veteran",
       "label": "100h+",
-      "pool_n": 10,
+      "pool_n": 6,
       "pct_positive": 100.0,
       "muted": true
     }
   ],
-  "distortion_flags": [],
+  "distortion_flags": [
+    {
+      "flag_id": "cohort_divergence",
+      "type": "segmentation",
+      "direction": null,
+      "shape": "monotonic_increase",
+      "sentence": "Positive review rates increase significantly the longer players spend with the game.",
+      "evidence": {
+        "sequence": [
+          {
+            "cohort": "refund_window",
+            "label": "under 2 hours",
+            "pct_positive": 67.6,
+            "pool_n": 34
+          },
+          {
+            "cohort": "early",
+            "label": "2-20 hours",
+            "pct_positive": 94.1,
+            "pool_n": 944
+          },
+          {
+            "cohort": "mid",
+            "label": "20-100 hours",
+            "pct_positive": 98.6,
+            "pool_n": 215
+          }
+        ],
+        "shape": "monotonic_increase",
+        "low_cohort": "refund_window",
+        "low_cohort_label": "under 2 hours",
+        "low_pct_positive": 67.6,
+        "low_pool_n": 34,
+        "high_cohort": "mid",
+        "high_cohort_label": "20-100 hours",
+        "high_pct_positive": 98.6,
+        "high_pool_n": 215,
+        "gap_pts": 31.0
+      }
+    }
+  ],
   "cohorts": [
     {
       "bucket": "refund_window",
       "label": "<2h refund window",
       "hours_range": "under 2 hours",
-      "pool_n": 36,
-      "pct_positive": 83.3,
-      "muted": false,
-      "n_note": null,
-      "summary": "Early negative impressions center on heavily scripted and linear gameplay reminiscent of hide and seek.",
-      "themes": [
-        {
-          "theme": "content",
-          "claims": [
-            {
-              "claim_id": "ref-c58c6d",
-              "claim": "Reviewers describe the gameplay as heavily scripted, linear, and resembling a movie or a game of hide and seek.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 3
-              },
-              "citations": [
-                {
-                  "recommendationid": "231590740",
-                  "hours_at_review": 1.2,
-                  "voted_up": false,
-                  "date": "2026-07-29",
-                  "review_text": "The game is so scripted, CAPCOM should've just made a horror movie",
-                  "truncated": false,
-                  "minutes_at_review": 73
-                },
-                {
-                  "recommendationid": "230129693",
-                  "hours_at_review": 0.9,
-                  "voted_up": false,
-                  "date": "2026-07-10",
-                  "review_text": "If you enjoyed resident evil 4 remake or village because of their gameplay, this probably ain't the one for you. Because compared to 4 or village, the resident 7 is way too linear,  there ain't much thing to do, it just feels like a movie to watch.",
-                  "truncated": false,
-                  "minutes_at_review": 52
-                },
-                {
-                  "recommendationid": "231301544",
-                  "hours_at_review": 1.5,
-                  "voted_up": false,
-                  "date": "2026-07-25",
-                  "review_text": "I think Steam made a mistake somewhere. I wanted to buy a Resident Evil game and it gave me Hide And Seek With Leatherface instead.",
-                  "truncated": false,
-                  "minutes_at_review": 89
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "sourcing": {
-        "level": "escalated",
-        "triggers": [
-          "thin"
-        ],
-        "cited_reviews": 3,
-        "cited_recommend": 0,
-        "divergence_p": 0.00466,
-        "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
-      }
+      "pool_n": 34,
+      "pct_positive": 67.6,
+      "muted": true,
+      "n_note": "n=17 - too few reviews to call",
+      "summary": null,
+      "themes": [],
+      "single_points": [],
+      "sourcing": null
     },
     {
       "bucket": "early",
       "label": "2-20h",
       "hours_range": "2-20 hours",
-      "pool_n": 965,
-      "pct_positive": 94.6,
+      "pool_n": 944,
+      "pct_positive": 94.1,
       "muted": false,
       "n_note": null,
-      "summary": "Players praise the smooth technical performance while noting that the boat chapter outstays its welcome.",
+      "summary": "Players note repetitive mold enemies and a confusing final area, alongside sluggish movement and simple puzzles.",
       "themes": [
         {
           "theme": "content",
           "claims": [
             {
-              "claim_id": "ear-d3cb22",
-              "claim": "Reviewers note that the boat section is the worst part of the game and overstays its welcome.",
+              "claim_id": "ear-743018",
+              "claim": "Reviewers report that the mold enemies lack variety and appear too often, becoming repetitive.",
+              "citation_verdict": "positive",
+              "citation_split": {
+                "positive": 2,
+                "negative": 0
+              },
+              "citations": [
+                {
+                  "recommendationid": "241490597",
+                  "hours_at_review": 19.0,
+                  "minutes_at_review": 1139,
+                  "voted_up": true,
+                  "date": "2026-11-24",
+                  "review_text": "Amazing story, gameplay areas have an amazing vibe to them. Enemy variety is really bad alteast in the base game, ill have to play the extra content to see if its true there. Overall really enjoyed the game and Chris looks weird af lmao",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "241853915",
+                  "hours_at_review": 16.4,
+                  "minutes_at_review": 987,
+                  "voted_up": true,
+                  "date": "2026-11-25",
+                  "review_text": "Resident Evil 7 Biohazard feels really immersive thanks to its first-person perspective. You are right there in the house, which makes the scary atmosphere and tension hit hard from the very beginning. The\n  sound design and graphics add to the feeling of dread, making every creak and shadow feel real.\n                                                        \n  The story is amazing and full of surprising plot twists that keep you guessing. The\n  game also saved the Resident Evil franchise by bringing it back to its horror roots in a way that feels fresh and exciting.\n                                               \n  My only real complaint is the boring mold enemies. They appear too often and have zero variety, which gets a little repetitive after a while. Apart from that, the excellent DLCs and replayability make the\n  game worth playing again and again.\n\n  I recommend this game to anyone who loves horror.\n",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "ear-7c7e42",
+              "claim": "Reviewers note that the game's final third or ship area drops in quality and is confusing to navigate.",
+              "citation_verdict": "positive",
+              "citation_split": {
+                "positive": 3,
+                "negative": 0
+              },
+              "citations": [
+                {
+                  "recommendationid": "243119138",
+                  "hours_at_review": 6.1,
+                  "minutes_at_review": 365,
+                  "voted_up": true,
+                  "date": "2026-12-05",
+                  "review_text": "I was concerned with the first person aspect but game turned out to be really engaging. Managed to finish it in one sitting. Would recommend. \r\n\r\nShip stage was a nightmare though. Level design was really confusing but guess it is confusing navigating a ship.\r\n\r\nWould recommend it on sale.\r\n\r\nGet ready to meet your new mommy and daddy😭",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240812741",
+                  "hours_at_review": 6.4,
+                  "minutes_at_review": 386,
+                  "voted_up": true,
+                  "date": "2026-11-22",
+                  "review_text": "The game and the story were amazing and I had so much fun playing it. The ship area at the end was kind of annoying to figure out where to go, but overall it's a fire game.",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "theme": "difficulty",
+          "claims": [
+            {
+              "claim_id": "ear-d72489",
+              "claim": "Reviewers describe the player movement speed as slow and find the combat and controls sluggish or irritating.",
+              "citation_verdict": "positive",
+              "citation_split": {
+                "positive": 2,
+                "negative": 1
+              },
+              "citations": [
+                {
+                  "recommendationid": "243013475",
+                  "hours_at_review": 18.0,
+                  "minutes_at_review": 1081,
+                  "voted_up": false,
+                  "date": "2026-12-03",
+                  "review_text": "If you want to play a modern horror resident evil game id recommend 8 or requiem the main base game story is good and fun to play but through out my playtime with the main story and the dlc for this game i found myself to just get more and more frustrated. Your character constantly moves like he has been a cripple his entire life unable to outrun even basic enemy's the majority of the time as well as control input feeling delayed AF for aiming, firing, or crouching also the enemy AI is very frustrating. During animations of the player character you dont have any I frames when falling down, opening doors, or in a grapple animation so you can take damage constantly however when the player character is in an animation or an enemy is in one THEY GET I FRAMES. Also the registration for damage is bull in this game you could kill every enemy with 1 headshot or a grenade then accidently die and have to redo the whole area again yet for some reason this time you have to use your hole FUCKING inventory to clear the same amount of enemies with nothing but headshots. short version of this review game story and atmosphere is fun and engaging but the gameplay itself is very frustrating and full of bad code.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "242710750",
+                  "hours_at_review": 14.6,
+                  "minutes_at_review": 875,
+                  "voted_up": true,
+                  "date": "2026-11-30",
+                  "review_text": "I finally got around to this after all these years. Even though I've seen most of the game through streamers, it's a completely different experience playing it myself. It helps that I'd mostly forgotten the jump scares and had somewhat forgotten the story beats. The atmosphere of the setting is probably the tightest I've seen in a Resident Evil game in quite some time, with the tight hallways and limited resources. I did find combat irritating from time to time, especially because of how slowly Ethan moves. But that largely added to the tension throughout the story. Ultimately, this is a great horror game, and I can see why it was such a breath of fresh air after Resident Evil 6. (Still need to finish Ada's campaign in that one...)",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "242471364",
+                  "hours_at_review": 14.5,
+                  "minutes_at_review": 868,
+                  "voted_up": true,
+                  "date": "2026-11-28",
+                  "review_text": "The game definitely revived the franchise from the dead. \r\n\r\nIt is very scary in the first half and second half (a part of it) and is very much inspired by Hollywood classic horror movies like The Chainsaw Massacre, Saw and Evil Dead. The first person view works well and helps in making you feel scared and claustrophobic for about 70% of the game.\r\n\r\nBut the main issue for me was the puzzles, which take too long to solve (since I am scaredy cat, this didn't help). I had to watch YouTube to solve the puzzles. It also didn't help that the player character (Ethan) and the games version of the zombies (Molded) move slowly.\r\n\r\nItem management and upgrading my weapons by finding various parts was also a pain in the ass. \r\n\r\nHowever the boss fights are a highlight [spoiler] though they are buggy and require 1 restart, you will know which ones when you play the game [/spoiler]\r\n\r\nThe game's DLC - Not a Hero - is awesome [spoiler] You return as Chris Redfield aka the OG. It was short sweet and full of fast-paced action, no item management and upgrading required, and punching the Molded. I loved it more than the main game 😂[/spoiler] \r\n\r\nAll in all this proves that survival games are not my cup of tea, though I will try playing more games in the genre again.\r\n",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "ear-77d413",
+              "claim": "Reviewers mention that the puzzles are very easy.",
               "citation_verdict": "mixed",
               "citation_split": {
                 "positive": 1,
@@ -147,135 +237,35 @@
               },
               "citations": [
                 {
-                  "recommendationid": "233023218",
-                  "hours_at_review": 9.4,
+                  "recommendationid": "242236028",
+                  "hours_at_review": 12.1,
+                  "minutes_at_review": 728,
+                  "voted_up": true,
+                  "date": "2026-11-27",
+                  "review_text": "This was only my second Resident Evil game, and while I preferred the RPD map and less linear feeling while keeping with linear progression of Resident Evil 2, I feel like this game has more going on story-wise and even character-wise. The main character has more motivation to be where he is, Leon was just going to work, Ethan has to save his wife. Leon has to avoid or take out zombies and Tyrant and William, while Ethan has to avoid or kill every member of a murderous family who's estate he is being held captive in. The reveal at the end really pulls it all together for me, on top of the boss fights, in a way that makes me feel like this is a better game, but still I think I liked RE2 a bit more personally. Regardless, this game is very well-made, and a must-play for anyone remotely interested in horror games. \n\nThe molded enemies are different from typical zombies, their attacks are slower I think, but they move quicker, they're able to crawl on the ground quickly, and they can come from seemingly nowhere. Their big heads are good targets. The boss fights of this game are great, from the dad, to the gross bug mom, to the dad, to the old lady who's actually a kid, to the dad. That dad sure does love not dying, DO NOT TRUST HIM TO EVER STAY DEAD. The puzzle solving in this game is even lesser/easier than in 2, the puzzles in 2 were easy of course, or they felt like they should have been, but I was embarrassingly stumped by them a good few times. In 7 you don't really have that as much. I also prefer the guns in 7 to some extent, still a pistol and a shotgun but now also a flamethrower and a grenade launcher like Claire has in 2.\n\nHow have none of the Resident Evil games won GOTY? We need one of them to win eventually, it's a shame 7 and 2 remake didn't win already; but I'm sure I'll be surprised when I play 8 too, that game was a big deal when it came out, I remember because Markiplier wanted to date the tall lady. Oh yeah, and the top option on the pause menu being…",
+                  "truncated": true
+                },
+                {
+                  "recommendationid": "242125208",
+                  "hours_at_review": 13.2,
+                  "minutes_at_review": 795,
                   "voted_up": false,
-                  "date": "2026-08-17",
-                  "review_text": "Played on Madhouse as my first time, 7h20 playthrough. Probably the worst mainline RE game at the time it was released due to subpar action sequences, bosses & enemy variety & a story that could have used a lot more setup. The setting kinda just amounts to what if we made RE outlast, but there wasn't any horror besides some restricted gore elements. Sometimes your character kinda just decides to move like he's stuck in sinking sand. Sucks that I had to pay to unlock the hardest difficulty from the get go too & the boat section is the worst out of RE, it's both horrible and overstays its welcome.\n A \"strong\" 5/10",
-                  "truncated": false,
-                  "minutes_at_review": 564
-                },
-                {
-                  "recommendationid": "228339826",
-                  "hours_at_review": 9.9,
-                  "voted_up": true,
-                  "date": "2026-06-19",
-                  "review_text": "I started playing Resident Evil 7 yesterday and finished it in the same day. i played it for 8 hours straight.\n\nI kept postponing the game because I thought I would hate the first person perspective, but surprisingly, I loved it. Resident Evil 7 was a great experience after the disappointment of Resident Evil 6.\n\nFighting the Baker family members was awesome and almost everything in the game was enjoyable. i never got bored. the only part where I felt a little bored was the ship section.\n\nthe game wasn't as scary as people described it. In my opinion people were exaggerating.\n\ni would Absolutely recommend playing it.\nBut the real question is... Who the hell is Aunt Rhody and what do i tell her ?",
-                  "truncated": false,
-                  "minutes_at_review": 592
-                }
-              ]
-            },
-            {
-              "claim_id": "ear-5c85e6",
-              "claim": "Reviewers report that the ship section featuring Mia is boring and slows down the game.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 2,
-                "negative": 0
-              },
-              "citations": [
-                {
-                  "recommendationid": "228339826",
-                  "hours_at_review": 9.9,
-                  "voted_up": true,
-                  "date": "2026-06-19",
-                  "review_text": "I started playing Resident Evil 7 yesterday and finished it in the same day. i played it for 8 hours straight.\n\nI kept postponing the game because I thought I would hate the first person perspective, but surprisingly, I loved it. Resident Evil 7 was a great experience after the disappointment of Resident Evil 6.\n\nFighting the Baker family members was awesome and almost everything in the game was enjoyable. i never got bored. the only part where I felt a little bored was the ship section.\n\nthe game wasn't as scary as people described it. In my opinion people were exaggerating.\n\ni would Absolutely recommend playing it.\nBut the real question is... Who the hell is Aunt Rhody and what do i tell her ?",
-                  "truncated": false,
-                  "minutes_at_review": 592
-                },
-                {
-                  "recommendationid": "226563067",
-                  "hours_at_review": 17.8,
-                  "voted_up": true,
-                  "date": "2026-05-27",
-                  "review_text": "Resident Evil 7 = 8.5/10\n\nMan, I have a special affection for this game, but in this review I’ll try to stay neutral. I spent basically the entire Xbox 360 and PS3 generation without gaming. I was a teenager, wanted to go out more, and ended up spending years away from video games. But when I saw the trailer for Resident Evil 7, I completely lost my mind. Back then, Mia looked insanely realistic — her hair, facial features — and the similarities to Outlast immediately caught my attention.\n\nI genuinely became obsessed with the game and wanted to play RE7 no matter what, so I ended up buying a PS4. (At the time I already had a PC, but I still preferred playing on consoles.)\n\nThe experience was incredible. I absolutely loved this game. I thought the gameplay was amazing, and honestly, I never found it as terrifying as many people claimed. To me, this game feels a lot like those 1980s horror movies filled with cheesy gore and cheap practical effects.\n\nMan, fighting Jack is almost hilarious at times, especially during the garage fight and when he grabs that giant pair of pruning shears.\n\nNegative points:\n\n- This game honestly could have had a different title and worked as a parallel story within the Resident Evil universe. Even though I really love this game, I still don’t truly feel like I’m playing Resident Evil. And honestly, making it a numbered Resident Evil game makes it even weirder hahaha.\n\n- The ship section with Mia is extremely boring and should have been skippable. In RE9 I hate playing as Chloe, and in RE2 Remake I hate playing as Sherry, but at least those sections are short. With Mia on the ship, it feels like it never ends. It’s extremely irritating.\n\n- There’s no option to skip cutscenes, and that makes replaying the game much more annoying.",
-                  "truncated": false,
-                  "minutes_at_review": 1069
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "theme": "performance",
-          "claims": [
-            {
-              "claim_id": "ear-04e59e",
-              "claim": "Reviewers report technical performance as smooth with minimal bugs and reliable frame rates.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 2,
-                "negative": 0
-              },
-              "citations": [
-                {
-                  "recommendationid": "232988523",
-                  "hours_at_review": 12.9,
-                  "voted_up": true,
-                  "date": "2026-08-16",
-                  "review_text": "Very nice, very cool, runs smooth, very few bugs",
-                  "truncated": false,
-                  "minutes_at_review": 775
-                },
-                {
-                  "recommendationid": "232852519",
-                  "hours_at_review": 15.0,
-                  "voted_up": true,
-                  "date": "2026-08-15",
-                  "review_text": "This resident evil was a breath of fresh air after playing the more action oriented entries in the series. I almost kind of missed the more survival horror aspect of the RE2 remake so to see that come back in this entry in a big way was a great (and horrifying) feeling. I almost want to say that this is better overall than the Resident Evil 2 remake because the feeling of “nope, don’t wanna go there” started right at the very beginning. Seeing the old run down house invoked a level of uneasiness that I rarely get in a game. The last game to make me feel like that was Dead Space. Let’s get into all the pieces that make this game great and some nitpicks that almost ruin my immersion.\r\n\r\nFirst off, the graphic, environmental art, and the characters contribute greatly to the the horror aspect of this. The first person view of seeing this game without a character in the way really made me take in all the creepy, gross, or just downright terrifying things in the game. I wasn’t sure about the first person view at first but it ended up being a pretty good choice that the devs went with for this game.The sound design of the game was done incredibly well. I don’t have the best speaker setup but man, I could hear every little thing going on in the house which did not help my paranoia one bit lol. Not only that but the game ran pretty flawlessly on my 1440p ultrawide monitor so I didn’t have to fight against low framerate or stutters.\r\n\r\nThen, there are the characters I mentioned before; so Resident Evil has always been character focused which is why I continue to enjoy this series despite the campiness and bad writing sometimes but the Baker family are something else. I don’t know who they got to do the acting but every single person in the family was stellar at making me feel like each one was dangerous in their own way. Jack in particular made me feel like that one scene from the Shining movie when I had no weapon or tools to fight him. Lucas gave me Saws vibe, and Marguerit…",
-                  "truncated": true,
-                  "minutes_at_review": 899
-                }
-              ]
-            },
-            {
-              "claim_id": "ear-236bb5",
-              "claim": "Reviewers note that the game runs smoothly and performs well on PC.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 3,
-                "negative": 0
-              },
-              "citations": [
-                {
-                  "recommendationid": "232988523",
-                  "hours_at_review": 12.9,
-                  "voted_up": true,
-                  "date": "2026-08-16",
-                  "review_text": "Very nice, very cool, runs smooth, very few bugs",
-                  "truncated": false,
-                  "minutes_at_review": 775
-                },
-                {
-                  "recommendationid": "232852519",
-                  "hours_at_review": 15.0,
-                  "voted_up": true,
-                  "date": "2026-08-15",
-                  "review_text": "This resident evil was a breath of fresh air after playing the more action oriented entries in the series. I almost kind of missed the more survival horror aspect of the RE2 remake so to see that come back in this entry in a big way was a great (and horrifying) feeling. I almost want to say that this is better overall than the Resident Evil 2 remake because the feeling of “nope, don’t wanna go there” started right at the very beginning. Seeing the old run down house invoked a level of uneasiness that I rarely get in a game. The last game to make me feel like that was Dead Space. Let’s get into all the pieces that make this game great and some nitpicks that almost ruin my immersion.\r\n\r\nFirst off, the graphic, environmental art, and the characters contribute greatly to the the horror aspect of this. The first person view of seeing this game without a character in the way really made me take in all the creepy, gross, or just downright terrifying things in the game. I wasn’t sure about the first person view at first but it ended up being a pretty good choice that the devs went with for this game.The sound design of the game was done incredibly well. I don’t have the best speaker setup but man, I could hear every little thing going on in the house which did not help my paranoia one bit lol. Not only that but the game ran pretty flawlessly on my 1440p ultrawide monitor so I didn’t have to fight against low framerate or stutters.\r\n\r\nThen, there are the characters I mentioned before; so Resident Evil has always been character focused which is why I continue to enjoy this series despite the campiness and bad writing sometimes but the Baker family are something else. I don’t know who they got to do the acting but every single person in the family was stellar at making me feel like each one was dangerous in their own way. Jack in particular made me feel like that one scene from the Shining movie when I had no weapon or tools to fight him. Lucas gave me Saws vibe, and Marguerit…",
-                  "truncated": true,
-                  "minutes_at_review": 899
-                },
-                {
-                  "recommendationid": "232206702",
-                  "hours_at_review": 12.6,
-                  "voted_up": true,
-                  "date": "2026-08-06",
-                  "review_text": "This was a great addition to the Resident Evil series and a great return to the horror aspect of the game, I can't believe that I passed this game up for the longest time in favor of characters that i'm familiar with, within the RE series but Ethan was a decent character, not too much depth to him, i definitely like characters like Chris Redfield and Leon Kennedy more but it's also good that they are introducing more new characters  into the series, I think that's what makes the horror element to these games work much better also because not everyone in these games is some battle hardened, experienced veteran of fighting these monsters, and the jumpscares worked better in this than many other games, so i'm glad they returned to a more story-driven horror game, and this game runs really good on the PC, i didn't have any issues running the game in the first place, so that was a really nice bonus also, i didn't have to go through hoops to get the game running, it was a simple install and run with great detail to the graphics and a solid story and good progression and it's not overly long too, so overall, great addition, definitely recommend for everyone to  play if you enjoy the resident evil series",
-                  "truncated": false,
-                  "minutes_at_review": 755
+                  "date": "2026-11-27",
+                  "review_text": "Schlocky, Trashy, and not even All That Scary.\n\nI really want to like this game. To an extent, I still do, I think it has an impeccable aesthetic and, at a glance, you can tell why it's so respected. But this is just not the horrifying, innovative experience that saved the franchise that everyone says it is. The transition to 1st person has its jank, with certain features like the inventory not pausing the game and the UI blood splatter being incredibly frustrating.\n\nFirst off, the game just isn't super scary. Maybe I'm desensitized, but I find it scary the same way the Saw movies are scary. Gore and body horror needs tact and skill to land effectively (Dead Space is a fantastic example of how to do this right), even if the goal is to discomfort the viewer by grossing them out. This game just does it in a way that feels...trashy and careless. \n\nSecond, the gameplay is janky, and the puzzles are PISS easy. Not replayable at all because of this, with too many messy controls and slow moments that don't contribute to the horror at all. Very tedious enemies that stop being scary after the first go at them. And, like many survival horror games, drops off shockingly hard in the second half. I never felt very tense being pursued by Jack Baker or any of the copy and paste mold monsters, as opposed to the spectacular presentation and gameplay of Mr. X in the remake of the second game.\n\nThird, the story. I've come to accept that writing just isn't this franchise's greatest strength. RE7 in particular still feels like a B-movie you find at a garage sale. It's setting and overall tone pays homage to Texas Chainsaw Massacre and Blair Witch Project, but it does so in such a shallow way that doesn't understand WHY those movies are so scary, this game just...wears the skin of better horror media. Ethan is a wonderfully bland protagonist (In all honesty the game would've better off being about Mia), the Bakers and other side characters have any and all nuance and development sequeste…",
+                  "truncated": true
                 }
               ]
             }
           ]
         }
       ],
+      "single_points": [],
       "sourcing": {
         "level": "baseline",
         "triggers": [],
-        "cited_reviews": 6,
-        "cited_recommend": 5,
-        "divergence_p": 0.283,
+        "cited_reviews": 9,
+        "cited_recommend": 7,
+        "divergence_p": 0.095,
         "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
       }
     },
@@ -283,70 +273,130 @@
       "bucket": "mid",
       "label": "20-100h",
       "hours_range": "20-100 hours",
-      "pool_n": 231,
-      "pct_positive": 95.7,
+      "pool_n": 215,
+      "pct_positive": 98.6,
       "muted": false,
       "n_note": null,
-      "summary": "Veterans note unskippable cutscenes, repetitive enemies, and a slower late-game phase despite overall satisfaction.",
+      "summary": "The first-person perspective heightens tension, though the late-game ship section drags and optional content feels disappointing.",
       "themes": [
-        {
-          "theme": "difficulty",
-          "claims": [
-            {
-              "claim_id": "mid-8ef7f7",
-              "claim": "Reviewers describe the game as having unskippable cutscenes that negatively impact replayability.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 3,
-                "negative": 1
-              },
-              "citations": [
-                {
-                  "recommendationid": "232872848",
-                  "hours_at_review": 32.6,
-                  "voted_up": true,
-                  "date": "2026-08-15",
-                  "review_text": "Capcom took a franchise that was bleeding out through a wound of its own making (RE6 was a disaster, RE5 was a colonial mess) and pivoted it into first-person survival horror with the confidence of someone who knows the original recipe still works. RE7 is a reset button that actually respects the fanbase instead of ignoring them.\n\nThe shift to first-person is the whole game — it makes ammo scarcity feel claustrophobic, puzzle-solving intimate, and the Baker family actually terrifying because you're at their eye level in their dingy mansion instead of orchestrating some third-person power fantasy. That change alone rebuilds the tension that the franchise abandoned around 2009. The atmosphere is oppressive (swamps, decay, isolation), the horror is grungy and grotesque rather than action-movie spectacle, and Ethan Winters' voicelessness (he doesn't speak) leaves room for you to be the protagonist instead of watching some dude react.\n\nThe story beats are solid Southern Gothic horror — deranged family, body horror, psychological breakdown — wrapped in the RE formula without feeling like cosplay. VR support exists and allegedly makes it genuinely unhinged, but standard first-person is plenty immersive on its own.\n\nBoss design can be frustrating (some difficulty spikes feel arbitrary, unskippable cutscenes on repeat deaths are tedious), and 40%+ of players quit before finishing, which suggests it's not for everyone. But 95% of over 100,000 Steam reviews are positive, with Metacritic scoring it 86. It's the franchise's return to honest survival horror instead of tentpole spectacle.\n\nGet it on sale for $8. It's worth reclaiming a franchise from the brink.\n",
-                  "truncated": false,
-                  "minutes_at_review": 1956
-                },
-                {
-                  "recommendationid": "230238971",
-                  "hours_at_review": 32.2,
-                  "voted_up": false,
-                  "date": "2026-07-11",
-                  "review_text": "honestly, its good the first time.  and maybe the second time.  but not the third consecutive playthrough, or the fourth, or the fifth.  too many unskippable cutscenes.  They keep giving this guy games to make tedious i cant stand it.",
-                  "truncated": false,
-                  "minutes_at_review": 1931
-                },
-                {
-                  "recommendationid": "229772399",
-                  "hours_at_review": 39.8,
-                  "voted_up": true,
-                  "date": "2026-07-06",
-                  "review_text": "Always a great game to replay but the unskippable cutscenes sour the taste a bit",
-                  "truncated": false,
-                  "minutes_at_review": 2387
-                },
-                {
-                  "recommendationid": "228374557",
-                  "hours_at_review": 45.7,
-                  "voted_up": true,
-                  "date": "2026-06-20",
-                  "review_text": "A strong atmosphere, a solid survival horror experience and the Baker family make this game iconic. Definitely hits different compared to other RE games, but it's a solid entry still.\r\n\r\nA couple nitpicks:\r\n- Item collection isn't as satisfying as in the other modern RE games (as in the map doesn't go blue).\r\n- Enemies sometimes pull of an insta-bite, dealing an insane amount of damage that feels unfair.\r\n- The Magnum is not worth the effort of obtaining it (it costs a lot and a shotgun is just as good).\r\n- Almost every cutscene being unskippable doesn't do any favors for the game's replay-ability.\r\n\r\nDLC overview:\r\n- \"Not a Hero\" adds an extra Chris Redfield campaign. You can parry attacks in this one, which is alright. Also comes with a \"Professional\" difficulty that makes sure you learn to parry. Not part of the Season pass, but free.\r\n- \"End of Zoe\" adds an extra first-person beat-em-up campaign that's just pure fun.\r\n- \"Banned Footage Vol.1\" adds a wave-defense mode (meh), an escape room (not much to see) and \"Ethan Must Die\" (tough).\r\n- \"Banned Footage Vol.2\" adds black jack (twisted, but alright), more story (pretty good) and an arcade style collectathon (silly, but ok).\r\n- The coin DLCs aren't worth it (and not necessary for achievements).\r\n[hr][/hr]\r\n100% achievement completion boils down finding all collectibles, completing challenge runs and beating all high-difficulty modes the game and its DLCs have to offer. This will take multiple playthroughs. There's plenty of detailed guides and walkthroughs out there, which help with everything. Overall, the difficulty can be frustrating (especially in the Ethan Must Die DLC), but it's manageable.",
-                  "truncated": false,
-                  "minutes_at_review": 2744
-                }
-              ]
-            }
-          ]
-        },
         {
           "theme": "content",
           "claims": [
             {
-              "claim_id": "mid-4b0c73",
-              "claim": "Reviewers report that enemy variety is lacking, noting that molded enemies feel repetitive.",
+              "claim_id": "mid-97ff06",
+              "claim": "Reviewers note that the ship section later in the story features a slow pace and feels stretched out or boring compared to the earlier areas.",
+              "citation_verdict": "positive",
+              "citation_split": {
+                "positive": 7,
+                "negative": 0
+              },
+              "citations": [
+                {
+                  "recommendationid": "243259404",
+                  "hours_at_review": 20.7,
+                  "minutes_at_review": 1242,
+                  "voted_up": true,
+                  "date": "2026-12-07",
+                  "review_text": "Resident Evil 7: Biohazard- A Proper Horror Experience\n\nCompleted in 6 hours, 27 minutes and 42 seconds on Easy, with approximately 6 deaths.\n\nRE7 is what I would call a proper horror game. The first-person perspective makes everything feel much closer and more personal. Every dark corridor, strange noise and unexpected encounter feels uncomfortable in the best possible way. There were several moments when I genuinely jumped out of my seat, and I even screamed once or twice. Not exactly my proudest gaming moments.\n\nThe Baker family is easily the highlight of the game. Jack and Marguerite make the first half particularly memorable, and things get even more interesting after the encounter with Marguerite. The story also has a surprisingly sad side. Learning what Eveline did to the Baker family completely changes how you look at them. They weren't always monsters, and the flashback showing their past makes their fate even more tragic.\n\nNot everything was equally enjoyable, though. Lucas's section felt a little boring, while the ship section was easily my least favourite part. Switching characters and spending so much time away from Ethan hurt the pacing for me. There was also quite a bit of backtracking and puzzle-solving, which occasionally became tedious.\n\nOne small piece of advice for future players: turn off the shadows if you don't want to scare yourself with your own shadow. Seriously, I lost count of how many times my own character's shadow made me jump.\n\nOverall, RE7 was a very enjoyable experience. It has a strong story, genuinely frightening moments, memorable characters and a few sections that could have been better.\n\nA solid horror game that actually manages to make you feel scared. Recommended.\n8/10",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "243109954",
+                  "hours_at_review": 27.8,
+                  "minutes_at_review": 1668,
+                  "voted_up": true,
+                  "date": "2026-12-05",
+                  "review_text": "Being a huge fan of the series I was glad RE7 went back to its roots at pure survival horror - modernised in a first-person perspective. In a strange way I loved the portrayal of each member of the Baker family more than Ethan Winters. I wasn't a big fan of the ship section further on in the story as the pacing felt way off to the rest of the game. The DLCs are worth a go as they showcase a prologue, epilogue, and some fun mini-games. Overall a brilliant game and q massive step forward for the franchise.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240742458",
+                  "hours_at_review": 71.3,
+                  "minutes_at_review": 4277,
+                  "voted_up": true,
+                  "date": "2026-11-21",
+                  "review_text": "very good horror game yet some parts make me never want to play it again. I don't feel like this game deserves a bad review because its still a great horror game yet I want to point out the downsides. The last part of the game aka the boat section was just very boring and unfun, you do learn more lore in this section yet this part always stops me from replaying it. The basement part is also just unfun, these mold things come out of nowhere and I always have about 3 chasing me and its always when I have no ammo. For the boss fight against the bug lady is the worst boss fight ever, all she does is run around and randomly attack, I spent most of that fight looking for her instead of being scared. Re7 is still a great game and it nails the horror aspect yet there's things in this game that just make me not like it. (sidenote, the bugs in the bug ladys house SUCK and I waste all of my flame fuel on them)",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240716197",
+                  "hours_at_review": 49.5,
+                  "minutes_at_review": 2969,
+                  "voted_up": true,
+                  "date": "2026-11-21",
+                  "review_text": "\n+ Ethan the Goat\n+ 1st person works wonderfully for the tension and mostly for combat too\n+ actually interesting plot\n+ return to the older style of tight corridors, few enemies but even fewer bullets, away from the shooter style Re 4-6 and others\n+ the Bakers and Eveline are great and interesting enemies/bosses/characters (getting chased by Jack is really scary - getting revenge on him is satisfying / Maguerite is gross and it feels right kill her / unfortunate you dont get to kill Lucas as Ethan)\n\n+- the Baker estate is a perfect location, maybe top 3 in all of RE\n  the Old House is just a lesser estate but with more annoying enemies\n  Lucas area is very small, and only surprising in the first playthrough\n+- there are some puzzles, but they are very easy\n\n- the ship part where you play as Mia is way too long\n- final boss is by far the worst/most disappointing\n\n9.5/10\n\nDLC\n\n+ so much to do (in a good way)\n+ no grindy achivements\n+ collectables are a fine and you get good rewards for them New Game + and in your current run (Files; Antique Coins; Mr. Everywhere; Video Tapes)\n\n21 (4th)\n+ altough RNG heavy, it rewards using your brain\n+ completing challenges can make future attemps a lot easier\n+- Survival+ can be exhausting\n\nEthan must Die (1st)\n- heavy RNG with the boxes\n+- some traps/enemies are unfairly placed, but will only surprise you once\n+ good level of challenge\n+ more of a puzzle rather than a rogue-like\n\nNot a Hero (3rd)\n- that is NOT Chris\n- a little to short\n+- new mechanics that are not to interesting (spores/melee)\n+ new weapons\n+ counters are a good skillcheck\n+ killing Lucas\n+ hard mode really changes things up\n\nEnd of Zoe (2nd)\n+ fun to beat up the Molded\n+ new weapons and playstyle\n+ rewards timing and stealth\n- the fights with Jack are not that interesting\n\nDaughters (6th)\n+ great addition lore-wise\n- the gameplay ascpect is lacking and only a vehicle or the short \"prequel\" story\n\nJacks 55th Birthday (7th)\n+ fun twist on the atmosphere of the game…",
+                  "truncated": true
+                },
+                {
+                  "recommendationid": "238288538",
+                  "hours_at_review": 26.5,
+                  "minutes_at_review": 1589,
+                  "voted_up": true,
+                  "date": "2026-10-22",
+                  "review_text": "good horror, not much replay value due to it being a horror game. gunplay feels weighty and better than re2, not having ng+ or skippable cutscenes makes it a bore to replay. dlcs are decent, story is ok, the worst part is the bitchass boat section with mia, mia as a character also sucks. the pointless choice given to the player, pretty much forcing you to pick mia to get the good ending doesn't make much sense.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "238029958",
+                  "hours_at_review": 28.6,
+                  "minutes_at_review": 1715,
+                  "voted_up": true,
+                  "date": "2026-10-18",
+                  "review_text": "Amazing game, they really learned from RE6 and made peak. The 2nd half is kind of weak though, but that 1st half is amazing.",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "mid-1711ad",
+              "claim": "Players point out that some downloadable content packs are frustrating or of poor quality, particularly when aiming for achievements.",
+              "citation_verdict": "positive",
+              "citation_split": {
+                "positive": 5,
+                "negative": 0
+              },
+              "citations": [
+                {
+                  "recommendationid": "243150167",
+                  "hours_at_review": 49.4,
+                  "minutes_at_review": 2962,
+                  "voted_up": true,
+                  "date": "2026-12-05",
+                  "review_text": "Base game is great.\r\nI hate each and every one of the dlcs. They are straight garbage and waste of time and money.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "241776381",
+                  "hours_at_review": 45.5,
+                  "minutes_at_review": 2727,
+                  "voted_up": true,
+                  "date": "2026-11-25",
+                  "review_text": "Lovely game but dlcs are outrages especially for platinums.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "239451544",
+                  "hours_at_review": 46.6,
+                  "minutes_at_review": 2798,
+                  "voted_up": true,
+                  "date": "2026-11-05",
+                  "review_text": "Resident Evil 7 has revived the series, and with the new survival horror formula, Capcom really made a hit. Unlike previous Resident Evil games, you're not an action hero; you're just Ethan trying to survive the shit you're getting put through. The game was a lot of fun with some jump scares here and there. The DLC in this game is where the rating gets difficult... End of Zoe, Daughters, and Not a Hero expand on the game's story and are fun. 21 is fun in the beginning, but towards the end it's just unfair. Jack's Birthday... horrible. The survival mode... mid af, and since they're all required for the 100%, that 100% rating takes a big hit.\n\nGame: 7/10\n\n100%: 4/10",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "238367785",
+                  "hours_at_review": 50.9,
+                  "minutes_at_review": 3056,
+                  "voted_up": true,
+                  "date": "2026-10-23",
+                  "review_text": "Fantastic game, absolutely recommend. Your first playthrough is incredibly memorable and the villains knock it out of the park. [spoiler]Eveline to me is tied with Wesker for favorite RE mastermind-type villain.[/spoiler]\r\nAbsolutely recommend this game but keep in mind it's pretty short on its own, however the DLC's more than make up for that, I absolutely recommend getting all the DLCs with the game.\r\nJust a small note for fellow achievement hunters: this game is pretty difficult to get all achievements on, and the \"End of Zoe\" DLC on \"Joe Must Die\" along with the \"Ethan Must Die\" DLC are pretty frustrating to do so be warned.",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "mid-6971c7",
+              "claim": "Players describe the protagonist, Ethan Winters, as having a bland personality and lacking meaningful reactions to the events around him.",
               "citation_verdict": "positive",
               "citation_split": {
                 "positive": 3,
@@ -354,99 +404,105 @@
               },
               "citations": [
                 {
-                  "recommendationid": "232812286",
-                  "hours_at_review": 21.6,
+                  "recommendationid": "242693558",
+                  "hours_at_review": 31.4,
+                  "minutes_at_review": 1886,
                   "voted_up": true,
-                  "date": "2026-08-14",
-                  "review_text": "This game has one of the best atmospheres in the entire horror game franchise. It really brought back the vibe of the old RE games. It also had some great DLC.\n\nDon’t hesitate to buy this game. Buy it and ♥♥♥♥ your pants like I did.\n\nDid I enjoy this game? YES\nDid I ♥♥♥♥ my pants? YES\n\nCharacters: Excellent\nEnemy variety: Not a lot, but enough\nItem variety: Standard\nGuns: Just like the classic RE games\nPuzzles: Entertaining and creative",
-                  "truncated": false,
-                  "minutes_at_review": 1294
+                  "date": "2026-11-30",
+                  "review_text": "I love this game and it's easily in the top 3 re games of all times but I wish Ethan was more expressive he's honestly a bit boring",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "232185982",
-                  "hours_at_review": 26.5,
+                  "recommendationid": "237986024",
+                  "hours_at_review": 33.2,
+                  "minutes_at_review": 1991,
                   "voted_up": true,
-                  "date": "2026-08-06",
-                  "review_text": "A return to the horrific Resident Evil formula putting the player in a isolated location where they are hunted by disturbing creatures and have to solve puzzles in order to escape. Ethan is a blank slate and in this game I have no issue with it as Capcom wanted a fresh start putting the player as more of the focus than the character due to the first person view. This is also the first RE to introduce the RE (reach for the moon) engine that brought great graphics alongside performance. the story of this game is very interesting on a first playthrough giving us intrigue on the why the Bakers are the way they are. But I feel the molded are very repetitive enemies with little variety also the games great pacing comes to a complete halt at the 80% mark  I also dislike the character of Mia Winters who is given too much sympathy for being a child trafficking bio terrorist. This is a good return to Residents evil roots but does faulter in some aspects that made the originals so phenominal. 6/10",
-                  "truncated": false,
-                  "minutes_at_review": 1592
+                  "date": "2026-10-18",
+                  "review_text": "RE7 was a revamp of a, at the time, dying franchise. It tried bringing the horror aspect back to the genre with a first-person perspective, slow movement, and a creepy atmosphere.\nIn my opinion, it only encapsulated that horror for a brief, although effective, second. You really only get scared in the beginning of the game, and I mean atmospherically scared, psychological horror. Granted, you still get jump-scared quite a bit. \nStory-wise, it's the typical horror setup with a Resident Evil bioweapon twist. There are fewer cheesy anime action scenes, but the cheesy dialogue is still there, especially for Ethan.\nThe voice acting for Mia and Ethan leaves a lot to be desired. It feels forced, and Ethan doesn't feel like a real person; he doesn't react like a normal human being. If you want a silent protagonist, you can do that. What you can’t have is both; He cannot be bland and talkative at the same time, it just doesn't work like that (thank God he got better direction in RE Village). \n\nThe Bakers' voice actors, tho? Top tier.\n\nGameplay-wise, it's the typical Resident Evil style: resource management,low dmg primaries in correlation with big damage big bois, managem em, beat the game.\n\nNow, the base game has a very interesting new mechanic called blocking, and it honestly trivializes some encounters, particularly on Madhouse difficulty.\nI'm not a fan of how difficulty is handled in most RE games. It’s the typical superficial difficulty where they just bump up enemies' health and damage, spawn them in different places, and call it a day. I prefer different movesets, unique mechanics, and things like that.\nI can completely see the point that \"Madhouse actually brings the horror back into the game; you can't kill all the Molded, Jack is fast af and genuinely scary, and you feel more like prey being hunted down.\" That is true, although the aforementioned blocking mechanic, combined with specific items that increase damage resistance, trivializes this aspect. It could have …",
+                  "truncated": true
                 },
                 {
-                  "recommendationid": "229970228",
-                  "hours_at_review": 29.7,
+                  "recommendationid": "237768635",
+                  "hours_at_review": 43.5,
+                  "minutes_at_review": 2608,
                   "voted_up": true,
-                  "date": "2026-07-08",
-                  "review_text": " Glad they stepped away from the formula that made six. Horror element was amazing but the enemies were lacking in variety. 8/10",
-                  "truncated": false,
-                  "minutes_at_review": 1783
+                  "date": "2026-10-15",
+                  "review_text": "Resident Evil 7 is my favorite Resident Evil game, and in my opinion, the scariest in the entire series. The story of Ethan Winters and Mia is great, the Baker family is terrifying, and the atmosphere is amazing. The game brings Resident Evil back to its survival horror roots, and the Baker estate is easily one of my favorite locations in the franchise.\r\n\r\nWhat I really like is that Ethan is just a normal dude trying to find his missing wife. Unlike other Resident Evil protagonists, he is not a trained S.T.A.R.S. member or government agent who has dealt with bioweapons before. He is just a regular guy thrown into an insane situation, which makes everything much scarier.\r\n\r\nThe story starts with Ethan arriving at the Baker estate after receiving a message from Mia, who has been missing for three years. What starts as a search for his wife quickly becomes a nightmare. I loved the twists and turns, especially discovering what happened to the Baker family and how Eveline connects everything. The mystery kept me interested, and I was satisfied with the story and its length.\r\n\r\nThe antagonists are some of the best in the series. Jack Baker constantly makes you feel unsafe, especially when he hunts you through the house. Marguerite is disgusting, Lucas is a psychopath with his traps and games, and Eveline ties everything together. Every member brings something different to the horror.\r\n\r\nMy only real problem with the story is Ethan. He can be dull because he barely reacts to the insane things happening around him. Even when he does react, his responses feel underwhelming. But I understand why they made him this way. Ethan is somewhat of a blank canvas, with us as the players reacting to everything grotesque around him. It works for the horror, but I still wish he had more personality.\r\n\r\nThe combat is great, although basic compared to other Resident Evil games. But that makes sense because Ethan is a normal guy. I do not expect him to do backflips and roundhouse kicks like…",
+                  "truncated": true
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "theme": "difficulty",
+          "claims": [
             {
-              "claim_id": "mid-abacd6",
-              "claim": "Reviewers report that the later portion of the game, specifically the ship section, drags or becomes less enjoyable compared to the opening hours.",
+              "claim_id": "mid-2f079e",
+              "claim": "Reviewers mention that the first-person perspective significantly enhances the horror atmosphere and tension during exploration and combat.",
               "citation_verdict": "positive",
               "citation_split": {
-                "positive": 4,
-                "negative": 1
+                "positive": 5,
+                "negative": 0
               },
               "citations": [
                 {
-                  "recommendationid": "232842783",
-                  "hours_at_review": 40.7,
+                  "recommendationid": "243259404",
+                  "hours_at_review": 20.7,
+                  "minutes_at_review": 1242,
                   "voted_up": true,
-                  "date": "2026-08-14",
-                  "review_text": "Resident Evil Biohazard is a pure masterpiece. The game took my breath away. The story is so magnificent, and the game looks great considering it was published in 2017. The story about the Baker family is amazing and moving. There were a few bits where I got bored (the boat), but that's just because of my goldfish attention span. Otherwise, it's amazing. I enjoyed every scene of this game, and if I could play this game again for the first time, I gladly would.\n\nIt's scary, and the jump scares get you good, but there are so many moments where it's just atmospherically scary and keeps you on your toes. I cannot recommend this game enough for someone who wants a good horror game.\n\n5/5\n\n",
-                  "truncated": false,
-                  "minutes_at_review": 2441
+                  "date": "2026-12-07",
+                  "review_text": "Resident Evil 7: Biohazard- A Proper Horror Experience\n\nCompleted in 6 hours, 27 minutes and 42 seconds on Easy, with approximately 6 deaths.\n\nRE7 is what I would call a proper horror game. The first-person perspective makes everything feel much closer and more personal. Every dark corridor, strange noise and unexpected encounter feels uncomfortable in the best possible way. There were several moments when I genuinely jumped out of my seat, and I even screamed once or twice. Not exactly my proudest gaming moments.\n\nThe Baker family is easily the highlight of the game. Jack and Marguerite make the first half particularly memorable, and things get even more interesting after the encounter with Marguerite. The story also has a surprisingly sad side. Learning what Eveline did to the Baker family completely changes how you look at them. They weren't always monsters, and the flashback showing their past makes their fate even more tragic.\n\nNot everything was equally enjoyable, though. Lucas's section felt a little boring, while the ship section was easily my least favourite part. Switching characters and spending so much time away from Ethan hurt the pacing for me. There was also quite a bit of backtracking and puzzle-solving, which occasionally became tedious.\n\nOne small piece of advice for future players: turn off the shadows if you don't want to scare yourself with your own shadow. Seriously, I lost count of how many times my own character's shadow made me jump.\n\nOverall, RE7 was a very enjoyable experience. It has a strong story, genuinely frightening moments, memorable characters and a few sections that could have been better.\n\nA solid horror game that actually manages to make you feel scared. Recommended.\n8/10",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "232156599",
-                  "hours_at_review": 35.1,
-                  "voted_up": false,
-                  "date": "2026-08-06",
-                  "review_text": "Felt like doing a replay after 6 years because of the vibes and atmosphere that I remember enjoying, but the game design is just complete ass, far worse than I remember. Terrible damage sponge bosses, stalkers that will randomly just know exactly where you are with no audio or visual indication and beeline for you, enemies that somehow lunge at you in a straight line around corners, getting a game over from watching a VHS tape (and no, it's not The Ring), 100% scripted enemy appearances so there's no tension whatsoever while exploring. Overall the game is just really subpar aside from the visual design. I remember the ship section absolutely sucking too so I did myself a favor by dropping it before getting to that part.\n\nRE series has a few of my favorite games of all time, but this sure ain't one of them. Definitely won't ever be replaying this one again.",
-                  "truncated": false,
-                  "minutes_at_review": 2106
+                  "recommendationid": "239912101",
+                  "hours_at_review": 44.4,
+                  "minutes_at_review": 2661,
+                  "voted_up": true,
+                  "date": "2026-11-11",
+                  "review_text": "SCARY SEVEN.\n\nMuch better than you think, just the right mix of horror, survival and action. Everything is done well.\n\nJust a regular guy no super hero caricatures, decent logical plot, good pacing and change, scary sound design, great graphics and it all plays smoothly even on a very low end machine.\n\nI thought I wouldn't like the FPV but it lends itself to the atmosphere and horror. Such as slowly push a creaking door  to a dark room, waiting for your eyes to adjust and see whats lurking in the dark ... one of the BETTER RE so far.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "229984550",
-                  "hours_at_review": 21.1,
+                  "recommendationid": "240716197",
+                  "hours_at_review": 49.5,
+                  "minutes_at_review": 2969,
                   "voted_up": true,
-                  "date": "2026-07-09",
-                  "review_text": "i thought that this would be the scariest RE game but it was the most fun until the ship part but overall it's a great game",
-                  "truncated": false,
-                  "minutes_at_review": 1267
+                  "date": "2026-11-21",
+                  "review_text": "\n+ Ethan the Goat\n+ 1st person works wonderfully for the tension and mostly for combat too\n+ actually interesting plot\n+ return to the older style of tight corridors, few enemies but even fewer bullets, away from the shooter style Re 4-6 and others\n+ the Bakers and Eveline are great and interesting enemies/bosses/characters (getting chased by Jack is really scary - getting revenge on him is satisfying / Maguerite is gross and it feels right kill her / unfortunate you dont get to kill Lucas as Ethan)\n\n+- the Baker estate is a perfect location, maybe top 3 in all of RE\n  the Old House is just a lesser estate but with more annoying enemies\n  Lucas area is very small, and only surprising in the first playthrough\n+- there are some puzzles, but they are very easy\n\n- the ship part where you play as Mia is way too long\n- final boss is by far the worst/most disappointing\n\n9.5/10\n\nDLC\n\n+ so much to do (in a good way)\n+ no grindy achivements\n+ collectables are a fine and you get good rewards for them New Game + and in your current run (Files; Antique Coins; Mr. Everywhere; Video Tapes)\n\n21 (4th)\n+ altough RNG heavy, it rewards using your brain\n+ completing challenges can make future attemps a lot easier\n+- Survival+ can be exhausting\n\nEthan must Die (1st)\n- heavy RNG with the boxes\n+- some traps/enemies are unfairly placed, but will only surprise you once\n+ good level of challenge\n+ more of a puzzle rather than a rogue-like\n\nNot a Hero (3rd)\n- that is NOT Chris\n- a little to short\n+- new mechanics that are not to interesting (spores/melee)\n+ new weapons\n+ counters are a good skillcheck\n+ killing Lucas\n+ hard mode really changes things up\n\nEnd of Zoe (2nd)\n+ fun to beat up the Molded\n+ new weapons and playstyle\n+ rewards timing and stealth\n- the fights with Jack are not that interesting\n\nDaughters (6th)\n+ great addition lore-wise\n- the gameplay ascpect is lacking and only a vehicle or the short \"prequel\" story\n\nJacks 55th Birthday (7th)\n+ fun twist on the atmosphere of the game…",
+                  "truncated": true
                 },
                 {
-                  "recommendationid": "227652771",
-                  "hours_at_review": 31.1,
+                  "recommendationid": "237971940",
+                  "hours_at_review": 20.4,
+                  "minutes_at_review": 1226,
                   "voted_up": true,
-                  "date": "2026-06-10",
-                  "review_text": "would be the best re game including the amazing dlcs but the second half of this game is just a pain in the ass to play",
-                  "truncated": false,
-                  "minutes_at_review": 1868
+                  "date": "2026-10-17",
+                  "review_text": "[h1]TLDR (full review below):[/h1]\nRE7 is a much needed return to survival horror, with a terrifying atmosphere, memorable characters, and satisfying exploration. Despite some shortcomings, it's one of the franchise's strongest entries. Most of the DLC is optional, but Not a Hero provides a proper conclusion to the base game's story. An easy recommendation for both newcomers and longtime fans of the franchise.\n\n[h1]Overview[/h1]\nI'm working my way through the entire Resident Evil franchise before starting Requiem, and it's about damn time they returned to their survival horror roots. RE7 feels like a much-needed refresher after the action-heavy direction following RE3. Right from the start, the game establishes an overwhelming sense of dread, keeping you on edge as you explore and wonder what's around the corner. Capcom took a massive risk shifting to first person, but made it feel so natural you'd think Resident Evil was always meant to be played this way. The added immersion makes its scariest moments hit harder than even exploring the RPD in the RE2 remake.\n\n[h2]Atmosphere & Horror[/h2]\nThe first thing that stood out to me was the atmosphere. Arriving at the Baker estate immediately establishes a sense of unease that brought me back to playing Resident Evil for the first time. Creaking floorboards, unexplained noises upstairs, and even the deafening silence make you feel like you're never truly alone. The first-person perspective only amplifies this.\n\nEnvironmental details, from rotten food crawling with maggots to newspapers detailing local disappearances, reward exploration and add depth to the world. Then there's the Baker family, whose distinct personalities make them all the more disturbing. One of my favorite encounters is when Jack Baker smashes through a wall like the Kool-Aid Man just to stop you in your tracks. He'll even mock you while chasing you down. I was scared shitless during my first few hours in the Baker residence, and the game continues findi…",
+                  "truncated": true
                 },
                 {
-                  "recommendationid": "228140532",
-                  "hours_at_review": 24.8,
+                  "recommendationid": "238025441",
+                  "hours_at_review": 25.2,
+                  "minutes_at_review": 1513,
                   "voted_up": true,
-                  "date": "2026-06-16",
-                  "review_text": "9/10 Definitely worth the play if you like gritty and grotesque Horror games\n \nScary as hell. Even during my second playthrough the sounds, jump scares and overall gameplay kept catching me off guard and kept me on my toes - especially the basement. The only thing I would say is that when you get to the end of the game [shipwreck] things do start to drag and can oftentimes be confusing on the map layout.",
-                  "truncated": false,
-                  "minutes_at_review": 1487
+                  "date": "2026-10-18",
+                  "review_text": "Definitely scariest game out of franchise, it is so much scarier when you play horor from first person. But how can anyone beat Ethan must die? I die every single round in the main building from one hit.",
+                  "truncated": false
                 }
               ]
             }
           ]
         }
       ],
+      "single_points": [],
       "sourcing": {
         "level": "baseline",
         "triggers": [],
-        "cited_reviews": 12,
-        "cited_recommend": 10,
-        "divergence_p": 0.0917,
+        "cited_reviews": 16,
+        "cited_recommend": 16,
+        "divergence_p": 1.0,
         "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
       }
     },
@@ -454,19 +510,20 @@
       "bucket": "veteran",
       "label": "100h+",
       "hours_range": "over 100 hours",
-      "pool_n": 10,
+      "pool_n": 6,
       "pct_positive": 100.0,
       "muted": true,
-      "n_note": "n=8 - too few reviews to call",
+      "n_note": "n=5 - too few reviews to call",
       "summary": null,
       "themes": [],
+      "single_points": [],
       "sourcing": null
     }
   ],
   "footer": {
-    "pool_n": 1242,
-    "steam_total_reviews": 45252,
-    "cohort_count": 3,
+    "pool_n": 1199,
+    "steam_total_reviews": 47165,
+    "cohort_count": 2,
     "basis": "pre-quota pool swept at ingestion (a sample of Steam, not a census)"
   }
 }
