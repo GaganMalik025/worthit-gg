@@ -2844,3 +2844,31 @@ The stored error text in `data/batch_state.json` held its redaction: 0 key-shape
 | Refresh progress | **318** verdicts carry `claims_verified`; 218 to go (2 of them tonight's retryable failures). Far Cry 5 and Arena Breakout are held at manual QR-4 |
 
 The stored error text in `data/batch_state.json` held its redaction: 0 key-shaped tokens.
+
+## 2026-12-10 — Catalog refresh, night 13: 23 of 25 titles regenerated, 2 lost to Gemini 503s
+
+**QR-4 — Content safety: PASS (launch gate, invariant 8)**
+
+| | |
+|---|---|
+| Automated gate | **24,941 citations across 543 verdicts, 0 failures**, `EXIT_RC=0`. Raw: `evals/qr4-2026-12-10.txt` |
+| Manual audit | `evals/audit-4.4-2026-12-10.md`, seed 20261210, 10 verdicts, 20 citations, **read by the coding agent on the owner's instruction, not by the owner**, full review text. No NSFW, slur or hate-speech text, no nationality generalisation, no non-English text. All 23 verdict words recomputed from the split bars agree, and none is within 1 point of a threshold. Closest: Pavlov 65.2 and eFootball 65.3, both Wait, above the Skip line of 64. |
+| Nationality sweep | `evals/sweep-nationality-2026-12-10.txt`: tonight's 23 pages have 3 term hits, all benign. Catalog-wide, the player/server-context count is 27 hits in 16 verdicts, down from 30 in 17, because Arma Reforger's refresh dropped its hits. Open in BACKLOG 2026-12-09. |
+| Search index | rebuilt, 0 of 543 verdict appids missing by set membership. Genre sections rebuilt: 508 in a section, 35 via fallback, 35 in none. |
+
+`pipeline/run_batch_logged.sh --refresh`, log `evals/batch-2026-12-10.txt`, **`EXIT_RC=1`**.
+
+| | |
+|---|---|
+| Ran / published | 25 / **23** |
+| Stage failures | **2**, both Gemini 503 "high demand" at the verdict step: TEKKEN 7 (20 calls), HITMAN World of Assassination (20 calls). Their live pages are untouched, and they stay pending |
+| Night 12's failures | both recovered: Brotato (13 calls), PAYDAY 3 (13) |
+| Refused at the budget | 193 at 0 calls |
+| Model calls | **382**, mean 15.3. The run summary and the ledger `batch_used` 382 agree. Live reserve untouched |
+| Over TITLE_RESERVE 18 | **7 titles**: No More Room in Hell 22, Your Only Move Is HUSTLE 20, TEKKEN 7 20, HITMAN 20, Pavlov 19, Red Dead Online 19, RV There Yet? 19. This is the third night that 503 retries pushed titles past the reserve |
+| Verdicts on the 23 | Buy 13 / Wait 10 → **Buy 13 / Wait 10**, no word changed |
+| Claims on the 23 | 410 → **306**, plus 59 one-reviewer points |
+| Catalog | **543** verdicts. Mix: Buy 315 / Wait 194 / Skip 34 |
+| Refresh progress | **341** verdicts carry `claims_verified`; 195 to go (2 of them tonight's retryable failures). Far Cry 5 and Arena Breakout are held at manual QR-4 |
+
+The stored error text in `data/batch_state.json` held its redaction: 0 key-shaped tokens.

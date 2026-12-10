@@ -1,0 +1,43 @@
+=== run_batch.py --refresh | started 2026-12-10T10:00:22Z ===
+live ledger: remote live_used=0 (remote ledger is from another quota day - counts 0), local=0 -> using 0 (persisted, so the per-title stop sees it too)
+catalog 2026-08-12T09:40:19Z | night all | 218 titles pending (REFRESH: published titles, fresh reviews)
+batch budget 400 of 400 remaining (live reserve 100 untouched, live used 0 today)
+pacer {"date": "2026-12-10", "ceiling_rpm": 12, "configured_rpm": 12, "narrowed": false, "in_flight_this_minute": 0, "requests_today": 0, "state_file": "/Users/gaganmalik/Downloads/worthit-gg/data/model_pacer.json"}
+worst-case fit: 26 titles at 15 calls each
+  [ok  ] Brotato                                  124s  13 calls  
+  [ok  ] PAYDAY 3                                 135s  13 calls  
+  [ok  ] Ori and the Will of the Wisps            165s  15 calls  
+  [FAIL] TEKKEN 7                                 197s  20 calls  
+         verdict: google.genai.errors.ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.'
+  [ok  ] Pavlov                                   155s  19 calls  
+  [ok  ] Arma Reforger                            139s  10 calls  
+  [ok  ] Human Fall Flat                          120s  15 calls  
+  [ok  ] Assassin’s Creed® IV Black Flag™         152s  13 calls  
+  [ok  ] Ori and the Blind Forest: Definitive E    64s  10 calls  
+  [ok  ] South Park™: The Stick of Truth™          96s   9 calls  
+  [ok  ] ICARUS                                   126s  11 calls  
+  [ok  ] Batman: Arkham Asylum Game of the Year   112s  10 calls  
+  [ok  ] FPS Chess                                154s  15 calls  
+  [ok  ] OUTRIDERS                                 66s  10 calls  
+  [ok  ] Red Dead Online                          212s  19 calls  
+  [ok  ] No More Room in Hell                     221s  22 calls  
+  [ok  ] Your Only Move Is HUSTLE                 151s  20 calls  
+  [FAIL] HITMAN World of Assassination            187s  20 calls  
+         verdict: google.genai.errors.ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.'
+  [ok  ] Sleeping Dogs: Definitive Edition        138s  15 calls  
+  [ok  ] Goat Simulator                           171s  18 calls  
+  [ok  ] RV There Yet?                            183s  19 calls  
+  [ok  ] Rain World                               165s  17 calls  
+  [ok  ] EA SPORTS FC™ 25                         131s  15 calls  
+  [ok  ] PROJECT: PLAYTIME                        174s  17 calls  
+  [ok  ] eFootball™                               156s  17 calls  
+
+193 titles queued past the budget were refused before starting (0 calls, not recorded); they stay pending
+
+25 attempted in 31.0 min: {"ok": 23, "stage_failed": 2}
+  published     : 23
+  model calls   : 382 (mean 15.3 per attempted title)
+  wall clock    : 74.4s mean per title
+  effective rate: 12.3 requests/min
+  batch budget  : 18 of 400 left, live reserve 100 untouched
+EXIT_RC=1  (run_batch.py, captured under pipefail + PIPESTATUS)
