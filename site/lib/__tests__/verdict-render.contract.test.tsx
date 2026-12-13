@@ -28,7 +28,7 @@ import path from "node:path";
 import { renderToStaticMarkup } from "react-dom/server";
 import { describe, expect, it } from "vitest";
 
-import { VerdictPage } from "../../components/VerdictPage";
+import { FIT_EMPTY, VerdictPage } from "../../components/VerdictPage";
 import {
   loadVerdictProxied,
   loadVerdictStatic,
@@ -145,6 +145,10 @@ describe("verdict render contract: static path === proxied path", () => {
     expect(render(a)).toContain("A line from before the split.");
     expect(render(a)).not.toContain("For you if");
     expect(render(a)).not.toContain("undefined");
+    // A pre-split artifact never went through the fit-list check, so it may not
+    // state that the check found nothing (owner, 2026-12-13).
+    expect(a.verdict.has_fit_lists).toBe(false);
+    expect(render(a)).not.toContain('class="fit-empty"');
   });
 
   it("a split-header verdict renders both fit boxes on both paths", async () => {
@@ -186,15 +190,17 @@ describe("verdict render contract: static path === proxied path", () => {
     expect(html).toContain('<span class="glyph" aria-hidden="true">▼</span>');
   });
 
-  it("renders only the side that has clauses", async () => {
-    // Reachable branch, not a hypothetical: an artifact carrying one list and
-    // not the other must render one box, never an empty panel with a heading
-    // and nothing under it.
+  // An EMPTY list states its absence in fixed copy (owner, 2026-12-13): the
+  // pipeline dropped its two-clause floor, so an empty list is now a real answer
+  // - "the verified claims held nothing for this side" - not a missing one.
+  // Asserted on the full <p>, not the bare phrase, so a regression that renders
+  // the words somewhere else on the page cannot pass for the box's own line.
+  const emptyLine = (kind: "yes" | "no") =>
+    `<p class="fit-empty">${FIT_EMPTY[kind]}</p>`;
+
+  async function renderBlock(block: object) {
     const base = JSON.parse(await readRepoFile(`public/verdicts/${APPID}.json`));
-    base.verdict = {
-      word: "Buy", tagline: "A farm, and nowhere in particular to be.",
-      for_you_if: ["you like setting your own goals"], not_for_you_if: [],
-    };
+    base.verdict = block;
     const text = JSON.stringify(base);
     const a = normalizeVerdict(JSON.parse(text));
     const b = await loadVerdictProxied(
@@ -205,11 +211,60 @@ describe("verdict render contract: static path === proxied path", () => {
           headers: { "content-type": "application/json" },
         })) as unknown as typeof fetch,
     );
+    expect(b).toEqual(a);
     expect(render(b)).toBe(render(a));
-    const html = render(a);
+    return render(a);
+  }
+
+  it("an empty not_for_you_if keeps its box and states the absence", async () => {
+    const html = await renderBlock({
+      word: "Buy", tagline: "A farm, and nowhere in particular to be.",
+      for_you_if: ["you like setting your own goals"], not_for_you_if: [],
+    });
+    expect(html).toContain("you like setting your own goals");
+    expect(html).toContain("Not for you if");
+    expect(html).toContain('<span class="glyph" aria-hidden="true">▼</span>');
+    expect(html).toContain(emptyLine("no"));
+    expect(html).not.toContain(emptyLine("yes"));
+  });
+
+  it("an empty for_you_if keeps its box and states the absence", async () => {
+    const html = await renderBlock({
+      word: "Skip", tagline: "Great heroes, rough machine.",
+      for_you_if: [], not_for_you_if: ["you need stable frames"],
+    });
     expect(html).toContain("For you if");
-    expect(html).not.toContain("Not for you if");
-    expect(html).not.toContain('<span class="glyph" aria-hidden="true">▼</span>');
+    expect(html).toContain('<span class="glyph" aria-hidden="true">▲</span>');
+    expect(html).toContain(emptyLine("yes"));
+    expect(html).not.toContain(emptyLine("no"));
+    expect(html).toContain("you need stable frames");
+  });
+
+  it("both lists empty: both boxes, both lines", async () => {
+    const html = await renderBlock({
+      word: "Wait", tagline: "A quiet game with little said either way.",
+      for_you_if: [], not_for_you_if: [],
+    });
+    expect(html).toContain('class="fit-grid"');
+    expect(html).toContain(emptyLine("yes"));
+    expect(html).toContain(emptyLine("no"));
+  });
+
+  it("a list with clauses never shows the empty line", async () => {
+    const html = await renderBlock({
+      word: "Buy", tagline: "Great heroes, rough machine.",
+      for_you_if: ["you play in a stack"], not_for_you_if: ["you need stable frames"],
+    });
+    expect(html).not.toContain('class="fit-empty"');
+  });
+
+  it("the empty-list copy carries no exclamation mark and no prevalence word", () => {
+    // DESIGN.md copy rules: no exclamation marks; prevalence words are banned in
+    // hand-written UI strings too (invariant 11).
+    for (const line of Object.values(FIT_EMPTY)) {
+      expect(line).not.toContain("!");
+      expect(line).not.toMatch(/\b(most|majority|many|half|few|everyone|all players)\b/i);
+    }
   });
 
   it("renders real evidence, so an empty page cannot pass the comparison", async () => {

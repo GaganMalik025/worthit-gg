@@ -1,0 +1,42 @@
+fit-list mutation campaign, 2026-12-13
+
+control (no mutation):
+  py suite: PASS
+  ts suite: PASS
+
+p1 floor restored (FIT_MIN 0 -> 2)
+  expected to fail: ['for_you_if with zero clauses is accepted', 'for_you_if with one clause is accepted', 'not_for_you_if with zero clauses is accepted', 'not_for_you_if with one clause is accepted', 'a Buy may ship with both lists empty', 'a Wait may ship with both lists empty', 'a Skip may ship with both lists empty']
+  -> CAUGHT
+
+p2 absent list no longer rejected
+  expected to fail: ['for_you_if missing entirely is rejected', 'for_you_if as null is rejected', 'not_for_you_if missing entirely is rejected', 'not_for_you_if as null is rejected']
+  -> CAUGHT
+
+s1 empty box renders no line
+  expected to fail: ['an empty not_for_you_if keeps its box and states the absence', 'an empty for_you_if keeps its box and states the absence', 'both lists empty: both boxes, both lines']
+  -> CAUGHT
+
+s2 has_fit_lists always true (legacy pages state an absence)
+  expected to fail: ['a pre-split verdict renders identically on both paths']
+  -> CAUGHT
+
+s3 grid gated on clause count again
+  expected to fail: ['both lists empty: both boxes, both lines']
+  -> CAUGHT
+
+s4 empty lines swapped between boxes
+  expected to fail: ['an empty not_for_you_if keeps its box and states the absence', 'an empty for_you_if keeps its box and states the absence']
+  -> CAUGHT
+
+s5 the original copy, with its exclamation mark
+  expected to fail: ['the empty-list copy carries no exclamation mark and no prevalence word']
+  -> CAUGHT
+
+s6 the 'Nobody we checked' line restored
+  expected to fail: ['FIT_EMPTY.yes passes the guard']
+  -> CAUGHT
+
+files restored byte-exact: True
+ledger / pacer / batch_state unchanged: True
+
+RESULT: every mutation CAUGHT, controls PASS

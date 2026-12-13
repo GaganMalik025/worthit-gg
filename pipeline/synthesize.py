@@ -103,7 +103,15 @@ HOURS_RANGE = OrderedDict([
 # the schema: rule 7 already demonstrated what happens when a shape lives only in
 # words the model reads, and the structured-output subset's array bounds are not
 # something a launch-blocking shape should rest on.
-FIT_MIN, FIT_MAX = 2, 4
+#
+# NO FLOOR (owner, 2026-12-13). The floor was 2, set with the header split and
+# never justified. Each fit clause has to rest on a verified claim, so a floor
+# asks for clauses the evidence may not hold. Rivals of Aether had one negative
+# claim; all three answers gave that one real clause, all three were rejected,
+# and the title failed (BACKLOG 2026-12-13). An empty list is now valid, and the
+# site renders a fixed line in its place (DESIGN.md "Fit boxes"). Both keys must
+# still be PRESENT as lists - see check_response's completeness block.
+FIT_MIN, FIT_MAX = 0, 4
 CLAUSE_MAX_CHARS = 80
 # The tagline sits beside the stamp chip, so its length is a layout constraint,
 # not a style preference: measured in the approved mockup, ~70 characters holds
@@ -198,10 +206,13 @@ names no audience, sets no condition, and asks nothing of the reader. \
 RIGHT: "Great heroes, rough machine - the fights look better than they run." \
 WRONG: "For patient players who can tolerate rough performance." - that is an \
 audience and a condition, and both belong below, not here. \
-(b) for_you_if - between two and four SHORT clauses, second person, one idea \
+(b) for_you_if - up to four SHORT clauses, second person, one idea \
 each, naming the reader this suits: "you play in a stack that can absorb a bad \
 match". \
 (c) not_for_you_if - the same, for the reader it does not suit. \
+Each clause must rest on the claims below. When the claims hold nothing for a \
+side, return that list EMPTY - an empty list is a complete answer, and a clause \
+written to fill the space is an invented one. \
 These are CLAUSES, NOT SENTENCES: no full stop, nothing over about a dozen \
 words. A clause the reader has to read twice has already failed.
 7b. MATERIAL FRICTION GOES IN not_for_you_if, AS A CLAUSE. A mandatory \
@@ -219,8 +230,8 @@ asking them to re-decide it.
 8. Flag sentences describe WHAT the pattern is, never WHY it happened. Do not \
 speculate about controversies, publishers, patches or review campaigns.
 9. THE VERDICT WORD IS GIVEN TO YOU, in the turn below. It is computed from the cohort rates before you are called, and it is not yours to choose, argue with, or soften. The tagline must read naturally under that word. \
-BOTH LISTS ARE WRITTEN ON EVERY VERDICT, SKIP INCLUDED. A Skip still has people \
-it would suit, and saying who they are is this product's entire thesis - it is \
+BOTH LISTS ARE CONSIDERED ON EVERY VERDICT, SKIP INCLUDED. A Skip can still have \
+people it would suit, and saying who they are is this product's entire thesis - it is \
 not an endorsement and never phrases itself as one. Never write "buy it anyway" \
 under a Skip, or "skip it" under a Buy; not_for_you_if is an audience carve-out, \
 never a rebuttal of the word. \
@@ -447,6 +458,10 @@ def check_response(parsed, cohorts, detected, verdict_word):
         failures.append("tagline_too_long:%d" % len(parsed["tagline"]))
     fit = {}
     for field in ("for_you_if", "not_for_you_if"):
+        # With no floor, an absent list would pass the count below as zero
+        # clauses. Empty is an answer; missing is a wrong-shaped response.
+        if not isinstance(parsed.get(field), list):
+            failures.append("missing_fit_list:%s" % field)
         items = [s for s in (parsed.get(field) or []) if isinstance(s, str)]
         fit[field] = items
         if not FIT_MIN <= len(items) <= FIT_MAX:

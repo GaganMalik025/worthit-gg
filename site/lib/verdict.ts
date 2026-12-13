@@ -269,9 +269,14 @@ export interface Verdict {
     word: string;
     /** One line about the game. Never an audience, never a condition. */
     tagline: string;
-    /** Short clauses. Written on every verdict, Skip included. */
+    /** Short clauses, 0-4 each since 2026-12-13 (owner): an empty list is the
+     *  pipeline saying the verified claims hold nothing for that side. */
     for_you_if: string[];
     not_for_you_if: string[];
+    /** True when the artifact carried BOTH lists. Only then does an empty list
+     *  mean "checked, nothing held up" and render its fixed line; a pre-split
+     *  artifact never had lists, and stating an absence for it would be false. */
+    has_fit_lists: boolean;
   };
   split_bar: {
     bucket: string;
@@ -311,8 +316,9 @@ interface LegacyVerdictBlock {
  * which is the least-watched path on the site.
  *
  * A pre-split verdict maps to: tagline = the old for-whom sentence, both lists
- * empty. VerdictPage renders no box for an empty list, so it degrades to
- * exactly the page it had before.
+ * empty, has_fit_lists false. VerdictPage renders no fit boxes at all for it, so
+ * it degrades to exactly the page it had before. (A split verdict with an EMPTY
+ * list is different: has_fit_lists is true and the box states the absence.)
  *
  * EVERY COMMITTED VERDICT NOW CARRIES THE SPLIT SHAPE. Hades (1145360) and
  * Hollow Knight (367520) were the last two on the pre-split header — generated
@@ -337,6 +343,8 @@ export function normalizeVerdict(raw: unknown): Verdict {
       tagline: block.tagline ?? block.for_whom ?? "",
       for_you_if: block.for_you_if ?? [],
       not_for_you_if: block.not_for_you_if ?? [],
+      has_fit_lists:
+        Array.isArray(block.for_you_if) && Array.isArray(block.not_for_you_if),
     },
     split_bar: (v.split_bar ?? []).map((b) => ({ ...b, muted: Boolean(b.muted) })),
     distortion_flags: v.distortion_flags ?? [],

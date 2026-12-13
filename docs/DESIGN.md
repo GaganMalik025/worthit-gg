@@ -125,6 +125,36 @@ The verdict stamp is the page's single highest-impact element — worth
 spending the "first two seconds" budget on. Everything else on the page can
 be calm; this can be confident.
 
+## Fit boxes
+
+Below the stamp row, two boxes side by side (stacked under 640px): **▲ For you
+if** on the green wash and **▼ Not for you if** on the red wash. Each lists the
+model's short clauses, 0–4 per box. Polarity is carried by the wash AND the
+glyph. The heading stays `--text-dim`, because a coloured word is the stamp's
+job.
+
+**An empty list keeps its box (owner, 2026-12-13).** The pipeline no longer
+demands two clauses a side, because a clause must rest on a verified claim and
+the evidence does not always hold two (BACKLOG 2026-12-13, Rivals of Aether). An
+empty box shows one fixed line in `--text-dim`:
+
+- For you if, empty: "Nothing that held up to checking says who this suits"
+- Not for you if, empty: "No complaints that held up to checking"
+
+The lines describe the evidence check, not the players, so they stay true on
+every verdict word. The first proposal, "This game is not for you!" / "No
+complaints here!", was set aside for that reason. It contradicted a Buy or a
+Skip, and "no complaints" reads as "nobody complained" (invariant 11), while a
+page can still carry complaints as one-reviewer points. Neither line uses an
+exclamation mark (Copy rules). The approved rewording "Nobody we checked named who
+this suits" failed `prevalence_guard` ("Nobody" is an absolute quantifier), so
+the line above replaces it. `pipeline/test_batch_guards.py` now runs both lines
+through the guard, read straight from `VerdictPage.tsx`.
+
+A verdict from before the header split carries no lists at all. It renders
+**neither** box, never the empty lines: it was never checked, so it cannot say
+the check found nothing (`has_fit_lists`, `site/lib/verdict.ts`).
+
 ## The case hero (desktop)
 
 A PC game case — PS5 case proportions, but the top spine band reads "PC" —

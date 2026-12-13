@@ -1543,28 +1543,41 @@ def test_header_shape_is_bounded_in_code():
           not [f for f in fails(_header(tagline="x" * sy.TAGLINE_MAX_CHARS))
                if f.startswith("tagline_too_long")])
 
-    # bounds, from both sides of each edge
+    # Bounds, from both sides of each edge. NO FLOOR since 2026-12-13 (owner):
+    # a clause must rest on a verified claim, so a floor demanded clauses the
+    # evidence did not hold - Rivals of Aether failed on its one real
+    # complaint (BACKLOG 2026-12-13). Zero and one are answers; five is not.
     for field in ("for_you_if", "not_for_you_if"):
         one = ["you like it"]
-        check("%s with one clause is rejected" % field,
-              any(f.startswith("%s_out_of_bounds" % field)
-                  for f in fails(_header(**{field: one}))))
-        check("%s with two clauses is accepted" % field,
-              not [f for f in fails(_header(**{field: one * 2}))
-                   if f.startswith("%s_out_of_bounds" % field)])
+        oob = lambda p: [f for f in fails(p)                         # noqa: E731
+                         if f.startswith("%s_out_of_bounds" % field)
+                         or f.startswith("missing_fit_list:%s" % field)]
+        check("%s with zero clauses is accepted" % field,
+              not oob(_header(**{field: []})), str(oob(_header(**{field: []}))))
+        check("%s with one clause is accepted" % field,
+              not oob(_header(**{field: one})), str(oob(_header(**{field: one}))))
         check("%s with four clauses is accepted" % field,
-              not [f for f in fails(_header(**{field: one * 4}))
-                   if f.startswith("%s_out_of_bounds" % field)])
+              not oob(_header(**{field: one * 4})))
         check("%s with five clauses is rejected" % field,
               any(f.startswith("%s_out_of_bounds" % field)
                   for f in fails(_header(**{field: one * 5}))))
+        # Empty is an answer; ABSENT is a wrong-shaped response. Without the
+        # floor, a missing key would otherwise count as zero clauses and pass.
+        absent = _header()
+        absent.pop(field)
+        check("%s missing entirely is rejected" % field,
+              "missing_fit_list:%s" % field in fails(absent), str(fails(absent)))
+        check("%s as null is rejected" % field,
+              "missing_fit_list:%s" % field in fails(_header(**{field: None})))
 
-    # BOTH lists are required on a Skip too. A Skip with an empty "for you if"
-    # is the failure mode this whole split was meant to avoid: the product's
-    # thesis is that a Skip still has people it suits.
-    fs = sy.check_response(_header(for_you_if=[]), cohorts, [], "Skip")
-    check("a Skip may not ship with an empty for_you_if",
-          any(f.startswith("for_you_if_out_of_bounds") for f in fs), str(fs))
+    # Both lists may be empty on any verdict word, Skip included (owner,
+    # 2026-12-13). The site states the absence in fixed copy rather than the
+    # model filling it (DESIGN.md "Fit boxes").
+    for word in ("Buy", "Wait", "Skip"):
+        fs = sy.check_response(_header(for_you_if=[], not_for_you_if=[]),
+                               cohorts, [], word)
+        bad = [f for f in fs if "out_of_bounds" in f or f.startswith("missing_fit_list")]
+        check("a %s may ship with both lists empty" % word, not bad, str(bad))
 
     long_clause = "you want " + "a very long run-on clause that keeps going " * 3
     check("a clause over the length cap is rejected",
@@ -1657,6 +1670,27 @@ def test_friction_is_a_condition_only_below_a_heading_that_says_so():
                                           "you must accept an always-online requirement"])
     check("the same condition is legal inside not_for_you_if",
           not fails(conditional), str(fails(conditional)))
+
+
+def test_empty_fit_copy_passes_the_prevalence_guard():
+    """The site's fixed empty-list lines are hand-written UI copy, and DESIGN.md
+    holds those to the same prevalence rule as generated copy. The first approved
+    wording, "Nobody we checked named who this suits", failed the guard as an
+    absolute quantifier (2026-12-13), and the site test's own regex missed it -
+    so the lines are read straight out of VerdictPage.tsx and sent through the
+    real guard here, where the wordlist lives."""
+    print("\nsite: the empty fit-list lines pass the prevalence guard")
+    import prevalence_guard
+    src = (Path(__file__).resolve().parent.parent
+           / "site/components/VerdictPage.tsx").read_text(encoding="utf-8")
+    block = re.search(r"export const FIT_EMPTY = \{(.*?)\} as const;", src, re.S)
+    check("FIT_EMPTY is found in VerdictPage.tsx", bool(block))
+    lines = dict(re.findall(r'\b(yes|no):\s*"([^"]*)"', block.group(1) if block else ""))
+    check("both lines are read (yes, no)", set(lines) == {"yes", "no"}, str(lines))
+    for kind, text in sorted(lines.items()):
+        hits = prevalence_guard.check_claim(text)
+        check("FIT_EMPTY.%s passes the guard" % kind, not hits, "%r -> %s" % (text, hits))
+        check("FIT_EMPTY.%s has no exclamation mark" % kind, "!" not in text, text)
 
 
 def test_prose_sweep_covers_every_new_field():
@@ -2245,6 +2279,7 @@ if __name__ == "__main__":
     test_header_shape_is_bounded_in_code()
     test_header_may_not_argue_with_the_computed_word()
     test_friction_is_a_condition_only_below_a_heading_that_says_so()
+    test_empty_fit_copy_passes_the_prevalence_guard()
     test_prose_sweep_covers_every_new_field()
     test_claim_balance_metric_counts_sources_not_claims()
     test_claim_balance_ignores_cohorts_too_small_to_judge()

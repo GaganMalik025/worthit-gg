@@ -92,19 +92,35 @@ function FitBox({ kind, title, clauses }: {
   title: string;
   clauses: string[];
 }) {
-  if (!clauses.length) return null;
   return (
     <div className={`fit ${kind}`}>
       <h3>
         <span className="glyph" aria-hidden="true">{kind === "yes" ? "▲" : "▼"}</span>{" "}
         {title}
       </h3>
-      <ul>
-        {clauses.map((c) => <li key={c}>{c}</li>)}
-      </ul>
+      {clauses.length ? (
+        <ul>
+          {clauses.map((c) => <li key={c}>{c}</li>)}
+        </ul>
+      ) : (
+        <p className="fit-empty">{FIT_EMPTY[kind]}</p>
+      )}
     </div>
   );
 }
+
+/**
+ * What an EMPTY list says (owner, 2026-12-13; DESIGN.md "Fit boxes"). Since the
+ * pipeline dropped its two-clause floor, an empty list means the verified claims
+ * held nothing for that side. Worded to stay true on every verdict word, and to
+ * describe the evidence check rather than the players: "No complaints here" was
+ * rejected because it reads as "nobody complained" (invariant 11), and a page
+ * can still carry complaints as one-reviewer points.
+ */
+export const FIT_EMPTY = {
+  yes: "Nothing that held up to checking says who this suits",
+  no: "No complaints that held up to checking",
+} as const;
 
 /**
  * The distortion strip (DESIGN.md "Distortion flags"). Evidence sits behind a native
@@ -183,7 +199,10 @@ function OneReviewerPoints({ v }: { v: Verdict }) {
 }
 
 export function VerdictPage({ verdict: v }: { verdict: Verdict }) {
-  const fit = v.verdict.for_you_if.length || v.verdict.not_for_you_if.length;
+  // Both boxes whenever the artifact carried the lists, empty or not - an empty
+  // box states its absence. A pre-split artifact never had lists, so it gets
+  // neither box rather than a statement about a check it never went through.
+  const fit = v.verdict.has_fit_lists;
   return (
     <div className="layout">
       {/* The only navigation on the site. Most first-time visitors LAND here

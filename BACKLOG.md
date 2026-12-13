@@ -62,6 +62,30 @@ before the case study is published.
 
 <!-- Append below. Format: date | item | source | why it's here and not in the code -->
 
+2026-12-13 | **Rivals of Aether cannot meet the fit-list floor, and its failure left no
+error text** | refresh night 14, `evals/batch-2026-12-13.txt`; replay
+`evals/replay-synthesis-383980-2026-12-13.txt` | The title ended `stage_failed` at
+`verdict` after 15 calls, with an empty error. Synthesis prints its rejection reasons to
+**stdout**, and `generate_one.generate` keeps only a failed stage's stderr, so the
+2026-11-25 error retention cannot see this kind of failure. The three cached answers
+were replayed through `synthesize.synthesize_one` with the model call stubbed (0
+requests; ledger and pacer hashed and unchanged; mutation control FIT_MIN 2→1 assembles
+a verdict, `evals/replay-synthesis-383980-2026-12-13-mutation.txt`). All three attempts
+were rejected `not_for_you_if_out_of_bounds:1`. The meaning check left 4 claims, and one
+is negative (controller input mapping), so `FIT_MIN = 2` asks for a second "not for you"
+item the evidence does not hold. Each attempt gave the one real item. The cached claims
+and attempt-0 answer will replay on a retry, so it is likely to fail the same way at
+about 2 fresh calls a night. Its live page (pre-refresh) is untouched. **Not fixed:**
+both the floor on a thin, near-unanimous title and the dropped stdout are owner calls.
+> **2026-12-13, owner decision: the floor is removed.** `FIT_MIN` is 0 and the prompt
+> asks for an empty list rather than an invented clause. A list must still be present
+> (`missing_fit_list`). The site shows a fixed line in an empty box (DESIGN.md "Fit
+> boxes"). Replay under the new rule assembles Rivals' attempt-0 answer
+> (`evals/replay-synthesis-383980-2026-12-13-no-floor.txt`). The prompt change alters
+> the synthesis cache key, so its retry costs one real call, not zero. Break-then-confirm:
+> `evals/mutate-fit-lists-2026-12-13.txt`, 8 of 8 caught. The first approved empty-list line, "Nobody we checked…", failed the prevalence guard and was replaced (DESIGN.md "Fit boxes"). **The dropped stdout is still
+> open.**
+
 2026-12-09 | **Nationality generalisations about players are live in published citations;
 the owner now fails them under QR-4** | night 12 audit, `evals/audit-4.4-2026-12-09.md` #8;
 sweep `evals/sweep-nationality-2026-12-09.txt` | The owner failed Arena Breakout: Infinite
