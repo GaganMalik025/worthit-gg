@@ -1,7 +1,8 @@
 {
   "appid": "1030840",
   "game_name": "Mafia: Definitive Edition",
-  "generated_at": "2026-08-18T11:36:03Z",
+  "generated_at": "2026-12-13T16:54:12Z",
+  "claims_verified": true,
   "art": {
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030840/header.jpg?t=1786727529",
     "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030840/capsule_231x87.jpg?t=1786727529",
@@ -12,407 +13,123 @@
     "synthesis": "gemini-3.5-flash-lite"
   },
   "cost": {
-    "model_calls": 7,
+    "model_calls": 8,
     "basis": "gemini requests charged to this appid on this quota day, on the machine that generated it. equals this run's cost on a fresh CI runner; a same-day regeneration on a dev machine accumulates. pipeline diagnostic - never rendered."
   },
   "verdict": {
     "word": "Buy",
-    "tagline": "A gorgeous return to the thirties, burdened by stiff handling and technical friction.",
+    "tagline": "A striking cinematic crime story driven by a rigidly linear world.",
     "for_you_if": [
-      "you want a story-driven crime drama",
-      "you love cinematic nineteen-thirties atmospheres"
+      "you want a tightly paced cinematic crime story",
+      "you appreciate strong voice acting and period detail"
     ],
     "not_for_you_if": [
-      "you need smooth vehicle handling",
-      "you get frustrated by difficult racing missions",
-      "you expect an active open-world sandbox"
+      "you expect an active open world with side quests",
+      "you are frustrated by notoriously difficult racing missions"
     ]
   },
   "split_bar": [
     {
       "bucket": "refund_window",
       "label": "<2h refund window",
-      "pool_n": 43,
-      "pct_positive": 60.5,
+      "pool_n": 27,
+      "pct_positive": 55.6,
       "muted": false
     },
     {
       "bucket": "early",
       "label": "2-20h",
-      "pool_n": 951,
-      "pct_positive": 90.4,
+      "pool_n": 963,
+      "pct_positive": 90.6,
       "muted": false
     },
     {
       "bucket": "mid",
       "label": "20-100h",
-      "pool_n": 199,
-      "pct_positive": 94.0,
+      "pool_n": 202,
+      "pct_positive": 93.6,
       "muted": false
     },
     {
       "bucket": "veteran",
       "label": "100h+",
-      "pool_n": 7,
+      "pool_n": 8,
       "pct_positive": 100.0,
       "muted": true
     }
   ],
-  "distortion_flags": [
-    {
-      "flag_id": "cohort_divergence",
-      "type": "segmentation",
-      "direction": null,
-      "shape": "monotonic_increase",
-      "sentence": "Review sentiment grows steadily more positive as players move past initial technical friction into the campaign.",
-      "evidence": {
-        "sequence": [
-          {
-            "cohort": "refund_window",
-            "label": "under 2 hours",
-            "pct_positive": 60.5,
-            "pool_n": 43
-          },
-          {
-            "cohort": "early",
-            "label": "2-20 hours",
-            "pct_positive": 90.4,
-            "pool_n": 951
-          },
-          {
-            "cohort": "mid",
-            "label": "20-100 hours",
-            "pct_positive": 94.0,
-            "pool_n": 199
-          }
-        ],
-        "shape": "monotonic_increase",
-        "low_cohort": "refund_window",
-        "low_cohort_label": "under 2 hours",
-        "low_pct_positive": 60.5,
-        "low_pool_n": 43,
-        "high_cohort": "mid",
-        "high_cohort_label": "20-100 hours",
-        "high_pct_positive": 94.0,
-        "high_pool_n": 199,
-        "gap_pts": 33.5
-      }
-    }
-  ],
+  "distortion_flags": [],
   "cohorts": [
     {
       "bucket": "refund_window",
       "label": "<2h refund window",
       "hours_range": "under 2 hours",
-      "pool_n": 43,
-      "pct_positive": 60.5,
+      "pool_n": 27,
+      "pct_positive": 55.6,
       "muted": false,
       "n_note": null,
-      "summary": "Early players encounter controller prompt issues and settings that fail to save between launches.",
-      "themes": [
-        {
-          "theme": "difficulty",
-          "claims": [
-            {
-              "claim_id": "ref-5a8238",
-              "claim": "Steam controller and general controller inputs fail to display correct on-screen glyphs or button prompts.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 1,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "233087148",
-                  "hours_at_review": 0.5,
-                  "voted_up": true,
-                  "date": "2026-08-18",
-                  "review_text": "Steam controller won’t show the glyphs on screen in this game. I had to switch to Xbox controller on PC",
-                  "truncated": false,
-                  "minutes_at_review": 31
-                },
-                {
-                  "recommendationid": "230100508",
-                  "hours_at_review": 0.9,
-                  "voted_up": false,
-                  "date": "2026-07-10",
-                  "review_text": "Controller button prompts/hints in the world overlays (not in menus) are blank. If I disable Steam Overlay and enable Steam Input or disable Steam input, then it break controller input entirely. I'm using a Steam Controller (2026). How does something like this even get past QA?",
-                  "truncated": false,
-                  "minutes_at_review": 54
-                },
-                {
-                  "recommendationid": "227677445",
-                  "hours_at_review": 1.1,
-                  "voted_up": false,
-                  "date": "2026-06-10",
-                  "review_text": "Controls for controller do not show.",
-                  "truncated": false,
-                  "minutes_at_review": 68
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "theme": "performance",
-          "claims": [
-            {
-              "claim_id": "ref-dd1969",
-              "claim": "Graphics settings and keybind changes fail to save between launches.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "230319536",
-                  "hours_at_review": 1.5,
-                  "voted_up": false,
-                  "date": "2026-07-12",
-                  "review_text": "For whatever reason, it completely crashes the GPU after switching to 1440p. I did some research and came to the conclusion that the game's engine somehow struggles to play at 1440p with a modern GPU. The engine crashes the GPU to the point where you have to use the game's launcher to set it all up manually all over again (or verify the files). However, even at lower resolutions, the game simply is not worth the struggle. The only way to make it playable is in windowed mode, but after 10  minutes of gameplay, it still crashes.\nSomehow the frametime reaches 500ms after 5 minutes into the game. \nI'm running  9070 XT by the way.",
-                  "truncated": false,
-                  "minutes_at_review": 90
-                },
-                {
-                  "recommendationid": "229378482",
-                  "hours_at_review": 0.2,
-                  "voted_up": false,
-                  "date": "2026-07-02",
-                  "review_text": "Refuses to show keyboard prompts or allow remapping unless I disable steam input. Graphics options and keybind changes refuse to save between launches. Refund time!",
-                  "truncated": false,
-                  "minutes_at_review": 13
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "sourcing": {
-        "level": "baseline",
-        "triggers": [],
-        "cited_reviews": 5,
-        "cited_recommend": 1,
-        "divergence_p": 0.0833,
-        "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
-      }
+      "summary": null,
+      "themes": [],
+      "single_points": [],
+      "sourcing": null
     },
     {
       "bucket": "early",
       "label": "2-20h",
       "hours_range": "2-20 hours",
-      "pool_n": 951,
-      "pct_positive": 90.4,
+      "pool_n": 963,
+      "pct_positive": 90.6,
       "muted": false,
       "n_note": null,
-      "summary": "Players praise the atmosphere and story while noting stiff combat, clunky driving, and a notoriously difficult racing mission.",
+      "summary": "Early players experience a compelling story while highlighting friction from a difficult racing section and a default framerate limit.",
       "themes": [
         {
           "theme": "difficulty",
           "claims": [
             {
-              "claim_id": "ear-3bbfaf",
-              "claim": "Reviewers note that the racing mission is exceptionally difficult and frustrating.",
-              "citation_verdict": "positive",
+              "claim_id": "ear-24db04",
+              "claim": "Reviewers report that the racing minigame is excessively difficult and frustrating, particularly on higher difficulty settings.",
+              "citation_verdict": "mixed",
               "citation_split": {
-                "positive": 11,
-                "negative": 1
+                "positive": 5,
+                "negative": 3
               },
               "citations": [
                 {
-                  "recommendationid": "233093721",
-                  "hours_at_review": 10.6,
-                  "voted_up": true,
-                  "date": "2026-08-18",
-                  "review_text": "Incredible story. Plays really well, runs really well. The mission with the race is literally cancer and should be removed honestly.",
-                  "truncated": false,
-                  "minutes_at_review": 634
-                },
-                {
-                  "recommendationid": "233013392",
-                  "hours_at_review": 19.3,
-                  "voted_up": true,
-                  "date": "2026-08-17",
-                  "review_text": "Great story and great atmosphere. One of the best scores in a video game. I wish the world was more vibrant and alive between missions and in Free Ride. The race on Classic is no joke. Definitely worth it if you can find it on sale for <$20",
-                  "truncated": false,
-                  "minutes_at_review": 1160
-                },
-                {
-                  "recommendationid": "232797262",
-                  "hours_at_review": 3.1,
-                  "voted_up": true,
-                  "date": "2026-08-14",
-                  "review_text": "Look, I ain't racist or anything, but God forbid you try and finish the racing mission on 'classic' difficulty",
-                  "truncated": false,
-                  "minutes_at_review": 186
-                },
-                {
-                  "recommendationid": "232735679",
-                  "hours_at_review": 6.4,
-                  "voted_up": true,
-                  "date": "2026-08-13",
-                  "review_text": "its good but the RACE is gut wrenching",
-                  "truncated": false,
-                  "minutes_at_review": 386
-                },
-                {
-                  "recommendationid": "232529444",
-                  "hours_at_review": 13.5,
+                  "recommendationid": "243701861",
+                  "hours_at_review": 4.9,
+                  "minutes_at_review": 292,
                   "voted_up": false,
-                  "date": "2026-08-10",
-                  "review_text": "everything is all good and i feeling so positive+ about world and story , + okay combat and gun fight and cutscene and facial expression is really really gooooodddd also nice graphic \n\nbut there is one thing only about this game\n\nworst race mission car driving mechanic i ever seen in my entire life\nwhy tf game difficulty has to tied with vehicle driving mechanic? \n(i'm not a main racing realistic gamer i have no really issue with any combat and gun fight in this game at all in \"Classic\" diff  but.. this damn racing ♥♥♥♥♥♥ mission wasting my time so bad , but after so many try i'm finally got the first place without cheese method or giving up  it feel like DEV only focusing on 1 thing and put all developing resources on car driving mechanic and nothing else LOLOLOLOLOLOLOL)\n\ni'm never go driving a car mechanic made by HANGAR13 again in my life thank you MAFIA 2 still the GOAT \n",
-                  "truncated": false,
-                  "minutes_at_review": 810
+                  "date": "2026-12-13",
+                  "review_text": "Whosever idea it was to throw a mandatory racing minigame into a Mafia game, screw you for ruining my classic difficulty run.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "232450441",
-                  "hours_at_review": 15.6,
+                  "recommendationid": "242991306",
+                  "hours_at_review": 15.4,
+                  "minutes_at_review": 923,
                   "voted_up": true,
-                  "date": "2026-08-09",
-                  "review_text": "I LOVED it! But I wish the driving was better. The racing chapter sucked...\nAnd I'm not the best at shooters, so Classic difficulty made me want to tear my hair out sometimes. Oh well! I still had a good time, and the writing was great. Not quite The Godfather 1 or 2 level, but close enough.",
-                  "truncated": false,
-                  "minutes_at_review": 934
+                  "date": "2026-12-03",
+                  "review_text": "A really nice, short game that is definitely worth playing, would be better without the racing mission, as that part is just too difficult. Because of this one mission, many players lose the desire to keep playing, yet the story is incredible.\n8.4/10",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "232255943",
-                  "hours_at_review": 18.8,
-                  "voted_up": true,
-                  "date": "2026-08-07",
-                  "review_text": "I loved the story, it was really bittersweet and fitting, hated the race mission though 10/10",
-                  "truncated": false,
-                  "minutes_at_review": 1128
+                  "recommendationid": "242983838",
+                  "hours_at_review": 2.5,
+                  "minutes_at_review": 153,
+                  "voted_up": false,
+                  "date": "2026-12-03",
+                  "review_text": "racinng mission actually made me not play this i swear on everything",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "232014656",
-                  "hours_at_review": 7.1,
+                  "recommendationid": "240828732",
+                  "hours_at_review": 11.4,
+                  "minutes_at_review": 685,
                   "voted_up": true,
-                  "date": "2026-08-04",
-                  "review_text": "Great game, awesome story, memorable characters. Some of the missions can get a little repetitve, but overall I had a great time. The race mission is awful on Classic dificulty, but other than that, very doable.",
-                  "truncated": false,
-                  "minutes_at_review": 425
-                },
-                {
-                  "recommendationid": "231980839",
-                  "hours_at_review": 4.8,
-                  "voted_up": true,
-                  "date": "2026-08-03",
-                  "review_text": "30 mins or 1 hour something into the game, this game is speechless. Cinematic, great awesome graphics. The environment. 1930s, you can really feel the society. It's a lot of things to say and do! I love it. I love love it!!\n\nFCK THIS GAME AND THE FCKING RACE MISSION FCK WHOEVER INVENTED THAT MISSION WASTE OF TIME\n\nWon the race!!",
-                  "truncated": false,
-                  "minutes_at_review": 285
-                },
-                {
-                  "recommendationid": "231633241",
-                  "hours_at_review": 14.3,
-                  "voted_up": true,
-                  "date": "2026-07-30",
-                  "review_text": "fun cinmatic story telling, it puts the story first, not the open world the story fun but diffcult racing misstion took me like 30 aattemets",
-                  "truncated": false,
-                  "minutes_at_review": 861
-                },
-                {
-                  "recommendationid": "231544312",
-                  "hours_at_review": 12.6,
-                  "voted_up": true,
-                  "date": "2026-07-28",
-                  "review_text": "I went into Mafia: Definitive Edition completely blind, and I honestly didn't expect it to be this good. I won't include any spoilers because this is absolutely a game that's best experienced for yourself.\n\nThe story is excellent, with several moments that are genuinely emotional and, at times, downright heartbreaking. The characters are memorable, and the presentation kept me invested from start to finish.\n\nMy only real criticism is the infamous race mission. It's definitely frustrating, but aside from that, I had a great time.\n\nIf you're even remotely interested in story-driven games, I'd highly recommend giving Mafia: Definitive Edition a try.\n\n9/10",
-                  "truncated": false,
-                  "minutes_at_review": 757
-                },
-                {
-                  "recommendationid": "231454199",
-                  "hours_at_review": 15.1,
-                  "voted_up": true,
-                  "date": "2026-07-27",
-                  "review_text": "Bought the mafia trilogy whilst it was on sale and didn't expect to stumble on a gold mine with this one. The story is compelling, gameplay was simply but fun and the main character and character dynamics had you attached near to immediately. It's the sort of game I found myself playing the next chapter when I told myself it would be the last chapter. When it ended I was left feeling a bit empty in the best way possible! \n\nMy only problem with it was that damn race level. I must have took over an hour to finish it and I'm pretty sure it was a fluke as well.\n\nCan't comment much on the other aspects since I was a bit tunnel visioned on the story but I imagine it would have been fun to 100% for completionists. Would definitely recommend this game to everyone whether inexperienced in gaming or experienced.",
-                  "truncated": false,
-                  "minutes_at_review": 903
-                }
-              ]
-            },
-            {
-              "claim_id": "ear-7dd1b4",
-              "claim": "Reviewers mention that the racing mission is extremely difficult.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 2,
-                "negative": 0
-              },
-              "citations": [
-                {
-                  "recommendationid": "233093721",
-                  "hours_at_review": 10.6,
-                  "voted_up": true,
-                  "date": "2026-08-18",
-                  "review_text": "Incredible story. Plays really well, runs really well. The mission with the race is literally cancer and should be removed honestly.",
-                  "truncated": false,
-                  "minutes_at_review": 634
-                },
-                {
-                  "recommendationid": "232014656",
-                  "hours_at_review": 7.1,
-                  "voted_up": true,
-                  "date": "2026-08-04",
-                  "review_text": "Great game, awesome story, memorable characters. Some of the missions can get a little repetitve, but overall I had a great time. The race mission is awful on Classic dificulty, but other than that, very doable.",
-                  "truncated": false,
-                  "minutes_at_review": 425
-                }
-              ]
-            },
-            {
-              "claim_id": "ear-1982bf",
-              "claim": "Reviewers describe vehicle handling and driving mechanics as clunky or difficult to control.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 2,
-                "negative": 0
-              },
-              "citations": [
-                {
-                  "recommendationid": "233005414",
-                  "hours_at_review": 19.3,
-                  "voted_up": true,
-                  "date": "2026-08-16",
-                  "review_text": "This is [b]one of the[/b] worst games I have ever played where I had to tolerate its issues.\n\nI know you'll defend the game, saying it's good. I won't argue with you; it really is. It has a good story and good music, not to mention the clunky car controls. Plus, there's a Free Play (Free Ride) for exploring Lost Heaven, particularly for gathering collectibles.\n\nBut I still can't give it a good rating because of these constant freezing and crashing issues. That's why I don't want to waste my time on the Classic difficulty, which will probably be a double nightmare.",
-                  "truncated": false,
-                  "minutes_at_review": 1160
-                },
-                {
-                  "recommendationid": "231991273",
-                  "hours_at_review": 10.1,
-                  "voted_up": true,
-                  "date": "2026-08-03",
-                  "review_text": "Mafia: Definitive Edition is a mixed bag — gorgeous in some ways, rough in others, but still worth the ride.\n\nThe good:\nThe story is genuinely great. It pulls you into the era and nails that retro gangster vibe. The visual fidelity on faces and cars is impressive — you can actually see pores on characters' faces. The music, sound design, models, and textures all show real craftsmanship. Kudos to the team for that.\n\nThe bad:\nControls and animations feel clunky and dated. Vehicle handling is particularly rough — maybe that's intentional, to reflect how much harder cars were to drive back then, but it still doesn't feel great to play.\n\nThere are also technical issues: I get latency/stutter in fullscreen mode that disappears in borderless windowed, but borderless windowed itself bugs out on relaunch and defaults back to fullscreen — I have to keep toggling between the two a few times until it randomly fixes itself. The forced anti-aliasing leaves noticeable ghosting/trails, and the lack of DLAA support is disappointing.\n\nNew York itself feels pale and lifeless — streets feel like an empty sandbox with just a handful of NPCs and cars scattered around. Combined with the technical issues, it gives the impression this was more of a straight port to a new engine than a full remake, so the world ends up feeling plasticky and under-detailed. Half-finished, almost.\n\nVerdict:\nDespite all these issues, I'd still recommend it. It's a unique chance to relive the life of a gangster in that era, and the story and atmosphere carry it even when the tech doesn't.",
-                  "truncated": false,
-                  "minutes_at_review": 608
-                }
-              ]
-            },
-            {
-              "claim_id": "ear-04b59a",
-              "claim": "Reviewers state that gunplay and combat mechanics feel stiff or imprecise.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 2,
-                "negative": 0
-              },
-              "citations": [
-                {
-                  "recommendationid": "231826816",
-                  "hours_at_review": 15.2,
-                  "voted_up": true,
-                  "date": "2026-08-01",
-                  "review_text": "Being familiar with the original, I think Mafia: Definitive Edition does a great job modernising the classic while preserving what made the story so memorable.\n\nUnfortunately, the gameplay is much less impressive. I don't mind the story and missions following a linear structure, but the gunplay felt imprecise, with combat relying too heavily on sticking to cover.\n\nI enjoyed my time with it, but once the story was over, I had little motivation to return. Even collecting the remaining collectibles felt more confusing than rewarding. Overall, it's a good remake with a great story, but playing it once will suffice.",
-                  "truncated": false,
-                  "minutes_at_review": 915
-                },
-                {
-                  "recommendationid": "231807825",
-                  "hours_at_review": 15.1,
-                  "voted_up": true,
-                  "date": "2026-08-01",
-                  "review_text": "Gameplay is a little stiff but very good per total, the story was amazing, felt like a movie.",
-                  "truncated": false,
-                  "minutes_at_review": 908
+                  "date": "2026-11-23",
+                  "review_text": "Excellent period piece crime drama. A nice, simple, linear story with plenty of gameplay variety and solid writing and action. Nothing Rockstar level, but a really good crime noir TV show. Absolutely worth your time and money.\r\n\r\nThat being said... I hope the designer of the racing mission's pillow is warm on both sides for the rest of their life. I'd sooner do a no-hit run of Elden Ring with Donkey Konga Bongos than subject myself to the torture of that mission again. Genuinely almost made me uninstall the game.",
+                  "truncated": false
                 }
               ]
             }
@@ -422,37 +139,8 @@
           "theme": "performance",
           "claims": [
             {
-              "claim_id": "ear-9ee6b6",
-              "claim": "Reviewers describe visual artifacts including blurriness, anti-aliasing ghosting, and trails.",
-              "citation_verdict": "mixed",
-              "citation_split": {
-                "positive": 1,
-                "negative": 1
-              },
-              "citations": [
-                {
-                  "recommendationid": "231991273",
-                  "hours_at_review": 10.1,
-                  "voted_up": true,
-                  "date": "2026-08-03",
-                  "review_text": "Mafia: Definitive Edition is a mixed bag — gorgeous in some ways, rough in others, but still worth the ride.\n\nThe good:\nThe story is genuinely great. It pulls you into the era and nails that retro gangster vibe. The visual fidelity on faces and cars is impressive — you can actually see pores on characters' faces. The music, sound design, models, and textures all show real craftsmanship. Kudos to the team for that.\n\nThe bad:\nControls and animations feel clunky and dated. Vehicle handling is particularly rough — maybe that's intentional, to reflect how much harder cars were to drive back then, but it still doesn't feel great to play.\n\nThere are also technical issues: I get latency/stutter in fullscreen mode that disappears in borderless windowed, but borderless windowed itself bugs out on relaunch and defaults back to fullscreen — I have to keep toggling between the two a few times until it randomly fixes itself. The forced anti-aliasing leaves noticeable ghosting/trails, and the lack of DLAA support is disappointing.\n\nNew York itself feels pale and lifeless — streets feel like an empty sandbox with just a handful of NPCs and cars scattered around. Combined with the technical issues, it gives the impression this was more of a straight port to a new engine than a full remake, so the world ends up feeling plasticky and under-detailed. Half-finished, almost.\n\nVerdict:\nDespite all these issues, I'd still recommend it. It's a unique chance to relive the life of a gangster in that era, and the story and atmosphere carry it even when the tech doesn't.",
-                  "truncated": false,
-                  "minutes_at_review": 608
-                },
-                {
-                  "recommendationid": "231389788",
-                  "hours_at_review": 3.3,
-                  "voted_up": false,
-                  "date": "2026-07-26",
-                  "review_text": "Game looks terrible.\nOn the highest settings it looks like the worst case of DLSS (even though this game has none), blurry everything, ghosting, awful draw distances and no in game settings allow to fix this.\nReally can't play like this.",
-                  "truncated": false,
-                  "minutes_at_review": 198
-                }
-              ]
-            },
-            {
-              "claim_id": "ear-e2d76f",
-              "claim": "Reviewers note that fullscreen mode causes latency and stutter.",
+              "claim_id": "ear-ecbed8",
+              "claim": "Reviewers note that the engine locks the framerate at 60fps by default, requiring third-party modifications to unlock higher frame rates.",
               "citation_verdict": "positive",
               "citation_split": {
                 "positive": 2,
@@ -460,51 +148,22 @@
               },
               "citations": [
                 {
-                  "recommendationid": "231991273",
-                  "hours_at_review": 10.1,
+                  "recommendationid": "243682775",
+                  "hours_at_review": 7.4,
+                  "minutes_at_review": 443,
                   "voted_up": true,
-                  "date": "2026-08-03",
-                  "review_text": "Mafia: Definitive Edition is a mixed bag — gorgeous in some ways, rough in others, but still worth the ride.\n\nThe good:\nThe story is genuinely great. It pulls you into the era and nails that retro gangster vibe. The visual fidelity on faces and cars is impressive — you can actually see pores on characters' faces. The music, sound design, models, and textures all show real craftsmanship. Kudos to the team for that.\n\nThe bad:\nControls and animations feel clunky and dated. Vehicle handling is particularly rough — maybe that's intentional, to reflect how much harder cars were to drive back then, but it still doesn't feel great to play.\n\nThere are also technical issues: I get latency/stutter in fullscreen mode that disappears in borderless windowed, but borderless windowed itself bugs out on relaunch and defaults back to fullscreen — I have to keep toggling between the two a few times until it randomly fixes itself. The forced anti-aliasing leaves noticeable ghosting/trails, and the lack of DLAA support is disappointing.\n\nNew York itself feels pale and lifeless — streets feel like an empty sandbox with just a handful of NPCs and cars scattered around. Combined with the technical issues, it gives the impression this was more of a straight port to a new engine than a full remake, so the world ends up feeling plasticky and under-detailed. Half-finished, almost.\n\nVerdict:\nDespite all these issues, I'd still recommend it. It's a unique chance to relive the life of a gangster in that era, and the story and atmosphere carry it even when the tech doesn't.",
-                  "truncated": false,
-                  "minutes_at_review": 608
+                  "date": "2026-12-13",
+                  "review_text": "the only problem is there is no dlss support and the engine is capped at 60fps no matter the rig u have so u have to add dxgi the the game to unlock the framerate",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "231582855",
-                  "hours_at_review": 12.0,
-                  "voted_up": true,
-                  "date": "2026-07-29",
-                  "review_text": "Love it!\n\nGreat gameplay, story, visuals. \n\nPerformance could be better and fullscreen causes lag spikes.\n\nWould recommend.",
-                  "truncated": false,
-                  "minutes_at_review": 720
-                }
-              ]
-            },
-            {
-              "claim_id": "ear-35fde1",
-              "claim": "Reviewers state that optimization and stability could be improved.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 2,
-                "negative": 0
-              },
-              "citations": [
-                {
-                  "recommendationid": "232143078",
-                  "hours_at_review": 8.3,
-                  "voted_up": true,
-                  "date": "2026-08-05",
-                  "review_text": "Classic with a fresh paint. Although the optimization and game stability could be much better.",
-                  "truncated": false,
-                  "minutes_at_review": 498
-                },
-                {
-                  "recommendationid": "231526742",
+                  "recommendationid": "242099316",
                   "hours_at_review": 12.4,
+                  "minutes_at_review": 747,
                   "voted_up": true,
-                  "date": "2026-07-28",
-                  "review_text": "very good storyline however it was very hard to enjoy with the optimization this game had it was such a shame but I still recommend it for people who want a deep feel",
-                  "truncated": false,
-                  "minutes_at_review": 746
+                  "date": "2026-11-27",
+                  "review_text": "This was the first time I played Mafia 1. I’ve played 2 and 3 prior to this game so I got to see some of the evolved gameplay so I was worried that this remake might be too clunky for me even with the updated graphic and improved gameplay. It’s a little bit clunky but the story makes up for it by a lot. It’s probably one of the better stories I’ve played in a while. I’d probably rank this just as good as mafia 2 in the writing department. I’m glad this got a remake because I’ve always heard that the first game’s story was great.\r\n\r\nThe game runs well on my system. Tho the settings left something to be desired. Vsync was stuck at 60 fps but the game kind of needed it because the frame pacing felt off at higher fps. It didn’t look super smooth even at 150 fps. The graphic looked great for the most part. The game does have issues with HDR and its global illumination tech. There are parts of the game where the sunlights are blown out in the highlights losing all the details. This is due to the fixed hdr value. The lighting can look off in certain places because it’s shimmering. It’s still a really good-looking game for the time it came out in but just be aware that it’s not always looking the best even with every setting cranked. The nighttime looks great tho.\r\n\r\nFor those of you that haven’t played older game or punishing games: This game on classic difficulty will test your patience. I had to reduce the difficulty for the racing mission because it was pissing me off (I changed from simulation driving to regular). I bumped it back up afterward. There’s some bugs in this game that will be annoying like not being able to move despite pushing the w key which got me killed in firefights more than once. For the most part, the shooting and the driving parts are fun even on the harder difficulty. The cops on simulation really aren’t much of a concern if you use the limiter on the vehicles.\r\n\r\nThe setting of this game got utilized a lot more than mafia 2. My biggest criticism …",
+                  "truncated": true
                 }
               ]
             }
@@ -514,101 +173,59 @@
           "theme": "content",
           "claims": [
             {
-              "claim_id": "ear-6509c9",
-              "claim": "Reviewers praise the game's story, cutscenes, and 1930s atmosphere.",
+              "claim_id": "ear-57947a",
+              "claim": "Reviewers state that the game is a linear, story-driven experience with limited free-roam activities and no side quests outside of collectibles.",
               "citation_verdict": "positive",
               "citation_split": {
-                "positive": 2,
+                "positive": 7,
                 "negative": 0
               },
               "citations": [
                 {
-                  "recommendationid": "233109370",
-                  "hours_at_review": 14.6,
+                  "recommendationid": "243343396",
+                  "hours_at_review": 15.6,
+                  "minutes_at_review": 937,
                   "voted_up": true,
-                  "date": "2026-08-18",
-                  "review_text": "Mafia: Definitive Edition is probably one of the best examples of how to remake an old game properly.\n\nThe original Mafia came out in 2002, and instead of just making it look a bit prettier and calling it a day, Hangar 13 basically rebuilt the whole thing.\n\nAnd honestly, it works really well.\n\nYou play as Tommy Angelo, a taxi driver in 1930s Lost Heaven who gets dragged into the Salieri crime family after being in the wrong place at the wrong time.\n\nFrom there, things go downhill pretty quickly.\n\nWhat starts as Tommy doing a few jobs for the family slowly turns into shootouts, car chases, robberies and a lot of people making very bad decisions.\n\nThe story is easily the best part of the game.\n\nIt actually feels like a proper gangster film. The characters are memorable, the cutscenes are great and Tommy is genuinely interesting because he doesn't start off as some unstoppable criminal.\n\nHe's just a normal bloke who gets pulled further and further into that life.\n\nPaulie and Sam are great as well, and by the end of the game you actually care about what happens to everyone.\n\nThe city itself looks brilliant too.\n\nLost Heaven absolutely nails the 1930s atmosphere. The old cars, streets, buildings, music and clothing all make the game feel like it belongs in that time period.\n\nDriving around at night in the rain with some old music playing is honestly a vibe.\n\nThe gameplay is pretty simple.\n\nYou drive somewhere.\n\nShoot some people.\n\nDrive somewhere else.\n\nProbably shoot some more people.\n\nAnd somehow it never really gets boring.\n\nThe shooting isn't anything revolutionary, but it feels decent enough and the missions usually keep things moving.\n\nThe driving is also a big part of the game, although some of the older cars handle like they've got shopping trolley wheels attached to them.\n\nObviously, it's not perfect.\n\nThe biggest problem is probably the open world.\n\nLost Heaven looks like a massive city that you should be able to explore for hours, but there really isn't that m…",
-                  "truncated": true,
-                  "minutes_at_review": 876
+                  "date": "2026-12-08",
+                  "review_text": "It's a great story with some changes from the original Mafia 1, but expect to play and complete the campaign in less than 20 hours.  Free-roam is quite limited in that one can pretty much just drive around--there isn't anything else to do: no side missions, no businesses, no levelling or weapon acquisition.  This isn't GTA 3, 4, 5, or 6.  There *is* however, an annoying collectible system that has you driving all over to collect cards, comics, magazines, and stuffed foxes.  You get nothing for the completion except for an \"achievement\" in steam, XBL, or whatever platform you're using.   Bottom Line:  Play for the storyline so you can enjoy the whole Mafia series, not for much else.  $10-$15 seems like a fair price point for what you're getting.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "232969831",
-                  "hours_at_review": 8.4,
+                  "recommendationid": "242540644",
+                  "hours_at_review": 13.2,
+                  "minutes_at_review": 792,
                   "voted_up": true,
-                  "date": "2026-08-16",
-                  "review_text": "Mafia: Definitive Edition is a benchmark for ground-up remakes and a glowing showcase of why the Mafia series remains my absolute favourite crime franchise in gaming. Rather than chasing generic open-world padding, it delivers a hyper-focused, cinematic mob masterpiece.\n\nPROS\n\nUnmatched Storytelling: Outstanding voice acting, motion capture, and dynamic character writing that feel straight out of a classic mob film.\nIncredible 1930s Atmosphere: Lost Heaven is rendered in stunning detail, packed with interwar architecture, vintage vehicles, and an authentic period jazz soundtrack.\nSatisfying Gunplay & Driving: Firearms carry genuine weight, and driving period automobiles requires actual skill, especially on classic settings.\nClassic Mode Option: Features optional simulation-style driving physics, strict police responses for minor infractions, and realistic ammo loss on partial reloads.\n\nCONS\n\nStrict Linearity: The open world serves as a cinematic backdrop rather than an interactive sandbox, which may surprise players expecting a free-roam playground.\nMelee Combat: Hand-to-hand brawling feels simple compared to the firearm mechanics.\n\nVERDICT\n\nIf you love mature narrative-driven games, gripping period pieces, or classic mob stories, this is an absolute must-buy. Hangar 13 modernized a classic while preserving every ounce of its soul and emotional weight.\n\nFinal Score: 9.5/10 - Don Salieri sends his regards.",
-                  "truncated": false,
-                  "minutes_at_review": 504
-                }
-              ]
-            },
-            {
-              "claim_id": "ear-deec06",
-              "claim": "Reviewers note that the campaign is linear rather than offering an open-world sandbox between missions.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 2,
-                "negative": 0
-              },
-              "citations": [
-                {
-                  "recommendationid": "233061163",
-                  "hours_at_review": 10.0,
-                  "voted_up": true,
-                  "date": "2026-08-17",
-                  "review_text": "In a discount is worth i guess,\r\n\r\nexpect a linear-story campaign instead of open world thing.",
-                  "truncated": false,
-                  "minutes_at_review": 600
-                },
-                {
-                  "recommendationid": "232969831",
-                  "hours_at_review": 8.4,
-                  "voted_up": true,
-                  "date": "2026-08-16",
-                  "review_text": "Mafia: Definitive Edition is a benchmark for ground-up remakes and a glowing showcase of why the Mafia series remains my absolute favourite crime franchise in gaming. Rather than chasing generic open-world padding, it delivers a hyper-focused, cinematic mob masterpiece.\n\nPROS\n\nUnmatched Storytelling: Outstanding voice acting, motion capture, and dynamic character writing that feel straight out of a classic mob film.\nIncredible 1930s Atmosphere: Lost Heaven is rendered in stunning detail, packed with interwar architecture, vintage vehicles, and an authentic period jazz soundtrack.\nSatisfying Gunplay & Driving: Firearms carry genuine weight, and driving period automobiles requires actual skill, especially on classic settings.\nClassic Mode Option: Features optional simulation-style driving physics, strict police responses for minor infractions, and realistic ammo loss on partial reloads.\n\nCONS\n\nStrict Linearity: The open world serves as a cinematic backdrop rather than an interactive sandbox, which may surprise players expecting a free-roam playground.\nMelee Combat: Hand-to-hand brawling feels simple compared to the firearm mechanics.\n\nVERDICT\n\nIf you love mature narrative-driven games, gripping period pieces, or classic mob stories, this is an absolute must-buy. Hangar 13 modernized a classic while preserving every ounce of its soul and emotional weight.\n\nFinal Score: 9.5/10 - Don Salieri sends his regards.",
-                  "truncated": false,
-                  "minutes_at_review": 504
-                }
-              ]
-            },
-            {
-              "claim_id": "ear-e39e9e",
-              "claim": "Reviewers point out that side missions from the original game are missing in the remake.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 2,
-                "negative": 0
-              },
-              "citations": [
-                {
-                  "recommendationid": "233012431",
-                  "hours_at_review": 17.7,
-                  "voted_up": true,
-                  "date": "2026-08-17",
-                  "review_text": "Exquisite cinematics & great reimagination of the classic. Wish there was no copyright clashes so we could get it in it's full glory, also a lot of side missions are missing from the original, but all that is forgiven as it is a great game overall. 9/10",
-                  "truncated": false,
-                  "minutes_at_review": 1064
-                },
-                {
-                  "recommendationid": "231387664",
-                  "hours_at_review": 17.6,
-                  "voted_up": true,
-                  "date": "2026-07-26",
-                  "review_text": "What a game, I remember playing the demo for Mafia 1 when I was a kid. It was very hard. I even got thru the entire game later on in life. But now I played the remake and it's a masterpiece. I love the story and gameplay. And the graphics are just perfect. I it's so involving with the cutscenes and the setting. The only thing both Mafia 1 and 2 lacks is more content and less cutting corners. These are such good games they really deserv a AAA title. I wish they got back to their roots and made another game like Mafia 2 where the world evolves with time. And less linear.\n\nAnyway the feelings that you got out of this. Great voice acting, really loved the noire feel to it. Pretty much unmatched these days. I love story driven games. but this gave a challenge as well even if it was quite easy at times. I was more into getting to the next mission rather than thinking about the gameplay and thats a good thing for me.\n100% recommended, dont miss out on Mafia 1 and 2.",
-                  "truncated": false,
-                  "minutes_at_review": 1058
+                  "date": "2026-11-29",
+                  "review_text": "wonderful story, engaging gameplay, the missions (for the most part) were well made, police system is a bit lenient. Definitely would not call an open world game though, it's very linear.",
+                  "truncated": false
                 }
               ]
             }
           ]
         }
       ],
+      "single_points": [
+        {
+          "point_id": "one-d433ba9a",
+          "text": "One reviewer says reloading a checkpoint during certain missions leaves the vehicle or ammunition depleted, forcing you into a disadvantageous state.",
+          "theme": "difficulty",
+          "citation": {
+            "recommendationid": "242816556",
+            "hours_at_review": 8.3,
+            "minutes_at_review": 501,
+            "voted_up": true,
+            "date": "2026-12-01",
+            "review_text": "Playing Mafia: Definitive Edition is a wild experience. The graphics, the atmosphere of Lost Heaven, the classic cars, and the modernized storytelling are top-tier. Hangar 13 did an incredible job capturing the soul of the original while making it look and feel like a modern cinematic drama.\r\n\r\nThat said, it’s not without its flaws -- especially if you play on Classic (maximum) difficulty:\r\n\r\n- Eating bullets hurts a lot. I get that the mode is meant to be realistic, so dying in two shots makes sense, even if it gets frustrating fast.\r\n\r\n- Playing the Fair Play race on Classic difficulty nearly broke me. The 16th attempt was successful -_-\r\n\r\n- This was my biggest gripe: I’d enter a fight with full ammo, die, and respawn at the checkpoint with a single pistol magazine left. The same thing happened with vehicle health, reloading a checkpoint during a truck defense mission left the truck with almost no HP, forcing me to restart the whole segment.\r\n\r\n- Ran into a few annoying and funny glitches, like NPCs getting stuck inside walls or shooting through them. Enemies move at absurdly fast speeds, shoot with their backs turned to you, and have completely janky body physics with absolutely crazy aim.\r\n\r\nDespite the technical hiccups and many restarts, the story, voice acting, and atmosphere easily carry the experience. If you love grounded mob dramas, this is a must-play.\r\n\r\n8.5/10.",
+            "truncated": false
+          }
+        }
+      ],
       "sourcing": {
         "level": "baseline",
         "triggers": [],
-        "cited_reviews": 25,
-        "cited_recommend": 23,
-        "divergence_p": 0.707,
+        "cited_reviews": 8,
+        "cited_recommend": 6,
+        "divergence_p": 0.169,
         "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
       }
     },
@@ -616,132 +233,300 @@
       "bucket": "mid",
       "label": "20-100h",
       "hours_range": "20-100 hours",
-      "pool_n": 199,
-      "pct_positive": 94.0,
+      "pool_n": 202,
+      "pct_positive": 93.6,
       "muted": false,
       "n_note": null,
-      "summary": "Longer-term players highlight the frustrating racing challenge and note that the open world is largely empty outside of the campaign.",
+      "summary": "Mid-tier players praise the cinematic narrative and voice acting, while noting that the atmospheric open world lacks side activities and the classic racing mission remains a severe hurdle.",
       "themes": [
         {
-          "theme": "difficulty",
+          "theme": "content",
           "claims": [
             {
-              "claim_id": "mid-b2e7f6",
-              "claim": "Reviewers note that the racing mission on the highest difficulty setting is extremely frustrating and difficult.",
+              "claim_id": "mid-0cf0e4",
+              "claim": "Reviewers describe the open world as visually detailed and atmospheric, but criticize it for lacking side activities and interactive features outside of the main narrative.",
               "citation_verdict": "positive",
               "citation_split": {
-                "positive": 5,
+                "positive": 4,
                 "negative": 0
               },
               "citations": [
                 {
-                  "recommendationid": "229911833",
-                  "hours_at_review": 56.6,
+                  "recommendationid": "242986640",
+                  "hours_at_review": 26.8,
+                  "minutes_at_review": 1610,
                   "voted_up": true,
-                  "date": "2026-07-08",
-                  "review_text": "Having never played the 2002 original, I came into this remake with fresh eyes, and I genuinely think it sets a high bar for how classic games should be remade. Everything feels carefully crafted—from the streets of Lost Heaven and its architecture to the period-appropriate cars and the people going about their daily lives. The story is straightforward and easy to follow, but it's elevated by memorable characters and offers an engaging glimpse into the lives of mobsters during the 1930s.\n\nI played the game on Classic difficulty, and while I encountered a few bugs here and there, they never seriously detracted from the experience. The campaign never overstayed its welcome or became repetitive. It knew the story it wanted to tell and delivered it without unnecessary filler.\n\nExcept for that racing mission.\n\nIt's every bit as infamous as people say. I eventually had to cheat, and modify the games files a bit just to move on. Thankfully, that single frustrating chapter doesn't define the rest of the experience.\n\nIronically, despite the racing mission, I actually enjoyed the driving. The Classic driving model gives the cars a satisfying sense of weight, making every trip across Lost Heaven feel authentic. Considering how much time you'll spend behind the wheel, that's a very good thing. Gunplay is equally solid. The cover system is responsive and reliable, even if it doesn't do anything particularly groundbreaking.\n\nThe open world itself isn't meant to compete with the most dynamic sandbox games. It's primarily a backdrop for the story rather than a playground full of activities, and I know that may disappoint some players. Personally, I didn't mind. Lost Heaven excels as a place to soak in the atmosphere, cruise through its streets, and stop every now and then to admire the scenery or take screenshots. The city invites your imagination to fill in the gaps. If you look too closely, you'll notice that the illusion starts to crack, but as a stage for the narrative, it work…",
-                  "truncated": true,
-                  "minutes_at_review": 3395
+                  "date": "2026-12-03",
+                  "review_text": "This Game is Brilliant:8.5/10 - amazing story and good graphics ,it really immerses you as a 1930s gangster.\n\nGameplay:7/10 - The gameplay and mechanics are nothing really that game-changing, they're pretty simple  and sometimes the shooting is a bit weird but the driving is solid for 1930s cars.\n\nCharacters:9/10: some amazing characters such as Sam and Paulie are very well written characters.\n\nOpen world:5.5/10 - so much wasted potential, there's little to do in Free Ride which is why I rate it so low, but they saved it a bit with its lively world, the world is very detailed and living.\n\nStory:9/10-Amazing story, Short but sweet, it has some really good plot and its captivating and it actually shows you how tommy became a mob member \n\noverall:8.5/10 - Amazing game, would recommend to anyone, I loved this game when I first played it.\n\n",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "229884075",
-                  "hours_at_review": 60.8,
+                  "recommendationid": "242150939",
+                  "hours_at_review": 25.5,
+                  "minutes_at_review": 1532,
                   "voted_up": true,
-                  "date": "2026-07-07",
-                  "review_text": "9/10\nBeautiful game, strong story, and exciting gameplay. I loved every minute of it except... THE CAR RACE. Dear god.... this level made me want to yeet my controller into a black hole. Whoever designed this \"race\" was on drugs, and not the good kind. They wanted to make you suffer and they do. It is completely broken and unfair. Legit almost made me not finish the game, but if you push through you are rewarded with some incredible scenes with maybe a couple familiar faces if you have played the other games.",
-                  "truncated": false,
-                  "minutes_at_review": 3650
+                  "date": "2026-11-27",
+                  "review_text": "This is my first Mafia game ever. I love the story, so if you're into that you should enjoy it. I also like the graphics, especially during rainy night, I like side characters and their stories. They did a good job to recreate the atmosphere of the 1930s.\n\nThe driving was somewhat okay. I struggled the most with the racing mission. The race car's handling and drifting is different from others. Not to mention that I kept pressing brake when I tried to turn which made the car spin around. It took me two hours to figure that and finish the mission\n\nThe only downside for me about this game is Open World tag. When I first started playing this, I thought it would be like other 2K game like GTA, where you can explore the city is while doing missions. This is a linear game and it's not really open world in the sense where you can do things in between story missions, which is a bit disappointing. But at least they have a free ride mode which you can freely explore city, do side missions and find collectibles",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "228763826",
-                  "hours_at_review": 57.8,
+                  "recommendationid": "236345490",
+                  "hours_at_review": 52.7,
+                  "minutes_at_review": 3163,
                   "voted_up": true,
-                  "date": "2026-06-25",
-                  "review_text": "great remake of a classic gem. the race mission is still a pain in the ass though! highly recommend watching a youtube video if stuck. besides that tho, do yourself the favor and play this enjoyable game",
-                  "truncated": false,
-                  "minutes_at_review": 3466
+                  "date": "2026-09-27",
+                  "review_text": "I'm honestly impressed with this remake. Diehard fans of the original version don't like how modernized this version is, with its reliance on railroading and scripted sequences, and those complaints definitely aren't unjustified but I think it works relatively well. If you want it to be a bit more like the original version, classic difficulty goes a long way. It's every bit as frustratingly brutal as the original which is essentially exactly what I wanted. \n\nBut the thing that really made me fall in love with this game was the small details. Too many to name really, but things like the car radio and headlights taking time to warm up when you start a car or the way you chamber the first shell when you reload the shotgun. The car physics feel great (at least in simulation mode, which I played for the entire game), with cars being slow and heavy with rear wheel drive configurations and manual transmissions (which you can control fully manually if you so choose).\n\nThe game is utterly gorgeous, I could spend the rest of my life just walking and driving around this city. The free roam mode is a bit lacking and in particular I'll always be salty about them not implementing riding the trolley and train (one of my favorite things to do in the original), but with a couple mods you can improve it. I know \"you have to mod it\" doesn't sound like a glowing endorsement, but I mod a lot of the games I play so for me personally it's pretty much table stakes.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "226079079",
-                  "hours_at_review": 29.3,
+                  "recommendationid": "234296760",
+                  "hours_at_review": 20.3,
+                  "minutes_at_review": 1218,
                   "voted_up": true,
-                  "date": "2026-05-21",
-                  "review_text": "Mafia is a game close to my heart. When I heard that a remake of this legendary and groundbreaking game was in the works, I couldn’t pass it up.\r\n\r\nThe graphics are nice, and I’ve completed the game on the hardest difficulty, “Classic.” Paradoxically, it’s not that difficult to complete, but if there’s one part where you’ll definitely “hit a wall,” it’s the racing mission, which is a real test of patience on the hardest difficulty (I’m glad they stayed true to the original in this regard, where the race was also quite a challenge). In general, the driving in this game can be nerve-wracking, but you’ll get used to it over time! :D\r\n\r\nThe story is phenomenal and is guaranteed to draw you into this fictional world. After finishing the story, you’re free to roam the world at your leisure and use that time, for example, to collect all the collectibles if you’re the type of player who goes for achievements.\r\n\r\n10/10!",
-                  "truncated": false,
-                  "minutes_at_review": 1759
+                  "date": "2026-09-02",
+                  "review_text": "The story is the best and probably the only good part about the game \r\nThe World is also beautiful but is hold back by the lack of Open world activities even in Free Roam theres nothing to do \r\nU cant ride Public Transport or anthing no side quest only some Car Finding which leads me to my next issue to many fucking collectables 167 ta be exact and that too in an empty Open world \r\n\r\nI;m recommending only cz the Story is so good and everyone should enjoy it",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "mid-306f0b",
+              "claim": "Reviewers report that the game features a linear campaign structure with minimal mid-mission exploratory freedom.",
+              "citation_verdict": "positive",
+              "citation_split": {
+                "positive": 4,
+                "negative": 0
+              },
+              "citations": [
+                {
+                  "recommendationid": "242150939",
+                  "hours_at_review": 25.5,
+                  "minutes_at_review": 1532,
+                  "voted_up": true,
+                  "date": "2026-11-27",
+                  "review_text": "This is my first Mafia game ever. I love the story, so if you're into that you should enjoy it. I also like the graphics, especially during rainy night, I like side characters and their stories. They did a good job to recreate the atmosphere of the 1930s.\n\nThe driving was somewhat okay. I struggled the most with the racing mission. The race car's handling and drifting is different from others. Not to mention that I kept pressing brake when I tried to turn which made the car spin around. It took me two hours to figure that and finish the mission\n\nThe only downside for me about this game is Open World tag. When I first started playing this, I thought it would be like other 2K game like GTA, where you can explore the city is while doing missions. This is a linear game and it's not really open world in the sense where you can do things in between story missions, which is a bit disappointing. But at least they have a free ride mode which you can freely explore city, do side missions and find collectibles",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "225582971",
-                  "hours_at_review": 68.1,
+                  "recommendationid": "240729733",
+                  "hours_at_review": 25.3,
+                  "minutes_at_review": 1518,
                   "voted_up": true,
-                  "date": "2026-05-15",
-                  "review_text": "Fantastic game with a great atmosphere, strong story, and memorable characters that make Lost Heaven feel alive from the start. The visuals are excellent, the driving and shooting feel good, and the whole game has a classy old school gangster charm. The only thing worth mentioning is the race mission on Classic difficulty, which feels less like a normal level and more like a cheerful little exercise in gamer masochism, but surviving it  makes the victory even sweeter. I definitely recommend this game.",
-                  "truncated": false,
-                  "minutes_at_review": 4088
+                  "date": "2026-11-21",
+                  "review_text": "I came for the mob, stayed for an absolutely brilliant crime story. The 1930s city looks gorgeous, even if some movement and combat mechanics feel like they belong in a museum. Sure, it's linear and there's barely anything to explore during missions, but I'd rather have this masterpiece than 200 pointless side quests telling me to collect garbage.\r\n\r\nAbsolute cinema. 10/10.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "236505521",
+                  "hours_at_review": 20.0,
+                  "minutes_at_review": 1202,
+                  "voted_up": true,
+                  "date": "2026-09-29",
+                  "review_text": "[h1] If you love cinematic storytelling and you do not want modern bloat of many useless side objectives this game is an absolute masterpiece. [/h1]\n\n[b] The Good: [/b]\n\n• Elite Atmosphere & Story: The narrative pacing, voice acting and motion capture are top‑tier. I feel it is like playing a 1930s mobster movie.\n\n• Gorgeous Visuals: Lost Heaven looks breathtaking especially when it rains or at night.\n\n• Fun Driving Physics: Driving 1930s heavy machinery with true weight not modern sports cars dressed in retro skins is a blast.\n\n• No Unnecessary Filler: Unlike open‑world games that force you to collect many hidden items this game keeps focus on the main campaign.\n\n[b] The Bad: [/b]\n\n• The Infamous Race Mission: Chapter 5 on difficulties especially Classic will test your sanity. Be ready to restart a few times.\n\n• Empty Open World: Do not expect GTA levels of free‑roam activities. The city is a detailed backdrop for a linear story. But it gives that 30s vibes so that's good\n\n• Standard Cover‑Shooter Mechanics: Gunplay is solid. It is quite standard, for third‑person shooters.\n\n[h3] Verdict: [/h3]\n\nA incredible 15–20 hour linear narrative experience. If you want to experience a good 1930s feel, this is the game, you will not regret it.\n\n[b] 10/10 [/b]",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "234174900",
+                  "hours_at_review": 25.2,
+                  "minutes_at_review": 1510,
+                  "voted_up": true,
+                  "date": "2026-08-31",
+                  "review_text": "A bit linear but gripping. If you love narrative, it's must play.",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "mid-655715",
+              "claim": "Reviewers highlight the voice acting, character writing, and cinematic storytelling as major strengths of the game.",
+              "citation_verdict": "positive",
+              "citation_split": {
+                "positive": 4,
+                "negative": 0
+              },
+              "citations": [
+                {
+                  "recommendationid": "240469332",
+                  "hours_at_review": 20.1,
+                  "minutes_at_review": 1204,
+                  "voted_up": true,
+                  "date": "2026-11-17",
+                  "review_text": "Excellent. The voice acting is top notch and the story is awesome, You even get to see the characters develop and change if you are paying attention. \r\n\r\nHowever,\r\nIt is going to boil you so if you get stuck look up a guide. There are some real crap parts.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "236505521",
+                  "hours_at_review": 20.0,
+                  "minutes_at_review": 1202,
+                  "voted_up": true,
+                  "date": "2026-09-29",
+                  "review_text": "[h1] If you love cinematic storytelling and you do not want modern bloat of many useless side objectives this game is an absolute masterpiece. [/h1]\n\n[b] The Good: [/b]\n\n• Elite Atmosphere & Story: The narrative pacing, voice acting and motion capture are top‑tier. I feel it is like playing a 1930s mobster movie.\n\n• Gorgeous Visuals: Lost Heaven looks breathtaking especially when it rains or at night.\n\n• Fun Driving Physics: Driving 1930s heavy machinery with true weight not modern sports cars dressed in retro skins is a blast.\n\n• No Unnecessary Filler: Unlike open‑world games that force you to collect many hidden items this game keeps focus on the main campaign.\n\n[b] The Bad: [/b]\n\n• The Infamous Race Mission: Chapter 5 on difficulties especially Classic will test your sanity. Be ready to restart a few times.\n\n• Empty Open World: Do not expect GTA levels of free‑roam activities. The city is a detailed backdrop for a linear story. But it gives that 30s vibes so that's good\n\n• Standard Cover‑Shooter Mechanics: Gunplay is solid. It is quite standard, for third‑person shooters.\n\n[h3] Verdict: [/h3]\n\nA incredible 15–20 hour linear narrative experience. If you want to experience a good 1930s feel, this is the game, you will not regret it.\n\n[b] 10/10 [/b]",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "235726542",
+                  "hours_at_review": 36.1,
+                  "minutes_at_review": 2167,
+                  "voted_up": true,
+                  "date": "2026-09-20",
+                  "review_text": "Ever since the game was announced I was excited and was following the development ever since. However, after I bought, for some reason I had a feeling I was not going to enjoy it, but I gave it a shot anyway. Boy oh boy was I wrong and had a blast throughout the entire journey.\nI honestly can't find anything to complain about. The gunplay is fantastic, the story, characters, performance capture and music are all flawless and go together like peanut butter and jam. The graphics are wonderful to look and the world really feels like it's the 1930s. Simply a wonderful experience from the beginning to the end. An excellent remake with stunning visuals.\n\nFor the achievements - it's quite easy getting 100%.\nAbsolutely recommend, without a doubt.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "234164172",
+                  "hours_at_review": 25.4,
+                  "minutes_at_review": 1522,
+                  "voted_up": true,
+                  "date": "2026-08-31",
+                  "review_text": "8.5/10. It takes around 10–12 hours to finish, making it a perfectly paced, no-bloat crime drama that is well worth grabbing on sale. Lost Heaven looks breathtaking at night in the rain, with fantastic lighting, period-accurate vehicles, and impressive character performance capture. Tommy Angelo’s arc from an everyday cab driver to a hardened mobster is gripping, backed by top-tier voice acting and tight pacing. The heavy, weighted vehicle physics make driving vintage cars feel authentic, and the cover-shooting mechanics feel punchy and rewarding. The cover system can occasionally feel sticky, and the infamous racecar mission will test your patience if you crank up the difficulty.",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "mid-8d14a4",
+              "claim": "Reviewers describe the open world and Free Ride mode as feeling empty with a lack of side activities.",
+              "citation_verdict": "positive",
+              "citation_split": {
+                "positive": 3,
+                "negative": 0
+              },
+              "citations": [
+                {
+                  "recommendationid": "242986640",
+                  "hours_at_review": 26.8,
+                  "minutes_at_review": 1610,
+                  "voted_up": true,
+                  "date": "2026-12-03",
+                  "review_text": "This Game is Brilliant:8.5/10 - amazing story and good graphics ,it really immerses you as a 1930s gangster.\n\nGameplay:7/10 - The gameplay and mechanics are nothing really that game-changing, they're pretty simple  and sometimes the shooting is a bit weird but the driving is solid for 1930s cars.\n\nCharacters:9/10: some amazing characters such as Sam and Paulie are very well written characters.\n\nOpen world:5.5/10 - so much wasted potential, there's little to do in Free Ride which is why I rate it so low, but they saved it a bit with its lively world, the world is very detailed and living.\n\nStory:9/10-Amazing story, Short but sweet, it has some really good plot and its captivating and it actually shows you how tommy became a mob member \n\noverall:8.5/10 - Amazing game, would recommend to anyone, I loved this game when I first played it.\n\n",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "236505521",
+                  "hours_at_review": 20.0,
+                  "minutes_at_review": 1202,
+                  "voted_up": true,
+                  "date": "2026-09-29",
+                  "review_text": "[h1] If you love cinematic storytelling and you do not want modern bloat of many useless side objectives this game is an absolute masterpiece. [/h1]\n\n[b] The Good: [/b]\n\n• Elite Atmosphere & Story: The narrative pacing, voice acting and motion capture are top‑tier. I feel it is like playing a 1930s mobster movie.\n\n• Gorgeous Visuals: Lost Heaven looks breathtaking especially when it rains or at night.\n\n• Fun Driving Physics: Driving 1930s heavy machinery with true weight not modern sports cars dressed in retro skins is a blast.\n\n• No Unnecessary Filler: Unlike open‑world games that force you to collect many hidden items this game keeps focus on the main campaign.\n\n[b] The Bad: [/b]\n\n• The Infamous Race Mission: Chapter 5 on difficulties especially Classic will test your sanity. Be ready to restart a few times.\n\n• Empty Open World: Do not expect GTA levels of free‑roam activities. The city is a detailed backdrop for a linear story. But it gives that 30s vibes so that's good\n\n• Standard Cover‑Shooter Mechanics: Gunplay is solid. It is quite standard, for third‑person shooters.\n\n[h3] Verdict: [/h3]\n\nA incredible 15–20 hour linear narrative experience. If you want to experience a good 1930s feel, this is the game, you will not regret it.\n\n[b] 10/10 [/b]",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "234296760",
+                  "hours_at_review": 20.3,
+                  "minutes_at_review": 1218,
+                  "voted_up": true,
+                  "date": "2026-09-02",
+                  "review_text": "The story is the best and probably the only good part about the game \r\nThe World is also beautiful but is hold back by the lack of Open world activities even in Free Roam theres nothing to do \r\nU cant ride Public Transport or anthing no side quest only some Car Finding which leads me to my next issue to many fucking collectables 167 ta be exact and that too in an empty Open world \r\n\r\nI;m recommending only cz the Story is so good and everyone should enjoy it",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "mid-5a6021",
+              "claim": "Reviewers praise the game's story, character development, and cinematic presentation.",
+              "citation_verdict": "positive",
+              "citation_split": {
+                "positive": 3,
+                "negative": 0
+              },
+              "citations": [
+                {
+                  "recommendationid": "243470224",
+                  "hours_at_review": 20.4,
+                  "minutes_at_review": 1224,
+                  "voted_up": true,
+                  "date": "2026-12-10",
+                  "review_text": "If this were a movie, I genuinely believe it would deserve an award. The storytelling is incredible.\r\n\r\nThere are some differences between the original Mafia (2002) and Definitive Edition, but the core of the story remains intact. The characters feel alive, their development feels natural, and the emotional moments really hit hard. Honestly, I've played the original 2002, and while I still love it, I have to admit that the gameplay mechanics haven't aged particularly well. but the story was what kept me hooked the most. \r\n\r\nAnd now, with Definitive Edition, everything finally comes together. A perfect 10/10",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "235726542",
+                  "hours_at_review": 36.1,
+                  "minutes_at_review": 2167,
+                  "voted_up": true,
+                  "date": "2026-09-20",
+                  "review_text": "Ever since the game was announced I was excited and was following the development ever since. However, after I bought, for some reason I had a feeling I was not going to enjoy it, but I gave it a shot anyway. Boy oh boy was I wrong and had a blast throughout the entire journey.\nI honestly can't find anything to complain about. The gunplay is fantastic, the story, characters, performance capture and music are all flawless and go together like peanut butter and jam. The graphics are wonderful to look and the world really feels like it's the 1930s. Simply a wonderful experience from the beginning to the end. An excellent remake with stunning visuals.\n\nFor the achievements - it's quite easy getting 100%.\nAbsolutely recommend, without a doubt.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "234453154",
+                  "hours_at_review": 30.0,
+                  "minutes_at_review": 1800,
+                  "voted_up": true,
+                  "date": "2026-09-04",
+                  "review_text": "Mafia: Definitive Edition is one of those games that surprised me with how much I enjoyed it. The story is easily the best part, with Tommy Angelo’s journey from a regular taxi driver to a made man feeling cinematic and engaging. The 1930s setting is beautifully done, and the city of Lost Heaven feels like a character itself. The missions are mostly straightforward, but the story keeps things interesting with plenty of memorable moments. The race in a chapter is the only frustrating part. Overall, it’s a great story-driven game with an excellent atmosphere and characters, and definitely worth playing if you enjoy crime stories like this.",
+                  "truncated": false
                 }
               ]
             }
           ]
         },
         {
-          "theme": "content",
+          "theme": "difficulty",
           "claims": [
             {
-              "claim_id": "mid-c2e8b9",
-              "claim": "Reviewers describe the open world outside of the main story missions as empty, with little to do besides collecting items and free-roaming.",
+              "claim_id": "mid-aea737",
+              "claim": "Reviewers note that the car race mission on Classic difficulty is extremely difficult and frustrating.",
               "citation_verdict": "positive",
               "citation_split": {
-                "positive": 3,
+                "positive": 2,
                 "negative": 1
               },
               "citations": [
                 {
-                  "recommendationid": "232179506",
-                  "hours_at_review": 26.0,
+                  "recommendationid": "243550105",
+                  "hours_at_review": 27.0,
+                  "minutes_at_review": 1618,
                   "voted_up": true,
-                  "date": "2026-08-06",
-                  "review_text": "one of the best story experiences in gaming and fun to play through every single time \n\nwhich makes it more of a shame that hangar 13 didnt make any use of the beautiful open world city except for a watered down free roam with collectibles and a taxi minigame \nstrong 7/10",
-                  "truncated": false,
-                  "minutes_at_review": 1559
+                  "date": "2026-12-11",
+                  "review_text": "Mafia: Definitive Edition is a faithful remake of the original, with noteworthy improvements. The most obvious are the gameplay, graphics, and changes to certain characters. However, I’d like to draw your attention to the graphics first, because I normally don’t really care about them unless they are somewhat exceptional, and this remake manages to present its graphics in a beautiful way. I can’t really put my finger on it, but the colors look lively as if I’m staring at them through an OLED screen.\r\n\r\nIts graphics are not the only good thing about this remake, of course; the gameplay is also very fluid as expected. I mean, you can’t really go wrong with this; you’re remaking a 2002 game, but it’s still worth mentioning since there is some magic there, too. Neither the shooting nor the walking around feels clunky, and the driving is smooth as butter, too! Furthermore, the infamous racing mission is a lot easier thanks to gameplay improvements, but it still tests your patience on Classic difficulty! \r\n\r\nThe story is mostly the same, with small changes to the characters, missions, and some cutscenes, but I don’t want you to take this the wrong way; they are all positive changes that add a lot to the experience. Paulie used to be bland and super serious in the original game, but they gave him a different personality in the remake, making him more quirky and playful. Sam mostly stays the same, and Tommy feels intimidating. The only negative change about the characters could be Don Morello since he’s too calm in this reimagining.\r\n\r\nSo, what about Free Ride and Free Ride Extreme? Well, there are motorbikes, so there’s that, and Free Ride Extreme has been integrated with the regular Free Ride mode that can be activated through a note that can be found in the back of Salieri’s Bar. They are a series of difficult and weird missions that are taken from the phone booths around the map, and their rewards are not just vehicles, but guns and outfits, too. \r\n\r\nOther than those hi…",
+                  "truncated": true
                 },
                 {
-                  "recommendationid": "231117885",
-                  "hours_at_review": 23.4,
+                  "recommendationid": "240650973",
+                  "hours_at_review": 21.2,
+                  "minutes_at_review": 1270,
                   "voted_up": false,
-                  "date": "2026-07-23",
-                  "review_text": "Status: 100% Achievements / Platinum\n\nVerdict: Average (Buy on sale only)\n\nPros\nLost Heaven and the car models look stunning. Smooth performance overall (aside from occasional slow texture rendering). Fantastic return of original voice actors (Tommy, Paulie). Reworked missions feel fresh and modern.\n\nCons\nStory & dialogue alterations, worse than the 2002 original. Removing Tommy's framing narration in cutscenes takes away a lot of charm. Frank looks wrong; Salieri looks too young and uninteresting. Freeride mode beautiful world with nothing to do except a few annoying races. Awful collectible design, 195 collectibles is tedious bloat. Worse yet, several are locked inside story-mode interiors and can't be picked up in Free Ride. Motorcycle handling feels atrocious.\n \nNot worth full price. The core story holds up, but narrative downgrades, an empty open world, and obnoxious collectible design hold it back. Grab it on a steep discount or in a bundle.",
-                  "truncated": false,
-                  "minutes_at_review": 1404
+                  "date": "2026-11-20",
+                  "review_text": "i hate this game so much i spent f***ing 3 hours on the racing track its not a f***ing racing game let me f***ing bust some head open, why am i racing and driving a car for the whole game\n\nstory was good tho",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "226213912",
-                  "hours_at_review": 21.1,
+                  "recommendationid": "237420829",
+                  "hours_at_review": 23.1,
+                  "minutes_at_review": 1384,
                   "voted_up": true,
-                  "date": "2026-05-23",
-                  "review_text": "Hangar 13 did a very good job with the remake of this game although the story and graphics were very good i only hated the hardest difficulty of this game. i like a little challenge but it was very hard in my opinion also lets not forget the race in chapter 5 named \" fair play \". \r\n\r\ncharacters in the game were a bit mehhh but you can tell that they focused more on the graphics and all but they game is dead outside of the story. the only lively NPC's in the game are the cops that drive around.",
-                  "truncated": false,
-                  "minutes_at_review": 1263
-                },
-                {
-                  "recommendationid": "227885506",
-                  "hours_at_review": 34.9,
-                  "voted_up": true,
-                  "date": "2026-06-13",
-                  "review_text": "Great game overall. 10/10\n\nI enjoyed the story, graphics, driving mechanics, and atmosphere.\n\nIf you enjoy the mobster genre then this game is absolutely perfect for it. The characters are likeable and the plot is interesting and unique throughout. Almost all the missions are unique and bring something special to the table rather than being repetitive. Its important to note that the game is primarily driven through its story and the free play mode is more of an afterthought which can be seen with the side quests or various small activities in the city. So imagine GTA if it focused more on the story rather than the open world.\n\nFor me, the best seller was the story. A movie in video game form. The dialogue and acting is fantastic and if you love a story game with some combat and driving, then this is a great game to pick up.\n\nThere were moments in the game when the map was raining and dark and you were in a 1930s car, driving around the town with the radio on and it just hit a spot for me.",
-                  "truncated": false,
-                  "minutes_at_review": 2092
+                  "date": "2026-10-11",
+                  "review_text": "[h2]100% Achievement Review[/h2]\r\n\r\n[h3]Summary[/h3]\r\nDriving, shooting, and more driving. For a game that is 90% driving, the cars are cancer, but the little bits of shooting somewhat redeem it.\r\n\r\n[h3]Gameplay[/h3]\r\n[b]Loop[/b] - You drive to places, drive away from places, evasively drive, and occasionally shoot enemies. The only other thing to do is a headache of a scavenger hunt for a series of collectibles. That part is genuinely the worst aspect of this game.\r\n\r\n[h3]Story[/h3]\r\nThe story is surprisingly good as a noir-ish drama, although can be completed in roughly 6-10 hours and so is pretty short.\r\n\r\n[h3]User Experience[/h3]\r\n[b]Graphics[/b] - Solid 7/10, modern but not overdone.\r\n[b]Performance[/b] - No hiccups other than loading screens which get a bit tedious.\r\n[b]Audio[/b] - There is a minor bug when alt-tabbing out for long enough (or not focus-ing the screen) where car sounds disappear, that aside the audio's fine.\r\n\r\n[h3]Improvements[/h3]\r\n- Fix the armored car chase scene difficulty to be more doable on 'classic'\r\n- Fix the race difficulty on 'classic' to actually be possible with the garbage tin can you're given to drive\r\n- Every difficulty applied to the player should be applied to NPCs in 'classic' too, e.g. dead in a few shots, cars bottom out or swerve instead of unfair occurrences like npc cars magically snapping back into line when you ram them on the race track (very unfair)\r\n- Minor bug/physics engine fixes\r\n\r\n[h3]Verdict[/h3]\r\n[b]Game difficulty[/b] - Surprisingly hard at times, particularly sections of 'Classic' difficulty where you have to use garbage cars to traverse\r\n[b]Achievements difficulty[/b] - Very annoying with a guide, near impossible without a guide. I hate the scavenger hunts of tedium\r\n[b]Price per hour[/b] - $12 (for the whole trilogy) : 23 hours. Fantastic deal if on sale.\r\n\r\n[b]Decision[/b] - Get it if on sale, it's more than worth it!",
+                  "truncated": false
                 }
               ]
             }
           ]
         }
       ],
+      "single_points": [
+        {
+          "point_id": "one-3f69fbc0",
+          "text": "One reviewer says the heavy, weighted vehicle physics make driving vintage cars feel authentic, and the cover-shooting mechanics feel punchy and rewarding, though the infamous racecar mission will test your patience if you crank up the difficulty.",
+          "theme": "difficulty",
+          "citation": {
+            "recommendationid": "234164172",
+            "hours_at_review": 25.4,
+            "minutes_at_review": 1522,
+            "voted_up": true,
+            "date": "2026-08-31",
+            "review_text": "8.5/10. It takes around 10–12 hours to finish, making it a perfectly paced, no-bloat crime drama that is well worth grabbing on sale. Lost Heaven looks breathtaking at night in the rain, with fantastic lighting, period-accurate vehicles, and impressive character performance capture. Tommy Angelo’s arc from an everyday cab driver to a hardened mobster is gripping, backed by top-tier voice acting and tight pacing. The heavy, weighted vehicle physics make driving vintage cars feel authentic, and the cover-shooting mechanics feel punchy and rewarding. The cover system can occasionally feel sticky, and the infamous racecar mission will test your patience if you crank up the difficulty.",
+            "truncated": false
+          }
+        }
+      ],
       "sourcing": {
         "level": "baseline",
         "triggers": [],
-        "cited_reviews": 9,
-        "cited_recommend": 8,
-        "divergence_p": 0.427,
+        "cited_reviews": 15,
+        "cited_recommend": 14,
+        "divergence_p": 0.629,
         "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
       }
     },
@@ -749,18 +534,19 @@
       "bucket": "veteran",
       "label": "100h+",
       "hours_range": "over 100 hours",
-      "pool_n": 7,
+      "pool_n": 8,
       "pct_positive": 100.0,
       "muted": true,
       "n_note": "n=5 - too few reviews to call",
       "summary": null,
       "themes": [],
+      "single_points": [],
       "sourcing": null
     }
   ],
   "footer": {
     "pool_n": 1200,
-    "steam_total_reviews": 35915,
+    "steam_total_reviews": 37110,
     "cohort_count": 3,
     "basis": "pre-quota pool swept at ingestion (a sample of Steam, not a census)"
   }

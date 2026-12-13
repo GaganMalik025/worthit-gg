@@ -1,7 +1,8 @@
 {
   "appid": "1790600",
   "game_name": "DRAGON BALL: Sparking! ZERO",
-  "generated_at": "2026-08-18T11:28:22Z",
+  "generated_at": "2026-12-13T16:45:46Z",
+  "claims_verified": true,
   "art": {
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1790600/header.jpg?t=1785726916",
     "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1790600/capsule_231x87.jpg?t=1785726916",
@@ -12,67 +13,117 @@
     "synthesis": "gemini-3.5-flash-lite"
   },
   "cost": {
-    "model_calls": 7,
+    "model_calls": 11,
     "basis": "gemini requests charged to this appid on this quota day, on the machine that generated it. equals this run's cost on a fresh CI runner; a same-day regeneration on a dev machine accumulates. pipeline diagnostic - never rendered."
   },
   "verdict": {
     "word": "Skip",
-    "tagline": "Flashy arena battles marred by technical issues and pricing controversies.",
+    "tagline": "Fast-paced clashes marred by brutal AI and mounting extra costs.",
     "for_you_if": [
-      "you only care about offline singleplayer combat",
-      "you love classic arena fighter rosters"
+      "you love classic arena brawls despite the flaws",
+      "you only plan to play on handheld hardware",
+      "you can master punishing inputs"
     ],
     "not_for_you_if": [
-      "you expect crossplay functionality with friends",
-      "you want balanced online competitive matching",
-      "you need stable framerates during intense matches",
-      "you object to edition delisting practices"
+      "you expect all characters in the base purchase",
+      "you need stable online matchmaking",
+      "you want deep single-player longevity"
     ]
   },
   "split_bar": [
     {
       "bucket": "refund_window",
       "label": "<2h refund window",
-      "pool_n": 37,
-      "pct_positive": 37.8,
+      "pool_n": 40,
+      "pct_positive": 32.5,
       "muted": false
     },
     {
       "bucket": "early",
       "label": "2-20h",
-      "pool_n": 378,
-      "pct_positive": 62.2,
+      "pool_n": 390,
+      "pct_positive": 61.8,
       "muted": false
     },
     {
       "bucket": "mid",
       "label": "20-100h",
-      "pool_n": 610,
-      "pct_positive": 40.5,
+      "pool_n": 604,
+      "pct_positive": 39.4,
       "muted": false
     },
     {
       "bucket": "veteran",
       "label": "100h+",
-      "pool_n": 178,
-      "pct_positive": 41.6,
+      "pool_n": 166,
+      "pct_positive": 47.0,
       "muted": false
     }
   ],
   "distortion_flags": [
     {
+      "flag_id": "cohort_divergence",
+      "type": "segmentation",
+      "direction": null,
+      "shape": "rise_then_fall",
+      "sentence": "Initial enthusiasm gives way to sharp frustration as players progress deeper into the game.",
+      "evidence": {
+        "sequence": [
+          {
+            "cohort": "refund_window",
+            "label": "under 2 hours",
+            "pct_positive": 32.5,
+            "pool_n": 40
+          },
+          {
+            "cohort": "early",
+            "label": "2-20 hours",
+            "pct_positive": 61.8,
+            "pool_n": 390
+          },
+          {
+            "cohort": "mid",
+            "label": "20-100 hours",
+            "pct_positive": 39.4,
+            "pool_n": 604
+          },
+          {
+            "cohort": "veteran",
+            "label": "over 100 hours",
+            "pct_positive": 47.0,
+            "pool_n": 166
+          }
+        ],
+        "shape": "rise_then_fall",
+        "low_cohort": "refund_window",
+        "low_cohort_label": "under 2 hours",
+        "low_pct_positive": 32.5,
+        "low_pool_n": 40,
+        "high_cohort": "early",
+        "high_cohort_label": "2-20 hours",
+        "high_pct_positive": 61.8,
+        "high_pool_n": 390,
+        "gap_pts": 29.3,
+        "peak_cohort": "early",
+        "peak_pct_positive": 61.8,
+        "post_peak_low_cohort": "mid",
+        "post_peak_low_pct_positive": 39.4,
+        "drop_after_peak_pts": 22.4
+      }
+    },
+    {
       "flag_id": "recency_shift",
       "type": "recency",
       "direction": "declined",
       "shape": null,
-      "sentence": "Recent reviews reflect a significant drop in sentiment compared to lifetime averages.",
+      "sentence": "Recent reviews skew significantly lower than historical averages.",
       "evidence": {
-        "recent_pool_pct_positive": 47.4,
-        "recent_pool_n": 1203,
+        "recent_pool_pct_positive": 47.5,
+        "recent_pool_n": 1200,
         "recent_window_days": 365,
-        "steam_lifetime_pct_positive": 85.0,
-        "steam_total_reviews": 37028,
-        "delta_pts": -37.6
+        "steam_lifetime_pct_positive": 84.5,
+        "steam_total_reviews": 37482,
+        "delta_pts": -37.0
       }
     }
   ],
@@ -81,18 +132,81 @@
       "bucket": "refund_window",
       "label": "<2h refund window",
       "hours_range": "under 2 hours",
-      "pool_n": 37,
-      "pct_positive": 37.8,
+      "pool_n": 40,
+      "pct_positive": 32.5,
       "muted": false,
       "n_note": null,
-      "summary": "Players run into strict timers during character selection.",
+      "summary": "Players face a sparse tutorial and harsh computer opponents alongside missing characters, though handheld performance holds up.",
       "themes": [
         {
           "theme": "difficulty",
           "claims": [
             {
-              "claim_id": "ref-390439",
-              "claim": "The character select screen has a strict 60-second time limit that cannot be raised in private games.",
+              "claim_id": "ref-430771",
+              "claim": "Reviewers report that the tutorial is basic and leaves players without knowledge of how to perform mechanics like beam struggles.",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 0,
+                "negative": 2
+              },
+              "citations": [
+                {
+                  "recommendationid": "243608521",
+                  "hours_at_review": 1.3,
+                  "minutes_at_review": 77,
+                  "voted_up": false,
+                  "date": "2026-12-12",
+                  "review_text": "god awful story mode just stronger and stronger dude when the game gives you such a shitty basic tutorial with me not having a clue how to do beam struggles just buy dragon ball kararot instead",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "235992689",
+                  "hours_at_review": 1.3,
+                  "minutes_at_review": 76,
+                  "voted_up": false,
+                  "date": "2026-09-24",
+                  "review_text": "I did not appreciate the combat scaling in story mode going from push over to unfathomably hard in the forth mission. I want Vegeta to be a difficult enemy as well, but I also want to feel as though I understand the game outside of the short tutorial. I understand there are more tutorials, but I figured I could learn and grow through story mode similarly to older DB titles. A bit disappointed, but will revisit it later.",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "ref-b601ad",
+              "claim": "Reviewers describe the AI as overly difficult, featuring frame-perfect inputs that require cheese tactics to defeat.",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 0,
+                "negative": 2
+              },
+              "citations": [
+                {
+                  "recommendationid": "240152389",
+                  "hours_at_review": 1.9,
+                  "minutes_at_review": 114,
+                  "voted_up": false,
+                  "date": "2026-11-14",
+                  "review_text": "If you love the BT series, don't play this garbage. its nothing like bt3 at all and the AI can only be beaten by cheese. Bt3 had the decency to have long difficult fights have multiple characters and sequences that allowed you to heal or tag out, this game doesn't. The last straw was ginyu force vs goku. 5 full hp fighters 4 health bars each and you only get 4 life bars yourself. to play this game how its intended you cannot win this fight because the ai is programmed to be perfect down to frame perfect. All guides online show cheesing methods as the only means of winning. If you have to abuse bs like that to win at your game, you made a terrible game.\nAn absolute disgrace to the series, this is not BT4.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "236167709",
+                  "hours_at_review": 1.1,
+                  "minutes_at_review": 63,
+                  "voted_up": false,
+                  "date": "2026-09-25",
+                  "review_text": "dont even bother if your planing on playing it solo the ai is somehow even more bullshit and frameperfect than budokai 3",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "theme": "monetization",
+          "claims": [
+            {
+              "claim_id": "ref-f84707",
+              "claim": "Reviewers state that characters who should have been available in the base release are sold separately as DLC.",
               "citation_verdict": "mixed",
               "citation_split": {
                 "positive": 1,
@@ -100,413 +214,71 @@
               },
               "citations": [
                 {
-                  "recommendationid": "228475161",
-                  "hours_at_review": 1.1,
-                  "voted_up": false,
-                  "date": "2026-06-21",
-                  "review_text": "This is a review for the person who does not care about Solo Play.\n\nComplete lack of any co-op vs NPC content\n\nThe PVP Netcode is terrible, no Rollback. This makes the any real attempts at getting out of combos in online games next to impossible due to how strict the timings are.\n\nif there is an easier way, the tutorial needs to teach you this. I had to google how to transform for instance because in the forced tutorial at the beginning of the game that has no story relevence, they dont teach you how to go super saiyan. If youre going to force a tutorial, at LEAST teach people how to do one of the most iconic things in the series.\n\nTheres a hard 60 second limit on character select, which when you can select 5 characters, theres like 100 and theres a 5 second animation that plays apon selection, you are really stretched for time, and you cannot raise it in even in private games.\n\nIt took so long for the base game to go on sale and not just the deluxe edition and I am sorely dissapointed, I just wanted to beat up my buddies online in private games but its not even good for that.\n\nTLDR: \nTutorial BAD \nNetcode BAD \nLobby System BAD \nNO CO-OP CONTENT \nGameplay pretty good, though.",
-                  "truncated": false,
-                  "minutes_at_review": 68
-                },
-                {
-                  "recommendationid": "227249382",
-                  "hours_at_review": 1.2,
+                  "recommendationid": "237490862",
+                  "hours_at_review": 1.6,
+                  "minutes_at_review": 94,
                   "voted_up": true,
-                  "date": "2026-06-05",
-                  "review_text": "if you played budokai tenkaichi 2 on the ps2 back then, this feels exactly like it. Although the story feels a bit meh and really quick, the gameplay is pretty much what you had back then with a bit more characters. A lot of buttom mashing, really quick fights and a bunch of action.\n\nUnfortunately FPS are capped at 60, but other than that, no issues at all.",
-                  "truncated": false,
-                  "minutes_at_review": 70
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "sourcing": {
-        "level": "escalated",
-        "triggers": [
-          "thin"
-        ],
-        "cited_reviews": 2,
-        "cited_recommend": 1,
-        "divergence_p": 0.857,
-        "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
-      }
-    },
-    {
-      "bucket": "early",
-      "label": "2-20h",
-      "hours_range": "2-20 hours",
-      "pool_n": 378,
-      "pct_positive": 62.2,
-      "muted": false,
-      "n_note": null,
-      "summary": "Early players encounter difficult opponents, missing crossplay, and edition disputes.",
-      "themes": [
-        {
-          "theme": "monetization",
-          "claims": [
-            {
-              "claim_id": "ear-b75ef2",
-              "claim": "Reviewers report that the ultimate edition of the game was delisted and replaced with a new edition that includes the latest DLC, leaving earlier ultimate edition purchasers without the new content unless they pay an additional fee.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 2,
-                "negative": 15
-              },
-              "citations": [
-                {
-                  "recommendationid": "233022632",
-                  "hours_at_review": 4.3,
-                  "voted_up": true,
-                  "date": "2026-08-17",
-                  "review_text": "So I bought the Ultimate Edition because I wanted all the DLC for this game and yet I don't the newest DLC because the name got changed to something  different? Pure Shady tactics by Bandai, the gaming industry is at an all time low and to think you call yourselves a company... you should be ashamed for your greed Bandai you've clearly lost the plot will never buy a full priced game ever again",
-                  "truncated": false,
-                  "minutes_at_review": 259
+                  "date": "2026-10-11",
+                  "review_text": "The game is very good , one of my favorites; however , The company's greed for money made it have a lot of negativeties like that we should buy for character that should been already in the game since it's release ( as SSJ Bardock or the Kaioshin ) , and giving a lot of stuff in one thing ( the neo dlc ) made us can't get what we really want , we can't just spend 30 $ on something we won't fully use it , and forcing us to buy music pack with 10$ or more so we can hear one or two osts from the anime we could actually hear them using another apps\nI hope gets better, and the company stop seeing it as a money machine everytime we need money we add a hard payed good content , and please, PLEASE , separate the Neo dlc so we can buy the stages , the new game mode , or some characters separately\nStill one my favorites and I recommend it , but it has alot of disadvantages",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "232882980",
-                  "hours_at_review": 19.8,
+                  "recommendationid": "235337852",
+                  "hours_at_review": 0.4,
+                  "minutes_at_review": 25,
                   "voted_up": false,
-                  "date": "2026-08-15",
-                  "review_text": "waste of actual money for spending $100 for the ultimate edition, JUST TO SPEND MORE MONEY ON AN EXPANSION.",
-                  "truncated": false,
-                  "minutes_at_review": 1186
-                },
-                {
-                  "recommendationid": "232617924",
-                  "hours_at_review": 11.4,
-                  "voted_up": false,
-                  "date": "2026-08-11",
-                  "review_text": "lmao i payed 200$ for me and my friend to get ultimate yk with EVERY DLC AND FUTURE DLC UNLOCKED. just to find out a year later they delist it and put up \"legendary edition\" and we do not get the new dlc that SHOULD have came with it.  bandai STILL loves scamming in 2026 what a time. (idrc that i do not get it but i js gotta let the people know) \n\n\n\n\n\n\n\n\nthis is why naruto is better",
-                  "truncated": false,
-                  "minutes_at_review": 685
-                },
-                {
-                  "recommendationid": "232617874",
-                  "hours_at_review": 17.5,
-                  "voted_up": false,
-                  "date": "2026-08-11",
-                  "review_text": "-rep payed $120 for the Ultimate version of the game and I comeback and they have the \"ultimate\" pack changed to legendary edition now and I don't own the limit break neo dlc because they rebranded their \"ultimate\" edition. The ultimate edition I bought told me I would own all the current and future dlcs so thats why I bought it, but now they want me to pay for the new dlc... thats some bull.. the game is fun tho",
-                  "truncated": false,
-                  "minutes_at_review": 1048
-                },
-                {
-                  "recommendationid": "232482179",
-                  "hours_at_review": 12.4,
-                  "voted_up": false,
-                  "date": "2026-08-10",
-                  "review_text": "Removing Ultimate edition and forgetting the people who bought it so you can sell an overpriced DLC bundle? With content that should've already been in the base game?\n\nOf course! Who else but Bandai?",
-                  "truncated": false,
-                  "minutes_at_review": 746
-                },
-                {
-                  "recommendationid": "232219628",
-                  "hours_at_review": 4.4,
-                  "voted_up": false,
-                  "date": "2026-08-06",
-                  "review_text": "Paid for the Ultimate edition only for them to later delist it and stop providing the new DLC releases which were marketed to be included with the ultimate edition, the entire reason I purchased that version. \n\nCompanies need to learn that changing the terms of the sale after the sale only damages their brand reputation and decreases the likelihood of future support.",
-                  "truncated": false,
-                  "minutes_at_review": 262
-                },
-                {
-                  "recommendationid": "232098626",
-                  "hours_at_review": 19.9,
-                  "voted_up": false,
-                  "date": "2026-08-05",
-                  "review_text": "There's no way I payed 120usd for the ultimate edition and I get a 35 dollar paywall for the single player content that was free in every other modern DBZ game since ps2 and was the only reason I wanted this because the multiplayer wasn't what I was interested in. Don't do this to yourself.",
-                  "truncated": false,
-                  "minutes_at_review": 1191
-                },
-                {
-                  "recommendationid": "232053732",
-                  "hours_at_review": 8.5,
-                  "voted_up": true,
-                  "date": "2026-08-04",
-                  "review_text": "genuinely fun game but its a bit unfair that i bought the ultimate edition and don't get the neo DLC. the phrasing of that edition implied anyone that bought to would get the DLC once it arrived.\n\nat least a discount would've been appreciated to anyone that purchased that version.",
-                  "truncated": false,
-                  "minutes_at_review": 510
-                },
-                {
-                  "recommendationid": "231865571",
-                  "hours_at_review": 9.7,
-                  "voted_up": false,
-                  "date": "2026-08-02",
-                  "review_text": "While the game itself is cool and fun, it's really a slap in the face\nof existing costumers to delist the ultimate edition and switch it out with a legendary edition which costs less and has the new DLC included. So ... then why not give it to people who already paid more for free too?",
-                  "truncated": false,
-                  "minutes_at_review": 582
-                },
-                {
-                  "recommendationid": "231840680",
-                  "hours_at_review": 19.1,
-                  "voted_up": false,
-                  "date": "2026-08-01",
-                  "review_text": "\"Ultimate\" Edition has been delisted and replaced with an equivalent priced edition except it comes with the DLC I didn't get when I paid for it. Seriously not ok with this.",
-                  "truncated": false,
-                  "minutes_at_review": 1143
-                },
-                {
-                  "recommendationid": "231823185",
-                  "hours_at_review": 7.9,
-                  "voted_up": false,
-                  "date": "2026-08-01",
-                  "review_text": "They change the DRAGON BALL: Sparking! ZERO Ultimate Edition to DRAGON BALL: Sparking! ZERO Legendary Edition. Both had the same price but the new one (legendary) have all the content and the old one that people bought (Ultimate) at the same price don't get the new Neo DLC. Bandai sucks!! DO NOT PURCHASE THE GAME!!!",
-                  "truncated": false,
-                  "minutes_at_review": 472
-                },
-                {
-                  "recommendationid": "231820863",
-                  "hours_at_review": 11.9,
-                  "voted_up": false,
-                  "date": "2026-08-01",
-                  "review_text": "New DLC should have been free for people who already spent $100+ on a half baked game. Don't buy this game, don't support this greedy company.",
-                  "truncated": false,
-                  "minutes_at_review": 715
-                },
-                {
-                  "recommendationid": "231773203",
-                  "hours_at_review": 4.2,
-                  "voted_up": false,
-                  "date": "2026-07-31",
-                  "review_text": "I did like the game. Did.\n\nBandai Namco deserves a good old-fashioned boycott for this. They removed the Ultimate Edition from the store, renamed it the Legendary Edition, bundled in the new Limit Breaking Neo DLC, and then increased the price by another $10 compared to what the old Ultimate Edition cost.\n\nAnd, lo and behold, if you already owned the previous Ultimate Edition? There's no discounted upgrade. Instead, you get the privilege of paying an additional $35 just to get the DLC that's now included in what is essentially the same edition under a different name.\n\nThis is absolutely unbelievable. Steam reviews went from Mostly Positive (86%) to Mixed (51%) over this move. Way to damage the franchise, guys.",
-                  "truncated": false,
-                  "minutes_at_review": 255
-                },
-                {
-                  "recommendationid": "231771370",
-                  "hours_at_review": 8.5,
-                  "voted_up": false,
-                  "date": "2026-07-31",
-                  "review_text": "Charge me 110 euro just to remove that version then charge 120 for legendary ver and no discount for the dlc and expect me to pay 35 euro for content that should have been in the game for a total for 145 euro for a game, thats mental for 145 euro id expect chi-chi to come out of the screen and make me dinner for that price then tuck me into bed but instead its just bleeding my wallet dry because I happen to want to play as ssj bardock that should have been in the base game",
-                  "truncated": false,
-                  "minutes_at_review": 512
-                },
-                {
-                  "recommendationid": "231769774",
-                  "hours_at_review": 14.2,
-                  "voted_up": false,
-                  "date": "2026-07-31",
-                  "review_text": "Nah I paid for $120+ expecting to have neo with my game when neo dropped, ts is terrible ethics and can’t get behind that. Just gone see what they doing in the Pacific Ocean about ts",
-                  "truncated": false,
-                  "minutes_at_review": 850
-                },
-                {
-                  "recommendationid": "231768051",
-                  "hours_at_review": 11.9,
-                  "voted_up": false,
-                  "date": "2026-07-31",
-                  "review_text": "Genuinely crazy to have unlisted a purchased ultimate edition only to release a \"legendary edition\" for 10 dollars more that includes the DLC. The Season Pass not including the actual dlc and just being throw away additions to the game is certainly a choice.\n\nDon't recommend this game with this level of anti-consumer practices.",
-                  "truncated": false,
-                  "minutes_at_review": 717
-                },
-                {
-                  "recommendationid": "231755724",
-                  "hours_at_review": 9.4,
-                  "voted_up": false,
-                  "date": "2026-07-31",
-                  "review_text": "What the hell were they thinking. You're actively being punished for buying the ultimate edition.\r\n\r\nEveryone who bought the ultimate edition was supposed to get future DLC completely free. They now have removed the ultimate edition and replaced it with a legendary edition. Same price, same everything except people who bought the ultimate edition did not receive the new DLC for free. They are actively robbing people of their money.\r\n\r\nJust don't buy any new DLC's or anything similar. Bandai needs to learn to keep promises.",
-                  "truncated": false,
-                  "minutes_at_review": 562
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "theme": "difficulty",
-          "claims": [
-            {
-              "claim_id": "ear-878b60",
-              "claim": "Reviewers describe the CPU opponent as relying on heavy input reading, making matches difficult or frustrating for casual players.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 5
-              },
-              "citations": [
-                {
-                  "recommendationid": "232984918",
-                  "hours_at_review": 14.1,
-                  "voted_up": false,
-                  "date": "2026-08-16",
-                  "review_text": "The AI input reading is crazy and as a casual fan this isnt it. Its like they planned for this to release in arcades, and in classic 90s fashion they made sur the cpu would just input read and perfectly counter every attack after certain strings in order to get you to play more and drop more money which is crazy because there it literally a full priced game. There are ways to \"game\" the system, but it makes fights extremely boring. Most people will say skill issue but they have already announced on making a patch specifically to address the AI input reading. Read the forums and read the reddit. The AI is out of hand and shouldve been addressed soon after the launch of the dlc.",
-                  "truncated": false,
-                  "minutes_at_review": 843
-                },
-                {
-                  "recommendationid": "232268442",
-                  "hours_at_review": 3.6,
-                  "voted_up": false,
-                  "date": "2026-08-07",
-                  "review_text": "Blocking dodging and counters make no sense and the ai throws you into endless combos",
-                  "truncated": false,
-                  "minutes_at_review": 214
-                },
-                {
-                  "recommendationid": "232230446",
-                  "hours_at_review": 12.4,
-                  "voted_up": false,
-                  "date": "2026-08-06",
-                  "review_text": "If you're looking for a decent single player experience, avoid this at all costs. The CPU/AI makes this fundamentally unplayable. This is evidently made for and by masochists.",
-                  "truncated": false,
-                  "minutes_at_review": 746
-                },
-                {
-                  "recommendationid": "232188374",
-                  "hours_at_review": 10.2,
-                  "voted_up": false,
-                  "date": "2026-08-06",
-                  "review_text": "As someone that's new to Dragonball games this was an awful experience.\n\nI tried to pick up and play, went in blind, spent an hour in the trainer learning combos, some are easy to remember but it's borderline impossible in action. The CPU does input reads, counters, and block on everything I try to do. I have spent about 10 hours going through some episodes and it's just stressful and frustrating.\n\nIt sucks because I love the art style and cinematic feel of the fights but the difficulty is a complete turn off. If I wanted sweat and swamp ass gameplay I would be on FighterZ.",
-                  "truncated": false,
-                  "minutes_at_review": 609
-                },
-                {
-                  "recommendationid": "231973525",
-                  "hours_at_review": 4.4,
-                  "voted_up": false,
-                  "date": "2026-08-03",
-                  "review_text": "i was really excited for the game for awhile, but was to busy to play it on release, i recently bought it after hearing everyone say the new dlc saved the game, when i finally had the time to play all i got was button reading Ai ♥♥♥♥♥♥♥♥ and it killed my enthusiasm to actually learn the game, and by the time i actually felt like refunding the game of course, it was pass the time that i could, so i wasted nearly 100$ for this, which im probably never going to pick it up again",
-                  "truncated": false,
-                  "minutes_at_review": 264
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "theme": "content",
-          "claims": [
-            {
-              "claim_id": "ear-37479b",
-              "claim": "Reviewers mention that the game lacks crossplay support on release.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 1,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "232140455",
-                  "hours_at_review": 9.7,
-                  "voted_up": false,
-                  "date": "2026-08-05",
-                  "review_text": "No crossplay in a modern fighting game, dlc that costs as much as a game and spammy game, i heavily regret this purchase on release and apologize to my friends for buying this game with me",
-                  "truncated": false,
-                  "minutes_at_review": 581
-                },
-                {
-                  "recommendationid": "232138367",
-                  "hours_at_review": 4.2,
-                  "voted_up": true,
-                  "date": "2026-08-05",
-                  "review_text": "i like the game but no cross play on release killed it also the pre order version was really overpriced",
-                  "truncated": false,
-                  "minutes_at_review": 255
-                },
-                {
-                  "recommendationid": "231960165",
-                  "hours_at_review": 7.3,
-                  "voted_up": false,
-                  "date": "2026-08-03",
-                  "review_text": "\"Lets make a DBZ Budokai Successor without crossplay in 2024\" No Crossplay means DOA on pc for multiplayer. This game was meant with online fighting in mind and to not have crossplay enabled at the start killed this game's population from the jump because the majority of the playerbase are on consoles. Huge mistake and such a disappointment because the combat is engaging and there is a decent skill ceiling. It's probably the closest we've ever been to capturing the look and feel of the manga and anime.",
-                  "truncated": false,
-                  "minutes_at_review": 437
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "sourcing": {
-        "level": "escalated",
-        "triggers": [
-          "divergent"
-        ],
-        "cited_reviews": 25,
-        "cited_recommend": 3,
-        "divergence_p": 3.04e-07,
-        "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
-      }
-    },
-    {
-      "bucket": "mid",
-      "label": "20-100h",
-      "hours_range": "20-100 hours",
-      "pool_n": 610,
-      "pct_positive": 40.5,
-      "muted": false,
-      "n_note": null,
-      "summary": "Mid-tier players report performance degradation after updates alongside missing crossplay and store issues.",
-      "themes": [
-        {
-          "theme": "performance",
-          "claims": [
-            {
-              "claim_id": "mid-637621",
-              "claim": "Reviewers describe performance drops and increased lag following recent updates and DLC releases, requiring lowered graphical settings.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "232869392",
-                  "hours_at_review": 32.2,
-                  "voted_up": false,
-                  "date": "2026-08-15",
-                  "review_text": "I would love to recommend this game but at current state I can't.\n\nThe What-ifs in the story which was advertised feature is locked behind \"normal\" mode which is hard mode because AI stronger than you. The game also doesn't tell you conditions for what ifs but usually is beat X under X amount of minutes so if you are casual player don't expect to get many of those unless you find a guide how to cheese them.\n\nAfter last patch 10th August 2026 the game is just not fun. Performance wise it runs worse than ever before. I needed to lower settings on my machine because the game was a lot more laggy than before.\n\nAI is completely broken. Even on easy mode it's just countering you constantly and fights I could win before became frustrating.\n\nThe game has great promise with all these scenarios, arenas and characters but the execution is just trash. It's hyper focused on making the game hard but forgeting to make it fun.\n\nI cannot recommend this game at all not until AI is fixed and performance gets better",
-                  "truncated": false,
-                  "minutes_at_review": 1935
-                },
-                {
-                  "recommendationid": "232005867",
-                  "hours_at_review": 42.6,
-                  "voted_up": false,
-                  "date": "2026-08-03",
-                  "review_text": "I really didn't want to leave a negative review, because I love the Tenkaichi games and I think this is a good follow up, but with the new DLC coming out the performance for the game has went from decent to downright awful.\nThe game ran perfectly fine before I installed the DLC, but now, even with all of the settings turned down, the game runs terribly and it's become quite apparent that the DLC hasn't been optimised at all. This went from a game I enjoyed to one that I can't even play properly because the DLC is now hardwired into my copy.\nPlease, for love of everything that is good in this world, fix this issue.",
-                  "truncated": false,
-                  "minutes_at_review": 2555
+                  "date": "2026-09-15",
+                  "review_text": "i wanted to love this game, bought the super mega ultra deluxe pre order version for the ps5. played it and 100% it at launch, totally forgot about it and went back to BT3. then, much later, this new dlc comes out, and adds a bunch of cool characters (a good few them were in the base roster for BT3 mind you, a game from 2007). 23rd WT goku and piccolo really caught my eye, so i bought the game + dlc on sale on a whim.\r\n\r\ni guess there's a good reason i forgot about this game and went back to tenkaichi 3. sparking zero probably has the worst movement/general combat system in a dragon ball game to be brutally honest. no idea why the tenkaichi/raging blast gameplay was butchered so much. if it ain't broke, don't fix it.\r\n\r\nsuper and daima characters are pretty much the only selling point this game has over tenkaichi 3. even then, there are plenty of mods for tenkaichi 3 that implement said characters wonderfully. for free. \r\n\r\ncredit where credit is due, the game has gotten updates based on fan criticism, which is nice. still, i can't recommend the game when the old games are just.. better. very pleased to see i only had 25 minutes on my steam copy, because i'm 1000% gonna try and refund this lol\r\n",
+                  "truncated": false
                 }
               ]
             },
             {
-              "claim_id": "mid-52cf7a",
-              "claim": "Reviewers report that the game's performance degraded significantly after the release of the new DLC/patch, noting increased lag and lower framerates even after lowering graphic settings.",
+              "claim_id": "ref-5d9f5b",
+              "claim": "Reviewers report that purchasers of the ultimate edition do not receive access to newer DLC packs and must buy them additionally.",
               "citation_verdict": "negative",
               "citation_split": {
                 "positive": 0,
-                "negative": 2
+                "negative": 3
               },
               "citations": [
                 {
-                  "recommendationid": "232869392",
-                  "hours_at_review": 32.2,
+                  "recommendationid": "234442447",
+                  "hours_at_review": 1.1,
+                  "minutes_at_review": 67,
                   "voted_up": false,
-                  "date": "2026-08-15",
-                  "review_text": "I would love to recommend this game but at current state I can't.\n\nThe What-ifs in the story which was advertised feature is locked behind \"normal\" mode which is hard mode because AI stronger than you. The game also doesn't tell you conditions for what ifs but usually is beat X under X amount of minutes so if you are casual player don't expect to get many of those unless you find a guide how to cheese them.\n\nAfter last patch 10th August 2026 the game is just not fun. Performance wise it runs worse than ever before. I needed to lower settings on my machine because the game was a lot more laggy than before.\n\nAI is completely broken. Even on easy mode it's just countering you constantly and fights I could win before became frustrating.\n\nThe game has great promise with all these scenarios, arenas and characters but the execution is just trash. It's hyper focused on making the game hard but forgeting to make it fun.\n\nI cannot recommend this game at all not until AI is fixed and performance gets better",
-                  "truncated": false,
-                  "minutes_at_review": 1935
+                  "date": "2026-09-04",
+                  "review_text": "Nasty moves you greedy @#$% you made ppl pay $120 for the ultimate and not get the new overpriced DLC",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "232005867",
-                  "hours_at_review": 42.6,
+                  "recommendationid": "231767553",
+                  "hours_at_review": 1.3,
+                  "minutes_at_review": 80,
                   "voted_up": false,
-                  "date": "2026-08-03",
-                  "review_text": "I really didn't want to leave a negative review, because I love the Tenkaichi games and I think this is a good follow up, but with the new DLC coming out the performance for the game has went from decent to downright awful.\nThe game ran perfectly fine before I installed the DLC, but now, even with all of the settings turned down, the game runs terribly and it's become quite apparent that the DLC hasn't been optimised at all. This went from a game I enjoyed to one that I can't even play properly because the DLC is now hardwired into my copy.\nPlease, for love of everything that is good in this world, fix this issue.",
-                  "truncated": false,
-                  "minutes_at_review": 2555
+                  "date": "2026-07-31",
+                  "review_text": "pissed off that they made the new dlc not part of the ultimate edition bought the game after playing it at a friends house and pissed off for buying it now that they removed the ultimate edition to make a new remarked name for it now called legendary edition wouldn't waste time buying the game if you already got the other dlcs just to pay 35 for the new one not worth it. Would ask for my money back but to late other than that it's a fun game.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "231715670",
+                  "hours_at_review": 0.8,
+                  "minutes_at_review": 48,
+                  "voted_up": false,
+                  "date": "2026-07-31",
+                  "review_text": "*Played multiple hours on other devices and with friends*\n\nBought this because of my love for Budokai and the older games hoping to recapture something. Not only is it lesser (the feeling, enviroment destruction, fun open single player), which is unbelievable since they've had time to at least match let alone improve upon the formula, BUT WORSE STILL;\n\nTHEY MADE US PAY $120 FOR THE ULTIMATE EDITION THEN CREATED A NEWER VERSION TO BUY FOR THE NEW DLC\n\nDone with this company forever. Ill just emulate and mod the old ones. Despicable and gross",
+                  "truncated": false
                 }
               ]
             }
           ]
         },
         {
-          "theme": "content",
+          "theme": "performance",
           "claims": [
             {
-              "claim_id": "mid-06d787",
-              "claim": "Reviewers state that the game lacks crossplay functionality.",
+              "claim_id": "ref-1553ac",
+              "claim": "Reviewers note that the game runs smoothly on laptops and steam deck hardware.",
               "citation_verdict": "positive",
               "citation_split": {
                 "positive": 2,
@@ -514,202 +286,92 @@
               },
               "citations": [
                 {
-                  "recommendationid": "232773055",
-                  "hours_at_review": 66.1,
+                  "recommendationid": "240477828",
+                  "hours_at_review": 0.2,
+                  "minutes_at_review": 11,
                   "voted_up": true,
-                  "date": "2026-08-14",
-                  "review_text": "its a very fun and competitive game, too bad there's no crossplay otherwise I'm sure this would've been best fighting game of all time",
-                  "truncated": false,
-                  "minutes_at_review": 3968
+                  "date": "2026-11-18",
+                  "review_text": "The Budokai Tenkaichi follow-up fans waited years for. A huge roster of characters fights in 3D arenas that get destroyed as you battle, and the fights look like they came straight out of the anime. Rush attacks, beam clashes, transformations and ultimate moves all feel incredible. The Episode Battles let you relive the story with \"what if\" moments. Battling friends in this is so hype, and I got the DLC packs too. Ran smoothly on my laptop and steam deck! 💥",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "232079416",
-                  "hours_at_review": 53.2,
+                  "recommendationid": "232632309",
+                  "hours_at_review": 1.1,
+                  "minutes_at_review": 68,
                   "voted_up": true,
-                  "date": "2026-08-04",
-                  "review_text": "Despite its original hype, most people felt dissapointed with the game after 1-2 months because it felt lackluster. With the latest dlc though, the game fixed almost all of its problems: many new characters, skins, maps, super attacks and even some new offline game modes to keep you active except for PvP. My only complaint now is that we still don't have crossplay but other than that, it's a great and very fun game overall!",
-                  "truncated": false,
-                  "minutes_at_review": 3193
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "theme": "monetization",
-          "claims": [
-            {
-              "claim_id": "mid-64a698",
-              "claim": "Reviewers report that buyers of the Ultimate Edition did not receive the new NEO DLC and experienced the delisting of their previously purchased edition in favor of a new bundle.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 6
-              },
-              "citations": [
-                {
-                  "recommendationid": "233059309",
-                  "hours_at_review": 75.8,
-                  "voted_up": false,
-                  "date": "2026-08-17",
-                  "review_text": "I bought the ultimate edition around the time this came out and expected to receive all the dlc that would be released for this game. I sadly havent been able to play this game cause not only does it crash the moment it opens even after uninstalling and reinstalling but they removed the ultimate edition i bought replaced it with the exact same thing but now you get the privilege of finally getting all the dlc. ♥♥♥♥ you bandai. this is why nobody likes AAA companies anymore because of ♥♥♥♥ like this. I hope everyone who applies for a refund gets it and you lose 90% of the money that you made off this game you greedy bastards.",
-                  "truncated": false,
-                  "minutes_at_review": 4549
-                },
-                {
-                  "recommendationid": "233046936",
-                  "hours_at_review": 38.1,
-                  "voted_up": false,
-                  "date": "2026-08-17",
-                  "review_text": "insane to not include the DLC in ultimate edition then just delete the ultimate edition to create a new legendary edition that is the same price and has the dlc. greedy ass bandai ruining ♥♥♥♥ as always",
-                  "truncated": false,
-                  "minutes_at_review": 2284
-                },
-                {
-                  "recommendationid": "232777627",
-                  "hours_at_review": 94.8,
-                  "voted_up": false,
-                  "date": "2026-08-14",
-                  "review_text": "My laptop is not the best rig to play this game, even though my love for the franchise made me buy it to play it in low settings, LOVED the gameplay even when the game felt half baked. Looking for better performance, I decided to buy the Ultimate Edition on my PS5 thinking it was the complete version of the game. Now the Ultimate Edition is delisted and I must pay even more for the NEO DLC, and If I'm not wrong a METEOR DLC will be out in the future so don't be surprised if the Legendary edition is delisted as well. I won't believe in Ultimate Editions anymore, I feel like I've been duped. I love the game but I feel I gave this company enough money already, I'm just tired of incomplete games at full price and even more, cause games cost more than a $100 bucks nowadays. I can't believe a fighting game cost even more than the deluxe edition of GTAVI... If you are gonna get Sparking Zero, grab it on sale.",
-                  "truncated": false,
-                  "minutes_at_review": 5689
-                },
-                {
-                  "recommendationid": "232378829",
-                  "hours_at_review": 50.4,
-                  "voted_up": false,
-                  "date": "2026-08-08",
-                  "review_text": "Classic Scam by Bandai.\n\nBought the Ultimate Edition at Launch, but the new Neo stuff isn't included, instead they want another 35, no thanks.",
-                  "truncated": false,
-                  "minutes_at_review": 3023
-                },
-                {
-                  "recommendationid": "232239549",
-                  "hours_at_review": 70.3,
-                  "voted_up": false,
-                  "date": "2026-08-07",
-                  "review_text": "I bought the Ultimate edition of this game on release and they have now removed the Ultimate Edition from the Steam page. They recently made a Legendary Edition that includes all the same things that the Ultimate Edition had, but it also includes the new NEO DLC for the same price that the Ultimate Edition was. This means that I would need to spend an additional $35+ to play the NEO DLC even though people who buy the current Legendary Edition would not. The Ultimate Edition and Legendary Edition are fundamentally the same thing, but Bandai Namco is trying to cheat early supporters of this game out of their money because they know they can.\n\nThis is a slap to the face to all the players that supported this game on release. They knew that the people who bought the Ultimate Edition would have to buy the NEO DLC separately if they reorganized/removed the editions of the game this way. It's extremely disrespectful to the player base that supported this game early. I will not support any future updates or expansions to Sparking Zero unless this is addressed because this is extremely insulting and greedy.",
-                  "truncated": false,
-                  "minutes_at_review": 4220
-                },
-                {
-                  "recommendationid": "232078829",
-                  "hours_at_review": 25.8,
-                  "voted_up": false,
-                  "date": "2026-08-04",
-                  "review_text": "Ultimate Edition buyers got scammed — Do NOT support this publisher!\n\nDO NOT BUY. This is one of the most anti-consumer moves I have ever seen from a major publisher.\n\nI bought the expensive Ultimate Edition, which explicitly promised access to future DLCs and the full experience. Now, with the new NEO update, they pulled a disgusting bait-and-switch:\n\nThey replaced the Ultimate Edition with a \"Legendary Edition\" at the exact same price point.\n\nUltimate Edition owners DO NOT get the new DLCs/content that should have been covered by our premium purchase.\n\nWe effectively paid top dollar at launch just to be downgraded to \"second-class customers\" while they demand even more money for content that should be ours.\n\nTo make matters worse, the game is still plagued by ongoing issues that the developers refuse to fix properly:\n\nHorrible Balance & Exploit Culture: The online Ranked mode is still a mess of unpunished rage-quitting, broken tracking, and spammed exploits.\n\nDismal Matchmaking & Netcode: Frequent disconnections, input delays, and awful lobby management.\n\nLazy Story Mode Scenarios: Half-baked \"What-If\" routes that feel rushed and empty compared to what was advertised.\n\nBandai Namco treated their most loyal fans—the ones who spent $100+ upfront to support the game—like absolute cash cows. They rebranded the store pages, locked new content behind a paywall for early adopters, and expect us to pay TWICE for the full game.\n\nAbsolute corporate greed at its worst. Save your money and do not support these predatory tactics.\n\nRating: 0/10 — Pure Greed.\n\n",
-                  "truncated": false,
-                  "minutes_at_review": 1548
-                }
-              ]
-            },
-            {
-              "claim_id": "mid-0b45fd",
-              "claim": "Reviewers note that the publisher delisted the original Ultimate Edition from the store and replaced it with a new edition, requiring early purchasers of the Ultimate Edition to pay an additional fee for the new NEO DLC instead of receiving it automatically.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 3
-              },
-              "citations": [
-                {
-                  "recommendationid": "232239549",
-                  "hours_at_review": 70.3,
-                  "voted_up": false,
-                  "date": "2026-08-07",
-                  "review_text": "I bought the Ultimate edition of this game on release and they have now removed the Ultimate Edition from the Steam page. They recently made a Legendary Edition that includes all the same things that the Ultimate Edition had, but it also includes the new NEO DLC for the same price that the Ultimate Edition was. This means that I would need to spend an additional $35+ to play the NEO DLC even though people who buy the current Legendary Edition would not. The Ultimate Edition and Legendary Edition are fundamentally the same thing, but Bandai Namco is trying to cheat early supporters of this game out of their money because they know they can.\n\nThis is a slap to the face to all the players that supported this game on release. They knew that the people who bought the Ultimate Edition would have to buy the NEO DLC separately if they reorganized/removed the editions of the game this way. It's extremely disrespectful to the player base that supported this game early. I will not support any future updates or expansions to Sparking Zero unless this is addressed because this is extremely insulting and greedy.",
-                  "truncated": false,
-                  "minutes_at_review": 4220
-                },
-                {
-                  "recommendationid": "232141539",
-                  "hours_at_review": 24.4,
-                  "voted_up": false,
-                  "date": "2026-08-05",
-                  "review_text": "Delisting Ultimate just to make Ultimate users buy the brand new 35$ dlc, classic Bandai",
-                  "truncated": false,
-                  "minutes_at_review": 1463
-                },
-                {
-                  "recommendationid": "231997860",
-                  "hours_at_review": 45.1,
-                  "voted_up": false,
-                  "date": "2026-08-03",
-                  "review_text": "so here we are, after purchasing this game within the first 24 hours of the pre orders being available, to playing till 08/03/2026, this game is the biggest most obvious cash grab and couldnt give a ♥♥♥♥ about its player base. I paid $120w/o tax upfront for the ULTIMATE edition of this game on the promise of having all DLCs for free in the future, now they have since REMOVED the sale of the ultimate edition and now want you to pay $120 for the LEGENDARY edition that now includes the brand new $35 DLC. So instead of grand fathering in the people who paid $120 upfront for the new DLC and new mechanics (which were promised at release, still having yet to live up to the promise of an online 2v2 mode as well) they took the Ultimate away and want you to buy a \"Brand New\" Legendary edition that would include all CURRENT DLCs. So i can confidently say that if you want to play a fighting game who's devs dont caare about your feedback, they dont care about the hackers in the game, or lag switchers, or the broken mechanics and issues in the fighting system this is the game for you then. If you want to play something that would feel rewarding for the time and effort you put into it yourself, oncoming traffic, sharks in a frenzy or a toaster in a hot tub would all be better options. DO NOT BUY THIS GAME. you will be scammed of services promised, or scammed out of the edition you buy. I'd say if you purchased this game, if steam wont refund you submit a chargeback on that charge to your bank. its pathetic, we waited 15 years for a new Budokai game, and they give us an unfinished pile of ♥♥♥♥♥♥♥ and then release a 2.0 further unfinished pile of ♥♥♥♥♥♥♥ and label it as a DLC and wont honor their previous commitments. pathetic.",
-                  "truncated": false,
-                  "minutes_at_review": 2707
+                  "date": "2026-08-12",
+                  "review_text": "Fun. Very surprising that it runs pretty smooth on my laptop on medium graphics",
+                  "truncated": false
                 }
               ]
             }
           ]
         }
       ],
+      "single_points": [
+        {
+          "point_id": "one-e1e11784",
+          "text": "One reviewer says the cutscenes in episode mode feature text reading followed by random yelling and robotic facial animations.",
+          "theme": "content",
+          "citation": {
+            "recommendationid": "239985971",
+            "hours_at_review": 0.7,
+            "minutes_at_review": 39,
+            "voted_up": false,
+            "date": "2026-11-12",
+            "review_text": "The combats great, optimization is great, and the roster is great,  but the voice acting, story, and cut scenes in episode mode are probably the worst ive seen in any video game ever. Lowest effort possible. Like i understand if you were budget or time constrained to a point, but this is the least amount of effort ive ever seen anyone put into cutscenes and a story mode in pretty much any game anywhere. \r\n\r\nLike in some cut scenes youre reading for half of it, then they randomly yell, then it swaps back to voiced, and the animations for the cutscenes are incredibly robotic, the facial animations are incredibly low effort, and for the \"canonical\" story lines its not even when happened in the show or manga a lot of the time. Its like a temu cliffsnotes version of what happened in the show if said temu cliffsnotes version got its budget cut and the person making the cutscenes didnt even like the show. \r\n\r\nLike legitimately i would have just loved if they cut out all the cutscenes they did between the fights and just put clips from the show in there, because what is there is god awful. Like you can tell they didnt even try at all. \r\n\r\nMight be a cool game to do a couple rounds of vs, or online fighting, but absolutely not worth the price imo. catch it on sale maybe but do NOT pay 50 dollars for this.",
+            "truncated": false
+          }
+        }
+      ],
       "sourcing": {
         "level": "baseline",
         "triggers": [],
-        "cited_reviews": 12,
-        "cited_recommend": 2,
-        "divergence_p": 0.0783,
+        "cited_reviews": 11,
+        "cited_recommend": 3,
+        "divergence_p": 0.497,
         "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
       }
     },
     {
-      "bucket": "veteran",
-      "label": "100h+",
-      "hours_range": "over 100 hours",
-      "pool_n": 178,
-      "pct_positive": 41.6,
+      "bucket": "early",
+      "label": "2-20h",
+      "hours_range": "2-20 hours",
+      "pool_n": 390,
+      "pct_positive": 61.8,
       "muted": false,
       "n_note": null,
-      "summary": "Veterans face unbalanced matchmaking, harsh artificial intelligence input reading, and heavy monetization.",
+      "summary": "Early matches reveal broken matchmaking and unforgiving computer defenses.",
       "themes": [
         {
-          "theme": "content",
+          "theme": "performance",
           "claims": [
             {
-              "claim_id": "vet-93eda7",
-              "claim": "Reviewers describe the online player matching and competitive matches as unbalanced, filled with tier-hooring, and dominated by the same small group of characters across matches.",
+              "claim_id": "ear-41ff29",
+              "claim": "Reviewers note that online multiplayer matchmaking is broken and does not work between players on different versions of Windows.",
               "citation_verdict": "negative",
               "citation_split": {
-                "positive": 1,
-                "negative": 3
+                "positive": 0,
+                "negative": 2
               },
               "citations": [
                 {
-                  "recommendationid": "232605528",
-                  "hours_at_review": 132.7,
+                  "recommendationid": "243368552",
+                  "hours_at_review": 12.7,
+                  "minutes_at_review": 762,
                   "voted_up": false,
-                  "date": "2026-08-11",
-                  "review_text": "Multiplayer is extremely unbalanced and prone to tierhoring, Singleplayer is lackluster. There's like 8 different single player modes and it's just the same gameplay over and over dressed under different sauces. Only for diehard fans",
-                  "truncated": false,
-                  "minutes_at_review": 7960
+                  "date": "2026-12-08",
+                  "review_text": "You STILL cant play multiplayer with a friend that has a different version of windows than you.\n\nI bought this game for $110, gifted it to my friend for the same assuming a new dragon ball game actually worked, what a mistake that was. I tried everything to get multiplayer to work with a friend and \nBandai Namco even posted a statement in 2024 saying how they are working on a fix. Well? where is the fix? It is still not working after TWO FULL YEARS. Super frusterating. The sad part is they don't care enough to fix anything, but they love putting out new overpriced DLC.\nNot to mention the Legendary edition is $160. After tax thats $176. What a disgrace",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "232548544",
-                  "hours_at_review": 103.6,
+                  "recommendationid": "241430162",
+                  "hours_at_review": 6.8,
+                  "minutes_at_review": 408,
                   "voted_up": false,
-                  "date": "2026-08-11",
-                  "review_text": "Recent DLC is functionally unplayable. Systems are poorly implemented, unbalanced, and frustrating. Biggest issue is with difficulty. Game designers don't understand how to program enemy difficulty ranges. Previously, enemies were mindless punching bags with no counterplay, variation, or challenge. However, in the last update with the DLC,  they button read so well that it makes MKII blush. Enemies have reactions that border on inhuman, and have even less variation than before. \n\nRush, sidestep, four-hit combo twice, repeat. If you attack, auto block, if you manage to hit, supercounter, if you fire a special (even in recovery animation) teleport or autoblock, if you charge for ult, rush. This is every. Single. Fight. Without fail. \n\nAlso online play is still an unbalanced mess with the same five character appearing in all levels of play, with even causal matches feeling like a sweat-fest. I've begun to see Gogeta blue in my dreams at this point. If I saw someone roll up with Juice, Zarbon, Z-Trunks, or anyone who isn't a fusion I might actually cry. \n\nFinally, the new mode designed to make single player actually exist is pretty awful. There is no meaningful customization to your desired fighter, even though they attempted to create the illusion of one. It's a one dimensional point allocation system which, while technically improving elements of your fighter, feels unimpactful and boring. \n\nOnce again, where SZ takes one step forward it makes eight flamboyant leaps backward. Enemies are more difficult now? Cool. But wait! The Saiyan's paw hath curled, now they're unplayable. There's new, extensive single player content? Well it's boring, lacking in depth, unbalanced, and frustrating at the best of times. They finally began incorporating costumes, even possessing meaningful character changes? Well there's like four, they're just for fan favorites, and they're pretty bland. \n\nDo NOT buy the DLC, and drop this garbage fire - best to wait until Xenoverse 3 comes in 2047 …",
-                  "truncated": true,
-                  "minutes_at_review": 6215
-                },
-                {
-                  "recommendationid": "231839807",
-                  "hours_at_review": 394.9,
-                  "voted_up": false,
-                  "date": "2026-08-01",
-                  "review_text": "Not worth the $ first off\r\nthey sold me a ultimate edition for like 120$ and i got maybe 2 dlcs.....start there\r\n\r\nonline blocking in mind numbing and the ranked is WAY to easy so u get boosted into no life lobbys\r\n\r\nOFFLINE IS THE WORST BOTS IVE EVER FAUGHT JUST NOT FUN AT ALL WHAT SO EVER 100000000000% JUST READS your imputs so it feels mind numbing af\r\n\r\na game that shopuld feel flashy is played by ppl who ruin the visual aspect of the game\r\n\r\nspammers\r\n\r\nhercULE IS THE ONLY 1 DP char so you WILL SEE HIM every 3 maTCHES....its the 10000% moist boring person to fight\r\nand for a gag\r\nppl like saibamen are 2-3dp....the dp system is horrible for balance and thats the big thing.....if u WANT to win you take the fun away from this game and to fill your team you need the stupidest most annoying ppl on the roster.\r\n\r\ntoo much defnsive spam....i punched you i dont WANT TO LINK 3-4 DIFFRENT TYPES OF DEFENISIVE MCHANICS TO LAND 1 OF 2 OF THE OFFENISVE MECHANICS....like wtf the is this game- REWARDS being hit and being the SECOND person to engage is INTESTIVIZED and just standing there blocking....engagment tench is HORRIBLE compared to defensive\r\nand if you get hit first you win the engament 9/10......perfect block is just...remove it,...narutos storms sub mech should have been coppied years ago with z vanish or ki.....ki mangament is stupid bcuz u NEED to spend ki to engage\r\nagain why would i be the one to engage if i block get advantage can regain ki and spam ki spheres to maintain lock on if the try to rush in. and again if youir the one rushingTHE BEST OPTION is to fake out the rush BAIT THE SIDE STEP and be the one defending....your telliing me i need to force my oponent to hit my guard to be in the advantage xD?!?!!?\r\n\r\nUnless your playing with ppl = your level and mindset this game is BORING....you end up washing ppl or getting washed barley = playing field.....then lets just add tons of roshi types that ARE WAY OVER TUNED \"ooo lOwer dmg\" is NOT a trade off if you be…",
-                  "truncated": true,
-                  "minutes_at_review": 23695
-                },
-                {
-                  "recommendationid": "231687507",
-                  "hours_at_review": 119.9,
-                  "voted_up": true,
-                  "date": "2026-07-30",
-                  "review_text": "So this is a game fans has been asking for years.\nI am saying this as DB fan who loves this manga with a passion.\nI love the BT series, played them and enjoyed them.\nso BT with a modern twist? hell yeah!\nfans are spitting at the game like it is one of the worst arena fighter they have played, but I think some players don't see how they just brough the old game with better graphics. I know it feels slower and hits feels less impactful, I would have prefered a story mode where we just do Goku's Journey all over again instead of that thing we actually got.\nBut hey, they have all the things the old games had, a big, Like a BIG roster. Quite impressed of the result and that is the power of BT games.\nThe issue with this game is that of course, having an online mode kinda forces you to balance things a little bit, since the BT games were more of a \"Gogeta beats Satan in a couple of seconds\" kind idea and honestly you love to see it? yeah in my opinion. The kept the idea of it in this game, so as expected people do not take overpowerred characters and hey you face UI or Gogeta Blue 7 online matches in a row, Big roster of 100+ characters  but for most players it is like 5.\nDLC that gives you few characters and nothing else, no wonder people leaves negative reviews.\nThe custom fight mode is a pain to handle and trust me I did spend half of my playtime there trying to enjoy things, but it is limited and lacks a lot of features.\nI am writting this review just after the New DLC Super Limite breaking NEO, like 35euro??? for more characters / costumes stuff and that game mode that is grind and grind??? I tought I was playing an DB game arena fighter... There are other DB games for that not this.\nBut yeah DLC isn't worth 35 euro.\n\nScore? a 6/10?\nI can't say it is a bad arena fighter, that would be wrong considering the recent ones we got and cost the very same price of 60 euro cough cough... Cursed clash...\nWould I recommend? yeah, If you are looking for a decent Arena fighter you…",
-                  "truncated": true,
-                  "minutes_at_review": 7196
+                  "date": "2026-11-24",
+                  "review_text": "Multiplayer broken even on a new windows install",
+                  "truncated": false
                 }
               ]
             }
@@ -719,67 +381,149 @@
           "theme": "difficulty",
           "claims": [
             {
-              "claim_id": "vet-c951f3",
-              "claim": "Reviewers report that the AI opponents read inputs instantly, exhibit extreme reaction speeds, and make offline combat frustrating and repetitive.",
-              "citation_verdict": "negative",
+              "claim_id": "ear-1ab169",
+              "claim": "Reviewers report that the AI reads player inputs and executes frame-perfect defenses even on normal difficulty.",
+              "citation_verdict": "mixed",
               "citation_split": {
-                "positive": 0,
-                "negative": 6
+                "positive": 1,
+                "negative": 1
               },
               "citations": [
                 {
-                  "recommendationid": "232704889",
-                  "hours_at_review": 108.7,
-                  "voted_up": false,
-                  "date": "2026-08-13",
-                  "review_text": "imagine a game company making a game where the AI opponent cheat out their ass and you don't enjoy a single moment of it because they thought a perfect enemy is one that cant be countered and literally reads your inputs the exact millisecond its entered. and to add insult to injury you have to meet ♥♥♥♥♥♥♥♥ criteria just so you can enjoy anything that's not the main story which itself is dry and cut compared to the countless games they've released over the decade( its better than most)",
-                  "truncated": false,
-                  "minutes_at_review": 6522
+                  "recommendationid": "239321847",
+                  "hours_at_review": 16.1,
+                  "minutes_at_review": 965,
+                  "voted_up": true,
+                  "date": "2026-11-04",
+                  "review_text": "Feature-complete only if you get the DLC Expansion. I can understand people that bought this game on day one and feel ripped off. Even with the Season pass, they don't get the Expansion for free. \r\n\r\nHaving said that; I like the game. I'm someone that has played all OG Budokais and Tenkaichi 1-3 in his childhood and the devs have faithfully created a sequel that feel like \"Tenkaichi 4\" - HOWEVER, what the hell is up with the AI? I'm pretty sure it was not like in the Tenkaichi games back in the day. I'm talking about \"input reading\". The AI is programmed in a way, that even on normal diffículty, it will read all your inputs. I hope they fix this, because it makes the game feel really frustrating even on Normal Difficulty.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "232548544",
-                  "hours_at_review": 103.6,
+                  "recommendationid": "237200546",
+                  "hours_at_review": 18.4,
+                  "minutes_at_review": 1104,
                   "voted_up": false,
-                  "date": "2026-08-11",
-                  "review_text": "Recent DLC is functionally unplayable. Systems are poorly implemented, unbalanced, and frustrating. Biggest issue is with difficulty. Game designers don't understand how to program enemy difficulty ranges. Previously, enemies were mindless punching bags with no counterplay, variation, or challenge. However, in the last update with the DLC,  they button read so well that it makes MKII blush. Enemies have reactions that border on inhuman, and have even less variation than before. \n\nRush, sidestep, four-hit combo twice, repeat. If you attack, auto block, if you manage to hit, supercounter, if you fire a special (even in recovery animation) teleport or autoblock, if you charge for ult, rush. This is every. Single. Fight. Without fail. \n\nAlso online play is still an unbalanced mess with the same five character appearing in all levels of play, with even causal matches feeling like a sweat-fest. I've begun to see Gogeta blue in my dreams at this point. If I saw someone roll up with Juice, Zarbon, Z-Trunks, or anyone who isn't a fusion I might actually cry. \n\nFinally, the new mode designed to make single player actually exist is pretty awful. There is no meaningful customization to your desired fighter, even though they attempted to create the illusion of one. It's a one dimensional point allocation system which, while technically improving elements of your fighter, feels unimpactful and boring. \n\nOnce again, where SZ takes one step forward it makes eight flamboyant leaps backward. Enemies are more difficult now? Cool. But wait! The Saiyan's paw hath curled, now they're unplayable. There's new, extensive single player content? Well it's boring, lacking in depth, unbalanced, and frustrating at the best of times. They finally began incorporating costumes, even possessing meaningful character changes? Well there's like four, they're just for fan favorites, and they're pretty bland. \n\nDo NOT buy the DLC, and drop this garbage fire - best to wait until Xenoverse 3 comes in 2047 …",
-                  "truncated": true,
-                  "minutes_at_review": 6215
+                  "date": "2026-10-08",
+                  "review_text": "Let me preface this by saying that I am a filthy noob casual who only engaged with offline modes and bought this game for that purpose alone, I don't care about the competetive aspect of this. And I played all the way through on 'easy' difficulty in every mode.\nI had my fun from it as I expected, then why I am not recommending this?\nBecause for me the cons outweigh the pros heavily.\n\n[b]Pros:[/b]\n1. The game offers a wide variety of characters, even obscure ones. Now some may say they play mostly the same but that's how these Budokai Tenkaichi games have always been like.\n\n2. The offline modes are fun somewhat. Not too far from BT3 in terms of quality or content. More will be better.\n\n3. The combat is truly the best in the entire genre of these anime arena fighters. Again as one can expect from BT series. It takes a while to get hang of but its really simple to execute once it clicks.\n\n4. This game is BT4 in the true sense as it offers everything more than BT3 did on paper. More characters, more combat mechanics, more customization, etc. Don't listen to larper kids who are complaining about \"counting forms as different characters\", \"non-unique kit of characters\" or whatever, THE WHOLE BT SERIES HAS ALWAYS BEEN LIKE THIS.\n\n[b]Cons:[/b]\n1. THE GAME IS TOO HARD AND UNFAIR. Its not even about 'git gud' anymore, because even on 'normal/default' difficulty of every offline mode the enemy bot will always read your input to execute frame perfect defence mechanics of this game (which there are a lot). So good luck doing anything except cheezing the bots to win, which is not fun it restricts you from engaging with game's other mechanics.\n\n(You'll have an easier time against ranked with real humans than with offline mode bots)\n\n2. I bought the Neo Edition on sale and even then I feel the game is too expensive for what it is offering here. Most of the stages, characters and costumes should have been in the base game. And the new Limit Breaker Journey mode suffers from this game…",
+                  "truncated": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "single_points": [
+        {
+          "point_id": "one-60de9cda",
+          "text": "One reviewer says the episode battles have glitches like the spirit bomb animation freezing them in place with no spirit bomb shooting.",
+          "theme": "performance",
+          "citation": {
+            "recommendationid": "243695086",
+            "hours_at_review": 3.5,
+            "minutes_at_review": 212,
+            "voted_up": false,
+            "date": "2026-12-13",
+            "review_text": "I've never played a game before with so many glitches in the episode battles. I cant progress through the episode battle for Goku because the spirt bomb animation always freezes me in place and there is no spirt bomb shooting at Frieza.",
+            "truncated": false
+          }
+        },
+        {
+          "point_id": "one-5aea46e5",
+          "text": "One reviewer says the story is a slide show with low quality mp4 cutscenes that look really bad.",
+          "theme": "content",
+          "citation": {
+            "recommendationid": "237202537",
+            "hours_at_review": 12.9,
+            "minutes_at_review": 775,
+            "voted_up": false,
+            "date": "2026-10-08",
+            "review_text": "The game is a low effort cash grab, the story is a slide show with some low quality mp4 cutscene it looks really bad, the what ifs started great like [spoiler] the Raditz one where Goku defeats him without dying [/spoiler] and i thought all of them would be like that still, the rest of the what ifs are just a low quality mp4 videos playing after you complete the fight really low effort, some fights are really difficult they take multiple trays to finish as a matter of fact the difficulty in this game is bad like [spoiler] the 1vs5 Ginyu fight [/spoiler] or like [spoiler] the 1vs3 Goku black, Zamasu and them fused fight [/spoiler] you get no healing and the difficulty reduction option makes the game really easy there is no balance in the difficulty in this games, some fights i thought to be real easy beat them first try and some took me hours.\r\nI didn't finish the Goku story because the story mode, the reason I bought the game for, is really boring and difficult. I didn't try any other modes in the game; the offline PvP looks fun if it didn't have a 30 USD DLC characters.\r\n\r\n",
+            "truncated": false
+          }
+        },
+        {
+          "point_id": "one-03aac0a3",
+          "text": "One reviewer says you cannot change the controls unless you are using a keyboard.",
+          "theme": "difficulty",
+          "citation": {
+            "recommendationid": "238209448",
+            "hours_at_review": 6.7,
+            "minutes_at_review": 403,
+            "voted_up": false,
+            "date": "2026-10-21",
+            "review_text": "This game controls like hot garbage! I have never had to spent HOURS IN THE TRAINING to even understand how buttons work! Supers feel clunky as hell and it honestly feels like I got whiplash going from Xenoverse to this game. Apparently its more similar to Budakai but, I don't have the naustagia to keep me playing! It's been about 6 hours in and it STILL feels like I need 3 or 4 extra hands to even keep up with the controls let alone remember all 600 of the two button combinations to do a single thing! What's worse is you can't even change the controls unless your using Keyboard...which is like...who tf uses Keyboard? I used my ps5 controller and it wouldn't be so bad if I could go in and change my buttons, BUT APPARENTLY IN 2026 THIS ISN'T AN OPTION!!!! Graphics are stunning and Gameplay might have been good if the Game wasn't actively trying to break my hands, It's WAY overpriced but like...what do you expect by a triple A company these days.",
+            "truncated": false
+          }
+        }
+      ],
+      "sourcing": {
+        "level": "escalated",
+        "triggers": [
+          "thin"
+        ],
+        "cited_reviews": 4,
+        "cited_recommend": 1,
+        "divergence_p": 0.159,
+        "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
+      }
+    },
+    {
+      "bucket": "mid",
+      "label": "20-100h",
+      "hours_range": "20-100 hours",
+      "pool_n": 604,
+      "pct_positive": 39.4,
+      "muted": false,
+      "n_note": null,
+      "summary": "Mid-game players encounter steep online competition, repetitive single-player modes, and extra charges for new content.",
+      "themes": [
+        {
+          "theme": "difficulty",
+          "claims": [
+            {
+              "claim_id": "mid-4da838",
+              "claim": "Reviewers describe online multiplayer as difficult and dominated by highly skilled or sweaty players.",
+              "citation_verdict": "mixed",
+              "citation_split": {
+                "positive": 2,
+                "negative": 3
+              },
+              "citations": [
+                {
+                  "recommendationid": "240175825",
+                  "hours_at_review": 40.7,
+                  "minutes_at_review": 2443,
+                  "voted_up": false,
+                  "date": "2026-11-14",
+                  "review_text": "It's truly a shame that you can make a game nowdays with 9000 playable characters with unique models, animations, gameplay and such. And then forget about making content for the rest of the game. Even if they have been updating it recently, this thing released with straight hopes and prayers for content. The story mode was half baked at best, literal genshin tier. Then after the story mode, straight to online to get beaten by sweats, pure fightslop game design. Then having the balls to actually charge money for adding the characters that should have been there from the start is truly amazing. I thibk it's funny too how you can buy shallot individually, nobody wants to play an OC template for any ammount of money. I hope bandai burns at the stake for completeley erroding the good will of licenced anime games, imagine all of the cool anime games we could have if they weren't all fightslop.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "232146889",
-                  "hours_at_review": 874.2,
+                  "recommendationid": "240081017",
+                  "hours_at_review": 34.7,
+                  "minutes_at_review": 2083,
                   "voted_up": false,
-                  "date": "2026-08-05",
-                  "review_text": "The best Dragon Ball game, ruined by terrible AI.\n\nIt is impossible to have fun offline; the enemies seem to cheat constantly, making every fight tedious, frustrating, and repetitive.",
-                  "truncated": false,
-                  "minutes_at_review": 52454
+                  "date": "2026-11-13",
+                  "review_text": "Might not be the best use of my money, spent money on the game on one DLC specifically the one that had GOHAN BLANCO. I'm a really big fan of Dragon Ball having seen all of OG dragon ball, Z, Super, some of the movies, and begun collecting the manga. And I found this game to be quite fun especially when you have someone to play with but the game gets really stale really quickly. The campaign doesn't really have much to offer online play is really sweaty and hard to get in to while having fun. So personally I'd say while offering some fun I would not recommend  spending money on this game.\n\nLeave this as some game you play at your cousins house on there X-Box on family reunions and nothing more.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "232004133",
-                  "hours_at_review": 151.3,
+                  "recommendationid": "238245327",
+                  "hours_at_review": 21.3,
+                  "minutes_at_review": 1278,
                   "voted_up": false,
-                  "date": "2026-08-03",
-                  "review_text": "Newest patch has the AI cracked, or maybe its just me, making offline play now very unenjoyable. I didn't mind it being made harder in the past but now you can't land any heavy or special attacks without AI vanishing. Tracking also feels worse to me as I constantly get times where both me and the AI just start punching in the complete opposite way of target.",
-                  "truncated": false,
-                  "minutes_at_review": 9081
+                  "date": "2026-10-21",
+                  "review_text": "Cool graphics and impressive attention to detail when adapting content, however the single player is completely unfun due to the two settings of difficulty being baby mode and impossible. The easy mode is so easy I'm pretty sure an actual infant with a controller could win, while the normal mode is usually acceptable except when it throws you into a battle where the enemy has 4x as much health as you, infinite ki, and input reads everything you do to counter it before you do it. The online is unfun because it is absolutely filled to the brim with sweaty smurfs, making playing it for fun completely impossible.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "231934594",
-                  "hours_at_review": 710.9,
-                  "voted_up": false,
-                  "date": "2026-08-02",
-                  "review_text": "♥♥♥♥ off. Get your heads out of your asses, Bandai. The AI in the new Limit Breaker mode is so incredibly unfun to fight; the overhauls to the AI, really, just strike me as completely unnecessary. Nobody's playing on WEAK to be super mindful of their play, obviously. The input reading and SEVERE delay that's been there since day one still chaps my ass. If you don't play competitively, your game, its mechanics and all, are basically held hostage solely by the whiny losers who choose to waste their time exclusively online. \r\n\r\nI dunno, man. Maybe paying >$150, just to effectively get the same ♥♥♥♥ you had in 2007, except LESS polished, and all for the AI to just be ♥♥♥♥♥♥♥ clairvoyant... Yeah, sure, I guess I'll spend 700 hours in the game. That doesn't mean YOU should, though. Mods make or break this game, because the actual devs are feckless and poor communicators. Bleh.",
-                  "truncated": false,
-                  "minutes_at_review": 42654
-                },
-                {
-                  "recommendationid": "231839807",
-                  "hours_at_review": 394.9,
-                  "voted_up": false,
-                  "date": "2026-08-01",
-                  "review_text": "Not worth the $ first off\r\nthey sold me a ultimate edition for like 120$ and i got maybe 2 dlcs.....start there\r\n\r\nonline blocking in mind numbing and the ranked is WAY to easy so u get boosted into no life lobbys\r\n\r\nOFFLINE IS THE WORST BOTS IVE EVER FAUGHT JUST NOT FUN AT ALL WHAT SO EVER 100000000000% JUST READS your imputs so it feels mind numbing af\r\n\r\na game that shopuld feel flashy is played by ppl who ruin the visual aspect of the game\r\n\r\nspammers\r\n\r\nhercULE IS THE ONLY 1 DP char so you WILL SEE HIM every 3 maTCHES....its the 10000% moist boring person to fight\r\nand for a gag\r\nppl like saibamen are 2-3dp....the dp system is horrible for balance and thats the big thing.....if u WANT to win you take the fun away from this game and to fill your team you need the stupidest most annoying ppl on the roster.\r\n\r\ntoo much defnsive spam....i punched you i dont WANT TO LINK 3-4 DIFFRENT TYPES OF DEFENISIVE MCHANICS TO LAND 1 OF 2 OF THE OFFENISVE MECHANICS....like wtf the is this game- REWARDS being hit and being the SECOND person to engage is INTESTIVIZED and just standing there blocking....engagment tench is HORRIBLE compared to defensive\r\nand if you get hit first you win the engament 9/10......perfect block is just...remove it,...narutos storms sub mech should have been coppied years ago with z vanish or ki.....ki mangament is stupid bcuz u NEED to spend ki to engage\r\nagain why would i be the one to engage if i block get advantage can regain ki and spam ki spheres to maintain lock on if the try to rush in. and again if youir the one rushingTHE BEST OPTION is to fake out the rush BAIT THE SIDE STEP and be the one defending....your telliing me i need to force my oponent to hit my guard to be in the advantage xD?!?!!?\r\n\r\nUnless your playing with ppl = your level and mindset this game is BORING....you end up washing ppl or getting washed barley = playing field.....then lets just add tons of roshi types that ARE WAY OVER TUNED \"ooo lOwer dmg\" is NOT a trade off if you be…",
-                  "truncated": true,
-                  "minutes_at_review": 23695
+                  "recommendationid": "237514700",
+                  "hours_at_review": 89.2,
+                  "minutes_at_review": 5353,
+                  "voted_up": true,
+                  "date": "2026-10-12",
+                  "review_text": "Game is really fun and replayable, online is sweaty but if you get good enough its great. Definitely worth your time.",
+                  "truncated": false
                 }
               ]
             }
@@ -789,55 +533,8 @@
           "theme": "monetization",
           "claims": [
             {
-              "claim_id": "vet-df7100",
-              "claim": "Reviewers state that the publisher delisted and replaced the initial high-tier bundles with new editions, excluding early buyers from the new DLC and requiring an additional purchase.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 4
-              },
-              "citations": [
-                {
-                  "recommendationid": "231660830",
-                  "hours_at_review": 590.8,
-                  "voted_up": false,
-                  "date": "2026-07-30",
-                  "review_text": "I have had this Steam account for 19 years, and with almost 600 hours of this game on here and 225 hours on the Xbox! Dragon Ball: Sparking! ZERO is currently my most-played game on steam. I loved it so much that I supported it heavily from day one, pre-ordering the $230 Premium Collector's Edition on Xbox and buying the $110 Ultimate Edition here on Steam. I never thought I would write a negative review for a game I've poured this much time into, but the sheer corporate greed on display is egregious and completely unacceptable. Bandai Namco is punishing their most dedicated day one investors by forcing us to fork over another $35 for the new DLC. To add insult to injury, they completely delisted the Ultimate Edition and replaced it with a new \"Legendary Edition\" for the exact same price conveniently putting it on sale right away. In my opinion, the loyal people who pre-ordered and purchased the game at day one are basically paying for the people who never bought the game to get all this extra content for less than free. I do love this game, but in its current state, I cannot honestly and truthfully suggest it to anybody at the moment without feeling like a liar. It is a predatory slap in the face to loyal fans, and I refuse to recommend a game that treats its day one community like an open wallet. On top of everything else, the comedy of it all is that I don't even own the DLC I'm locked out of, but the computer AI is completely allowed to use it against me and beat my face in when i play custom tournaments.",
-                  "truncated": false,
-                  "minutes_at_review": 35447
-                },
-                {
-                  "recommendationid": "231640104",
-                  "hours_at_review": 344.2,
-                  "voted_up": false,
-                  "date": "2026-07-30",
-                  "review_text": "bought the \"ultimate\" addition at launch for $100. got only half of the DLCs and now Im finding out the \"season pass\" doesn't even include the \"new\" characters/stages (NEO) that should've been in the game at launch. \n\nthis game has been dead for months but let's see if we can hose whatever remaining players out of another $35. I'd rather pay someone $35 to shove a \"Super Limit-Breaking NEO Edition\" fist up the ass of whoever thought this was a good idea. \n\nContent looks good otherwise but i cannot recommend this game unless you have money to burn/really love dragonball\n\n♥♥♥♥ you bandai namco",
-                  "truncated": false,
-                  "minutes_at_review": 20655
-                },
-                {
-                  "recommendationid": "231639427",
-                  "hours_at_review": 108.3,
-                  "voted_up": false,
-                  "date": "2026-07-30",
-                  "review_text": "paid 120 dollars for a ultimate edition that they switched out and changed to a \"legendary edition\" thinking no one will notice. then not give those who paid that the content they paid for, complete bait and switch.",
-                  "truncated": false,
-                  "minutes_at_review": 6499
-                },
-                {
-                  "recommendationid": "231630526",
-                  "hours_at_review": 253.3,
-                  "voted_up": false,
-                  "date": "2026-07-30",
-                  "review_text": "This new DLC is a scam and completely ruined my hype for the update/DLC. I paid $120 for the ultimate version before and now they swapped it for this legendary version and made it the same price $120 ($90 sale) with neo added on. This is so greedy and I feel punished for pre-ordering the game, no wonder they didn't reveal the price until release day. I have never been so uninterested to play an update/DLC ever until now, the fact they just swapped it out like this is absolutely ridiculous, sneaky and unfair, yes I'm aware the ultimate edition listed what we would get, but now this legendary edition is $90 on sale $120 regular, meanwhile I paid $120 before? Such a slap in the face, just trying to grab more money out of people for no reason.",
-                  "truncated": false,
-                  "minutes_at_review": 15197
-                }
-              ]
-            },
-            {
-              "claim_id": "vet-a42efd",
-              "claim": "Reviewers report that the game was released bare bones with missing content, and later charged high prices for DLC featuring characters and stages from previous series titles.",
+              "claim_id": "mid-ba07d1",
+              "claim": "Reviewers report that owners of the ultimate edition do not receive subsequent content updates or new character DLC packs like the Neo DLC, requiring additional purchases.",
               "citation_verdict": "negative",
               "citation_split": {
                 "positive": 0,
@@ -845,77 +542,343 @@
               },
               "citations": [
                 {
-                  "recommendationid": "231850392",
-                  "hours_at_review": 185.5,
+                  "recommendationid": "242892241",
+                  "hours_at_review": 33.7,
+                  "minutes_at_review": 2021,
                   "voted_up": false,
-                  "date": "2026-08-01",
-                  "review_text": "Game released back in 2024 bare bones. 2 years later releases a mid dlc that we will not be paying 35 goy coins for content that should have been in base game. go choke on a dinnerbone you goobers",
-                  "truncated": false,
-                  "minutes_at_review": 11132
+                  "date": "2026-12-02",
+                  "review_text": "I don't like that i paid for the ultimate edition at launch and it barely included like 2 DLCs before going into a new separate seasons pass for the characters. I think this also kind of brought out the same issues as the original Tenkaichi games where every character plays relatively the same minus like 10-20 gimmick characters/fusions. With the meta boiling down to like 4 variants of Vegito, Gogeta, etc. \n\nThe game is beautiful, which i do have to give it credit for. Of all the 3d arena fighters very few will ever look this well made. However its menus and UI don't recapture the soul of the BT2 or 3 ones. I felt very little reason to come back after 30 ish hours. \n\nAlso the game reminded me of how soulless DB Super truly was. With the only good thing to come from it was the Broly movie that simultaneously made the character far less enjoyable.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "231729088",
-                  "hours_at_review": 126.0,
+                  "recommendationid": "241064381",
+                  "hours_at_review": 61.2,
+                  "minutes_at_review": 3672,
                   "voted_up": false,
-                  "date": "2026-07-31",
-                  "review_text": "Another prime example of releasing a game half finished, and then charges you a premium to add content that should have been released as part of the base game. \r\nWhy should anyone pay extra when you get mods have got you covered? Why even bother buying this game when older titles offer a far more complete experience?\r\nWait for a Steam sale, or find it elsewhere for cheap",
-                  "truncated": false,
-                  "minutes_at_review": 7560
+                  "date": "2026-11-24",
+                  "review_text": "great game love it, recent dlc should've been included for previous ultimate edition owners the game is expensive. #FIXUE5",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "231680744",
-                  "hours_at_review": 129.6,
+                  "recommendationid": "240650884",
+                  "hours_at_review": 37.1,
+                  "minutes_at_review": 2229,
                   "voted_up": false,
-                  "date": "2026-07-30",
-                  "review_text": "Characters that should be in the base game and they want even more after buying the most expensive edition. Shame on BANDAI for being as greedy as they are wanting $35 for DLC 2 years too late.",
-                  "truncated": false,
-                  "minutes_at_review": 7776
+                  "date": "2026-11-20",
+                  "review_text": "i pre order the most expensive version of the game and i still have to pay 40$ for a new dlc that came out bro wtf money hungry hoe i would slap your face if i could mr dev guy",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "231656054",
-                  "hours_at_review": 158.1,
+                  "recommendationid": "239221883",
+                  "hours_at_review": 28.5,
+                  "minutes_at_review": 1710,
                   "voted_up": false,
-                  "date": "2026-07-30",
-                  "review_text": "Charging an extra $50 that shouldve been release content aswell as doing minimal effort required so many missing stuff on launch partially added in a $50 dlc",
-                  "truncated": false,
-                  "minutes_at_review": 9488
+                  "date": "2026-11-02",
+                  "review_text": "ULTIMATE version cost me $110 didn't include the neo dlc they want another $40 for content that should have been in the base game from the start. greedy devs treating the fans like crap",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "231649912",
-                  "hours_at_review": 105.5,
+                  "recommendationid": "237345943",
+                  "hours_at_review": 53.8,
+                  "minutes_at_review": 3225,
                   "voted_up": false,
-                  "date": "2026-07-30",
-                  "review_text": "The new DLC proved bandai namco is a dogwater company which releases a too expensive game and bombards it with schockingly highly priced DLCs that bring very little to the game, and when it comes to actual updates that SHOULD HAVE BEEN ATLEAST A FREE UPDATE OR INCLUDED IN A BASE GAME AT LAUNCH, they totally screwed. I hope Bumco finally vanishes from this planet, as they are a plague among anime games for DECADES. Also, they lowered the price of the base game and delisted the edition that many people bought as a token of already having all the DLCs that the game will release. I bought this game at full price, got nothing and then when it comes to actually getting any content, i got shown a ♥♥♥♥ you sign at me. Never ever buy a Bumco game, EVER",
-                  "truncated": false,
-                  "minutes_at_review": 6333
+                  "date": "2026-10-10",
+                  "review_text": "Bought the Ultimate Edition at release and now they release a separate DLC that needs to be paid. How is that ultimate?? Greed is good I guess.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "231648215",
-                  "hours_at_review": 253.8,
+                  "recommendationid": "236919624",
+                  "hours_at_review": 22.5,
+                  "minutes_at_review": 1350,
                   "voted_up": false,
-                  "date": "2026-07-30",
-                  "review_text": "Neo is stupid expensive.\n I'm not buying a DLC that costs 70% of the games normal price to play a bunch of characters from drangon ball and and get access to characters like gt base vegeta or super saiyan bardock when they should have been in the game already plus a gamemode that will probably only give me at max 10 hours of gameplay.\nits also really annoying to see the game flashing what you don't have in your face by adding king kais planet even when i don't have the dlc and showing my locked chracters i can't play.\nfor a game i really love playing this is incredibly disapointing for its so called biggest update when its just the game's biggest cash grab.",
-                  "truncated": false,
-                  "minutes_at_review": 15226
+                  "date": "2026-10-04",
+                  "review_text": "Game is horrible 2 years of bare minimum content and now they release a new dlc with more character and your old edition doesn't mean jack because the is new one that gives everything and more",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "theme": "content",
+          "claims": [
+            {
+              "claim_id": "mid-698e3b",
+              "claim": "Reviewers note that the game suffers from a lack of post-launch content, making the single-player experience stale or repetitive after finishing the initial story mode.",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 1,
+                "negative": 5
+              },
+              "citations": [
+                {
+                  "recommendationid": "237881289",
+                  "hours_at_review": 47.1,
+                  "minutes_at_review": 2824,
+                  "voted_up": false,
+                  "date": "2026-10-16",
+                  "review_text": "I actually quite like the game but my main issue with it was a lack of single player content. What is there isn't great and there isn't much. I was really excited when I saw the new update with the new single player mode until I learned that you cant actually play the new mode unless you buy a $35 dlc. This is absolutely absurd to charge half the games price for a game mode that honestly should have already been in the game. This kind of greed disgust me and I will never be purchasing another dragon ball fighting game in the future. The developers barely provide for the consumers and when they finally get the game to live up to expectations they make you pay for it like its a full new game. I will be boycotting from now on so good job devs, you just lost a customer thats been buying games from you for over 15 years and I hope many people do the same so these devs get the message that this is not ok.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "237305525",
+                  "hours_at_review": 38.6,
+                  "minutes_at_review": 2314,
+                  "voted_up": false,
+                  "date": "2026-10-09",
+                  "review_text": "extremely shallow game, with no real replayability. The animations and models are gorgeous but there's more to a game than just the graphics.\n\nWorst part is that the new DLC which costs 35€ has many stuff that was obviously cut from the base game (vegeta GT SS4 has a custom transformation cutscene which means he was supposed to transform, so base Vegeta GT and Vegeta GT SSJ were initially in, same for teen Gohan's orange Gi which dataminers pulled it into game in the first couple of hours because they left it in the base game archives...) All in all really scummy behaviour. I'm not buying the DLCs and neither should you. If you are in the fence because you REALLY want to play a dragon ball game, please think twice if this is the game you want to buy and support..",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "238778673",
+                  "hours_at_review": 58.1,
+                  "minutes_at_review": 3486,
+                  "voted_up": true,
+                  "date": "2026-10-28",
+                  "review_text": "Game looks stunning, gameplay is really fun and complete, if you liked tenkaichi 2-3, you'll sure like this game.\nThe only thing it lacks is more content for the story mode. Once finished, you won't probably touch ever again.\nWill for sure look for other dlcs, hope devs will add more content.\nOverall a good experience, recommended.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240175825",
+                  "hours_at_review": 40.7,
+                  "minutes_at_review": 2443,
+                  "voted_up": false,
+                  "date": "2026-11-14",
+                  "review_text": "It's truly a shame that you can make a game nowdays with 9000 playable characters with unique models, animations, gameplay and such. And then forget about making content for the rest of the game. Even if they have been updating it recently, this thing released with straight hopes and prayers for content. The story mode was half baked at best, literal genshin tier. Then after the story mode, straight to online to get beaten by sweats, pure fightslop game design. Then having the balls to actually charge money for adding the characters that should have been there from the start is truly amazing. I thibk it's funny too how you can buy shallot individually, nobody wants to play an OC template for any ammount of money. I hope bandai burns at the stake for completeley erroding the good will of licenced anime games, imagine all of the cool anime games we could have if they weren't all fightslop.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240081017",
+                  "hours_at_review": 34.7,
+                  "minutes_at_review": 2083,
+                  "voted_up": false,
+                  "date": "2026-11-13",
+                  "review_text": "Might not be the best use of my money, spent money on the game on one DLC specifically the one that had GOHAN BLANCO. I'm a really big fan of Dragon Ball having seen all of OG dragon ball, Z, Super, some of the movies, and begun collecting the manga. And I found this game to be quite fun especially when you have someone to play with but the game gets really stale really quickly. The campaign doesn't really have much to offer online play is really sweaty and hard to get in to while having fun. So personally I'd say while offering some fun I would not recommend  spending money on this game.\n\nLeave this as some game you play at your cousins house on there X-Box on family reunions and nothing more.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "243663818",
+                  "hours_at_review": 45.5,
+                  "minutes_at_review": 2728,
+                  "voted_up": false,
+                  "date": "2026-12-12",
+                  "review_text": "the game looks awesome and runs well however it lacks so much content. Everything else is paid for or not finished. very little customization and stuff to do not to mention no one plays online no more. save your money for when they release better stuff",
+                  "truncated": false
                 }
               ]
             }
           ]
         }
       ],
+      "single_points": [],
       "sourcing": {
         "level": "baseline",
         "triggers": [],
-        "cited_reviews": 18,
-        "cited_recommend": 1,
-        "divergence_p": 0.000863,
+        "cited_reviews": 14,
+        "cited_recommend": 2,
+        "divergence_p": 0.0438,
+        "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
+      }
+    },
+    {
+      "bucket": "veteran",
+      "label": "100h+",
+      "hours_range": "over 100 hours",
+      "pool_n": 166,
+      "pct_positive": 47.0,
+      "muted": false,
+      "n_note": null,
+      "summary": "Long-term fans cite worsening connection issues, frustrating computer opponents, and additional fees for downloadable content.",
+      "themes": [
+        {
+          "theme": "monetization",
+          "claims": [
+            {
+              "claim_id": "vet-071f82",
+              "claim": "Reviewers report that owners of the ultimate edition of the game are required to pay additional money for new DLC content and expansions despite previous promises that future DLC would be included.",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 1,
+                "negative": 5
+              },
+              "citations": [
+                {
+                  "recommendationid": "237024122",
+                  "hours_at_review": 249.6,
+                  "minutes_at_review": 14978,
+                  "voted_up": false,
+                  "date": "2026-10-06",
+                  "review_text": "Paid extra for the ultimate edition that promised all future DLC. Then they change at the last second",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "234486869",
+                  "hours_at_review": 252.2,
+                  "minutes_at_review": 15132,
+                  "voted_up": true,
+                  "date": "2026-09-04",
+                  "review_text": "Dragon Ball: Sparking! Zero is fun. It's a continuation of the Sparking series from the PS2, of course with the added benefits of modern graphics, audio quality, and a decent selection of mods. I have a few gripes though, and I think hearing what's *wrong* with a game is just as if not more important than hearing what's *right* with one. SPOILERS ahead, so steer clear if you don't want to be spoiled.\n\n\n[h1] SPOILERS AHEAD [/h1] \n\n[h2] What Needs Work [/h2] \n\n\n[h3] The NEO Expansion [/h3] \n\nThe NEO expansion is great. The returning characters are lovely, they open up new opportunities for modders, and I think Sparking Zero can always use more content. So what's wrong with it? Well for one, it's $46.99 CAD. Secondly, those who paid for the ultimate edition still have to pay, so what's the point of them spending the extra money on the game itself? The new characters are *in* the game without paying that, by the way, so you're paying $47 to unlock content that is already on your hard drive.\n\n[h3] Needless Restrictions [/h3] \n\nSometimes it feels like Sparking Zero doesn't trust the player to use their own game. Did you know that Gohan Black is in the game complete with voice lines, all animations, a transformation, and the ability to fuse with Zamasu into a UNIQUE version of Fused Zamasu? If you completed the story mode, then the answer to that question is yes, though you'd be forgiven for not knowing because he only appears very briefly in a special mission. Gohan Black and his Fused Zamasu variant should be selectable after you fight them in story mode or at least be costumes to be equipped by Goku Black since they have the same moveset. They don't even appear in tournaments, even though characters that I do not own do.\n\n[h3] The CPU & Poor Communication [/h3] \n\nThe CPU opponents can be the most annoying part of this entire experience. The CPU blatantly cheats. Everyone knows it, but Bandai doesn't seem to care much about doing anything about it. Input-reading opponent…",
+                  "truncated": true
+                },
+                {
+                  "recommendationid": "233228833",
+                  "hours_at_review": 235.0,
+                  "minutes_at_review": 14101,
+                  "voted_up": false,
+                  "date": "2026-08-19",
+                  "review_text": "Ill tell you, When you market a game as the ultimate edition and Put in the description that all future dlcs come with the game and then you Pull back on that after we, the consumer, spend $110 on your game that was very lacking and unstable from the beginning. it... i dont know. P!$$es me off that corporations can keep getting away with stuff like this. deleting the game. you killed a dragon ball fan for life. Truthfully anyone who bought neo is nuts. We need to boycott this type of sh!t.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "231875298",
+                  "hours_at_review": 171.8,
+                  "minutes_at_review": 10306,
+                  "voted_up": false,
+                  "date": "2026-08-02",
+                  "review_text": "The developers of this game must think they're master scammers or something, because they sold the ultimate edition of the game specifically advertising all future dlc are unlocked with the purchase, just to turn around and say \"oh yea, actually we changed our minds and we aren't letting that happen.\" Absolutely ridiculous. I'm tired of greedy developers putting in minimum effort and doing everything they can to scam their customers out of money.",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "theme": "performance",
+          "claims": [
+            {
+              "claim_id": "vet-612b47",
+              "claim": "Reviewers note that the online multiplayer experience is heavily impacted by connection issues, lag, and players disconnecting mid-match to avoid losses.",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 0,
+                "negative": 4
+              },
+              "citations": [
+                {
+                  "recommendationid": "240815690",
+                  "hours_at_review": 119.1,
+                  "minutes_at_review": 7147,
+                  "voted_up": false,
+                  "date": "2026-11-22",
+                  "review_text": "Maybe after 2 years you could get to fix the problem with the game instead of releasing paid DLC almost no one will buy cause the game is still broken.\nStart with:\n-Removing 0 distance rush attacks, what the hell were you thinking when putting it in the game, Kefla, Kale and other characters shouldn't rush you in the middle of a combo, it's abherrent how stupid it is.\n\n-Removing unblockable, unvanishable ulti, WHY, WHY, you tought it was a good idea and to be funny you put them on the same characters which have 0 distance rush attacks, were you trying to make frustrating characters to play with 0 skill? Good, you accomplished that.\n\n-Why for the love of god after everyone todl you that for 2 years disconnection= loss, it's still a valid tactic to just disconnect, why do you have ranked at all at this point. No one cares if he loses 1 match over a 500 cause he lost the connection for some reason, people disconnecting to not lose happens every match and it's the same frustration but 1000 times more frequent.\n\n-Fixing the netcode, when someone else is lagging my inputs shouldn't be completely messy and it shouldn't be me adapting to them, it makes laggy people stronger than Z players, it needs to be server autoritative not something in the middle, I will always have then the same timing with the server so will be the laggy guy, IT'S A GAME ABOUT TIMING, you should have tought of this before making the game twice as fast as Tenkaichi 3 for no reason.\nAlso why do you put preference of connection if then you make me play laggy people anyway?\n\n\nThe things for which you lost most players are still present in the game 2 years after, I tought you gave up on the game, but apparently you're still putting out content.\nSo whoever is in charge of this s show, everyone told you what the main problems are, it's not me, there are videos from 2 years ago from people on this very topics, you made a bit of progress(slower blue bars, more costly, PD battle with much slower regeneration f…",
+                  "truncated": true
+                },
+                {
+                  "recommendationid": "240039844",
+                  "hours_at_review": 1442.0,
+                  "minutes_at_review": 86517,
+                  "voted_up": false,
+                  "date": "2026-11-12",
+                  "review_text": "Game only good with friends , ladder is full of lag switchers that abuse the peer to peer connection . Great game but I'm tired of fighting the internet of the player and not the player himself",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "239651519",
+                  "hours_at_review": 725.3,
+                  "minutes_at_review": 43519,
+                  "voted_up": false,
+                  "date": "2026-11-07",
+                  "review_text": "Game had so much potential but they just fumbled it. Customization options that literally have no use since there is nothing to customize characters with, no alternate colors, 3 emotes for each character. The game has terrible connection issues so every game you play someone with a can of beans for a router makes the whole game lag. No punishment for people exiting mid game to avoid deranking. THe only way to play online is ranked there arent enough people active to play any other game mode. Half the characters are dlc you have to pay for and the sparking neo was separate from the season pass so you end up paying for the game multiple times over for all the characters. The characters arent really that unique you'll notice they reskinned some of the characters to make new ones and they still only have a fraction of characters that budokai tenkaichi had. Barely any single player content. There are barely any stages and nothing unique about the stages. This game realistically should either be $20 or $60 and every character is free including the updates. I wouldnt even use this as toilet paper if i had diarrhea just because i know my ass deserves better than this pathetic excuse for a tenkaichi sequel. It literally plays like a beta they should've delayed it and actually taken pride in the release and not just dropped a cash grab",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "234681430",
+                  "hours_at_review": 339.7,
+                  "minutes_at_review": 20381,
+                  "voted_up": false,
+                  "date": "2026-09-07",
+                  "review_text": "game was fun until a week after the release, it got boring and the server was nothing but absolute dogshit even today with the matches being a gamble of whether you can vanish the second time properly or time a super counter and so many matches i could've won if the damn server wasn't so shit, it's just a gamble of how well your matches can be, it's a beautiful game but if it had been properly finished and not rushed to release it the same day as Daima then it would've been alright, i'm extremely embarrassed that i even purchased the newest DLC thinking this time the game would be more polished but i was incredibly wrong unfortunately, now i just wished i never paid the game in the first place, if you ever think about getting sparking zero then either get the standard version or just play fighterZ, it's atleast a much more fun experience there then in sparking, i'm truly embarrassed and i think bandai should just do the budokai series instead and leave sparking behind for good. i love budokai tenkaichi but i don't think they did a good job here.",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "theme": "difficulty",
+          "claims": [
+            {
+              "claim_id": "vet-7d5268",
+              "claim": "Reviewers state that updates to the game's AI have made offline and single-player battles frustrating due to enemies instantly reading player inputs and countering attacks.",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 1,
+                "negative": 5
+              },
+              "citations": [
+                {
+                  "recommendationid": "233749065",
+                  "hours_at_review": 184.1,
+                  "minutes_at_review": 11045,
+                  "voted_up": false,
+                  "date": "2026-08-26",
+                  "review_text": "tldr: They updated the game's AI to such a point where any mode where you can't change the difficulty is unplayable for casual players. What's singleplayer content for if it's not for casuals? Casual players want to get super countered five times in a row and infinite comboed by Unnamed Frieza Soldier because the game arbitrarily decided that fight gets maximum AI?\n\nBoring repetetive combat that tries to compensate for it by making the AI harder every update. There are slight differences to each character but they're negligable because all you will be doing is spamming every defensive option in a flawless order and probably lose anyway because the opposing AI just did it better.\n\nLimit Breaking NEO is a huge disappointment. I wanted a singleplayer progression mode for a while and all I wanted was the bare minimum, but no. Scummy AI that spams perfect-timing defensive options at low health, completely random arbitrary AI difficulty levels between each fight, and for some reason they decided to keep the shitty attrition system that only the most hardcore players will enjoy just to ruin the progression mode for people.\nYou're expected to grind over and over on a short time budget, you can't take any risks or play any slightly off-meta character and any character who can heal themself is immediately OP because attrition is such a brain-dead mechanic to force onto 99% of people who play the singleplayer content who would have interest in the mode.\n\nThis game's actively hostile to the player. It used to be that the AI was too easy, so they added bullshit stipulations and made the what-ifs immensely constraining with the shortest time limits humanly possible. And then they updated the AI to spam flawless defense against you for the entire battle. And now the entire game is garbage. They favor the sweaty competetive player but no one's playing the online, no one's running tournaments because of the disaster the was the first one, and now they've basically spiked me through …",
+                  "truncated": true
+                },
+                {
+                  "recommendationid": "233449332",
+                  "hours_at_review": 257.1,
+                  "minutes_at_review": 15424,
+                  "voted_up": true,
+                  "date": "2026-08-22",
+                  "review_text": "While it isn't perfect, (vanishing wars, techniques that instantly put certain characters into Sparking! mode, ridiculous cheap AI, characters losing more unique grab and older super attack animations, none of the Raging Blast super attack customization) Sparking Zero is a game worth its price that CAN be fun when you re-learn it compared to the previous titles, (although, why does it launch the game with a tutorial that only teaches the basics but no advanced defense considering the Episode Battle difficulty) the modern controls feel way less clunky for performing supers in the heat of a moment when you have your opponent lined up for a super attack to land. The details in characters that match anime and manga scenes are great fanservice alongside the Episode Battles presentation of a more than twice-told story is incredible barring some of the ways its shown, the replay value and appeal is expanded by the introduction of What-if paths that offer unique story branches which are a vast improvement over Xenoverse's *attempt* at ''alternate storylines'' that aren't just 'more power/more allies' for antagonists. (early Sparking! titles also had great, absurd what-ifs as well)  \n\nwith that said however, some of these modes are hampered by the *difficulty*. \n\nEven on normal this game can be brutal for veterans and newcomers due to the AI going full arsenal with the advanced maneuvers, the Z-counter feels unreliable due to its strict timing, and the questionably added input reading AI which has only gotten worse for the Super Limit-Breaking NEO! update/DLC, the Episode Battles where alternate paths can be unlocked are **terrible** for characters with 'you may miss 80% of the time due to input reads' such as Krillin against Final Form Frieza feeling next to impossible if you're not using Dragon Orbs. The fact that there's a difficulty adjustment that punishes you for simply using it is laughable, its like it wasn't meant to be there at all. These difficulty issues rear the…",
+                  "truncated": true
+                },
+                {
+                  "recommendationid": "233266767",
+                  "hours_at_review": 161.8,
+                  "minutes_at_review": 9709,
+                  "voted_up": false,
+                  "date": "2026-08-20",
+                  "review_text": "Just recently, the devs changed how the AI worked to strictly reading the players input. This means no matter what, if you press any button, the AI already countered it. Every time. They changed the game from an arena fighter to a puzzle game that cheats. \n",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "232704889",
+                  "hours_at_review": 108.7,
+                  "minutes_at_review": 6522,
+                  "voted_up": false,
+                  "date": "2026-08-13",
+                  "review_text": "imagine a game company making a game where the AI opponent cheat out their ass and you don't enjoy a single moment of it because they thought a perfect enemy is one that cant be countered and literally reads your inputs the exact millisecond its entered. and to add insult to injury you have to meet bullshit criteria just so you can enjoy anything that's not the main story which itself is dry and cut compared to the countless games they've released over the decade( its better than most)",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "232548544",
+                  "hours_at_review": 103.6,
+                  "minutes_at_review": 6215,
+                  "voted_up": false,
+                  "date": "2026-08-11",
+                  "review_text": "Recent DLC is functionally unplayable. Systems are poorly implemented, unbalanced, and frustrating. Biggest issue is with difficulty. Game designers don't understand how to program enemy difficulty ranges. Previously, enemies were mindless punching bags with no counterplay, variation, or challenge. However, in the last update with the DLC,  they button read so well that it makes MKII blush. Enemies have reactions that border on inhuman, and have even less variation than before. \n\nRush, sidestep, four-hit combo twice, repeat. If you attack, auto block, if you manage to hit, supercounter, if you fire a special (even in recovery animation) teleport or autoblock, if you charge for ult, rush. This is every. Single. Fight. Without fail. \n\nAlso online play is still an unbalanced mess with the same five character appearing in all levels of play, with even causal matches feeling like a sweat-fest. I've begun to see Gogeta blue in my dreams at this point. If I saw someone roll up with Juice, Zarbon, Z-Trunks, or anyone who isn't a fusion I might actually cry. \n\nFinally, the new mode designed to make single player actually exist is pretty awful. There is no meaningful customization to your desired fighter, even though they attempted to create the illusion of one. It's a one dimensional point allocation system which, while technically improving elements of your fighter, feels unimpactful and boring. \n\nOnce again, where SZ takes one step forward it makes eight flamboyant leaps backward. Enemies are more difficult now? Cool. But wait! The Saiyan's paw hath curled, now they're unplayable. There's new, extensive single player content? Well it's boring, lacking in depth, unbalanced, and frustrating at the best of times. They finally began incorporating costumes, even possessing meaningful character changes? Well there's like four, they're just for fan favorites, and they're pretty bland. \n\nDo NOT buy the DLC, and drop this garbage fire - best to wait until Xenoverse 3 comes in 2047 …",
+                  "truncated": true
+                },
+                {
+                  "recommendationid": "232004133",
+                  "hours_at_review": 151.3,
+                  "minutes_at_review": 9081,
+                  "voted_up": false,
+                  "date": "2026-08-03",
+                  "review_text": "Newest patch has the AI cracked, or maybe its just me, making offline play now very unenjoyable. I didn't mind it being made harder in the past but now you can't land any heavy or special attacks without AI vanishing. Tracking also feels worse to me as I constantly get times where both me and the AI just start punching in the complete opposite way of target.",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "single_points": [],
+      "sourcing": {
+        "level": "baseline",
+        "triggers": [],
+        "cited_reviews": 14,
+        "cited_recommend": 2,
+        "divergence_p": 0.0117,
         "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
       }
     }
   ],
   "footer": {
-    "pool_n": 1203,
-    "steam_total_reviews": 37028,
+    "pool_n": 1200,
+    "steam_total_reviews": 37482,
     "cohort_count": 4,
     "basis": "pre-quota pool swept at ingestion (a sample of Steam, not a census)"
   }

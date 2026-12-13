@@ -1,7 +1,8 @@
 {
   "appid": "505460",
   "game_name": "Foxhole",
-  "generated_at": "2026-08-18T11:27:05Z",
+  "generated_at": "2026-12-13T16:43:59Z",
+  "claims_verified": true,
   "art": {
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/505460/3b4805691c442e4bd87a8437ee9e8e486274c29c/header_alt_assets_0.jpg?t=1785273455",
     "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/505460/12b8c3fe2ba66081f18a9befb47b363e686e8673/capsule_231x87_alt_assets_0.jpg?t=1785273455",
@@ -12,51 +13,49 @@
     "synthesis": "gemini-3.5-flash-lite"
   },
   "cost": {
-    "model_calls": 10,
+    "model_calls": 13,
     "basis": "gemini requests charged to this appid on this quota day, on the machine that generated it. equals this run's cost on a fresh CI runner; a same-day regeneration on a dev machine accumulates. pipeline diagnostic - never rendered."
   },
   "verdict": {
-    "word": "Skip",
-    "tagline": "A massive tactical war demanding endless hours and external guides.",
+    "word": "Wait",
+    "tagline": "Massive frontlines demand patience through clunky mechanics.",
     "for_you_if": [
-      "you want large-scale cooperative warfare",
-      "you enjoy coordinating supply lines",
-      "you run with organized groups"
+      "you want large scale team strategy",
+      "you enjoy coordinated logistical warfare"
     ],
     "not_for_you_if": [
-      "you prefer playing entirely solo",
-      "you lack time for heavy logistics",
-      "you want clear in-game tutorials",
-      "you encounter performance drops and cheaters"
+      "you play entirely solo without a group",
+      "you dislike tedious time commitments and grinds",
+      "you need smooth movement and responsive gunplay"
     ]
   },
   "split_bar": [
     {
       "bucket": "refund_window",
       "label": "<2h refund window",
-      "pool_n": 32,
-      "pct_positive": 28.1,
+      "pool_n": 34,
+      "pct_positive": 26.5,
       "muted": false
     },
     {
       "bucket": "early",
       "label": "2-20h",
-      "pool_n": 209,
-      "pct_positive": 67.5,
+      "pool_n": 268,
+      "pct_positive": 79.9,
       "muted": false
     },
     {
       "bucket": "mid",
       "label": "20-100h",
-      "pool_n": 258,
-      "pct_positive": 58.5,
+      "pool_n": 290,
+      "pct_positive": 74.5,
       "muted": false
     },
     {
       "bucket": "veteran",
       "label": "100h+",
-      "pool_n": 702,
-      "pct_positive": 38.7,
+      "pool_n": 608,
+      "pct_positive": 56.4,
       "muted": false
     }
   ],
@@ -66,49 +65,49 @@
       "type": "segmentation",
       "direction": null,
       "shape": "rise_then_fall",
-      "sentence": "Player sentiment peaks during early hours before declining sharply among long-term participants.",
+      "sentence": "Review sentiment peaks early before declining significantly among long-term players.",
       "evidence": {
         "sequence": [
           {
             "cohort": "refund_window",
             "label": "under 2 hours",
-            "pct_positive": 28.1,
-            "pool_n": 32
+            "pct_positive": 26.5,
+            "pool_n": 34
           },
           {
             "cohort": "early",
             "label": "2-20 hours",
-            "pct_positive": 67.5,
-            "pool_n": 209
+            "pct_positive": 79.9,
+            "pool_n": 268
           },
           {
             "cohort": "mid",
             "label": "20-100 hours",
-            "pct_positive": 58.5,
-            "pool_n": 258
+            "pct_positive": 74.5,
+            "pool_n": 290
           },
           {
             "cohort": "veteran",
             "label": "over 100 hours",
-            "pct_positive": 38.7,
-            "pool_n": 702
+            "pct_positive": 56.4,
+            "pool_n": 608
           }
         ],
         "shape": "rise_then_fall",
         "low_cohort": "refund_window",
         "low_cohort_label": "under 2 hours",
-        "low_pct_positive": 28.1,
-        "low_pool_n": 32,
+        "low_pct_positive": 26.5,
+        "low_pool_n": 34,
         "high_cohort": "early",
         "high_cohort_label": "2-20 hours",
-        "high_pct_positive": 67.5,
-        "high_pool_n": 209,
-        "gap_pts": 39.4,
+        "high_pct_positive": 79.9,
+        "high_pool_n": 268,
+        "gap_pts": 53.4,
         "peak_cohort": "early",
-        "peak_pct_positive": 67.5,
+        "peak_pct_positive": 79.9,
         "post_peak_low_cohort": "veteran",
-        "post_peak_low_pct_positive": 38.7,
-        "drop_after_peak_pts": 28.8
+        "post_peak_low_pct_positive": 56.4,
+        "drop_after_peak_pts": 23.5
       }
     },
     {
@@ -116,14 +115,14 @@
       "type": "recency",
       "direction": "declined",
       "shape": null,
-      "sentence": "Recent reviews show a marked drop in positive sentiment compared to historical averages.",
+      "sentence": "Recent reviews score lower than lifetime averages.",
       "evidence": {
-        "recent_pool_pct_positive": 47.7,
-        "recent_pool_n": 1201,
+        "recent_pool_pct_positive": 65.2,
+        "recent_pool_n": 1200,
         "recent_window_days": 365,
-        "steam_lifetime_pct_positive": 78.1,
-        "steam_total_reviews": 32731,
-        "delta_pts": -30.4
+        "steam_lifetime_pct_positive": 78.2,
+        "steam_total_reviews": 33196,
+        "delta_pts": -13.0
       }
     }
   ],
@@ -132,41 +131,50 @@
       "bucket": "refund_window",
       "label": "<2h refund window",
       "hours_range": "under 2 hours",
-      "pool_n": 32,
-      "pct_positive": 28.1,
+      "pool_n": 34,
+      "pct_positive": 26.5,
       "muted": false,
       "n_note": null,
-      "summary": "Early players encounter severe performance issues, clunky elevation mechanics, and demanding logistics systems immediately.",
+      "summary": "New players face immediate technical friction, absent tutorials, and confusing gunplay.",
       "themes": [
         {
           "theme": "performance",
           "claims": [
             {
-              "claim_id": "ref-f070a3",
-              "claim": "Reviewers describe the game as extremely buggy, noting issues with freezing and various aspects of the gameplay.",
+              "claim_id": "ref-192584",
+              "claim": "Reviewers report technical issues involving freezing, teleporting, and getting stuck on loading screens.",
               "citation_verdict": "negative",
               "citation_split": {
-                "positive": 0,
+                "positive": 1,
                 "negative": 2
               },
               "citations": [
                 {
-                  "recommendationid": "231217269",
+                  "recommendationid": "238505475",
                   "hours_at_review": 0.7,
+                  "minutes_at_review": 40,
+                  "voted_up": true,
+                  "date": "2026-10-25",
+                  "review_text": "good game its just that my game is glitchy and sometimes doesnt load and i got teleported alot",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "234283971",
+                  "hours_at_review": 0.5,
+                  "minutes_at_review": 32,
                   "voted_up": false,
-                  "date": "2026-07-24",
-                  "review_text": "There are so many bugs in certain aspects of the game sucks and the way that logistics works too, especially the supply ships sucks",
-                  "truncated": false,
-                  "minutes_at_review": 40
+                  "date": "2026-09-02",
+                  "review_text": "couldnt open the game at all. got stuck on loading screen and could never play. tried several fixes yet none worked. probably a good game, just couldnt get it to run",
+                  "truncated": false
                 },
                 {
                   "recommendationid": "227690301",
                   "hours_at_review": 0.9,
+                  "minutes_at_review": 55,
                   "voted_up": false,
                   "date": "2026-06-11",
                   "review_text": "This game is extremely buggy. You freeze around, and it's overall very confusing to new players. I don't understand how to play the game at all after almost 1 hour. I expect a game to be able to teach you in a good way.",
-                  "truncated": false,
-                  "minutes_at_review": 55
+                  "truncated": false
                 }
               ]
             }
@@ -176,72 +184,82 @@
           "theme": "difficulty",
           "claims": [
             {
-              "claim_id": "ref-eb4a04",
-              "claim": "Reviewers state that the logistics system requires heavy work and involves a significant amount of grinding.",
+              "claim_id": "ref-f445fd",
+              "claim": "Reviewers describe the tutorial as extremely short, unhelpful, and failing to explain core mechanics like material gathering.",
               "citation_verdict": "negative",
               "citation_split": {
                 "positive": 0,
-                "negative": 2
+                "negative": 3
               },
               "citations": [
                 {
-                  "recommendationid": "231017659",
-                  "hours_at_review": 0.4,
+                  "recommendationid": "243165870",
+                  "hours_at_review": 0.2,
+                  "minutes_at_review": 11,
                   "voted_up": false,
-                  "date": "2026-07-22",
-                  "review_text": "Mods are heavily biased (I believe politically but thats just my opinion). \r\nLogi system needs heavy work, you will spend hours building for a single enemy to come by and blow it up with a wet fart.",
-                  "truncated": false,
-                  "minutes_at_review": 22
+                  "date": "2026-12-06",
+                  "review_text": "off rip probably the worst tutorial ive ever seen in a video game. it does nothing except tell u controls. ill give it another go at some point but i genuinely just dont know what to do. theres people running around asking for shirts, i dont know what that means. i need materials to repair and i have no clue where to get that because the tutorial didnt teach material gathering. a 3 page tutorial that takes literally 20 seconds to complete is not exactly a brilliant move for such a complex game.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "224459106",
-                  "hours_at_review": 0.4,
+                  "recommendationid": "240740523",
+                  "hours_at_review": 0.6,
+                  "minutes_at_review": 36,
                   "voted_up": false,
-                  "date": "2026-04-30",
-                  "review_text": "the amount of time you have to put in grinding stuff, even to just join a group, is really not worth it",
-                  "truncated": false,
-                  "minutes_at_review": 23
+                  "date": "2026-11-21",
+                  "review_text": "No tutorial explainign how to play or what to do, basicly impossible for new players",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "229071014",
+                  "hours_at_review": 0.8,
+                  "minutes_at_review": 48,
+                  "voted_up": false,
+                  "date": "2026-06-28",
+                  "review_text": "Fucking garbage. The tutorial is very bad at explaining the game, the community is toxic, there is zero team communication, the combat is clunky as hell, and nobody knows what they're doing.",
+                  "truncated": false
                 }
               ]
             },
             {
-              "claim_id": "ref-23f109",
-              "claim": "Reviewers mention difficulty with gunplay and elevation mechanics, noting it is hard to tell elevation when shooting at targets in trenches.",
-              "citation_verdict": "mixed",
+              "claim_id": "ref-44fd7d",
+              "claim": "Reviewers state that gunplay is tedious and unrewarding, citing difficulty judging elevation in trenches.",
+              "citation_verdict": "negative",
               "citation_split": {
-                "positive": 1,
-                "negative": 1
+                "positive": 0,
+                "negative": 3
               },
               "citations": [
                 {
+                  "recommendationid": "236843823",
+                  "hours_at_review": 1.6,
+                  "minutes_at_review": 96,
+                  "voted_up": false,
+                  "date": "2026-10-04",
+                  "review_text": "Building is too clunky, gunplay unrewarding. redeeming quality - community maybe",
+                  "truncated": false
+                },
+                {
                   "recommendationid": "231251844",
                   "hours_at_review": 1.0,
+                  "minutes_at_review": 60,
                   "voted_up": false,
                   "date": "2026-07-25",
                   "review_text": "insanely hard to tell the elevation of what youre shooting, you can be staring at a guy in a trench across from you aiming right at him and his shots hit and yours don't.  the actual gunplay is very tedious",
-                  "truncated": false,
-                  "minutes_at_review": 60
-                },
-                {
-                  "recommendationid": "224605443",
-                  "hours_at_review": 2.0,
-                  "voted_up": true,
-                  "date": "2026-05-02",
-                  "review_text": "- Load in after an hour on the tutorial island\n- Gear up and head out, looking for any sign of combat or somewhere I can help\n- Gunshots in the distance\n- Follow the gunshots and find two ally's, one dying and the other crouching with his rifle\n- Help him hunt some wabbits, taking potshots at anything suspicious and watching his flank\n- More friendlies show up, 5 of us now\n- No luck finding this guy, decide to pile into a nearby trench for cover\n- Post up, ready for anything\n- Or so I thought\n- Partisan in the bushes blows my head smoov off\n- Guy next to me mag dumps his SMG into said bushes while I bleed to death\n\nGame is fun just jumping in blind with no squad, regiment, or friends. Obviously is greatly enhanced by all of those things. Probably are some flaws that I just haven't encountered yet, but good bones for a fun time. Get on sale if you're still skeptical.",
-                  "truncated": false,
-                  "minutes_at_review": 118
+                  "truncated": false
                 }
               ]
             }
           ]
         }
       ],
+      "single_points": [],
       "sourcing": {
         "level": "baseline",
         "triggers": [],
-        "cited_reviews": 6,
+        "cited_reviews": 8,
         "cited_recommend": 1,
-        "divergence_p": 0.462,
+        "divergence_p": 0.331,
         "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
       }
     },
@@ -249,253 +267,117 @@
       "bucket": "early",
       "label": "2-20h",
       "hours_range": "2-20 hours",
-      "pool_n": 209,
-      "pct_positive": 67.5,
+      "pool_n": 268,
+      "pct_positive": 79.9,
       "muted": false,
       "n_note": null,
-      "summary": "Players face steep learning curves, voice chat failures, and team-killing while discovering that advanced content requires external coordination.",
+      "summary": "Early explorers confront a steep learning curve while finding their footing.",
       "themes": [
         {
           "theme": "difficulty",
           "claims": [
             {
-              "claim_id": "ear-3b0a69",
-              "claim": "Reviewers describe weapon handling and shooting as difficult due to complex elevation mechanics and a lack of visual indicators for height.",
-              "citation_verdict": "negative",
+              "claim_id": "ear-0b4a30",
+              "claim": "Reviewers describe the game as having a steep learning curve and being difficult to understand or learn for new players.",
+              "citation_verdict": "positive",
               "citation_split": {
-                "positive": 0,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "231906210",
-                  "hours_at_review": 4.7,
-                  "voted_up": false,
-                  "date": "2026-08-02",
-                  "review_text": "This game sucks. Played for a few hours and impossible to know where and how to shoot from. Am in a trench peeking out and still getting killed from an enemy while not being able to hit anyone else while I am standing still. 99% of the mechanics you legit have to google and ask about due to the complexity even just apparently elevation and ♥♥♥♥ in a top down game, 0 indicators about your own elevation relation to the area around you. Absolute trash. Wasted my money and my evening.",
-                  "truncated": false,
-                  "minutes_at_review": 283
-                },
-                {
-                  "recommendationid": "229888623",
-                  "hours_at_review": 3.0,
-                  "voted_up": false,
-                  "date": "2026-07-07",
-                  "review_text": "Ok so I played foxhole for 3 hours\nNot gonna lie. I don't enjoy it. It's just Arma 3 but third person with the ♥♥♥♥♥♥ project zomboid camera that you can't even zoom out or in. The weapon mechanic is weird, like you have to shoot behind the enemy and not at the enemy, you have this weird stability thing, you have to set spawnpoints, care about supplies, it feels like if you took Hearts of Iron IV's dumbass supply system that just keeps getting worse with every update and Arma 3's simulation mechanics but jank them up. It also just feels so clunky. The animations are stiff as hell, the graphics look like those games from 2000s that try to be realistic, and I'm not usually the one to complain about graphics, I was raised on old games, but this game for some reason makes me feel lost. I can't even see half the field because there is a combass, notification window, chat window, squad window, stamina bar, chosen weapon icon, the name of the chosen weapon, stability float chart. 3/10 it's an acquired taste.",
-                  "truncated": false,
-                  "minutes_at_review": 178
-                }
-              ]
-            },
-            {
-              "claim_id": "ear-63ff3d",
-              "claim": "Reviewers report that the game requires learning complex mechanics and consulting external resources, noting that it has a steep learning curve or feels aimless without external guidance.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 4
-              },
-              "citations": [
-                {
-                  "recommendationid": "232378636",
-                  "hours_at_review": 8.7,
-                  "voted_up": false,
-                  "date": "2026-08-08",
-                  "review_text": "bought this a couple months ago, stopped playing, never want to play again. wasted 30 bucks on this game. too much to learn and not really that fun.",
-                  "truncated": false,
-                  "minutes_at_review": 523
-                },
-                {
-                  "recommendationid": "232375424",
-                  "hours_at_review": 6.6,
-                  "voted_up": false,
-                  "date": "2026-08-08",
-                  "review_text": "Nearly impossible to get into for a new player. if you are a teenager and have a ton of time on your hands and want to spend a week learning a game before you play it this is for you. Enjoy running around like a chicken with your head cut off and having 0 direction or objective. unless you have friends to bring you into the game and show you the ropes id go play a different game.",
-                  "truncated": false,
-                  "minutes_at_review": 396
-                },
-                {
-                  "recommendationid": "231906210",
-                  "hours_at_review": 4.7,
-                  "voted_up": false,
-                  "date": "2026-08-02",
-                  "review_text": "This game sucks. Played for a few hours and impossible to know where and how to shoot from. Am in a trench peeking out and still getting killed from an enemy while not being able to hit anyone else while I am standing still. 99% of the mechanics you legit have to google and ask about due to the complexity even just apparently elevation and ♥♥♥♥ in a top down game, 0 indicators about your own elevation relation to the area around you. Absolute trash. Wasted my money and my evening.",
-                  "truncated": false,
-                  "minutes_at_review": 283
-                },
-                {
-                  "recommendationid": "230642891",
-                  "hours_at_review": 5.0,
-                  "voted_up": false,
-                  "date": "2026-07-16",
-                  "review_text": "Unless you watch tons of tutorials and play with others the game is aimless and boring. Plus can get team killed for no reason and nothing happens to the person in terms of auto-kick or ban for killing me 2-3 times in a row. Filled with large clans taking control of areas when no such mechanic is in the game. Game seems elitist with it's player base.",
-                  "truncated": false,
-                  "minutes_at_review": 303
-                }
-              ]
-            },
-            {
-              "claim_id": "ear-9f099a",
-              "claim": "Reviewers experience instances of being team-killed or attacked by their own faction members while performing logistics tasks or handling resources.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 3
-              },
-              "citations": [
-                {
-                  "recommendationid": "230642891",
-                  "hours_at_review": 5.0,
-                  "voted_up": false,
-                  "date": "2026-07-16",
-                  "review_text": "Unless you watch tons of tutorials and play with others the game is aimless and boring. Plus can get team killed for no reason and nothing happens to the person in terms of auto-kick or ban for killing me 2-3 times in a row. Filled with large clans taking control of areas when no such mechanic is in the game. Game seems elitist with it's player base.",
-                  "truncated": false,
-                  "minutes_at_review": 303
-                },
-                {
-                  "recommendationid": "230483138",
-                  "hours_at_review": 12.8,
-                  "voted_up": false,
-                  "date": "2026-07-14",
-                  "review_text": "Was grinding components and some random clan on my team stopped my truck, broke it and when I got out they shot me to death because they thought I stole their truck?",
-                  "truncated": false,
-                  "minutes_at_review": 771
-                },
-                {
-                  "recommendationid": "227566520",
-                  "hours_at_review": 2.5,
-                  "voted_up": false,
-                  "date": "2026-06-09",
-                  "review_text": "Looked cool on YouTube, but controls are janky, didn't manage to get a single kill. Switch to logi, followed a guide, killed by my own team for \"stealing resources\" - I was just trying to load salvage into my truck. Refunding.",
-                  "truncated": false,
-                  "minutes_at_review": 153
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "theme": "content",
-          "claims": [
-            {
-              "claim_id": "ear-e1bbd0",
-              "claim": "Reviewers state that experiencing advanced content like tanks and organized operations requires joining external clans or Discord servers.",
-              "citation_verdict": "mixed",
-              "citation_split": {
-                "positive": 1,
+                "positive": 9,
                 "negative": 1
               },
               "citations": [
                 {
-                  "recommendationid": "232744645",
-                  "hours_at_review": 19.9,
-                  "voted_up": false,
-                  "date": "2026-08-13",
-                  "review_text": "Devs took this game out back and old yellered it\n\nIf you want to do anything of note or have actual fun you need to join a mega clan and treat this like a 9-5 at the whim of some spastic 40 year old larper who treats this like his missed oppurtunity to serve. Same type of community as hell let loose. Much more enjoyable to grab a gun and fight on the frontlines with grunts who are in the same boat.\n\nWant to drive a tank? good luck, a plane? nice try. A ship? are you part of a clan with the time to build and maintain it? with a fully cordinated team? want to join one? please match all the criteria and join some bs discord to experience the full game.\n\nStill a fun game if you find a good group and some nice players to focus on a specific objective with but the player count is dwindling slowly but surely. Play while you can.",
-                  "truncated": false,
-                  "minutes_at_review": 1197
-                },
-                {
-                  "recommendationid": "232300020",
-                  "hours_at_review": 10.8,
+                  "recommendationid": "242467681",
+                  "hours_at_review": 16.1,
+                  "minutes_at_review": 969,
                   "voted_up": true,
-                  "date": "2026-08-07",
-                  "review_text": "I really enjoy how the game feels and the atmosphere is really good too, nature is nice and from what I've experienced thus far as a infantryman it also plays well. Two things I do have to say is that you will die a lot, like a lot lot, so don't take a lot of ammo nor equipment because you won't use it up in time. One more thing I've encountered is that for an assault to be successful you need coordination which is usually only found in Discord servers for different regiments, but this is not too difficult of a process.",
-                  "truncated": false,
-                  "minutes_at_review": 648
-                }
-              ]
-            },
-            {
-              "claim_id": "ear-337520",
-              "claim": "Reviewers note that solo players face significant difficulty making an impact or progressing without joining a clan or coordinated group.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 1,
-                "negative": 3
-              },
-              "citations": [
-                {
-                  "recommendationid": "232744645",
-                  "hours_at_review": 19.9,
-                  "voted_up": false,
-                  "date": "2026-08-13",
-                  "review_text": "Devs took this game out back and old yellered it\n\nIf you want to do anything of note or have actual fun you need to join a mega clan and treat this like a 9-5 at the whim of some spastic 40 year old larper who treats this like his missed oppurtunity to serve. Same type of community as hell let loose. Much more enjoyable to grab a gun and fight on the frontlines with grunts who are in the same boat.\n\nWant to drive a tank? good luck, a plane? nice try. A ship? are you part of a clan with the time to build and maintain it? with a fully cordinated team? want to join one? please match all the criteria and join some bs discord to experience the full game.\n\nStill a fun game if you find a good group and some nice players to focus on a specific objective with but the player count is dwindling slowly but surely. Play while you can.",
-                  "truncated": false,
-                  "minutes_at_review": 1197
+                  "date": "2026-11-28",
+                  "review_text": "As a new player here is my experience.\n\nThe basic tutorial teaches you what you need in order to competently suck at the game. This is true of any game. I think the devs are banking on the players using external sources to figure out what to do.  That's all well and good, because plenty of tutorials exist on youtube and plenty of concepts are explained in wikis. I wasn't intending to play the game as a solo player, I was intending to be part of a community. It has always been my goal to get into a regiment so that I could feel that comradery and coordination that actually has effects on the game.\n\nIt's an MMO and if you think you could do a raid alone in WoW or FFXIV, you are mistaken. You cannot play this game solo. Let me ask you as a solo logistics player. You can definitely play this game like factorio, but when the tank pops out at the other end, who is it for? If you want to be a solo tanker, who is your gunner? As a solo infantry player, how would you expect to experience things like paradropping (paraslopping is what the guy said) on enemy tanks for a sticky bomb rush if you have no pilot to fly the plane, nobody on the ground calling out where the tank is, and nobody to build the plane in the first place. These things are happening in the game and people commonly advertise the ability to do them. Learn a couple acronyms and try your best.\n\nIf you want to be a pilot or naval player, you will have a bad time if you do not become sociable and join a group that is running those things. How do you join something like that? Well there are signposts everywhere declaring \"Join the navy, join my discord\" or \"We do air and infantry, join this discord.\" The devs are not endorsing discord, but if you are expected to coordinate gameplay, it's almost impossible to without some kind of app to post the time and place everyone is to arrive. It's not hard to find a regiment. What is hard is being sociable enough to click on the link in the first place.\n\nAdditionally, lets be…",
+                  "truncated": true
                 },
                 {
-                  "recommendationid": "232300020",
-                  "hours_at_review": 10.8,
+                  "recommendationid": "240482887",
+                  "hours_at_review": 4.2,
+                  "minutes_at_review": 252,
                   "voted_up": true,
-                  "date": "2026-08-07",
-                  "review_text": "I really enjoy how the game feels and the atmosphere is really good too, nature is nice and from what I've experienced thus far as a infantryman it also plays well. Two things I do have to say is that you will die a lot, like a lot lot, so don't take a lot of ammo nor equipment because you won't use it up in time. One more thing I've encountered is that for an assault to be successful you need coordination which is usually only found in Discord servers for different regiments, but this is not too difficult of a process.",
-                  "truncated": false,
-                  "minutes_at_review": 648
+                  "date": "2026-11-18",
+                  "review_text": "it's a blast. but man it's a little overwhelming at first.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "229939324",
-                  "hours_at_review": 6.9,
+                  "recommendationid": "239461200",
+                  "hours_at_review": 14.1,
+                  "minutes_at_review": 846,
                   "voted_up": false,
-                  "date": "2026-07-08",
-                  "review_text": "Let me start by saying this: Foxhole is a good game. The concept is brilliant, a persistent, player-driven war where every bullet, tank, and trench is built and fought over by real players. The scale is impressive, the community is passionate, and I can absolutely see why people sink thousands of hours into it.\n\nBut it's not for me.\n\nI play solo and have limited time, and this game is brutally unforgiving to players like me. You hit a hard ceiling fast, you're not capturing towns, running effective logistics, or making any real impact by yourself. Playing with a squad makes life exponentially easier, but I don't want to be glued to a clan every single session just to feel like I'm progressing.\n\nSure, you can drop in and out freely, but the second you log off without a group, you're right back to being a lone cog in a machine that doesn't care about you. 2 Hours is not enough to really understand the game, and by the time you have done 2 hours you cannot refund the game.\n\nFoxhole is a great game. Honestly. Just not for solo casuals like me. If you have a regiment and unlimited time, dive in. If you're a lone wolf with a job? Think twice. Maybe in the future when I have more time I'll change the review but for now I cannot experience it \"fully\" without going over my hours.",
-                  "truncated": false,
-                  "minutes_at_review": 414
+                  "date": "2026-11-05",
+                  "review_text": "It's confusing. everything is dark, you are totally aware that you are playing a videogame the entire time... it's hard to get into. The combat is poorly explained, hard to learn, and clunky at best.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "228748240",
-                  "hours_at_review": 9.3,
-                  "voted_up": false,
-                  "date": "2026-06-24",
-                  "review_text": "grab a rifle and run up to get shot by ai emplacements rinse repeat till u uninstall. no point playing unless u got a clan working for tanks or seomthign to beat emplacements",
-                  "truncated": false,
-                  "minutes_at_review": 560
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "theme": "performance",
-          "claims": [
-            {
-              "claim_id": "ear-01e42b",
-              "claim": "Reviewers report technical issues with in-game voice chat being spotty or failing to function.",
-              "citation_verdict": "mixed",
-              "citation_split": {
-                "positive": 1,
-                "negative": 1
-              },
-              "citations": [
-                {
-                  "recommendationid": "227586558",
-                  "hours_at_review": 3.8,
-                  "voted_up": false,
-                  "date": "2026-06-09",
-                  "review_text": "i can talk with anyone because of a voice chat error that's almost impossible to fix and almost always server side and when it does work its very spotty idk what to do.",
-                  "truncated": false,
-                  "minutes_at_review": 229
-                },
-                {
-                  "recommendationid": "227978457",
-                  "hours_at_review": 11.4,
+                  "recommendationid": "238270145",
+                  "hours_at_review": 19.5,
+                  "minutes_at_review": 1172,
                   "voted_up": true,
-                  "date": "2026-06-14",
-                  "review_text": "I just wanted to review to balance the field a bit. I think most of the recent negative reviews seem to be from when the developers added a half cooked aerial combat update / a salty dev comment. Seems I've joined after they've pushed another that adds the needed anti air systems, though yes, it could still do with some polish. I thought it would be a good idea to give a thumbs up to give a lil love to the dev team so they don't get disheartened and abandon the project... I'm seeing some negatives from people that have put 1000 hours into game / still actively play, and it seems like the community is basically shooting themselves in the foot by review bombing.\n\nFrom my limited time in game so far, it's well worth a buy for the price.\n\nWhen I joined, some people accused me of being like a spy for the enemy team. Apparently there's a multi accounting issue where some sad no life people buy more copies of the game to sabotage the other team rather than trying to get good themselves. Once I started helping out and got some commends, everyone has been really nice and helpful.\n\nI think honestly the main point of friction for me is the equipment UI.\nYou have to do some juggling. For example if you want to use a medkit, you have to 'load the bandages' into it, but there's no way to load the kit like a gun so you have to unequip and equip. It's a bit dumb to say the least, I think it would be really easy for devs to add a 'reload'. They could do with making your loadouts be able to auto load mags after you spawn too. Little QoL stuff like that would be such an easy win and make gameplay much more fluid.\n\nFor the best experience, it seems you definitely need to squad up, regardless of whether you play front or back lines, you will get some good lol moments with teams.\n\nI guess I feel that designing a game like this is a crazy task, let alone developing it. But yeah, for 20 quid... You will get your monies worth.",
-                  "truncated": false,
-                  "minutes_at_review": 686
+                  "date": "2026-10-21",
+                  "review_text": "It's got a learning curve but is kinda fun. Some ppl are toxic",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "237361796",
+                  "hours_at_review": 14.9,
+                  "minutes_at_review": 897,
+                  "voted_up": true,
+                  "date": "2026-10-10",
+                  "review_text": "Super fun game! It has a steep learning curve but don't let that scare you. You can be useful by not only killing your opps. You can run actual supply lines, create the weapons of war to aid the front lines!",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "236340624",
+                  "hours_at_review": 12.4,
+                  "minutes_at_review": 745,
+                  "voted_up": true,
+                  "date": "2026-09-27",
+                  "review_text": "Good but hard to learn",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "236579598",
+                  "hours_at_review": 10.6,
+                  "minutes_at_review": 637,
+                  "voted_up": true,
+                  "date": "2026-09-30",
+                  "review_text": "yea tis good but challenging for the new.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "235741798",
+                  "hours_at_review": 19.2,
+                  "minutes_at_review": 1152,
+                  "voted_up": true,
+                  "date": "2026-09-21",
+                  "review_text": "not very noob-friendly, but the community is great and can show you how to play. Overall good game if you're into MMOs and top-down shooters. Still needs better balancing.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "241177364",
+                  "hours_at_review": 9.5,
+                  "minutes_at_review": 569,
+                  "voted_up": true,
+                  "date": "2026-11-24",
+                  "review_text": "Very good game specially when you play with a lot friend that speak same language and play with them but its a little hard to learn the game. My time play is few cause Im busy with work and university, I will play more in summer",
+                  "truncated": false
                 }
               ]
             }
           ]
         }
       ],
+      "single_points": [],
       "sourcing": {
         "level": "baseline",
         "triggers": [],
-        "cited_reviews": 13,
-        "cited_recommend": 2,
-        "divergence_p": 0.000164,
+        "cited_reviews": 9,
+        "cited_recommend": 8,
+        "divergence_p": 0.867,
         "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
       }
     },
@@ -503,65 +385,103 @@
       "bucket": "mid",
       "label": "20-100h",
       "hours_range": "20-100 hours",
-      "pool_n": 258,
-      "pct_positive": 58.5,
+      "pool_n": 290,
+      "pct_positive": 74.5,
       "muted": false,
       "n_note": null,
-      "summary": "Experienced players struggle with cheaters, performance drops, community toxicity, and the heavy time sink of crafting.",
+      "summary": "Mid-game players encounter heavy clan gatekeeping, moderation issues, and community toxicity alongside missing tutorials.",
       "themes": [
         {
-          "theme": "performance",
+          "theme": "difficulty",
           "claims": [
             {
-              "claim_id": "mid-1708c8",
-              "claim": "Reviewers describe encountering cheaters and report a lack of anti-cheat measures.",
+              "claim_id": "mid-b4125d",
+              "claim": "Reviewers describe the game as heavily requiring coordination, noting that playing as a solo player restricts you mostly to infantry roles and basic logistics while mid-to-late game equipment like tanks, ships, and aircraft are effectively locked behind joining a clan or regiment.",
               "citation_verdict": "negative",
               "citation_split": {
-                "positive": 0,
-                "negative": 4
+                "positive": 1,
+                "negative": 6
               },
               "citations": [
                 {
-                  "recommendationid": "233055283",
-                  "hours_at_review": 29.6,
-                  "voted_up": false,
-                  "date": "2026-08-17",
-                  "review_text": "just did my first war, it was completely 1 sided, lasted 5 days, not what ive read, ill give it another shot and maybe change the review but was not very fun and consumed a lot of time in a short span\nAlso seems to be full of cheaters",
-                  "truncated": false,
-                  "minutes_at_review": 1776
+                  "recommendationid": "243027575",
+                  "hours_at_review": 33.1,
+                  "minutes_at_review": 1987,
+                  "voted_up": true,
+                  "date": "2026-12-04",
+                  "review_text": "fun game and If you like doing infantry then youll have alot of fun but my largest gripe is:\n\nIf you buy this game for vehicles like I did dont expect to use them unless you went to some german mate's birthday party in 2017 or spend 5,000 hours in game to make a small regiment of 3 people and a factory that just unlocked the ability to build motor bikes, naval combat? you have the same issue but now it is 17x harder and meet the biggest gatekeepers since the epstien files",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "232093866",
-                  "hours_at_review": 51.0,
+                  "recommendationid": "240558480",
+                  "hours_at_review": 99.6,
+                  "minutes_at_review": 5975,
                   "voted_up": false,
-                  "date": "2026-08-05",
-                  "review_text": "This game needs anti cheat",
-                  "truncated": false,
-                  "minutes_at_review": 3059
+                  "date": "2026-11-19",
+                  "review_text": "100% would not recommend if you dont have friends to join the game with you. if you are not buddy buddy with a regiment you are stuck playing the Foxhole demo. regiments are very closed, they only want you if you have something to offer them. the only things you can do solo is fight as an infantry, or running logistics. i dont feel their new game will fare much better either. if you do not have friends already in the game do not buy this game.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "231596743",
-                  "hours_at_review": 75.3,
+                  "recommendationid": "240015001",
+                  "hours_at_review": 50.4,
+                  "minutes_at_review": 3021,
                   "voted_up": false,
-                  "date": "2026-07-29",
-                  "review_text": "We need anticheat. otherwise good",
-                  "truncated": false,
-                  "minutes_at_review": 4520
+                  "date": "2026-11-12",
+                  "review_text": "TL;DR: 5/10, There's little to nothing you can do as a solo player. The infantry gameplay is frustratingly clunky, jumping takes forever, you can get stuck in the same animation 5 times and aiming is inconsistent.\n\nI really wanted to enjoy this game, but i have to accept the fact that despite how many layers of fancy paint the MMO genre puts on, i wont like these type of games, if you like MMO's i'm sure you will like this one, but unfortunately it wasn't for me.\n\nThere just isn't enough stuff you can do as a solo player apart from infantry and basic logistics. There isn't a party finder, which would really benefit this game. Personally, i really wanted to fly planes, but rarely if you ask in chat someone will take you under their wing, so you're forced into joining a clan if you wish to partake in anything that's mid-late game.\n\nThe movement in this game is deliberately slow, but most time that translates into frustration, jumping takes forever, getting up from proning takes ages and aiming is just frustrating, actually, infantry itself is just frustrating!\n\nI wish i could rant more about different aspects of this game, but even with my 50 hours i've only done the most basic of things, and personally i don't like when games become jobs, and unfortunately this was becoming that.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "231166693",
-                  "hours_at_review": 64.9,
+                  "recommendationid": "237419776",
+                  "hours_at_review": 27.9,
+                  "minutes_at_review": 1672,
                   "voted_up": false,
-                  "date": "2026-07-24",
-                  "review_text": "At the moment, playing this game is hard with the amount of cheating.\n\n",
-                  "truncated": false,
-                  "minutes_at_review": 3893
+                  "date": "2026-10-11",
+                  "review_text": "Unlike other reviews or videos showcasing the game, to have any fun in this game, it takes up and feels like you are working a job. \n\nUnless you just want to play an FPS or a grindy crafting game,  don't expect to have much fun. It's a blatant requirement to join a clan if you want to experience any tanks, aircraft, ships. Before this, however, you have to apply, then go through a tryout in these clans, and grow in rank before you even touch a vehicle! By then, you have far surpassed the 2 hour time limit before you cannot refund the game (Which I have tried multiple times, because its a completely different game most youtubers make it out to be). While the major battles that any player can participate in are fun, it's usually dominated by the most sweaty, tryhard clans with coordinated tanks and artillery that the normal player simply cannot compete with.\n\n This, of course, is all with the underlying question, isn't this just a skill issue? \nIf it is a skill issue to not treat this game like a full time job, to not find interest in the grindy, clicking simulator the auxiliary side of this game has, then sure. \n\nBut for those who value a game that does not require 24/7 dedication, one where you cannot just boot up the game and enjoy it without treating it as a full time job, then this game is not for you.",
+                  "truncated": false
                 }
               ]
             },
             {
-              "claim_id": "mid-b7203a",
-              "claim": "Reviewers report that the game suffers from poor performance and performance drops during gameplay.",
+              "claim_id": "mid-8ec190",
+              "claim": "Reviewers report that the game lacks in-game tutorials or clear guidance for its mechanics, requiring players to learn systems on their own or ask veterans for help.",
+              "citation_verdict": "positive",
+              "citation_split": {
+                "positive": 4,
+                "negative": 1
+              },
+              "citations": [
+                {
+                  "recommendationid": "241030033",
+                  "hours_at_review": 71.1,
+                  "minutes_at_review": 4268,
+                  "voted_up": true,
+                  "date": "2026-11-23",
+                  "review_text": "no way to search squads by name, no tutorial on most mechanics, no way to find your squad in the map, also the game allows you to make so many mistakes that completely fuck up your team... apart from that it's a fun game. but because the developer neglects the issues I mentioned it deserves a negative review. if you are willing to learn the game by yourself or asking others then you might enjoy it...",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "234661032",
+                  "hours_at_review": 30.4,
+                  "minutes_at_review": 1825,
+                  "voted_up": true,
+                  "date": "2026-09-06",
+                  "review_text": "WW2 simulator, very fun!\n\nTakes some time to get used to the aiming, and the learning curve of this game is very steep.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "234847137",
+                  "hours_at_review": 21.6,
+                  "minutes_at_review": 1294,
+                  "voted_up": false,
+                  "date": "2026-09-09",
+                  "review_text": "I would love to reccomend the game, but if you are new and don't already know everything having fun is impossible. The game has (relatively) small and constant playerbase, so everyone assumes everyone knows everything. I joined an air clan, flew a plane, emergency landed due to lack of fuel in ally territory and asked for help on region chat. The only response i got was something along the lines of \"the fuel is right there, can't you see?\".",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "mid-40deaf",
+              "claim": "Reviewers describe character movement and animations, such as transitioning between standing and proning, as slow and clunky.",
               "citation_verdict": "negative",
               "citation_split": {
                 "positive": 0,
@@ -569,33 +489,211 @@
               },
               "citations": [
                 {
-                  "recommendationid": "228196098",
-                  "hours_at_review": 33.3,
+                  "recommendationid": "240015001",
+                  "hours_at_review": 50.4,
+                  "minutes_at_review": 3021,
                   "voted_up": false,
-                  "date": "2026-06-17",
-                  "review_text": "poor optimized & not fun for solos",
-                  "truncated": false,
-                  "minutes_at_review": 1996
+                  "date": "2026-11-12",
+                  "review_text": "TL;DR: 5/10, There's little to nothing you can do as a solo player. The infantry gameplay is frustratingly clunky, jumping takes forever, you can get stuck in the same animation 5 times and aiming is inconsistent.\n\nI really wanted to enjoy this game, but i have to accept the fact that despite how many layers of fancy paint the MMO genre puts on, i wont like these type of games, if you like MMO's i'm sure you will like this one, but unfortunately it wasn't for me.\n\nThere just isn't enough stuff you can do as a solo player apart from infantry and basic logistics. There isn't a party finder, which would really benefit this game. Personally, i really wanted to fly planes, but rarely if you ask in chat someone will take you under their wing, so you're forced into joining a clan if you wish to partake in anything that's mid-late game.\n\nThe movement in this game is deliberately slow, but most time that translates into frustration, jumping takes forever, getting up from proning takes ages and aiming is just frustrating, actually, infantry itself is just frustrating!\n\nI wish i could rant more about different aspects of this game, but even with my 50 hours i've only done the most basic of things, and personally i don't like when games become jobs, and unfortunately this was becoming that.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "227845978",
-                  "hours_at_review": 72.0,
+                  "recommendationid": "234571385",
+                  "hours_at_review": 26.4,
+                  "minutes_at_review": 1585,
                   "voted_up": false,
-                  "date": "2026-06-13",
-                  "review_text": "game boils down to large groups abusing/bullying small groups and solos. They will regularly mass report people who can't defend themselves just because its a quick way of removing them from the game. Mass reporting is an automatic ban, regardless of whether or not you broke a rule. \nFoxhole is very poorly optimized. The game runs terribly on worse machines despite mundane graphics. I get significant lag flying a plane (rtx 5080 btw)\ndoesnt seem like the devs dont care about these issues and theyre moving onto their next game! Yay!",
-                  "truncated": false,
-                  "minutes_at_review": 4321
+                  "date": "2026-09-05",
+                  "review_text": "The Concept of the game is great, but it is very poorly implemented. Anything you do is not just slow (as basically necessary if thousands of player participate in one battle) but also clanky and frustrating to the absolute maximum degree. An example: Going from stand to prone will lock the character in a 2s animation, with no way to cancel and absolutely nothing you can do meanwhile, same when standing up. Why??? It is understanable that this game should  not have super sophisticated fast movement mechanics but this simply just feels so annoying. Another example: UI \"design\" is lacking any level of immersion, which would be especially helpful in a game where the character is so far from the camera, it just feels disconnected. It lacks basically any QOL features and is simply not fun, which is a shame.",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "mid-01f093",
+              "claim": "Reviewers report issues with the reporting and moderation systems, noting that players can abuse mass reporting features and that reports often go unaddressed.",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 0,
+                "negative": 3
+              },
+              "citations": [
+                {
+                  "recommendationid": "243236824",
+                  "hours_at_review": 21.8,
+                  "minutes_at_review": 1309,
+                  "voted_up": false,
+                  "date": "2026-12-07",
+                  "review_text": "Terrible mod team, give nerds a hammer and they will treat everything as a nail. They've banned so many people for the dumbest s*it imaginable then ghost you, good way to kill the game.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240801225",
+                  "hours_at_review": 54.2,
+                  "minutes_at_review": 3255,
+                  "voted_up": false,
+                  "date": "2026-11-22",
+                  "review_text": "This game had so much potential to be great and they keep screwing it up by listening to the advice of streamers with god complexes who live in a basement, to make all of the decision on their game. And while the dev team is being puppeted like a moldy sock, the audience members of these small streamers that are either entirely only playing this game or the large majority of their streams are of this game, are all piling up in one faction along with these streamers who all know each other, and are completely ruining the experience of the game for new players and small groups alike, who are just getting constantly slaughtered hundreds of times over in an hour or two PER PERSON. But to add the cherry on top, blatant cheating can't even be reported because the in game report fuction is like painting with water colors in a hurricane, or just outright doesn't work. And nothing is ever done about the cheating or any reports of it anyway. This isn't a game, its a private ego trip for a friend group of toxic streamers. \r\n\r\nEven if you avoid the front lines and do far back line Logistics you'll get shot and killed by screaming children and manchilds alike who usually are from a, certain communist nation, and will gladly destroy anything you build and spawn kill you because this game's toxic community thinks it runs the game and makes the rules, but also will never explain any of these \"rules\" that they claim to have made. And again reporting still goes nowhere even with blatant team killing and sabotaging the team's logiststics.\r\n\r\nDo not buy this game until there is a complete restructure of the enforcement of the TOS and an implamentation of an anti-cheat that actually works, and a more strict team balancing numbers wise.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "239502065",
+                  "hours_at_review": 54.4,
+                  "minutes_at_review": 3263,
+                  "voted_up": false,
+                  "date": "2026-11-06",
+                  "review_text": "Fun game but there are groups of sweaty players who ruin it. Building a postion that someone doesnt like? Reported and called out in chat for \"alting\" and most of the team will report you without asking. Not listening to some random guys orders? Same thing happens. You make a mistake in the game? Same thing happens. \n\nNeeds to have a better reporting system, too many people just mass reporting and leading to unfair game bans for certain times because some loser cried about you in chat.",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "mid-5daea9",
+              "claim": "Reviewers note that vehicle use, such as tanks, ships, and aircraft, is restricted or gatekept by clans and regiments, making it difficult for solo or new players to access them without joining an organized group.",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 1,
+                "negative": 6
+              },
+              "citations": [
+                {
+                  "recommendationid": "243027575",
+                  "hours_at_review": 33.1,
+                  "minutes_at_review": 1987,
+                  "voted_up": true,
+                  "date": "2026-12-04",
+                  "review_text": "fun game and If you like doing infantry then youll have alot of fun but my largest gripe is:\n\nIf you buy this game for vehicles like I did dont expect to use them unless you went to some german mate's birthday party in 2017 or spend 5,000 hours in game to make a small regiment of 3 people and a factory that just unlocked the ability to build motor bikes, naval combat? you have the same issue but now it is 17x harder and meet the biggest gatekeepers since the epstien files",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240247113",
+                  "hours_at_review": 98.6,
+                  "minutes_at_review": 5918,
+                  "voted_up": false,
+                  "date": "2026-11-15",
+                  "review_text": "LOVED the game before the Airborne update but it seems to have killed most peoples motivation to play due to them being really broken. I tried getting back into it recently and learned they merged the two servers due to low player counts and now it's nearly impossible to play as a solo logistics player because regiments control all of the resources now. It's honestly sad because I thought this was a VERY unique game and I genuinely felt as though the work I did contributed to the war effort but now I'm all but forced to join a discord or regiment of any kind and I HAVE to play the way they want me to. Seems like this game is on it's final days and will probably be dead by this time next year but I hope they can salvage it somehow.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240558480",
+                  "hours_at_review": 99.6,
+                  "minutes_at_review": 5975,
+                  "voted_up": false,
+                  "date": "2026-11-19",
+                  "review_text": "100% would not recommend if you dont have friends to join the game with you. if you are not buddy buddy with a regiment you are stuck playing the Foxhole demo. regiments are very closed, they only want you if you have something to offer them. the only things you can do solo is fight as an infantry, or running logistics. i dont feel their new game will fare much better either. if you do not have friends already in the game do not buy this game.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240015001",
+                  "hours_at_review": 50.4,
+                  "minutes_at_review": 3021,
+                  "voted_up": false,
+                  "date": "2026-11-12",
+                  "review_text": "TL;DR: 5/10, There's little to nothing you can do as a solo player. The infantry gameplay is frustratingly clunky, jumping takes forever, you can get stuck in the same animation 5 times and aiming is inconsistent.\n\nI really wanted to enjoy this game, but i have to accept the fact that despite how many layers of fancy paint the MMO genre puts on, i wont like these type of games, if you like MMO's i'm sure you will like this one, but unfortunately it wasn't for me.\n\nThere just isn't enough stuff you can do as a solo player apart from infantry and basic logistics. There isn't a party finder, which would really benefit this game. Personally, i really wanted to fly planes, but rarely if you ask in chat someone will take you under their wing, so you're forced into joining a clan if you wish to partake in anything that's mid-late game.\n\nThe movement in this game is deliberately slow, but most time that translates into frustration, jumping takes forever, getting up from proning takes ages and aiming is just frustrating, actually, infantry itself is just frustrating!\n\nI wish i could rant more about different aspects of this game, but even with my 50 hours i've only done the most basic of things, and personally i don't like when games become jobs, and unfortunately this was becoming that.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "237419776",
+                  "hours_at_review": 27.9,
+                  "minutes_at_review": 1672,
+                  "voted_up": false,
+                  "date": "2026-10-11",
+                  "review_text": "Unlike other reviews or videos showcasing the game, to have any fun in this game, it takes up and feels like you are working a job. \n\nUnless you just want to play an FPS or a grindy crafting game,  don't expect to have much fun. It's a blatant requirement to join a clan if you want to experience any tanks, aircraft, ships. Before this, however, you have to apply, then go through a tryout in these clans, and grow in rank before you even touch a vehicle! By then, you have far surpassed the 2 hour time limit before you cannot refund the game (Which I have tried multiple times, because its a completely different game most youtubers make it out to be). While the major battles that any player can participate in are fun, it's usually dominated by the most sweaty, tryhard clans with coordinated tanks and artillery that the normal player simply cannot compete with.\n\n This, of course, is all with the underlying question, isn't this just a skill issue? \nIf it is a skill issue to not treat this game like a full time job, to not find interest in the grindy, clicking simulator the auxiliary side of this game has, then sure. \n\nBut for those who value a game that does not require 24/7 dedication, one where you cannot just boot up the game and enjoy it without treating it as a full time job, then this game is not for you.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "238743694",
+                  "hours_at_review": 51.5,
+                  "minutes_at_review": 3088,
+                  "voted_up": false,
+                  "date": "2026-10-28",
+                  "review_text": "Wanted to like it, but every time I come back and give it a try, usually random guys make sexist remarks or it's full of Russians that also make sexist remarks, so I can't use the voice chat at all. Community is dogѕhit, unfortunately. Challenging to do anything beyond picking up a rifle, because any time you want to build a vehicle, use a vehicle, or be a part of an operation, there is some premade group that has a monopoly on it and uses the excuse that what ever you're trying to do is being 'reserved for an operation'. Lots of gate keeping if you're not part of someone's regiment. If you're not helping someone else's cause, even with resources you grind yourself, then you're considered to be wasting resources or otherwise sabotaging 'the operation'. Add that to the existing grind, and it's hard to enjoy.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "235503281",
+                  "hours_at_review": 33.3,
+                  "minutes_at_review": 2000,
+                  "voted_up": false,
+                  "date": "2026-09-18",
+                  "review_text": "Game in concept seems like the ultimate mil sim, Too bad its riddled with grindy times, No real way to pop in and play unless you just like to rush run frontline death simulator. Nothing like being a new player spawning, dying too an artillery, spawning, dying to a 5k hour dude with a sword, spawning, Dying to a random shot off screen, spawning, Dying to a tank rush. Closing the game. I downloaded to play with the planes, No way too play with planes for solo player, Go grind idiot. Ask someone for a plane, Everyone on warden either hates you, or is russian. 10/10",
+                  "truncated": false
                 }
               ]
             }
           ]
         },
         {
+          "theme": "other",
+          "claims": [
+            {
+              "claim_id": "mid-58c39a",
+              "claim": "Reviewers describe the community as toxic, citing instances of team killing, griefing of player-built structures, and mass reporting resulting in bans.",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 0,
+                "negative": 3
+              },
+              "citations": [
+                {
+                  "recommendationid": "240801225",
+                  "hours_at_review": 54.2,
+                  "minutes_at_review": 3255,
+                  "voted_up": false,
+                  "date": "2026-11-22",
+                  "review_text": "This game had so much potential to be great and they keep screwing it up by listening to the advice of streamers with god complexes who live in a basement, to make all of the decision on their game. And while the dev team is being puppeted like a moldy sock, the audience members of these small streamers that are either entirely only playing this game or the large majority of their streams are of this game, are all piling up in one faction along with these streamers who all know each other, and are completely ruining the experience of the game for new players and small groups alike, who are just getting constantly slaughtered hundreds of times over in an hour or two PER PERSON. But to add the cherry on top, blatant cheating can't even be reported because the in game report fuction is like painting with water colors in a hurricane, or just outright doesn't work. And nothing is ever done about the cheating or any reports of it anyway. This isn't a game, its a private ego trip for a friend group of toxic streamers. \r\n\r\nEven if you avoid the front lines and do far back line Logistics you'll get shot and killed by screaming children and manchilds alike who usually are from a, certain communist nation, and will gladly destroy anything you build and spawn kill you because this game's toxic community thinks it runs the game and makes the rules, but also will never explain any of these \"rules\" that they claim to have made. And again reporting still goes nowhere even with blatant team killing and sabotaging the team's logiststics.\r\n\r\nDo not buy this game until there is a complete restructure of the enforcement of the TOS and an implamentation of an anti-cheat that actually works, and a more strict team balancing numbers wise.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "239502065",
+                  "hours_at_review": 54.4,
+                  "minutes_at_review": 3263,
+                  "voted_up": false,
+                  "date": "2026-11-06",
+                  "review_text": "Fun game but there are groups of sweaty players who ruin it. Building a postion that someone doesnt like? Reported and called out in chat for \"alting\" and most of the team will report you without asking. Not listening to some random guys orders? Same thing happens. You make a mistake in the game? Same thing happens. \n\nNeeds to have a better reporting system, too many people just mass reporting and leading to unfair game bans for certain times because some loser cried about you in chat.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "235574205",
+                  "hours_at_review": 84.4,
+                  "minutes_at_review": 5063,
+                  "voted_up": false,
+                  "date": "2026-09-19",
+                  "review_text": "rly enjoyed this game~ and im still relatively new~ but rly soured by a handful of extremely toxic players that instead of gently reminding me why i shouldnt do something just straight up kill you over and over with no consequence,,\r\n\r\nidk,, just felt rly bad figthing along side people like that,, i love the game,, but that rly made me feel like playing it less bcs i feel like it'd happen again",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "single_points": [],
+      "sourcing": {
+        "level": "escalated",
+        "triggers": [
+          "divergent"
+        ],
+        "cited_reviews": 15,
+        "cited_recommend": 3,
+        "divergence_p": 1.54e-05,
+        "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
+      }
+    },
+    {
+      "bucket": "veteran",
+      "label": "100h+",
+      "hours_range": "over 100 hours",
+      "pool_n": 608,
+      "pct_positive": 56.4,
+      "muted": false,
+      "n_note": null,
+      "summary": "Veterans report massive time investments, severe logistics grinds, and clunky controls amid dominant organized groups.",
+      "themes": [
+        {
           "theme": "difficulty",
           "claims": [
             {
-              "claim_id": "mid-92befb",
-              "claim": "Reviewers mention that the game has a steep learning curve and lacks in-game tutorials explaining core mechanics.",
+              "claim_id": "vet-889e3f",
+              "claim": "Reviewers describe the logistics gameplay as demanding a significant time commitment, often comparing it to a second job or noting that processing materials and maintaining facilities requires spending hours daily.",
               "citation_verdict": "positive",
               "citation_split": {
                 "positive": 3,
@@ -603,78 +701,174 @@
               },
               "citations": [
                 {
-                  "recommendationid": "230603012",
-                  "hours_at_review": 67.5,
+                  "recommendationid": "243711024",
+                  "hours_at_review": 130.5,
+                  "minutes_at_review": 7830,
+                  "voted_up": true,
+                  "date": "2026-12-13",
+                  "review_text": "Very unique game featuring a lot of content, nice graphics for its kind. The atmosphere is very good and fights are somewhat immersive but the game has one big flaw. It is the amount of grind it takes for a single player to do something meaningful, some may say \"join a regiment\" but still players that are not investing 2+ hours a day in a regiment will not experience the best things the game has to offer as most regiments prioritize awarding their logistics players with the best roles in operations. Not every regiment is like this but it is a huge flaw when you can technically mine resources for a tank in under an hour but have to wait 2 hours for the refinery to finish processing. Very frustrating when you are not a 20 player group, if you are you can all just queqe the materials and have it done in under a few minutes.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "242239057",
+                  "hours_at_review": 143.4,
+                  "minutes_at_review": 8607,
+                  "voted_up": true,
+                  "date": "2026-11-27",
+                  "review_text": "Do you love getting consistently vaporized by artillery? Getting ran over by friendly logi trucks? Getting PTSD? Throwing your life away playing what feels like an actual second job rather than a game?\nThen this is the game for you!\nWould recommend\nGlory to Callahan!",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240046024",
+                  "hours_at_review": 1754.5,
+                  "minutes_at_review": 105271,
                   "voted_up": false,
-                  "date": "2026-07-16",
-                  "review_text": "Time Waster without you getting anything back out of it, it is like a job, that you are refused payment for.\n\nYour wok in the game in not rewarded, you get no ingame money to buy yourself a vehicle or weapon for you to use.\n\nYou also cant make planes for yourself. (I heard the scout was possible)\n\nYou may mine resources, build tens of ships to tech up, They will be sitting there for forever because nobody brings them ammo.\n\nGame gives you no hint as to how to load ammo and where to get it. Or how to produce said ammo and where, how to transport it.\n\nPlenty mechanics game devs never bothered to explain.\n\nSo, what follows. You run into aircraft factory some guru and his followers set up. The guru or his henchmen start shooting at you, as if they own anything without your resources you mined and refined for them.\n\nThen no amount of sunk vehicles will be enough for that kind of treason.\n\nYou build them up with your resource work for actual days and these unthankful wicked people try to kill you, because you are a spy in their paranoia.\n\nGuru and his henchmen are dependent on you and they do not have any rights over anything because you are on the same factional side. Devs set it up differently.\n\nBut the Guru and his henchmen is a mafia system that the devs themselves set up and encourage, thus encourage the worst kind of unwarranted abusive behavior.\n\nDevs gave all the power to the most narcissistic of the playerbase, making evil ooze everywhere.\n\nWith this, unless you only play infantry with a handgun 24/7 you will encounter these toxic buffoons who want to control what you do in your own game you paid for. By definition, such behavior will not be tolerated, but if you will want to hunt every abuser guru and his ilk, because of their abuses, and nobody else doing the justice, then the reason to play this game is completely lost. Devs get to engage you in intrafactional war. And believe me, abusers like the power to group abuse. Pretty sure its the same sort on the othe…",
-                  "truncated": true,
-                  "minutes_at_review": 4050
-                },
-                {
-                  "recommendationid": "230260824",
-                  "hours_at_review": 48.8,
-                  "voted_up": true,
-                  "date": "2026-07-12",
-                  "review_text": "I really like this game, the barrier to entry and time that the game asks you to commit is insane however. I hope a logistics rework happens eventually as i'd hate to see a game like this die out.",
-                  "truncated": false,
-                  "minutes_at_review": 2928
-                },
-                {
-                  "recommendationid": "231162974",
-                  "hours_at_review": 28.9,
-                  "voted_up": true,
-                  "date": "2026-07-24",
-                  "review_text": "Fun game with tons of depth. Lots of different ways to contribute to the war effort. Word of warning: there is a steep learning curve and the in game etiquette is difficult to learn without someone teaching you.",
-                  "truncated": false,
-                  "minutes_at_review": 1734
-                },
-                {
-                  "recommendationid": "227897236",
-                  "hours_at_review": 72.4,
-                  "voted_up": true,
-                  "date": "2026-06-13",
-                  "review_text": "i love the game but the learning curve is reelly steep and i recommend joining a regi",
-                  "truncated": false,
-                  "minutes_at_review": 4345
+                  "date": "2026-11-12",
+                  "review_text": "I'm doing my part :)\n\nIn all seriousness, I wouldn't recommend this game unless you have the constitution or time to play this game full time. Even in regards to casual play, it feels like you're unable to make any impact at all for this game, which was the initial selling point for me. Y'know, being able to produce a rifle and some ammo, and some guy on the other side of the world is going to use that to kill another player. The process to even make the most basic gear has somehow become stretched out and doesn't feel as rewarding as it did when the game was about 9 maps or so to work with.\n\nWhatever rants I make beyond this point, bear in mind that this is all stuff you'd experience after putting a few dozen hours in.\n\nThe devs wanted to combat server instability by making it so that player building's start to decay until they're destroyed, but at the same made a system to encourage players (who are either in an affiliated group or just doing their own thing) to spam as many building as they can in an area while also trying to make structures that fit within a meta. Unfortunately, the way to play with the \"fix\" is to build even more structures so that the most basic facility (player built factories which are different from the world-spawned factories) could survive for 24 hours. Which of course you need to upkeep by spending at least an hour or two a day to make sure it doesn't disappear on you while you're asleep (and that's even before combatting the players in different timezones/lifestyles who will just destroy your base while you're offline).\n\nCombat is boring and uninspiring. As much as the devs want the players to engage in cool cinematic tank battles or infantry skirmishes, the game has naturally leaned towards having a line of dudes fight against another line of dudes until more dudes show up on one side, or the other side makes a major mistake somehow. It's like a warhammer battle without any gravitas, it's just one line of production slamming against th…",
+                  "truncated": true
                 }
               ]
             },
             {
-              "claim_id": "mid-1c5a15",
-              "claim": "Reviewers note that the game features a steep learning curve and is difficult for new players to learn without guidance.",
+              "claim_id": "vet-c760a9",
+              "claim": "Reviewers note that the game involves a significant time investment and grind, particularly for logistics and building systems.",
               "citation_verdict": "positive",
               "citation_split": {
-                "positive": 3,
+                "positive": 2,
+                "negative": 1
+              },
+              "citations": [
+                {
+                  "recommendationid": "243711024",
+                  "hours_at_review": 130.5,
+                  "minutes_at_review": 7830,
+                  "voted_up": true,
+                  "date": "2026-12-13",
+                  "review_text": "Very unique game featuring a lot of content, nice graphics for its kind. The atmosphere is very good and fights are somewhat immersive but the game has one big flaw. It is the amount of grind it takes for a single player to do something meaningful, some may say \"join a regiment\" but still players that are not investing 2+ hours a day in a regiment will not experience the best things the game has to offer as most regiments prioritize awarding their logistics players with the best roles in operations. Not every regiment is like this but it is a huge flaw when you can technically mine resources for a tank in under an hour but have to wait 2 hours for the refinery to finish processing. Very frustrating when you are not a 20 player group, if you are you can all just queqe the materials and have it done in under a few minutes.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "242681988",
+                  "hours_at_review": 431.6,
+                  "minutes_at_review": 25897,
+                  "voted_up": true,
+                  "date": "2026-11-29",
+                  "review_text": "Great despite its many issues. It desperately needs a all encompassing quality of life and core systems update. Nothing needs to fundamentally change but the minutia of many systems need to be adjusted or rebalanced. The best example of this is the utter suffering that is building and the ease with which even well constructed defenses can be PVE'd by small groups without much effort.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240046024",
+                  "hours_at_review": 1754.5,
+                  "minutes_at_review": 105271,
+                  "voted_up": false,
+                  "date": "2026-11-12",
+                  "review_text": "I'm doing my part :)\n\nIn all seriousness, I wouldn't recommend this game unless you have the constitution or time to play this game full time. Even in regards to casual play, it feels like you're unable to make any impact at all for this game, which was the initial selling point for me. Y'know, being able to produce a rifle and some ammo, and some guy on the other side of the world is going to use that to kill another player. The process to even make the most basic gear has somehow become stretched out and doesn't feel as rewarding as it did when the game was about 9 maps or so to work with.\n\nWhatever rants I make beyond this point, bear in mind that this is all stuff you'd experience after putting a few dozen hours in.\n\nThe devs wanted to combat server instability by making it so that player building's start to decay until they're destroyed, but at the same made a system to encourage players (who are either in an affiliated group or just doing their own thing) to spam as many building as they can in an area while also trying to make structures that fit within a meta. Unfortunately, the way to play with the \"fix\" is to build even more structures so that the most basic facility (player built factories which are different from the world-spawned factories) could survive for 24 hours. Which of course you need to upkeep by spending at least an hour or two a day to make sure it doesn't disappear on you while you're asleep (and that's even before combatting the players in different timezones/lifestyles who will just destroy your base while you're offline).\n\nCombat is boring and uninspiring. As much as the devs want the players to engage in cool cinematic tank battles or infantry skirmishes, the game has naturally leaned towards having a line of dudes fight against another line of dudes until more dudes show up on one side, or the other side makes a major mistake somehow. It's like a warhammer battle without any gravitas, it's just one line of production slamming against th…",
+                  "truncated": true
+                }
+              ]
+            },
+            {
+              "claim_id": "vet-ac75bb",
+              "claim": "Reviewers report that the control scheme and shooting mechanics can feel clunky and unintuitive.",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 1,
+                "negative": 2
+              },
+              "citations": [
+                {
+                  "recommendationid": "243603117",
+                  "hours_at_review": 705.9,
+                  "minutes_at_review": 42354,
+                  "voted_up": true,
+                  "date": "2026-12-12",
+                  "review_text": "Love this game. If you want to find fun and most friendly encounters with other player? The player base is the best part and the worst part. People are super friendly and helpful to new people super easy to join clans and swap from green to blue factions. BUT, you also can find some terrible people when you trying to get resources and your own team steals or blocks you from doing so. \r\nThis is one of the few games where you can play with people from around the world and make friends from any where. \r\nThe game play is different and can be very clunky at times. But because it is different and not just another FPS. \r\nI would and do recommend this game to everyone. PLEASE GO WATCH SOME GAMEPLAY BEFORE YOU BUY!!!",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "241826119",
+                  "hours_at_review": 169.8,
+                  "minutes_at_review": 10191,
+                  "voted_up": false,
+                  "date": "2026-11-25",
+                  "review_text": "i have mixed feelings about the game.\r\non one hand, its a really cool concept i want to love. everybody working together, a massive war machine using millions of lives as fuel\r\non the other hand, factory is very tedious and repetitive(macros solve 90% of it), also you cant do anything solo.\r\ndelivering supplies is a second job, though it is rewarding to sneak past barricades sometimes\r\nshooting is very awkward,very unintuitive\r\nso i dont fit into any of the roles \r\nso although i want to like tis game, i find myself not playing it",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "239827837",
+                  "hours_at_review": 114.3,
+                  "minutes_at_review": 6857,
+                  "voted_up": false,
+                  "date": "2026-11-10",
+                  "review_text": "A boring game with repetitive actions, you can easily get permabanned if one of the numerous clans takes a dislike to you, an extremely toxic community without a hint of humor, clunky controls.\n\nMany reviews of the game are inflated by bots and PR agencies.",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "vet-7dc9af",
+              "claim": "Reviewers mention that large organized groups or clans dominate the gameplay, which can create difficulties or friction for solo players and small groups.",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 1,
+                "negative": 2
+              },
+              "citations": [
+                {
+                  "recommendationid": "243711024",
+                  "hours_at_review": 130.5,
+                  "minutes_at_review": 7830,
+                  "voted_up": true,
+                  "date": "2026-12-13",
+                  "review_text": "Very unique game featuring a lot of content, nice graphics for its kind. The atmosphere is very good and fights are somewhat immersive but the game has one big flaw. It is the amount of grind it takes for a single player to do something meaningful, some may say \"join a regiment\" but still players that are not investing 2+ hours a day in a regiment will not experience the best things the game has to offer as most regiments prioritize awarding their logistics players with the best roles in operations. Not every regiment is like this but it is a huge flaw when you can technically mine resources for a tank in under an hour but have to wait 2 hours for the refinery to finish processing. Very frustrating when you are not a 20 player group, if you are you can all just queqe the materials and have it done in under a few minutes.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240404553",
+                  "hours_at_review": 1474.6,
+                  "minutes_at_review": 88475,
+                  "voted_up": false,
+                  "date": "2026-11-17",
+                  "review_text": "I remember this game from so long ago... back during the Pre-Alpha version around a decade ago, which makes writing this review even harder for me.\n\n[h3]lets start with the good.[/h3]\n\nFor a top down shooter, the controls handle well enough, you will almost never feel like you are actively fighting the controls in order to do something.\n\nif you have long wanted a game where it feels like your efforts in the background have a genuine impact on the world around you, this game is one of the closest to such an experience you can get.\n\nthe factions are far from just being a reskin of eachother, and both have their own advantages over the other.\n\n(most) of the maps are well designed, and almost any kind of environment can be found across them, be it Stalingrad-style urban combat in locations like Abandoned Ward, in the Deadlands. frozen mountain regions such as Callahans Passage. or Pacific style island hopping in Fishermans row, just to name a few.\n\nyou are not forced into any one role, and whatever you most like doing, it is always in demand somewhere, and someone will appreciate your efforts.\n\n[h3]and then theres the bad...[/h3]\n\nwhen you first start playing this game, expect to get the F.N.G treatment. most of the established players will assume you either can barely even figure out how to load a rifle without managing to blow yourself up, or will assume you are a bad actor here to sabotage the team.\n\nLarge clans absolutely dominate this game, and often times bad actors among them go completely unpunished by their fellow clanmates, and the largest clans have been known to weaponize the in game reporting system against anyone who tries to call out their actions.\n\nBalancing is largely a joke, and has completely broken down recently. the developers have chosen to use a system of 'just buff whichever side lost last round, how/why they lost doesnt matter'. resulting in the 'punishment' for being worse at the game than the other faction is having the game made easier for yo…",
+                  "truncated": true
+                },
+                {
+                  "recommendationid": "239836613",
+                  "hours_at_review": 138.9,
+                  "minutes_at_review": 8336,
+                  "voted_up": false,
+                  "date": "2026-11-10",
+                  "review_text": "This game is fun for the first 100 hours. After that, you start to realise that you really can't contribute much or make a difference in the war.\r\n\r\nThe game is incredibly unbalanced. The Colonials have more players, more vehicles, and more cheaters. The anti-cheat is terrible, and there are so many players using wallhacks. Whenever you try to sneak behind enemy lines to destroy a base, they somehow always know you're coming. They also have AI defences, which make things even more unbalanced. It's almost impossible to get close to some bases.\r\n\r\nThe Colonials keep winning because they simply outnumber the Wardens.\r\n\r\nThe clans in this game also suck. They force you to do everything their way and expect you to join their fucking Discord servers.\r\n\r\nThere are also plenty of griefers using two accounts to sabotage their own faction by leaking information through map markers.\r\n\r\nMy recommendation is to buy this game once, give it a try, and don't make the same mistake I did: repeatedly buying and uninstalling the game, only to buy it again when I felt like coming back. I even went as far as deactivating my Steam account.\r\n\r\nOn top of that, after some bad updates, the player count dropped significantly. The developers clearly don't know how to manage this game.",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "vet-e92e67",
+              "claim": "Reviewers describe the learning curve as steep and difficult.",
+              "citation_verdict": "positive",
+              "citation_split": {
+                "positive": 2,
                 "negative": 0
               },
               "citations": [
                 {
-                  "recommendationid": "232591374",
-                  "hours_at_review": 65.6,
+                  "recommendationid": "241114838",
+                  "hours_at_review": 328.4,
+                  "minutes_at_review": 19702,
                   "voted_up": true,
-                  "date": "2026-08-11",
-                  "review_text": "I really love the game, and it's really fun to play, but it can definitely be hard for new players.",
-                  "truncated": false,
-                  "minutes_at_review": 3938
+                  "date": "2026-11-24",
+                  "review_text": "Lots of fun with lots to do. THe learning curve is tough but worth it. Most people in proimity chat are cool and helpful.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "231162974",
-                  "hours_at_review": 28.9,
+                  "recommendationid": "239620077",
+                  "hours_at_review": 316.8,
+                  "minutes_at_review": 19007,
                   "voted_up": true,
-                  "date": "2026-07-24",
-                  "review_text": "Fun game with tons of depth. Lots of different ways to contribute to the war effort. Word of warning: there is a steep learning curve and the in game etiquette is difficult to learn without someone teaching you.",
-                  "truncated": false,
-                  "minutes_at_review": 1734
-                },
-                {
-                  "recommendationid": "227897236",
-                  "hours_at_review": 72.4,
-                  "voted_up": true,
-                  "date": "2026-06-13",
-                  "review_text": "i love the game but the learning curve is reelly steep and i recommend joining a regi",
-                  "truncated": false,
-                  "minutes_at_review": 4345
+                  "date": "2026-11-07",
+                  "review_text": "my only issue is the steep learning curve but its a great game",
+                  "truncated": false
                 }
               ]
             }
@@ -684,55 +878,8 @@
           "theme": "content",
           "claims": [
             {
-              "claim_id": "mid-6498fa",
-              "claim": "Reviewers state that playing solo is unrewarding and difficult compared to playing with an organized group or clan.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 1,
-                "negative": 3
-              },
-              "citations": [
-                {
-                  "recommendationid": "230468167",
-                  "hours_at_review": 32.0,
-                  "voted_up": false,
-                  "date": "2026-07-14",
-                  "review_text": "Everything aside from direct PvP you do in this game feels like an unrewarding soul sucking job (if solo). I take it with a group it gets better but I don't want to talk to people on discord anymore because discord is mostly filled with creeps and weirdos.",
-                  "truncated": false,
-                  "minutes_at_review": 1918
-                },
-                {
-                  "recommendationid": "230466316",
-                  "hours_at_review": 30.2,
-                  "voted_up": true,
-                  "date": "2026-07-14",
-                  "review_text": "Fun, but you must join a regiment and do things as a team and do things together to make the most of this game",
-                  "truncated": false,
-                  "minutes_at_review": 1810
-                },
-                {
-                  "recommendationid": "230158633",
-                  "hours_at_review": 29.1,
-                  "voted_up": false,
-                  "date": "2026-07-10",
-                  "review_text": "As much as I'd like to love this game, it just isn't it for me. \nYou can't do squat on your own. You need a faction. So off Discord you go, finding a faction, then doing tests to be accepted, then needing to climb the ladder inside said faction (you better be connected when the English speakers are up, otherwise you won't get noticed much). And how do you get noticed? By doing some extremely fun stuff like: collecting ressources for 5 hours or driving for 5 hours or building stuff (and you better build it right) for 5 hours. You also need to do it regularl, even if most guilds will tell you that any amount of work (yes, because everything is a chore). \n\nSo basically highly autistic me with free time after school might have jumped in, real me with real life and with the expectation of actually winding down while playing a game? Absolutly not.",
-                  "truncated": false,
-                  "minutes_at_review": 1749
-                },
-                {
-                  "recommendationid": "228196098",
-                  "hours_at_review": 33.3,
-                  "voted_up": false,
-                  "date": "2026-06-17",
-                  "review_text": "poor optimized & not fun for solos",
-                  "truncated": false,
-                  "minutes_at_review": 1996
-                }
-              ]
-            },
-            {
-              "claim_id": "mid-ee137f",
-              "claim": "Reviewers report that logistics and crafting require massive investments of time and resources.",
+              "claim_id": "vet-f7bd36",
+              "claim": "Reviewers describe the community as helpful and friendly, while simultaneously highlighting issues with griefing, theft, and destructive player behavior within teams.",
               "citation_verdict": "negative",
               "citation_split": {
                 "positive": 1,
@@ -740,279 +887,42 @@
               },
               "citations": [
                 {
-                  "recommendationid": "231194719",
-                  "hours_at_review": 44.6,
-                  "voted_up": false,
-                  "date": "2026-07-24",
-                  "review_text": "Ok, look. I love this game. This game is the exact niche I have wanted for all my life. I will keep playing this game. But in its current state, I just cannot recommend it. Here are the reasons why:\r\n\r\n[h2] General Cost of Logistics [/h2]\r\n\r\nOk, this is one of the biggest issues the game has, and its roots extend to other larger issues. The cost of most things are literally colossal. Bigger ships usually needs upwards of 2k+ rare metal, and that is basically the GDP of three USAs in this game. And the cost, the peril to create the facilities REQUIRED to even build the ship in the first place is gigantic. First, you need a scrap mine. Go to an unoccupied scrap mine, if there is one, and build a factory. Which needs something called \"Maintence supplies\". This is the dealbreaker for most factories in this game. See, factories deplete these stuff by the very second. So if you wanna even create the most basic thing required for your dream fleet, you have to be logged in every day. To create ONE Naval Hull Segment, you need: PMat(processed materials)V, PMat IV, a copious number of all of these, a large assembly station that needs, you guessed it, rare metal to build, a bunch of hours-and also, this is a war game, so expect to get attacked by partisans- to even assemble, and congragulations, you have acquired one naval hull segment. OF MORE THAN TWENTY. This is IMPOSSIBLE for a single player to do. Which causes the issue I have been building up to:\r\n\r\n[h2] The Clan Man. [/h2]\r\n\r\nMost clans in this game, suck. Literally. There is at least 10 clans on every hex. Some large, some small, some in between. Clans dont hesitate to exploit solo players. And when they have an admin on their side? Youre as good as done. Also, they CONSTANTLY fight eachother over resource fields, the most finite thing in this game. Clans pull resources to themselves for operations that will never happen, reserve stockpiles that they will never use, and constantly claim public plots of land to themselv…",
-                  "truncated": true,
-                  "minutes_at_review": 2675
-                },
-                {
-                  "recommendationid": "230260824",
-                  "hours_at_review": 48.8,
+                  "recommendationid": "243603117",
+                  "hours_at_review": 705.9,
+                  "minutes_at_review": 42354,
                   "voted_up": true,
-                  "date": "2026-07-12",
-                  "review_text": "I really like this game, the barrier to entry and time that the game asks you to commit is insane however. I hope a logistics rework happens eventually as i'd hate to see a game like this die out.",
-                  "truncated": false,
-                  "minutes_at_review": 2928
+                  "date": "2026-12-12",
+                  "review_text": "Love this game. If you want to find fun and most friendly encounters with other player? The player base is the best part and the worst part. People are super friendly and helpful to new people super easy to join clans and swap from green to blue factions. BUT, you also can find some terrible people when you trying to get resources and your own team steals or blocks you from doing so. \r\nThis is one of the few games where you can play with people from around the world and make friends from any where. \r\nThe game play is different and can be very clunky at times. But because it is different and not just another FPS. \r\nI would and do recommend this game to everyone. PLEASE GO WATCH SOME GAMEPLAY BEFORE YOU BUY!!!",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "228480382",
-                  "hours_at_review": 67.8,
+                  "recommendationid": "239836613",
+                  "hours_at_review": 138.9,
+                  "minutes_at_review": 8336,
                   "voted_up": false,
-                  "date": "2026-06-21",
-                  "review_text": "The game is fun but i refuse to ever play it again ,after the infinite chances i took and all the effort made, after trying and trying to get one single good run, something always happens to ruin your plans and kills you and waist hours and days of preparing,building a ship with all its ammo takes up hours of your time...just for you to drive that boat halfway across the world map and get shot by someone in the first 30 seconds and youll lose everything , including the reason to keep playing...",
-                  "truncated": false,
-                  "minutes_at_review": 4068
-                }
-              ]
-            },
-            {
-              "claim_id": "mid-4347cf",
-              "claim": "Reviewers describe negative community behavior, including toxicity, griefing, and the abuse of mass reporting systems by groups.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 4
-              },
-              "citations": [
-                {
-                  "recommendationid": "231510534",
-                  "hours_at_review": 20.9,
-                  "voted_up": false,
-                  "date": "2026-07-28",
-                  "review_text": "On week one this game was incredible, it was organic and people would play together. That community very quickly turned toxic and controlling. You spawn in, are immediately reprimanded 5 times for having a female name. You try to mine some scrap. \"You're not assigned logi, go speak to the quartermaster\" goes and sees this mythical player who must dictate how I can play the simplest role. \"you can't pass this gate you're not logi Join our clan discord\"\n\nIt went from a game of cooperation to just cliches that govern who gets to play, what, and where. Has only worsened with more features. People find ways to control the game and deprive you from playing unless you commit to a toxic space.\n\nDeeply disappointed because the game has immense promise.\n\nMaybe it has improved since playing? I would deeply hope so but I doubt it.\nI shouldn't have to commit to a part-time job of a unit/clan just to participate in even the most basic roles.\n\nI wanna be a submariner but must settle for a bullet in my head for disrespecting a power tripping 12 year old\n\nWhy not just do what you want anyway? You get executed or repremanded into hell",
-                  "truncated": false,
-                  "minutes_at_review": 1254
-                },
-                {
-                  "recommendationid": "231476232",
-                  "hours_at_review": 65.6,
-                  "voted_up": false,
-                  "date": "2026-07-27",
-                  "review_text": "New players will get mass reported and suspended.",
-                  "truncated": false,
-                  "minutes_at_review": 3937
-                },
-                {
-                  "recommendationid": "227845978",
-                  "hours_at_review": 72.0,
-                  "voted_up": false,
-                  "date": "2026-06-13",
-                  "review_text": "game boils down to large groups abusing/bullying small groups and solos. They will regularly mass report people who can't defend themselves just because its a quick way of removing them from the game. Mass reporting is an automatic ban, regardless of whether or not you broke a rule. \nFoxhole is very poorly optimized. The game runs terribly on worse machines despite mundane graphics. I get significant lag flying a plane (rtx 5080 btw)\ndoesnt seem like the devs dont care about these issues and theyre moving onto their next game! Yay!",
-                  "truncated": false,
-                  "minutes_at_review": 4321
-                },
-                {
-                  "recommendationid": "227833558",
-                  "hours_at_review": 28.4,
-                  "voted_up": false,
-                  "date": "2026-06-13",
-                  "review_text": "The game used to be fun and balanced when it was free, however now is full of entitled people, nobody collaborates because they will murder you if you don´t give them what they want in the game, in short, it´s always a mess since there is no a clear authority.",
-                  "truncated": false,
-                  "minutes_at_review": 1706
+                  "date": "2026-11-10",
+                  "review_text": "This game is fun for the first 100 hours. After that, you start to realise that you really can't contribute much or make a difference in the war.\r\n\r\nThe game is incredibly unbalanced. The Colonials have more players, more vehicles, and more cheaters. The anti-cheat is terrible, and there are so many players using wallhacks. Whenever you try to sneak behind enemy lines to destroy a base, they somehow always know you're coming. They also have AI defences, which make things even more unbalanced. It's almost impossible to get close to some bases.\r\n\r\nThe Colonials keep winning because they simply outnumber the Wardens.\r\n\r\nThe clans in this game also suck. They force you to do everything their way and expect you to join their fucking Discord servers.\r\n\r\nThere are also plenty of griefers using two accounts to sabotage their own faction by leaking information through map markers.\r\n\r\nMy recommendation is to buy this game once, give it a try, and don't make the same mistake I did: repeatedly buying and uninstalling the game, only to buy it again when I felt like coming back. I even went as far as deactivating my Steam account.\r\n\r\nOn top of that, after some bad updates, the player count dropped significantly. The developers clearly don't know how to manage this game.",
+                  "truncated": false
                 }
               ]
             }
           ]
         }
       ],
+      "single_points": [],
       "sourcing": {
         "level": "baseline",
         "triggers": [],
-        "cited_reviews": 19,
-        "cited_recommend": 5,
-        "divergence_p": 0.0046,
-        "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
-      }
-    },
-    {
-      "bucket": "veteran",
-      "label": "100h+",
-      "hours_range": "over 100 hours",
-      "pool_n": 702,
-      "pct_positive": 38.7,
-      "muted": false,
-      "n_note": null,
-      "summary": "Long-term players highlight worsening queue times, absent moderation, and exhausting logistics loops.",
-      "themes": [
-        {
-          "theme": "performance",
-          "claims": [
-            {
-              "claim_id": "vet-87dc9c",
-              "claim": "Reviewers describe the game as lacking in-game moderation and effective anti-cheat systems.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 5
-              },
-              "citations": [
-                {
-                  "recommendationid": "231660148",
-                  "hours_at_review": 1601.5,
-                  "voted_up": false,
-                  "date": "2026-07-30",
-                  "review_text": "The developers don't fight cheating\n\nI've put serious hours into Foxhole and love the concept, but there's a real problem the devs keep ignoring: cheating and sabotage go almost completely unpunished. There are no proper anti-cheat tools, no effective reporting system, and griefing/sabotage accounts run wild with basically no consequences.\n\nYou can pour hours into building and defending, only to watch it all get wiped by people abusing exploits — and the devs won't compensate the players who lost everything, or even acknowledge it. When cheaters face no risk and honest players get punished for playing fair, it drains the motivation to keep going.\n\nFoxhole has incredible potential, but until the devs take cheating and sabotage seriously and give players real tools to fight it, I can't fully recommend it.",
-                  "truncated": false,
-                  "minutes_at_review": 96087
-                },
-                {
-                  "recommendationid": "231642937",
-                  "hours_at_review": 1278.4,
-                  "voted_up": false,
-                  "date": "2026-07-30",
-                  "review_text": "After 1,000 hours in the game I’d say save yourself the trouble of getting invested into the loop. The concept is cool, the grind is engaging however the development team has seemingly abandoned the game.\n\nThere is a giant lack of communication from the dev, zero in game or community moderation and rampant cheating, alt accounting and botting. It’s not a game worth picking up and getting into if you’re wanting to play fairly as intended. You’ll waste too much of your time grinding to have it stolen from rule breakers.",
-                  "truncated": false,
-                  "minutes_at_review": 76702
-                },
-                {
-                  "recommendationid": "231609364",
-                  "hours_at_review": 170.1,
-                  "voted_up": false,
-                  "date": "2026-07-29",
-                  "review_text": "Game has a lot potential but unfortunately right now is riddled with hackers that openly show how they crack the game without consequences. It doesn't help that game has no in-game moderation and the developer team is radio silent.",
-                  "truncated": false,
-                  "minutes_at_review": 10208
-                },
-                {
-                  "recommendationid": "231534256",
-                  "hours_at_review": 5530.1,
-                  "voted_up": false,
-                  "date": "2026-07-28",
-                  "review_text": "Constant cheating. Limited to non existent communication from developers outside of occasional dev branches. Every major update though can offer unique and interesting concepts also introduce a bunch of problems. Lots of Mechanics in the game are very disrespectful of player time and investment.\n\nI would love to recommend this game as there can be very unique experiences to be played through, however the developers are dangerously out of touch with the community. Siege camp should honestly be renamed silent camp, No community manager. \n\nThe game is held back massively by its 'queue system' there is a good reason why experienced players will call this  'Queuehole' as spending 6 hours waiting to join a particular frontline is not unheard of, though admittedly is the extreme end. New player experience is also sadly very challenging, their isn't really a tutorial outside of the 'Home Island' and that in itself isn't very obvious to new players. You essentially have to learn off experienced players who have taught themselves or via YouTube videos. There is 0 guidance on building in the game which will often put new players in conflict with ingame groups when they try to build in areas which have importance or valuable resources.\n\nMore notably there has been consistent and reoccurring incidents of major cheating in the game recently, cheat programmes being openly advertised without little action from the developers. \n\nSiegecamp if you do read these (Which I have to doubt but happy to be wrong) you are in complete estrangement from your community and when you do seem to be willing to communicate its very limited and very much on your own terms. It was nice to see some modicum of responsibility taken in the wake of the disastrous airborne release and the shifting to 6 week wars to facilitate QoL updates but the fact it took mass negative reviews on Steam and a fake dev stream on Twitch to get a response from yourselves sets a dangerous precedent. \n\nI cant help but feel Foxh…",
-                  "truncated": true,
-                  "minutes_at_review": 331805
-                },
-                {
-                  "recommendationid": "231473057",
-                  "hours_at_review": 129.2,
-                  "voted_up": false,
-                  "date": "2026-07-27",
-                  "review_text": "Really fun game that will die if nothing is done about cheaters and exploiters. Obviously implementing anti cheat won't be a silver bullet...but It's obvious this game needs some type of community manager / in game moderation to actively suspend or ban offenders. However, the devs seem to have no interest in making that happen.\r\n\r\nI suggest if you are looking to buy this game you hold off until the Devs actually start to do something about the cheaters and exploiters.",
-                  "truncated": false,
-                  "minutes_at_review": 7753
-                }
-              ]
-            },
-            {
-              "claim_id": "vet-c27eae",
-              "claim": "Reviewers report lengthy queue times when trying to join active frontlines.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "232000807",
-                  "hours_at_review": 1289.2,
-                  "voted_up": false,
-                  "date": "2026-08-03",
-                  "review_text": "They need an anti-cheat.  The developers 'ought to respect players time.  Queues are killing this game.  There 'ought to be more balance features.  Fighting 5v1 can be demoralizing.",
-                  "truncated": false,
-                  "minutes_at_review": 77354
-                },
-                {
-                  "recommendationid": "231534256",
-                  "hours_at_review": 5530.1,
-                  "voted_up": false,
-                  "date": "2026-07-28",
-                  "review_text": "Constant cheating. Limited to non existent communication from developers outside of occasional dev branches. Every major update though can offer unique and interesting concepts also introduce a bunch of problems. Lots of Mechanics in the game are very disrespectful of player time and investment.\n\nI would love to recommend this game as there can be very unique experiences to be played through, however the developers are dangerously out of touch with the community. Siege camp should honestly be renamed silent camp, No community manager. \n\nThe game is held back massively by its 'queue system' there is a good reason why experienced players will call this  'Queuehole' as spending 6 hours waiting to join a particular frontline is not unheard of, though admittedly is the extreme end. New player experience is also sadly very challenging, their isn't really a tutorial outside of the 'Home Island' and that in itself isn't very obvious to new players. You essentially have to learn off experienced players who have taught themselves or via YouTube videos. There is 0 guidance on building in the game which will often put new players in conflict with ingame groups when they try to build in areas which have importance or valuable resources.\n\nMore notably there has been consistent and reoccurring incidents of major cheating in the game recently, cheat programmes being openly advertised without little action from the developers. \n\nSiegecamp if you do read these (Which I have to doubt but happy to be wrong) you are in complete estrangement from your community and when you do seem to be willing to communicate its very limited and very much on your own terms. It was nice to see some modicum of responsibility taken in the wake of the disastrous airborne release and the shifting to 6 week wars to facilitate QoL updates but the fact it took mass negative reviews on Steam and a fake dev stream on Twitch to get a response from yourselves sets a dangerous precedent. \n\nI cant help but feel Foxh…",
-                  "truncated": true,
-                  "minutes_at_review": 331805
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "theme": "difficulty",
-          "claims": [
-            {
-              "claim_id": "vet-dc5f4f",
-              "claim": "Reviewers report that the new player experience lacks a proper tutorial, requiring players to learn systems from veteran players or external videos.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "232342267",
-                  "hours_at_review": 3410.7,
-                  "voted_up": false,
-                  "date": "2026-08-08",
-                  "review_text": "To the Game Developers,\n\nThis is a fun game, and I’ve been playing it for quite some time. However, there are many things that I feel could be improved.\n\nYou need to understand that this game already requires much more time to play compared to other games, and the game does not do a very good job of helping new players understand how everything works.\n\nThe decision to merge the servers has also created a very obvious gap between experienced and inexperienced players. I understand that this is not necessarily the game’s fault, but it makes experienced players feel like they are wasting their time and being forced to suffer through unnecessary difficulties.\n\nThe game already demands a lot of time from players, and now experienced players also have to deal with inexperienced players who don’t understand how to play effectively. This can make the overall experience much more frustrating than it needs to be.\n\nAnd this is without even mentioning the updates and the lack of balance between the two sides. Some content and changes simply do not feel fair or equal for both sides.\n\nI really enjoy this game and want to continue playing it, which is why I hope the developers will take these issues seriously and work toward making the game more balanced, more accessible to new players, and less frustrating for experienced players.",
-                  "truncated": false,
-                  "minutes_at_review": 204641
-                },
-                {
-                  "recommendationid": "231534256",
-                  "hours_at_review": 5530.1,
-                  "voted_up": false,
-                  "date": "2026-07-28",
-                  "review_text": "Constant cheating. Limited to non existent communication from developers outside of occasional dev branches. Every major update though can offer unique and interesting concepts also introduce a bunch of problems. Lots of Mechanics in the game are very disrespectful of player time and investment.\n\nI would love to recommend this game as there can be very unique experiences to be played through, however the developers are dangerously out of touch with the community. Siege camp should honestly be renamed silent camp, No community manager. \n\nThe game is held back massively by its 'queue system' there is a good reason why experienced players will call this  'Queuehole' as spending 6 hours waiting to join a particular frontline is not unheard of, though admittedly is the extreme end. New player experience is also sadly very challenging, their isn't really a tutorial outside of the 'Home Island' and that in itself isn't very obvious to new players. You essentially have to learn off experienced players who have taught themselves or via YouTube videos. There is 0 guidance on building in the game which will often put new players in conflict with ingame groups when they try to build in areas which have importance or valuable resources.\n\nMore notably there has been consistent and reoccurring incidents of major cheating in the game recently, cheat programmes being openly advertised without little action from the developers. \n\nSiegecamp if you do read these (Which I have to doubt but happy to be wrong) you are in complete estrangement from your community and when you do seem to be willing to communicate its very limited and very much on your own terms. It was nice to see some modicum of responsibility taken in the wake of the disastrous airborne release and the shifting to 6 week wars to facilitate QoL updates but the fact it took mass negative reviews on Steam and a fake dev stream on Twitch to get a response from yourselves sets a dangerous precedent. \n\nI cant help but feel Foxh…",
-                  "truncated": true,
-                  "minutes_at_review": 331805
-                }
-              ]
-            },
-            {
-              "claim_id": "vet-9bb026",
-              "claim": "Reviewers describe logistics gameplay as requiring an immense time investment that can feel like a second job.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 3
-              },
-              "citations": [
-                {
-                  "recommendationid": "232397564",
-                  "hours_at_review": 5274.0,
-                  "voted_up": false,
-                  "date": "2026-08-09",
-                  "review_text": "I've enjoyed most of the 5,000 hours. This review is based off a constant nerfing of some of the fundamental elements of the game. That's why I i have finally reviewed the game, The constant nerfs that affect partisan gameplay. You think of big things like the crane change, or you think of small things like the health of the APC. Waiting five months for the para plane doors, and then having a plane that can kill a para plane in seconds, being brought out at the same time that and they finally fix the problem. These are really odd choices from the developers, and it seems like they don't value our time. Particularly like to mention the quality of life changes around facilities, and msupps, and the cost of doing it, because it feels like a second job. thats not a fun element of the game, and the devs are not really doing anything to fix it.\n\nI'd also like to mention just briefly, alting and cheating in the game. This is something that I think the devs desperately need to address. By address, I mean fix it.",
-                  "truncated": false,
-                  "minutes_at_review": 316440
-                },
-                {
-                  "recommendationid": "232300313",
-                  "hours_at_review": 304.8,
-                  "voted_up": false,
-                  "date": "2026-08-07",
-                  "review_text": "I have no clue what the devs are smoking. The game is unbalanced 95% of the time after each and every update. Asymmetrical warfare makes sense until you look at the navy and air force. In real life, once one military starts using a specific weapon/tactic that works, I can almost guarantee you the other military will adapt and start using the technology themselves. You can have asymmetry that works, but idk why the devs have such a hard on for asymmetry in ways that DONT make sense. Cough cough wardens carrier cough cough no warden CAS and no colonial torpedoe planes cough cough. I miss the old days before the navy and air force update. The game is simply not the same anymore and it's not fun.\n\nThe devs also hate logi players. Logi is essential to the game and wouldn't work without it. But the lack of QoL features is actually insane. This game is treated like a 2nd job when your a logi player. Just go play factorio instead if you are interested in logi.\n\nThere's also little to no moderation for cheaters, exploiters, or griefers. Yayyy....",
-                  "truncated": false,
-                  "minutes_at_review": 18288
-                },
-                {
-                  "recommendationid": "232267995",
-                  "hours_at_review": 4075.8,
-                  "voted_up": false,
-                  "date": "2026-08-07",
-                  "review_text": "Has amazing potential but the devs do very little about cheaters and there are so many bad decisions that ruin wars.\n\nWhy give this a bad review when I have played so many hours? I had a lot of fun doing logistics but it has got to the point where front lines collapse because of bad morale due to cheaters or other dev inaction. Your actions start to feel pointless as there is no one on the front line to use the equipment you made and transported. This game is not beyond saving but based on the devs previous actions that is incredibly unlikely. I will change my review if there are meaningful changes.\n\nIf you do decide to play I would strongly advise you join a regiment that has members from multiple times zones. Playing with a group of friends who only play around 6 hours at the same time in your times zone has so many disadvantages in a 24 hour game.\n\nLet's just use one example, maintenance supplies. Anything you build needs them to not decay. If you only run a base 6 hours a day it still needs a days worth of maintenance supplies for that. A regi with 24 hour coverage is gonna produce 4 times as much for the same amount of msupps as a base that is only running 6 hours a day.\n\nThe logistics in this game is something I enjoy a lot but the combat is such a burn out inducing meat grinder with cheaters that it is killing the game.",
-                  "truncated": false,
-                  "minutes_at_review": 244547
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "sourcing": {
-        "level": "baseline",
-        "triggers": [],
-        "cited_reviews": 10,
-        "cited_recommend": 0,
-        "divergence_p": 0.00749,
+        "cited_reviews": 11,
+        "cited_recommend": 6,
+        "divergence_p": 0.566,
         "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
       }
     }
   ],
   "footer": {
-    "pool_n": 1201,
-    "steam_total_reviews": 32731,
+    "pool_n": 1200,
+    "steam_total_reviews": 33196,
     "cohort_count": 4,
     "basis": "pre-quota pool swept at ingestion (a sample of Steam, not a census)"
   }

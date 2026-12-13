@@ -2872,3 +2872,31 @@ The stored error text in `data/batch_state.json` held its redaction: 0 key-shape
 | Refresh progress | **341** verdicts carry `claims_verified`; 195 to go (2 of them tonight's retryable failures). Far Cry 5 and Arena Breakout are held at manual QR-4 |
 
 The stored error text in `data/batch_state.json` held its redaction: 0 key-shaped tokens.
+
+## 2026-12-13 — Catalog refresh, night 14: 33 of 34 titles regenerated; Rivals of Aether failed on the fit-list floor
+
+**QR-4 — Content safety: PASS, after owner rulings (launch gate, invariant 8)**
+
+| | |
+|---|---|
+| Automated gate | **24,713 citations across 543 verdicts, 0 failures**, `EXIT_RC=0`. Raw: `evals/qr4-2026-12-13.txt` |
+| Manual audit | `evals/audit-4.4-2026-12-13.md`, seed 20261213, 10 verdicts, 20 citations, **read by the coding agent on the owner's instruction, not by the owner**, full review text. 19 clean; the profanity passes under the rubric. **#8 Muse Dash `240244079` ("gooner stuff"), sexual slang with nothing described: owner passed.** All 33 verdict words agree with the rule. **Barotrauma 89.3 is within 1 point of the Buy line** (Buy; it was 95.5). |
+| Nationality sweep | `evals/sweep-nationality-2026-12-13.txt`. On tonight's pages: Foxhole `238743694`, `235503281` and Wuthering Waves `243567743`, all **owner-passed; they ship**. Catalog-wide: 26 player/server-context hits in 16 verdicts. Open in BACKLOG 2026-12-09. |
+| Search index | rebuilt, 0 of 543 verdict appids missing by set membership. Genre sections rebuilt: 508 in a section, 35 via fallback, 35 in none. |
+
+`pipeline/run_batch_logged.sh --refresh`, log `evals/batch-2026-12-13.txt`, **`EXIT_RC=1`**.
+
+| | |
+|---|---|
+| Ran / published | 34 / **33** |
+| Stage failure | **1**: Rivals of Aether, verdict step, 15 calls, empty error text. Cause re-derived offline from its cached answers: all three were rejected `not_for_you_if_out_of_bounds:1` against the old two-clause floor (`evals/replay-synthesis-383980-2026-12-13.txt`). The floor was removed by owner decision in f59cdf2 (BACKLOG 2026-12-13). Its live page is untouched and it stays pending |
+| Night 13's failures | both recovered: TEKKEN 7 (1 call), HITMAN World of Assassination (2) |
+| Refused at the budget | 161 at 0 calls |
+| Model calls | **387**, mean 11.4. The run summary and the ledger `batch_used` 387 agree. Live reserve untouched. **No Gemini 503s** |
+| Over TITLE_RESERVE 18 | **1 title**: Company of Heroes 2, 20 |
+| Verdicts on the 33 | Buy 16 / Wait 11 / Skip 6 → **Buy 19 / Wait 10 / Skip 4**. Wait → Buy: HITMAN, Windrose, Mewgenics. Skip → Wait: EA SPORTS FC 26 (47.8 → 69.3), Foxhole (48.2 → 66.3) |
+| Claims on the 33 | 529 → **394**, plus 98 one-reviewer points |
+| Catalog | **543** verdicts. Mix: Buy 318 / Wait 193 / Skip 32 |
+| Refresh progress | **374** verdicts carry `claims_verified`; 162 to go, Rivals of Aether included. Far Cry 5 and Arena Breakout are held at manual QR-4 |
+
+These verdicts were synthesized before f59cdf2, under the two-clause floor. The stored error text in `data/batch_state.json` held its redaction: 0 key-shaped tokens.

@@ -107,6 +107,11 @@ ruling on where the line sits and what happens to the live pages.**
 > **2026-12-09, owner decision: hold only Arena Breakout.** Dead Space's refresh ships
 > with `242581852`. The other live pages are left as they are, Arena Breakout's restored
 > page included. The catalog-wide question stays open.
+> **2026-12-13, night 14: the owner passed three more.** Foxhole `238743694` ("full of
+> Russians that also make sexist remarks") and `235503281`, and Wuthering Waves
+> `243567743` ("parts of the Russian player base"), were found by the sweep on the
+> night's refreshed pages (`evals/sweep-nationality-2026-12-13.txt`). They ship.
+> Catalog-wide sweep after the refresh: 26 player/server-context hits in 16 verdicts.
 
 2026-12-03 | **German reviews reach published citations, though D4 keeps non-English
 out of scope** | night 10 audit, `evals/audit-4.4-2026-12-03.md` #6 | Ingestion asks
