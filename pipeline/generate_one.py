@@ -264,9 +264,14 @@ def generate(appid, ip=None, reserve=live_quota.LIVE_RESERVE, quiet=False,
             # REPORTING only - the ledger does not depend on reaching this line,
             # which is the whole point of moving the charge to the choke point.
             spent = model_pacer.calls_for(appid) - calls_before
+            # stdout too, not only stderr: synthesize prints its rejection reasons
+            # ("! not_for_you_if_out_of_bounds:1") to stdout and exits 1 with an
+            # empty stderr, so a stderr-only record left Rivals of Aether's
+            # failure with no text at all (BACKLOG 2026-12-13).
             return False, {"published": False, "outcome": "stage_failed",
                            "stage": key, "timings": timings, "model_calls": spent,
-                           "stderr": proc.stderr[-1500:], "fallback": "queue"}
+                           "stderr": proc.stderr[-1500:],
+                           "stdout": (proc.stdout or "")[-1500:], "fallback": "queue"}
 
         # the measured gate, placed exactly on the cost boundary: ingest is
         # free, everything after "filter" spends quota

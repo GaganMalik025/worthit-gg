@@ -105,7 +105,7 @@ def content(p):
 
 
 def _generate(tmp, gate_passes=True, fail_stage=None, write_candidate=True,
-              stale_candidate=False, thin_ingest=False):
+              stale_candidate=False, thin_ingest=False, fail_stdout=""):
     """Drive the REAL generate() in refresh mode with every outside call stubbed."""
     live_dir = tmp / "live"
     live_dir.mkdir(exist_ok=True)
@@ -134,7 +134,8 @@ def _generate(tmp, gate_passes=True, fail_stage=None, write_candidate=True,
             out = Path(list(extra)[list(extra).index("--out") + 1])
             out.mkdir(parents=True, exist_ok=True)
             (out / "77.json").write_text('{"new": true}')
-        return 0.0, SimpleNamespace(returncode=rc, stdout="", stderr="")
+        return 0.0, SimpleNamespace(returncode=rc, stdout=fail_stdout if rc else "",
+                                    stderr="")
 
     with patched(generate_one, run_stage=fake_run_stage, VERDICTS=live_dir), \
          patched(live_quota, load=lambda *a, **k: {},
@@ -230,6 +231,59 @@ def test_stages_run_in_the_work_dir():
               s is not None and s["pool_n"] == 321, s)
 
 
+def _rivals_stdout(key, key_in_reason=False):
+    """synthesize.py's real stdout shape on a title whose every attempt was
+    rejected - Rivals of Aether's replay (evals/replay-synthesis-383980-2026-12-13.txt),
+    with a key planted in it to prove the redaction reaches stdout too.
+
+    key_in_reason puts the key and secret INSIDE the last attempt's reasons as
+    well, the only place the log line reads from. Planted only on the debug
+    line, a log-line redaction check passes whether or not the log is redacted
+    (mutations m3/m7 of evals/mutate_failure_stdout_2026-12-13.py walked through
+    it the first time)."""
+    echoed = ("     ! echoed_input:key=@KEY@ env=plainSecretValue99\n"
+              if key_in_reason else "")
+    return ("synthesis model resolves per title via flash_tier.txt\n\n"
+            "=== Rivals of Aether (383980) ===\n"
+            "  refund_window  pool_n=50     88.0% positive  claims=2  \n"
+            "  verdict computed from cohort data: Buy (post-refund mean 97.4%)\n"
+            "  debug key=@KEY@ env-secret=plainSecretValue99\n"
+            "  attempt 0 rejected:\n     ! tagline_too_long:120\n"
+            "  attempt 1 rejected:\n     ! not_for_you_if_out_of_bounds:1\n"
+            "  attempt 2 rejected:\n     ! not_for_you_if_out_of_bounds:1\n" + echoed +
+            "  FAILED after 3 attempts - no verdict written for 383980\n\n"
+            "FAILED: 383980\n").replace("@KEY@", key)
+
+
+def test_failure_reason_reads_stdout():
+    print("\nfailure_reason: stderr first, then the last attempt's rejection on stdout")
+    fr = run_batch.failure_reason
+    check("stderr's last line wins when present",
+          fr("Traceback\nValueError: boom\n", _rivals_stdout("")) == "ValueError: boom")
+    check("an empty stderr falls through to the LAST attempt's reasons",
+          fr("", _rivals_stdout("")) == "not_for_you_if_out_of_bounds:1",
+          fr("", _rivals_stdout("")))
+    two = "  attempt 2 rejected:\n     ! a_reason:1\n     ! b_reason:2\n  FAILED after 3\n"
+    check("several reasons on one attempt are joined",
+          fr(None, two) == "a_reason:1; b_reason:2", fr(None, two))
+    inline = "  attempt 1 rejected: invalid_json:Expecting value\n  FAILED after 2\n"
+    check("the single-line form is read too",
+          fr("", inline) == "invalid_json:Expecting value", fr("", inline))
+    refused = "=== X ===\n  REFUSED: no post-refund cohort clears the evidence floor\n"
+    check("with no rejection block, a REFUSED/FAILED line is used",
+          fr("", refused).startswith("REFUSED: no post-refund"), fr("", refused))
+    check("nothing at all reads as empty, not a crash", fr(None, None) == "")
+
+    with tempfile.TemporaryDirectory() as d:
+        pub, res, live, cand, seen, wd = _generate(Path(d), fail_stage="synthesize",
+                                                   fail_stdout=_rivals_stdout(""))
+        check("generate() returns the failed stage's stdout",
+              "not_for_you_if_out_of_bounds:1" in res.get("stdout", ""), res)
+        check("  trimmed to its tail",
+              len(res.get("stdout", "")) <= 1500
+              and res.get("stdout", "").rstrip().endswith("FAILED: 383980"), res)
+
+
 def test_run_title_records_only_what_ran():
     print("\nrun_title: a refusal is never recorded, and a refresh skips the segmentation gate")
     calls = []
@@ -299,6 +353,50 @@ def test_run_title_records_only_what_ran():
             check("the saved state file carries no key",
                   fake_key not in state_path.read_text() and
                   "plainSecretValue99" not in state_path.read_text())
+
+            # A stage that rejects its OWN output fails with an empty stderr and
+            # says why on stdout. Rivals of Aether, 2026-12-13: the record held no
+            # text and the log line under FAIL was blank (BACKLOG 2026-12-13).
+            fake_generate.result = (False, {
+                "published": False, "outcome": "stage_failed", "stage": "verdict",
+                "model_calls": 15, "stderr": "",
+                "stdout": _rivals_stdout(fake_key, key_in_reason=True)})
+            out = io.StringIO()
+            with patched(run_batch, _secrets=lambda: ["plainSecretValue99"]), \
+                 contextlib.redirect_stdout(out):
+                run_batch.run_title({"appid": 80, "title": "R"}, state, args)
+            rec = state["titles"]["80"]
+            check("a stdout-only failure keeps its reasons in the record",
+                  "not_for_you_if_out_of_bounds:1" in rec.get("stdout", ""), rec)
+            check("  with a key-shaped string redacted",
+                  fake_key not in rec.get("stdout", "") and "[REDACTED]" in rec.get("stdout", ""),
+                  rec.get("stdout"))
+            check("  and an exact .env secret redacted",
+                  "plainSecretValue99" not in rec.get("stdout", ""), rec.get("stdout"))
+            check("the log line shows the stage and the last attempt's reason",
+                  "verdict: not_for_you_if_out_of_bounds:1" in out.getvalue(), out.getvalue())
+            check("  and never carries the key or the secret",
+                  fake_key not in out.getvalue() and "plainSecretValue99" not in out.getvalue(),
+                  out.getvalue())
+            # proves the planted reason REACHED the log line, so the check above
+            # is a redaction check and not a check of a line that never printed
+            check("  the planted reason is in the log line, redacted",
+                  "echoed_input:key=[REDACTED] env=[REDACTED]" in out.getvalue(), out.getvalue())
+            check("the saved state file carries neither",
+                  fake_key not in state_path.read_text()
+                  and "plainSecretValue99" not in state_path.read_text())
+
+            # stderr still wins when it has a line: a traceback is the cause
+            fake_generate.result = (False, {
+                "published": False, "outcome": "stage_failed", "stage": "verdict",
+                "model_calls": 3, "stderr": "ServerError: 503 UNAVAILABLE\n",
+                "stdout": _rivals_stdout("")})
+            out = io.StringIO()
+            with contextlib.redirect_stdout(out):
+                run_batch.run_title({"appid": 81, "title": "S"}, state, args)
+            check("with both, the log line reads stderr",
+                  "verdict: ServerError: 503 UNAVAILABLE" in out.getvalue()
+                  and "out_of_bounds" not in out.getvalue(), out.getvalue())
 
     with patched(generate_one, _dotenv=lambda *a, **k: {"GEMINI_API_KEY": "fromDotenv12345",
                                                        "SITE_NAME": "notASecret123"}):
@@ -453,6 +551,7 @@ if __name__ == "__main__":
     test_selection()
     test_live_page_survives_every_failure()
     test_stages_run_in_the_work_dir()
+    test_failure_reason_reads_stdout()
     test_run_title_records_only_what_ran()
     test_inflight_reservation()
     test_budget_stop_holds_for_a_refresh()

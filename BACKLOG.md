@@ -83,8 +83,18 @@ both the floor on a thin, near-unanimous title and the dropped stdout are owner 
 > boxes"). Replay under the new rule assembles Rivals' attempt-0 answer
 > (`evals/replay-synthesis-383980-2026-12-13-no-floor.txt`). The prompt change alters
 > the synthesis cache key, so its retry costs one real call, not zero. Break-then-confirm:
-> `evals/mutate-fit-lists-2026-12-13.txt`, 8 of 8 caught. The first approved empty-list line, "Nobody we checked…", failed the prevalence guard and was replaced (DESIGN.md "Fit boxes"). **The dropped stdout is still
-> open.**
+> `evals/mutate-fit-lists-2026-12-13.txt`, 8 of 8 caught. The first approved empty-list
+> line, "Nobody we checked…", failed the prevalence guard and was replaced (DESIGN.md
+> "Fit boxes"). **The dropped stdout is still open.**
+> **2026-12-13, fixed: the dropped stdout.** `generate_one.generate` now returns a
+> failed stage's stdout tail beside its stderr. `run_batch.run_title` stores it in the
+> record as `stdout` under the same redaction. The log line under FAIL falls back to
+> `run_batch.failure_reason`, which takes the last attempt's `! reason` lines, when
+> stderr is empty; stderr still wins when it has a line. Rivals' failure would now log
+> `verdict: not_for_you_if_out_of_bounds:1`. Tests are in `pipeline/test_refresh.py`.
+> Break-then-confirm: `evals/mutate-failure-stdout-2026-12-13.txt`, 7 of 7 caught. The
+> first run (`-run1.txt`) exposed two test gaps, fixed before the final run: a check
+> that crashed rather than failed, and a log-line redaction check that could not fail.
 
 2026-12-09 | **Nationality generalisations about players are live in published citations;
 the owner now fails them under QR-4** | night 12 audit, `evals/audit-4.4-2026-12-09.md` #8;

@@ -1,0 +1,36 @@
+failed-stage stdout mutation campaign, 2026-12-13
+
+control (no mutation): PASS
+
+m1 generate() drops the stdout
+  expected to fail: ["generate() returns the failed stage's stdout", 'trimmed to its tail']
+  -> CAUGHT
+
+m2 run_title does not store the stdout
+  expected to fail: ['a stdout-only failure keeps its reasons in the record', 'with a key-shaped string redacted', "the log line shows the stage and the last attempt's reason", 'the planted reason is in the log line, redacted']
+  -> CAUGHT
+
+m3 stdout stored unredacted
+  expected to fail: ['with a key-shaped string redacted', 'and an exact .env secret redacted', 'and never carries the key or the secret', 'the saved state file carries neither', 'the planted reason is in the log line, redacted']
+  -> CAUGHT
+
+m4 log line reads stderr only (the old behaviour)
+  expected to fail: ["the log line shows the stage and the last attempt's reason", 'the planted reason is in the log line, redacted']
+  -> CAUGHT
+
+m5 the FIRST attempt's reasons instead of the last
+  expected to fail: ["an empty stderr falls through to the LAST attempt's reasons", "the log line shows the stage and the last attempt's reason", 'the planted reason is in the log line, redacted']
+  -> CAUGHT
+
+m6 stderr no longer wins
+  expected to fail: ["stderr's last line wins when present", 'with both, the log line reads stderr', 'the log line shows the stage and the error']
+  -> CAUGHT
+
+m7 log line built from the raw, unredacted result
+  expected to fail: ['and never carries the key or the secret', 'the planted reason is in the log line, redacted']
+  -> CAUGHT
+
+files restored byte-exact: True
+ledger / pacer / batch_state unchanged: True
+
+RESULT: every mutation CAUGHT, control PASS

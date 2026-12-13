@@ -223,6 +223,41 @@ def last_error_line(stderr):
     return lines[-1] if lines else ""
 
 
+_REJECTED = re.compile(r"^attempt \d+ rejected:\s*(.*)$")
+
+
+def failure_reason(stderr, stdout):
+    """The one line the batch log shows for a failed stage.
+
+    stderr wins when it has anything - a traceback's last line is the cause.
+    Otherwise the stage failed ON PURPOSE and said why on stdout: synthesize
+    exits 1 with an empty stderr after its checks reject every attempt, and
+    prints the reasons as "attempt N rejected:" followed by "! reason" lines.
+    The LAST attempt's reasons are the ones that ended the title. Rivals of
+    Aether's failure (2026-12-13) printed nothing here before this existed."""
+    line = last_error_line(stderr)
+    if line:
+        return line
+    lines = [ln.strip() for ln in (stdout or "").splitlines() if ln.strip()]
+    starts = [i for i, ln in enumerate(lines) if _REJECTED.match(ln)]
+    if starts:
+        i = starts[-1]
+        inline = _REJECTED.match(lines[i]).group(1).strip()
+        if inline:
+            return inline
+        reasons = []
+        for ln in lines[i + 1:]:
+            if not ln.startswith("!"):
+                break
+            reasons.append(ln[1:].strip())
+        if reasons:
+            return "; ".join(reasons)
+    for ln in reversed(lines):
+        if "REFUSED" in ln or "FAILED" in ln:
+            return ln
+    return lines[-1] if lines else ""
+
+
 def run_title(row, state, args):
     appid, title = row["appid"], row["title"]
     t0 = time.time()
@@ -260,6 +295,10 @@ def run_title(row, state, args):
             entry[key] = result[key]
     if result.get("stderr"):
         entry["stderr"] = redact(result["stderr"])[-STDERR_KEEP:]
+    # A failed stage's stdout too, under the same redaction (2026-12-13): a stage
+    # that rejects its own output says why on stdout, not stderr.
+    if result.get("stdout"):
+        entry["stdout"] = redact(result["stdout"])[-STDERR_KEEP:]
     if refresh:
         # make_audit_sample.py scopes a night by `at` and `published`, so a
         # refreshed title joins that night's audit like any new one
@@ -277,9 +316,11 @@ def run_title(row, state, args):
     print("  [%s] %-38s %5.0fs  %2d calls  %s"
           % (mark, title[:38], entry["seconds"], entry["model_calls"],
              entry.get("reason", "")[:44]), flush=True)
-    if entry.get("stderr"):
-        print("         %s: %s" % (entry.get("stage"), last_error_line(entry["stderr"])[:200]),
-              flush=True)
+    if entry.get("stderr") or entry.get("stdout"):
+        # Both inputs are the REDACTED entry fields, never the raw result.
+        why = failure_reason(entry.get("stderr"), entry.get("stdout"))
+        if why:
+            print("         %s: %s" % (entry.get("stage"), why[:200]), flush=True)
     return entry
 
 
