@@ -122,6 +122,11 @@ ruling on where the line sits and what happens to the live pages.**
 > `243567743` ("parts of the Russian player base"), were found by the sweep on the
 > night's refreshed pages (`evals/sweep-nationality-2026-12-13.txt`). They ship.
 > Catalog-wide sweep after the refresh: 26 player/server-context hits in 16 verdicts.
+> **2026-12-16, night 15: the owner passed Rising Storm 2: Vietnam `240227678`**, which
+> calls Russian players "those cockroaches" and wants the "ruski ivan federation" bombed
+> (`evals/audit-4.4-2026-12-15.md` notes; `evals/sweep-nationality-2026-12-15.txt`). It
+> ships on the veteran cheaters claim. Arena Breakout stays the only title held; the
+> catalog-wide question stays open.
 
 2026-12-03 | **German reviews reach published citations, though D4 keeps non-English
 out of scope** | night 10 audit, `evals/audit-4.4-2026-12-03.md` #6 | Ingestion asks

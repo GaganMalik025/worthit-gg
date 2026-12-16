@@ -1,0 +1,42 @@
+=== run_batch.py --refresh | started 2026-12-15T10:50:08Z ===
+live ledger: remote live_used=0 (remote ledger is from another quota day - counts 0), local=0 -> using 0 (persisted, so the per-title stop sees it too)
+catalog 2026-08-12T09:40:19Z | night all | 162 titles pending (REFRESH: published titles, fresh reviews)
+batch budget 400 of 400 remaining (live reserve 100 untouched, live used 0 today)
+pacer {"date": "2026-12-15", "ceiling_rpm": 12, "configured_rpm": 12, "narrowed": false, "in_flight_this_minute": 0, "requests_today": 0, "state_file": "/Users/gaganmalik/Downloads/worthit-gg/data/model_pacer.json"}
+worst-case fit: 26 titles at 15 calls each
+  [ok  ] Rivals of Aether                          18s   3 calls  
+  [ok  ] GRIS                                     106s  10 calls  
+  [ok  ] The Crew™ 2                              245s  28 calls  
+  [ok  ] TEKKEN 8                                 192s  20 calls  
+  [FAIL] No Rest for the Wicked                   103s   9 calls  
+         extract: google.genai.errors.ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.'
+  [ok  ] REMNANT II®                              124s  16 calls  
+  [ok  ] Watch_Dogs® 2                            157s  17 calls  
+  [ok  ] The Witcher: Enhanced Edition Director   142s  15 calls  
+  [ok  ] Green Hell                               196s  22 calls  
+  [ok  ] Rising Storm 2: Vietnam                  209s  27 calls  
+  [ok  ] Plague Inc: Evolved                      138s  16 calls  
+  [ok  ] Alien: Isolation                         182s  21 calls  
+  [FAIL] Palia                                    100s   5 calls  
+         extract: google.genai.errors.ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.'
+  [ok  ] Batman: Arkham City - Game of the Year   151s  16 calls  
+  [ok  ] Mad Max                                  173s  19 calls  
+  [ok  ] STAR WARS™ Empire at War - Gold Pack     124s  15 calls  
+  [ok  ] UNO                                      127s  11 calls  
+  [ok  ] LEGO® Star Wars™: The Skywalker Saga     234s  23 calls  
+  [ok  ] Resident Evil 4 (2005)                   153s  14 calls  
+  [ok  ] HoloCure - Save the Fans!                197s  22 calls  
+  [ok  ] BioShock™ Remastered                      87s   9 calls  
+  [ok  ] ROUNDS                                   215s  24 calls  
+  [ok  ] Dying Light: The Beast                   171s  17 calls  
+  [ok  ] DRAGON BALL FighterZ                     129s  22 calls  
+
+138 titles queued past the budget were refused before starting (0 calls, not recorded); they stay pending
+
+24 attempted in 31.7 min: {"ok": 22, "stage_failed": 2}
+  published     : 22
+  model calls   : 401 (mean 16.7 per attempted title)
+  wall clock    : 79.2s mean per title
+  effective rate: 12.7 requests/min
+  batch budget  : 0 of 400 left, live reserve 100 untouched
+EXIT_RC=1  (run_batch.py, captured under pipefail + PIPESTATUS)

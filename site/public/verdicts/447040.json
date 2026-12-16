@@ -1,7 +1,8 @@
 {
   "appid": "447040",
   "game_name": "Watch_Dogs® 2",
-  "generated_at": "2026-08-18T11:54:56Z",
+  "generated_at": "2026-12-15T10:58:52Z",
+  "claims_verified": true,
   "art": {
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/447040/header.jpg?t=1751986887",
     "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/447040/capsule_231x87.jpg?t=1751986887",
@@ -12,50 +13,50 @@
     "synthesis": "gemini-3.5-flash-lite"
   },
   "cost": {
-    "model_calls": 8,
+    "model_calls": 17,
     "basis": "gemini requests charged to this appid on this quota day, on the machine that generated it. equals this run's cost on a fresh CI runner; a same-day regeneration on a dev machine accumulates. pipeline diagnostic - never rendered."
   },
   "verdict": {
     "word": "Wait",
-    "tagline": "Vibrant open world hampered by launcher issues and technical instability.",
+    "tagline": "Bright open world tangled in launcher and technical hurdles.",
     "for_you_if": [
-      "you want to explore a detailed open world",
-      "you can navigate third-party launcher requirements"
+      "you enjoy open world hacking and exploration",
+      "you can overlook repetitive mission objectives"
     ],
     "not_for_you_if": [
-      "you run hardware affected by graphical flickering",
-      "you will not deal with mandatory account logins",
-      "you expect stable performance without application crashes"
+      "you will not install a third-party launcher",
+      "you need stable frame rates without graphical flickering",
+      "you want to avoid constant stability crashes"
     ]
   },
   "split_bar": [
     {
       "bucket": "refund_window",
       "label": "<2h refund window",
-      "pool_n": 148,
-      "pct_positive": 26.4,
+      "pool_n": 101,
+      "pct_positive": 34.7,
       "muted": false
     },
     {
       "bucket": "early",
       "label": "2-20h",
-      "pool_n": 656,
-      "pct_positive": 80.9,
+      "pool_n": 598,
+      "pct_positive": 81.6,
       "muted": false
     },
     {
       "bucket": "mid",
       "label": "20-100h",
-      "pool_n": 446,
-      "pct_positive": 88.1,
+      "pool_n": 471,
+      "pct_positive": 90.2,
       "muted": false
     },
     {
       "bucket": "veteran",
       "label": "100h+",
-      "pool_n": 21,
-      "pct_positive": 95.2,
-      "muted": true
+      "pool_n": 30,
+      "pct_positive": 86.7,
+      "muted": false
     }
   ],
   "distortion_flags": [
@@ -63,39 +64,50 @@
       "flag_id": "cohort_divergence",
       "type": "segmentation",
       "direction": null,
-      "shape": "monotonic_increase",
-      "sentence": "Reviews become more positive as playtime increases past the opening hours.",
+      "shape": "rise_then_fall",
+      "sentence": "Review sentiment improves sharply after the initial hours before stabilizing among long-term players.",
       "evidence": {
         "sequence": [
           {
             "cohort": "refund_window",
             "label": "under 2 hours",
-            "pct_positive": 26.4,
-            "pool_n": 148
+            "pct_positive": 34.7,
+            "pool_n": 101
           },
           {
             "cohort": "early",
             "label": "2-20 hours",
-            "pct_positive": 80.9,
-            "pool_n": 656
+            "pct_positive": 81.6,
+            "pool_n": 598
           },
           {
             "cohort": "mid",
             "label": "20-100 hours",
-            "pct_positive": 88.1,
-            "pool_n": 446
+            "pct_positive": 90.2,
+            "pool_n": 471
+          },
+          {
+            "cohort": "veteran",
+            "label": "over 100 hours",
+            "pct_positive": 86.7,
+            "pool_n": 30
           }
         ],
-        "shape": "monotonic_increase",
+        "shape": "rise_then_fall",
         "low_cohort": "refund_window",
         "low_cohort_label": "under 2 hours",
-        "low_pct_positive": 26.4,
-        "low_pool_n": 148,
+        "low_pct_positive": 34.7,
+        "low_pool_n": 101,
         "high_cohort": "mid",
         "high_cohort_label": "20-100 hours",
-        "high_pct_positive": 88.1,
-        "high_pool_n": 446,
-        "gap_pts": 61.7
+        "high_pct_positive": 90.2,
+        "high_pool_n": 471,
+        "gap_pts": 55.5,
+        "peak_cohort": "mid",
+        "peak_pct_positive": 90.2,
+        "post_peak_low_cohort": "veteran",
+        "post_peak_low_pct_positive": 86.7,
+        "drop_after_peak_pts": 3.5
       }
     }
   ],
@@ -104,18 +116,277 @@
       "bucket": "refund_window",
       "label": "<2h refund window",
       "hours_range": "under 2 hours",
-      "pool_n": 148,
-      "pct_positive": 26.4,
+      "pool_n": 101,
+      "pct_positive": 34.7,
       "muted": false,
       "n_note": null,
-      "summary": "Early players encounter severe launcher errors and graphical flickering right at the start.",
+      "summary": "Early players face severe technical instability, region-locked language options, and mandatory third-party accounts.",
       "themes": [
+        {
+          "theme": "performance",
+          "claims": [
+            {
+              "claim_id": "ref-3c0a1d",
+              "claim": "Reviewers report severe graphical flickering issues on modern Nvidia graphics cards.",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 0,
+                "negative": 13
+              },
+              "citations": [
+                {
+                  "recommendationid": "240597368",
+                  "hours_at_review": 1.8,
+                  "minutes_at_review": 107,
+                  "voted_up": false,
+                  "date": "2026-11-19",
+                  "review_text": "Don't buy this game if you play with a nividia gpu there is a flickering bug",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240585679",
+                  "hours_at_review": 1.1,
+                  "minutes_at_review": 69,
+                  "voted_up": false,
+                  "date": "2026-11-19",
+                  "review_text": "game flickers insanely on nvidia gpu. avoid if you have one.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240344960",
+                  "hours_at_review": 1.8,
+                  "minutes_at_review": 105,
+                  "voted_up": false,
+                  "date": "2026-11-16",
+                  "review_text": "constant flickering in shadows and skybox with 5080",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "238456348",
+                  "hours_at_review": 1.1,
+                  "minutes_at_review": 66,
+                  "voted_up": false,
+                  "date": "2026-10-24",
+                  "review_text": "The game itself is great, but sadly I wouldnt recommend it in Steam, because a bug happens constantly if you have a RTX GPU, causing the game to flicker. The community already made solutions, nvidia profiles and mods, but the truth is that even with those the game won't fix, specially under certain weather conditions. Have that in mind if buying it. I would recommend buying it on PS, not in Steam, if you have a RTX graphic.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "237555239",
+                  "hours_at_review": 1.6,
+                  "minutes_at_review": 96,
+                  "voted_up": false,
+                  "date": "2026-10-12",
+                  "review_text": "One of the most fun games from Ubisoft that I rebought for the achievements but it's so unbelievably buggy on modern hardware\r\n\r\nCorpses fly around everywhere which destroys stealth, the sky lighting flickers constantly which gives me a headache, the game crashes when I enter a camera + the blood decal crash makes it impossible to play the game for more than 5 minutes.\r\n\r\nYes I tried fixing all of these problems using custom tools and mods. No it did not work. \r\n\r\nWhen the game works it's great and I was really looking forward to playing the DLCs, but this is not a playable game\r\n\r\n",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "237228741",
+                  "hours_at_review": 0.7,
+                  "minutes_at_review": 42,
+                  "voted_up": false,
+                  "date": "2026-10-08",
+                  "review_text": "i thought high on life was full of bugs till i played this. game is absolute unplayable;npc's start flying when they die the whole screen flickers and i did a research big gpt said i can do nothing",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "237082853",
+                  "hours_at_review": 1.6,
+                  "minutes_at_review": 95,
+                  "voted_up": false,
+                  "date": "2026-10-06",
+                  "review_text": "its honestly fascinating that ubisoft still hasn't fixed the flickering bug on RTX cards. An impressively bad company",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "236935040",
+                  "hours_at_review": 0.9,
+                  "minutes_at_review": 54,
+                  "voted_up": false,
+                  "date": "2026-10-05",
+                  "review_text": "Fix the flickering issue. I'm having a seizure playing this game. Really loved it but the flickering kills me",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "236930139",
+                  "hours_at_review": 0.8,
+                  "minutes_at_review": 47,
+                  "voted_up": false,
+                  "date": "2026-10-05",
+                  "review_text": "flickering issues on RTX, good game but aint playing games that need external fixes.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "236790961",
+                  "hours_at_review": 0.8,
+                  "minutes_at_review": 49,
+                  "voted_up": false,
+                  "date": "2026-10-03",
+                  "review_text": "cant even play the game cause of the flickering bug",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "236723196",
+                  "hours_at_review": 1.0,
+                  "minutes_at_review": 59,
+                  "voted_up": false,
+                  "date": "2026-10-02",
+                  "review_text": "They can't even fix a super common graphical flickering bug issue with nvidia cards for years. Refunded.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "236583137",
+                  "hours_at_review": 1.1,
+                  "minutes_at_review": 69,
+                  "voted_up": false,
+                  "date": "2026-09-30",
+                  "review_text": "garbage ass game\nhad to do alot shit just to get english language instead of russian and chinese\nthen i had to apply the \"Nvidia Fix\" Which ubisoft didn't fix so new graphics cards are gonna have flickering issues\nalso no high fps support and EAC + shitty spyware launcher\nNOT EVEN WORTH THE 2$ I SPENT\nrefunded",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "236485885",
+                  "hours_at_review": 1.2,
+                  "minutes_at_review": 70,
+                  "voted_up": false,
+                  "date": "2026-09-29",
+                  "review_text": "Unplayable with the flicker bug there since 2016\nno, i'm not gonna download and edit many things to fix your game",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "ref-55718a",
+              "claim": "Reviewers note that physics behave erratically at higher framerates, causing issues like bodies flying around.",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 0,
+                "negative": 3
+              },
+              "citations": [
+                {
+                  "recommendationid": "237555239",
+                  "hours_at_review": 1.6,
+                  "minutes_at_review": 96,
+                  "voted_up": false,
+                  "date": "2026-10-12",
+                  "review_text": "One of the most fun games from Ubisoft that I rebought for the achievements but it's so unbelievably buggy on modern hardware\r\n\r\nCorpses fly around everywhere which destroys stealth, the sky lighting flickers constantly which gives me a headache, the game crashes when I enter a camera + the blood decal crash makes it impossible to play the game for more than 5 minutes.\r\n\r\nYes I tried fixing all of these problems using custom tools and mods. No it did not work. \r\n\r\nWhen the game works it's great and I was really looking forward to playing the DLCs, but this is not a playable game\r\n\r\n",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "237228741",
+                  "hours_at_review": 0.7,
+                  "minutes_at_review": 42,
+                  "voted_up": false,
+                  "date": "2026-10-08",
+                  "review_text": "i thought high on life was full of bugs till i played this. game is absolute unplayable;npc's start flying when they die the whole screen flickers and i did a research big gpt said i can do nothing",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "236658352",
+                  "hours_at_review": 0.2,
+                  "minutes_at_review": 10,
+                  "voted_up": false,
+                  "date": "2026-10-02",
+                  "review_text": "Needs manual fixing to run on modern GPU's and the physics of the engine are going insane if you play on higher refresh rates. I'll refund it again. Fix your stuff before putting it on sale, Ubisoft.",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "theme": "content",
+          "claims": [
+            {
+              "claim_id": "ref-128fce",
+              "claim": "Reviewers describe the language options as region-locked to only Russian and Chinese for certain regions, requiring manual workarounds to play in English.",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 0,
+                "negative": 8
+              },
+              "citations": [
+                {
+                  "recommendationid": "242965807",
+                  "hours_at_review": 0.1,
+                  "minutes_at_review": 7,
+                  "voted_up": false,
+                  "date": "2026-12-03",
+                  "review_text": "not good my region only recives the russian and chinese version because since im georgian it admits that i know russian?!",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "238553316",
+                  "hours_at_review": 0.8,
+                  "minutes_at_review": 46,
+                  "voted_up": false,
+                  "date": "2026-10-25",
+                  "review_text": "graphics issues and the only playable language being russian made my 46 minutes of the gameplay one of the worst gaming experiences i ever had in my life",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "237801592",
+                  "hours_at_review": 0.2,
+                  "minutes_at_review": 10,
+                  "voted_up": false,
+                  "date": "2026-10-15",
+                  "review_text": "Stop forcing people to either learn Russian or Chinese.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "237309239",
+                  "hours_at_review": 1.1,
+                  "minutes_at_review": 63,
+                  "voted_up": false,
+                  "date": "2026-10-09",
+                  "review_text": "Not an optimized game, just a waste of time switching your language. Will never buy this game again.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "236941301",
+                  "hours_at_review": 0.1,
+                  "minutes_at_review": 7,
+                  "voted_up": false,
+                  "date": "2026-10-05",
+                  "review_text": "Spent almost an hour trying to change the language to English. Region-locking a language is one of the stupidest things I've ever seen. I don't even speak f..ing Chinese.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "236903950",
+                  "hours_at_review": 0.2,
+                  "minutes_at_review": 13,
+                  "voted_up": false,
+                  "date": "2026-10-04",
+                  "review_text": "Its only Russian and simplified Chinese so don’t buy it if you don’t speak Russian or Chinese",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "236797591",
+                  "hours_at_review": 0.2,
+                  "minutes_at_review": 11,
+                  "voted_up": false,
+                  "date": "2026-10-03",
+                  "review_text": "I will refund it because i cant play in English",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "236583137",
+                  "hours_at_review": 1.1,
+                  "minutes_at_review": 69,
+                  "voted_up": false,
+                  "date": "2026-09-30",
+                  "review_text": "garbage ass game\nhad to do alot shit just to get english language instead of russian and chinese\nthen i had to apply the \"Nvidia Fix\" Which ubisoft didn't fix so new graphics cards are gonna have flickering issues\nalso no high fps support and EAC + shitty spyware launcher\nNOT EVEN WORTH THE 2$ I SPENT\nrefunded",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        },
         {
           "theme": "access",
           "claims": [
             {
-              "claim_id": "ref-760461",
-              "claim": "Reviewers describe encountering login failures, activation errors, and account suspensions when attempting to create or access accounts through the mandatory Ubisoft Connect launcher.",
+              "claim_id": "ref-eea943",
+              "claim": "Reviewers note that the game forces players to create and sign into a separate Ubisoft account and third-party launcher before playing.",
               "citation_verdict": "negative",
               "citation_split": {
                 "positive": 0,
@@ -123,103 +394,55 @@
               },
               "citations": [
                 {
-                  "recommendationid": "231217759",
+                  "recommendationid": "240273902",
                   "hours_at_review": 0.1,
+                  "minutes_at_review": 6,
                   "voted_up": false,
-                  "date": "2026-07-24",
-                  "review_text": "a joke of a game, launching gives you synchronization errors and then tells me \"the product cannot be activated right now\" ubisoft is so ass, I should have refunded it when i had the chance to, I'm genuinely baffled at how this company is this bad, no wonder the game was 90% off its because the game doesnt even launch",
-                  "truncated": false,
-                  "minutes_at_review": 9
+                  "date": "2026-11-15",
+                  "review_text": "Wow, how i just love creating a whole new account just to play a game.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "231074514",
-                  "hours_at_review": 0.2,
+                  "recommendationid": "239992478",
+                  "hours_at_review": 0.5,
+                  "minutes_at_review": 32,
                   "voted_up": false,
-                  "date": "2026-07-22",
-                  "review_text": "I bought the game on Steam, launched it, and was immediately told that I needed a Ubisoft account.\n\nFine. Ubisoft Connect is already one of the worst launchers out there, but whatever. I didn't even have an account before, so I created a brand-new one.\n\nNo VPN. No proxy. No network masking. Just a normal internet connection.\n\nThe moment I finished creating my account and tried to log in, I was greeted with an \"Account Suspended\" message. My account had literally just been created. Thinking it was some weird bug, I created another account.\n\nSame result.\n I created a third account. Same result again.\n\nI spent around 20 minutes trying to play a game that I had already PAID for, only to be locked out by Ubisoft's broken account system before I could even reach the main menu.\n\nRequiring a Ubisoft account to play a game I bought on Steam is already annoying enough. But if your account system is so broken that it instantly suspends brand-new accounts for no apparent reason, then maybe it's time to fix your launcher instead of forcing everyone to use it.\n\nI gave up, uninstalled the game, and refunded it.\n\nAbsolutely embarrassing experience. Ubisoft Connect is the WORST launcher experiences I've ever had.",
-                  "truncated": false,
-                  "minutes_at_review": 14
+                  "date": "2026-11-12",
+                  "review_text": "I enjoyed playing it on console when it came out and was hoping to play it again when I bought it on steam, only issue is that Ubisoft has refused to let me actually play it. I try to open it and the Ubisoft Connect crap says I don't have access to the game. I had been in contact with support for the first 2ish months starting in July but they never helped and eventually just stopped responding. \n\nHonestly can't recommend buying it because there is a chance Ubisoft Connect just won't let you play it and the support team will lead you around in circles pretending to help you and end up doing nothing to actually help you.\n\nUpdate: A few hours after posting this review the game now is working. I honestly don't know if this was steam doing something or what but hey I can now access the game. It took half a year to be able to play it but I finally can.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "230750554",
-                  "hours_at_review": 0.2,
+                  "recommendationid": "239895199",
+                  "hours_at_review": 0.8,
+                  "minutes_at_review": 51,
                   "voted_up": false,
-                  "date": "2026-07-18",
-                  "review_text": "I was interested in playing this game and bought it , but now ubisoft connect does not even let me create an account  and play this , everytime i try it shows error occured",
-                  "truncated": false,
-                  "minutes_at_review": 15
+                  "date": "2026-11-10",
+                  "review_text": "Bought Watchdogs 1,2,3 bundle through Steam. \nLet them sit for a while, untouched and unplayed. Finally had time to play, downloaded Watchdogs 2. Cool, fun times ahead... \nNo.\nI start the game through Steam, and am forced to create a ubisoft account to before I get to play the game at all. \nOk.. will create a ubisoft acct.\nI create a ubisoft account, and try to play the game... only to find the acct the game is registered under [steam], is somehow not the same as my ubisoft, despite being launched from steam and using the steam acct details, and linking steam to the acct.\nSoooo...\nI reach out to ubisoft support. \nThe first response is a copy and paste the self-help page, which I just finished reading and following through the steps of.\nSorry but, whut? \nSo, I reach out again, further elaborating the issue, screenshots of steam [per their own help page advisory].. \nThe reply is: we can't help you. Also, the ticket is now closed.\nI go back and forth with them 1 more round; to no resolution.\n\nOk, so no Watchdogs for me :'(\nREMEMBER: I have still not played even 1 second of this game, which I paid for...\n\nSo I reach out to Steam for a refund. \nI haven't played the game, it won't even start without some steam-ubisoft wizardry voodoo. \nMFW\nSteam denies me a refund.\nReason: Owned ['owned'] the game for over 2-weeks.\nwth? It doesn't work.\nI've been bamboozled.\nSteam and Ubisoft just teamed up and took my money without giving me a functioning product, through a 0 logic default-set-to-0 obfuscated contractual obligation. Crony weasel behavior  ;'{\nLe sad\n0 time played. 51 mins spent trying to troubleshoot the goddamn ubisoft launcher. Several tickets later, out a bunch of money. \nStay away",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "228840952",
-                  "hours_at_review": 0.4,
+                  "recommendationid": "236660338",
+                  "hours_at_review": 1.1,
+                  "minutes_at_review": 66,
                   "voted_up": false,
-                  "date": "2026-06-26",
-                  "review_text": "Ubisoft's launcher is so bad. I couldn't even create an account because of some technical issue. When I finally managed to make one, it got suspended because of too many login attempts. What a joke.",
-                  "truncated": false,
-                  "minutes_at_review": 24
+                  "date": "2026-10-02",
+                  "review_text": "i dont like making a ubisoft account, game is fun otherwise",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "229059609",
-                  "hours_at_review": 1.4,
+                  "recommendationid": "236473987",
+                  "hours_at_review": 0.7,
+                  "minutes_at_review": 40,
                   "voted_up": false,
-                  "date": "2026-06-28",
-                  "review_text": "I bought this game on the summer sale for a dollar but i wasn't able to play it because of launcher issues suspending my account everytime i try to log in. its really frustrating to buy a game and wanting to play it but you're blocked from playing it. i spend 85 minutes trying to troubleshoot but wasn't able to play. my negetive review isn't about the game its about the launcher.",
-                  "truncated": false,
-                  "minutes_at_review": 85
-                },
-                {
-                  "recommendationid": "229075369",
-                  "hours_at_review": 0.2,
-                  "voted_up": false,
-                  "date": "2026-06-28",
-                  "review_text": "I love this game and I was excited to play it again but no. Make a ubisoft account. account maker not working. maybe I have an email that I made an ubisoft account with from last time I had to deal with this nonsense? try to sign in, wrong password. change the password and wait forever for emails to send. finally log in with correct username and password. Too many log in attempts and I have to wait to play the single player game that  I paid for. I hope Every Ubisoft member that contributed to this piss poor secondary gate have awful lives forever and always",
-                  "truncated": false,
-                  "minutes_at_review": 10
+                  "date": "2026-09-29",
+                  "review_text": "This game should not install a 3rd party software, Ubisoft Game Launcher, without my permission on my pc. And I must register an Ubisoft account before able to play this game.",
+                  "truncated": false
                 }
               ]
-            }
-          ]
-        },
-        {
-          "theme": "content",
-          "claims": [
+            },
             {
-              "claim_id": "ref-eb83a3",
-              "claim": "Reviewers describe the opening section as containing unskippable cutscenes and advertisements for downloadable content.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "233004568",
-                  "hours_at_review": 0.9,
-                  "voted_up": false,
-                  "date": "2026-08-16",
-                  "review_text": "The older I get the less patience I have for unskippable cutscenes. \nCouldn't even get past the into tutorial level before completely losing it.",
-                  "truncated": false,
-                  "minutes_at_review": 56
-                },
-                {
-                  "recommendationid": "230845514",
-                  "hours_at_review": 0.3,
-                  "voted_up": false,
-                  "date": "2026-07-19",
-                  "review_text": "Open the game, even before the title menu, close numerous ads for DLC. Start a new game, enter the world, first clicks are for you to close ads for DLC, after hearing 3 lines of dialogue and one being a reference to Mission: Impossible... alt+F4 this isn't a game. it's an ad. Your mission, SHOULD YOU CHOOSE TO ACCEPT IT, is how fast you choose NOT to pay $50 dollars for a 10 year old game which spams adds for you to pay 22 dollars more to have all the content in it. \n\nAll the references it makes are dated, everyone. It is literally the caricature of a 1990s nerd in game form. Oh, and the ads before the tile screen come up every time you start the game. EVERY TIME! And you need the Ubisoft DRM app to run the game.",
-                  "truncated": false,
-                  "minutes_at_review": 18
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "theme": "performance",
-          "claims": [
-            {
-              "claim_id": "ref-dfaaee",
-              "claim": "Reviewers report severe screen and sky flickering issues that require third-party fixes or file modifications, particularly affecting Nvidia graphics card users.",
+              "claim_id": "ref-11dad3",
+              "claim": "Reviewers state that an anti-cheat system is included in the single-player portion of the game.",
               "citation_verdict": "negative",
               "citation_split": {
                 "positive": 0,
@@ -227,43 +450,61 @@
               },
               "citations": [
                 {
-                  "recommendationid": "232752282",
-                  "hours_at_review": 0.9,
+                  "recommendationid": "237426751",
+                  "hours_at_review": 1.6,
+                  "minutes_at_review": 93,
                   "voted_up": false,
-                  "date": "2026-08-13",
-                  "review_text": "Nvidia graphics cards need a weird third party fix to stop intense flickering, otherwise you're stuck with it forever. Game seemed good but yeah broken.",
-                  "truncated": false,
-                  "minutes_at_review": 56
+                  "date": "2026-10-11",
+                  "review_text": "Broken graphics and physics out of the gate, and anti-cheat on top of the crap cake.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "231125398",
-                  "hours_at_review": 0.8,
+                  "recommendationid": "236677481",
+                  "hours_at_review": 1.7,
+                  "minutes_at_review": 104,
                   "voted_up": false,
-                  "date": "2026-07-23",
-                  "review_text": "I Just started to play, after the first mission the screen start to flicker non stop.\nno matter the settings or the driver of my NVIDIA 5080.\nQuick search on the internt and found that this is a known issue and some walk around fixs for it,\nBUT, Its a triple A gamme that you are gonne buy at full price and its not working on your pc?\nI wouldnt pay full price for it if I knew it before - so I also recommend to not buy this game (THAT WAS DEVLEOPED SPECIFC FOR NVIDIA) until they fix it.\nShame on you Ubisoft!!",
-                  "truncated": false,
-                  "minutes_at_review": 51
+                  "date": "2026-10-02",
+                  "review_text": "decent game but why does it need a anticheat in singleplayer",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "229047429",
-                  "hours_at_review": 0.9,
+                  "recommendationid": "236583137",
+                  "hours_at_review": 1.1,
+                  "minutes_at_review": 69,
                   "voted_up": false,
-                  "date": "2026-06-28",
-                  "review_text": "The whole game has intense flickering after the tutorial THAT YOU NEED TO DOWNLOAD FIXES FROM THIRD PARTY SOURCES TO FIX. On top of that you have to mess with steam input setting to get it to operate with a controller. I just want my game to work man.\n\nDO NOT BUY THIS GAME EVEN ON DISCOUNT. IT IS A PRODUCT THAT DOES NOT WORK PROPERLY",
-                  "truncated": false,
-                  "minutes_at_review": 52
+                  "date": "2026-09-30",
+                  "review_text": "garbage ass game\nhad to do alot shit just to get english language instead of russian and chinese\nthen i had to apply the \"Nvidia Fix\" Which ubisoft didn't fix so new graphics cards are gonna have flickering issues\nalso no high fps support and EAC + shitty spyware launcher\nNOT EVEN WORTH THE 2$ I SPENT\nrefunded",
+                  "truncated": false
                 }
               ]
             }
           ]
         }
       ],
+      "single_points": [
+        {
+          "point_id": "one-acebb5ea",
+          "text": "One reviewer says the game crashes when entering a camera and also due to blood decals.",
+          "theme": "performance",
+          "citation": {
+            "recommendationid": "237555239",
+            "hours_at_review": 1.6,
+            "minutes_at_review": 96,
+            "voted_up": false,
+            "date": "2026-10-12",
+            "review_text": "One of the most fun games from Ubisoft that I rebought for the achievements but it's so unbelievably buggy on modern hardware\r\n\r\nCorpses fly around everywhere which destroys stealth, the sky lighting flickers constantly which gives me a headache, the game crashes when I enter a camera + the blood decal crash makes it impossible to play the game for more than 5 minutes.\r\n\r\nYes I tried fixing all of these problems using custom tools and mods. No it did not work. \r\n\r\nWhen the game works it's great and I was really looking forward to playing the DLCs, but this is not a playable game\r\n\r\n",
+            "truncated": false
+          }
+        }
+      ],
       "sourcing": {
-        "level": "baseline",
-        "triggers": [],
-        "cited_reviews": 11,
+        "level": "escalated",
+        "triggers": [
+          "divergent"
+        ],
+        "cited_reviews": 28,
         "cited_recommend": 0,
-        "divergence_p": 0.0343,
+        "divergence_p": 6.57e-06,
         "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
       }
     },
@@ -271,232 +512,18 @@
       "bucket": "early",
       "label": "2-20h",
       "hours_range": "2-20 hours",
-      "pool_n": 656,
-      "pct_positive": 80.9,
+      "pool_n": 598,
+      "pct_positive": 81.6,
       "muted": false,
       "n_note": null,
-      "summary": "Players continue reporting technical instability alongside broken matchmaking and launcher connectivity errors.",
-      "themes": [
-        {
-          "theme": "performance",
-          "claims": [
-            {
-              "claim_id": "ear-9e130a",
-              "claim": "Players on Nvidia RTX hardware encounter severe graphical issues such as sky and shadow flickering.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 1,
-                "negative": 3
-              },
-              "citations": [
-                {
-                  "recommendationid": "232436835",
-                  "hours_at_review": 15.7,
-                  "voted_up": false,
-                  "date": "2026-08-09",
-                  "review_text": "Ok game but there is a bug on RTX 30+ series that causes the shadows to flicker which makes it unplayable for me. It works fine on Steam Deck where I play it the most, but on desktop.. nope.",
-                  "truncated": false,
-                  "minutes_at_review": 944
-                },
-                {
-                  "recommendationid": "232354308",
-                  "hours_at_review": 17.6,
-                  "voted_up": true,
-                  "date": "2026-08-08",
-                  "review_text": "The game has an graphical issue where the sky begins to flicker which can only be mitigated by using Nvidia Profile Inspector, there's a few tutorials on the Guides tab on the Steam page for more information, if you've been playing Ubisoft games for the PC for a while, this is pretty standard where the port becomes broken overtime with no patches in sight.\n\nAddressing the elephant in the room, the tone has changed drastically from the first game. Characters are a bit lighthearted but the themes of mass surveillance and corporate control hit pretty close to reality. The writing itself is good but the dialogue can feel bad sometimes but it's really subjective on what you can tolerate.\n\nThe world of San Francisco feels incredible with more side content, events you can watch and NPCs you can directly interactive with, making the environment feel more alive. The hacking has been improved greatly with more abilities and gadgets that give you an higher advantage in stealth, however once you're detected everyone in the area suddenly knows where you are which is pretty frustrating. \n\nIt's an okay game but I feel like Ubisoft took two steps forward and one back. I can't comment on the multiplayer as I struggled to find a match. The DLCs are okay, mainly customization stuff and a few missions.",
-                  "truncated": false,
-                  "minutes_at_review": 1056
-                },
-                {
-                  "recommendationid": "229611016",
-                  "hours_at_review": 2.1,
-                  "voted_up": false,
-                  "date": "2026-07-04",
-                  "review_text": "Possibly the cringiest dialogue I've ever been unfortunate enough to hear. I'm sure the gameplay is okay at the least, but its impossible to know with the sky strobe lighting you into a seizure, pretty cool that a AAA studio can't make a 10yr old game run on Nvidia.",
-                  "truncated": false,
-                  "minutes_at_review": 126
-                },
-                {
-                  "recommendationid": "229059104",
-                  "hours_at_review": 12.6,
-                  "voted_up": false,
-                  "date": "2026-06-28",
-                  "review_text": "I love this game but it's nearly unplayable because of the fuⲥⲕing flickering, fix it Ubisoft.",
-                  "truncated": false,
-                  "minutes_at_review": 756
-                }
-              ]
-            },
-            {
-              "claim_id": "ear-caaa7f",
-              "claim": "Reviewers report technical issues including game crashes, freezing, and graphics flickering on Nvidia and RTX series cards.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 1,
-                "negative": 4
-              },
-              "citations": [
-                {
-                  "recommendationid": "233047717",
-                  "hours_at_review": 4.3,
-                  "voted_up": false,
-                  "date": "2026-08-17",
-                  "review_text": "so many bug and crashes",
-                  "truncated": false,
-                  "minutes_at_review": 261
-                },
-                {
-                  "recommendationid": "232772568",
-                  "hours_at_review": 16.9,
-                  "voted_up": true,
-                  "date": "2026-08-14",
-                  "review_text": "The gameplay is definitely much improved from the first one. Watch Dogs 2 gave more focus on stealth and hacking which is what the game should be all about. There are still a lot of bugs that I had to google the solution for. For example, game physics are completely broken with high refresh rate so things involving cranes will fly off randomly and physics collision is horrendous. issue is mostly fixed with lowering refresh rate. I prefer the story from the first Watch Dogs. This one's story is very mid. I wish I can give this game a \"neutral\" rating.  There are some highlights but overall predictable story with occasional frustrating bugs. I would only recommend the game on deep discount.",
-                  "truncated": false,
-                  "minutes_at_review": 1013
-                },
-                {
-                  "recommendationid": "232436835",
-                  "hours_at_review": 15.7,
-                  "voted_up": false,
-                  "date": "2026-08-09",
-                  "review_text": "Ok game but there is a bug on RTX 30+ series that causes the shadows to flicker which makes it unplayable for me. It works fine on Steam Deck where I play it the most, but on desktop.. nope.",
-                  "truncated": false,
-                  "minutes_at_review": 944
-                },
-                {
-                  "recommendationid": "228697720",
-                  "hours_at_review": 6.1,
-                  "voted_up": false,
-                  "date": "2026-06-24",
-                  "review_text": "A LOT of UI glitches, mission breaking bugs, flickering graphics (on RTX cards) and crashes.\r\nA buggy abandoned mess.\r\n\r\nExpect to google solutions a lot if you decide to play it",
-                  "truncated": false,
-                  "minutes_at_review": 365
-                },
-                {
-                  "recommendationid": "229059104",
-                  "hours_at_review": 12.6,
-                  "voted_up": false,
-                  "date": "2026-06-28",
-                  "review_text": "I love this game but it's nearly unplayable because of the fuⲥⲕing flickering, fix it Ubisoft.",
-                  "truncated": false,
-                  "minutes_at_review": 756
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "theme": "access",
-          "claims": [
-            {
-              "claim_id": "ear-e8baf4",
-              "claim": "The game requires logging into the Ubisoft launcher and account to play, which causes connectivity and login errors.",
-              "citation_verdict": "mixed",
-              "citation_split": {
-                "positive": 2,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "232571715",
-                  "hours_at_review": 6.5,
-                  "voted_up": true,
-                  "date": "2026-08-11",
-                  "review_text": "It's great game. But ♥♥♥♥♥ Ubisoft wanted to create account on their launcher in order to play this game. But overall the gaming experience is good but I'm having a small issues with this game due to poor optimization. And I know I didn't have that much stronger PC. But my pc perform in other titles that recommend least GTX 660 2 GB card.",
-                  "truncated": false,
-                  "minutes_at_review": 388
-                },
-                {
-                  "recommendationid": "229024105",
-                  "hours_at_review": 8.3,
-                  "voted_up": false,
-                  "date": "2026-06-28",
-                  "review_text": "This game is good, but the developer worst, i cant loggin to my ubisoft  connect account, it say account suspended for to many login request, and i dont even loggin",
-                  "truncated": false,
-                  "minutes_at_review": 496
-                },
-                {
-                  "recommendationid": "230098399",
-                  "hours_at_review": 9.5,
-                  "voted_up": true,
-                  "date": "2026-07-10",
-                  "review_text": "You could say that I technically grew up playing this game on my ps4 haha. Since I was little this game was the closest to GTA V and being the little kid, I couldn't even get GTA. now its been years since I've seen this game and honestly i think it was a huge blessing that I was able to get this game during Steam's summer sale for less than 3$. So far everything about this game is still peak (except for the ♥♥♥♥♥♥♥ ubisoft launcher plz fix it)",
-                  "truncated": false,
-                  "minutes_at_review": 569
-                },
-                {
-                  "recommendationid": "229641017",
-                  "hours_at_review": 2.9,
-                  "voted_up": false,
-                  "date": "2026-07-05",
-                  "review_text": "To the people who made the Ubisoft Launcher mandatory for STEAM, I hope you all got laid off, are addicted to Fentanyl, and living under the Golden Bridge.",
-                  "truncated": false,
-                  "minutes_at_review": 176
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "theme": "content",
-          "claims": [
-            {
-              "claim_id": "ear-cd6d4e",
-              "claim": "Online matchmaking features and multiplayer connectivity fail to find matches or consistently connect players.",
-              "citation_verdict": "mixed",
-              "citation_split": {
-                "positive": 1,
-                "negative": 1
-              },
-              "citations": [
-                {
-                  "recommendationid": "232354308",
-                  "hours_at_review": 17.6,
-                  "voted_up": true,
-                  "date": "2026-08-08",
-                  "review_text": "The game has an graphical issue where the sky begins to flicker which can only be mitigated by using Nvidia Profile Inspector, there's a few tutorials on the Guides tab on the Steam page for more information, if you've been playing Ubisoft games for the PC for a while, this is pretty standard where the port becomes broken overtime with no patches in sight.\n\nAddressing the elephant in the room, the tone has changed drastically from the first game. Characters are a bit lighthearted but the themes of mass surveillance and corporate control hit pretty close to reality. The writing itself is good but the dialogue can feel bad sometimes but it's really subjective on what you can tolerate.\n\nThe world of San Francisco feels incredible with more side content, events you can watch and NPCs you can directly interactive with, making the environment feel more alive. The hacking has been improved greatly with more abilities and gadgets that give you an higher advantage in stealth, however once you're detected everyone in the area suddenly knows where you are which is pretty frustrating. \n\nIt's an okay game but I feel like Ubisoft took two steps forward and one back. I can't comment on the multiplayer as I struggled to find a match. The DLCs are okay, mainly customization stuff and a few missions.",
-                  "truncated": false,
-                  "minutes_at_review": 1056
-                },
-                {
-                  "recommendationid": "229787167",
-                  "hours_at_review": 13.2,
-                  "voted_up": false,
-                  "date": "2026-07-06",
-                  "review_text": "Constant flickering on 3060 and later models. Every forum is full of such issues. And when it's not flickering any mission cutscene start/death can just put player into permanent loop of menu transitions leaving only one option: force close the game. Otherwise stuff is fun-ish, especially for like 4 bucks. IDK about DLCs.\n\nOnline experience with 12k players ingame after steam sale:\nUnable to connect\nUnable to connect\nMatch no longer available\nWidening region\nChecking all regions\nUnable to connect\nError occurred\nMatch no longer available\nMatch no longer available\nMatch no longer available\nMatch no longer available\nSearch aborted by your partner\nSearch aborted by your partner\nSearch aborted by your partner\nSearch aborted by your partner\n\nMeanwhile I am alone with no active mission",
-                  "truncated": false,
-                  "minutes_at_review": 793
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "sourcing": {
-        "level": "baseline",
-        "triggers": [],
-        "cited_reviews": 12,
-        "cited_recommend": 4,
-        "divergence_p": 0.000418,
-        "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
-      }
-    },
-    {
-      "bucket": "mid",
-      "label": "20-100h",
-      "hours_range": "20-100 hours",
-      "pool_n": 446,
-      "pct_positive": 88.1,
-      "muted": false,
-      "n_note": null,
-      "summary": "Long-term players praise the vibrant open world while still encountering random crashes and account linking issues.",
+      "summary": "Players settling in notice repetitive mission designs alongside ongoing graphical flickering and launcher requirements.",
       "themes": [
         {
           "theme": "content",
           "claims": [
             {
-              "claim_id": "mid-1c439f",
-              "claim": "Reviewers describe the open world as vibrant and detailed, making exploration of San Francisco enjoyable.",
+              "claim_id": "ear-8d5a56",
+              "claim": "Reviewers describe the mission design as repetitive, noting that objectives frequently involve traveling to locations, infiltrating restricted areas, and interacting with electronic infrastructure.",
               "citation_verdict": "positive",
               "citation_split": {
                 "positive": 3,
@@ -504,152 +531,31 @@
               },
               "citations": [
                 {
-                  "recommendationid": "233029468",
-                  "hours_at_review": 38.9,
+                  "recommendationid": "243648784",
+                  "hours_at_review": 18.1,
+                  "minutes_at_review": 1085,
                   "voted_up": true,
-                  "date": "2026-08-17",
-                  "review_text": "Watch dogs 1 is a masterpiece. Watch Dogs 2 is a masterpiece covered in gold. This game is amazing, the story is great and the gameplay is so much better, The characters are forgettable besides wrench but the game makes up for that with how alive the open world feels, and how much of an impact you feel like you have on it. I have beat the game and ALL of the DLCs and still keep launching the game up just to play co-op missions with randoms. I wish the randoms would stop leaving the instant I join, but that's not a fault of the game that's a fault of poor sportsmanship in terms of the playerbase. (STOP QUEUEING UP FOR CO-OP MISSIONS IF YOU DON'T ACTUALLY WANNA PLAY CO-OP. YOURE RUINING THE EXPERIENCE OF OTHER PLAYERS YOU A-HOLES)",
-                  "truncated": false,
-                  "minutes_at_review": 2335
+                  "date": "2026-12-12",
+                  "review_text": "Watch Dogs 2 represents the most successful realization of the franchise's core concept, delivering a convincing open-world interpretation of the San Francisco Bay Area through an extensive framework of environmental interaction and hacking mechanics. The urban environment demonstrates a respectable standard of architectural detail and atmospheric authenticity, while the integration of surveillance cameras, remotely controlled devices, and interconnected infrastructure establishes a distinctive gameplay identity. The game's greatest mechanical strength lies in its support for stealth-oriented progression, providing players with sufficient tools to infiltrate restricted areas through remote hacking and environmental manipulation without resorting to direct confrontation. Character movement also deserves particular recognition: despite the relatively limited mechanical depth of its parkour system, the quality and fluidity of its animations remain impressive even a decade after release. Given the movement patterns, obstacle traversal, and overall fluidity of character animations, it seems likely that Ubisoft drew upon its existing work from the Assassin's Creed series.\r\n\r\nThe primary structural weakness lies in the exceptionally repetitive mission design. The overwhelming majority of objectives follow a predictable progression model, consisting of traveling between designated locations, infiltrating restricted areas, and interacting with electronic infrastructure. By the midpoint of the campaign, the absence of meaningful variation becomes increasingly apparent, resulting in a substantial decline in engagement. Although several missions demonstrate genuine creative potential, they remain isolated exceptions rather than an established design standard. The combat system and vehicle handling represent equally significant shortcomings, ranking among the worst implementations of these mechanics I have experienced within the open-world action genre. Both systems lack the pre…",
+                  "truncated": true
                 },
                 {
-                  "recommendationid": "232361339",
-                  "hours_at_review": 43.2,
+                  "recommendationid": "243125900",
+                  "hours_at_review": 15.0,
+                  "minutes_at_review": 898,
                   "voted_up": true,
-                  "date": "2026-08-08",
-                  "review_text": "Watch Dogs 2 is the kind of game that gets better the more you actually play it.\nThe first thing that stood out to me was the world itself. San Francisco is absolutely gorgeous. The colorful neighbourhoods, beaches, forests, hills, city streets, bridges, suburbs, Silicon Valley areas, and all the little details scattered around the map make the world feel genuinely alive. Even years after its release, I still find myself stopping just to look around or explore places that aren't even part of the main objective.\nAnd visually, the game has aged surprisingly well. The lighting, reflections, weather, sunsets, city atmosphere, and environmental details can make this game look beautiful even today. There are moments where you completely forget that you're playing a game that was released years ago.\n\nThe story and characters -\n\nThe story is another area where I think Watch Dogs 2 deserves much more appreciation.\nIt's not trying to be an overly serious, dark revenge story like the first game. Instead, it embraces a much more colorful, youthful, rebellious and playful tone, and I think that's exactly what makes it memorable.\nMarcus is a fantastic protagonist, and the DedSec crew gives the game so much personality. Wrench in particular is one of those characters that you will absolutely love. The interactions between the characters, their humour, their personalities, and the way they approach hacking make the story feel like you're actually part of a group rather than simply following a checklist of missions.\n\nThe gameplay -\n\nWhat makes this game so enjoyable is the amount of freedom you're given. You can approach situations in completely different ways.\nHack cameras.\nControl security systems.\nManipulate traffic.\nDistract enemies.\nUse your RC Jumper.\nUse the drone.\nCreate distractions.\nTrigger environmental objects.\nStealth your way through an entire area.\nOr, if everything goes wrong, just cause absolute chaos.\nThe hacking isn't just some gimmick attached to the game. It act…",
-                  "truncated": true,
-                  "minutes_at_review": 2594
+                  "date": "2026-12-05",
+                  "review_text": "its a nice game with a good story line\r\npros: all the hacking and different game physics \r\ncons : repetative problem sloving missions",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "230057494",
-                  "hours_at_review": 42.7,
+                  "recommendationid": "241758864",
+                  "hours_at_review": 19.3,
+                  "minutes_at_review": 1157,
                   "voted_up": true,
-                  "date": "2026-07-09",
-                  "review_text": "Watch Dogs 2 is a must-buy in my opinion.\n\nIt's not GTA, and that's actually one of its strengths. Instead of trying to copy Rockstar's formula, it does its own thing and ends up feeling like a refreshing alternative. The open world is fantastic, with San Francisco being vibrant, detailed, and fun to explore.\n\nThe story isn't anything groundbreaking, but it's engaging enough to keep you invested throughout the game. The cast is likable, and the lighter tone works well for the overall experience.\n\nThe gameplay is where Watch Dogs 2 really shines. Hacking is far more useful and enjoyable than it was in the first game, giving you plenty of creative ways to approach missions. Whether you prefer stealth, using gadgets, or causing chaos from a distance, the game offers a lot of freedom.\n\nMost importantly, it's a major improvement over the original Watch Dogs in almost every way. Better gameplay, a more enjoyable world, and a more entertaining overall experience.\n\nIf you're looking for a fun open-world game with unique mechanics, Watch Dogs 2 is absolutely worth picking up.\n",
-                  "truncated": false,
-                  "minutes_at_review": 2564
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "theme": "access",
-          "claims": [
-            {
-              "claim_id": "mid-7a9abf",
-              "claim": "Reviewers state that the game requires signing into or linking a Ubisoft account upon launch.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 2,
-                "negative": 0
-              },
-              "citations": [
-                {
-                  "recommendationid": "232106520",
-                  "hours_at_review": 25.4,
-                  "voted_up": true,
-                  "date": "2026-08-05",
-                  "review_text": "i like this game this is my first Ubisoft game bought \n1.when i first time install this game on steam Ubisoft logins show up and then I decided to make a Ubisoft account but guess what happens? i got stuck on the password rule for 4 hour's and then finally successful created account \n2. when i open the game a light flickering bug happen and it hurt my eye\n3. can't even finish the cybercar drive mission because im bad at driving i always crash to a tree and a train block the path \n4. i was being destroy by a player and can't even defeat single player skill issue i guess \n\ni deeply love this game and i deeply recommended it for people who love exploring the city",
-                  "truncated": false,
-                  "minutes_at_review": 1521
-                },
-                {
-                  "recommendationid": "232346510",
-                  "hours_at_review": 40.6,
-                  "voted_up": true,
-                  "date": "2026-08-08",
-                  "review_text": "I really liked this iteration of Watch Dogs. I was already a fan of the concept (hacking and combat) when the first one came out. With my PC specs I had no problem (nearly) running this game at maximum settings (everything). The story is pretty good (not a masterpiece but not bad either) and the game is frequently present at DEEP discount. The only problems I had were a few random crashes that I was able to resolve by running a bit lower performance settings and that damn Ubisoft Connect launcher which, for me, should be frigging eliminated for how bad it is. The typical case of modern Ubisoft creating a problem when there were none before.",
-                  "truncated": false,
-                  "minutes_at_review": 2438
-                }
-              ]
-            },
-            {
-              "claim_id": "mid-3ef9f8",
-              "claim": "Reviewers report that the game utilizes Easy Anti-Cheat, which affects Linux compatibility and system access.",
-              "citation_verdict": "mixed",
-              "citation_split": {
-                "positive": 1,
-                "negative": 1
-              },
-              "citations": [
-                {
-                  "recommendationid": "233086280",
-                  "hours_at_review": 38.2,
-                  "voted_up": false,
-                  "date": "2026-08-17",
-                  "review_text": "SCAM SCAM SCAM DO NOT PURCHASE IT UTILIZES \"EASYANTICHEAT\" SPYWARE FOR A PRIMARILY SINGLE-PLAYER EXPERIENCE SCAM SCAM SCAM THIS GAME REQUIRES YOU TO INSTALL A VIRUS AND GIVE IT PERMISSION TO ACCESS EVERYTHING ON YOUR PC SCAM SCAM SCAM THE GAME DOES NOT EVEN LOAD AND YOU CANNOT GET SUPPORT BECAUSE THE GAME ISN'T MADE BY VALVE, EVEN THOUGH YOU CAN GET STEAM SUPPORT FOR HUNDREDS IF NOT THOUSANDS OF NON-VALVE GAMES SCAM SCAM SCAM SCAM DO NOT PURCHASE! DOES NOT FUNCTION! THIS IS EXCLUSIVELY SPYWARE!",
-                  "truncated": false,
-                  "minutes_at_review": 2294
-                },
-                {
-                  "recommendationid": "232160140",
-                  "hours_at_review": 35.4,
-                  "voted_up": true,
-                  "date": "2026-08-06",
-                  "review_text": "I recommend this with some caveats: The world is beautiful and *some* of the multiplayer is functional but a lot of what made the multiplayer stand out in WD1 is just broken here. Through the pay to win aspects of vehicles to the oversimplified nature of hacking other players, I'd say that if you're getting this to relive the WD1 multiplayer you remember, don't bother.\n\nAlso linux support is spotty due to the anti-cheat and you have to deal with Uplay (gross). Its a great game but time and Ubisoft have not been kind to it.",
-                  "truncated": false,
-                  "minutes_at_review": 2122
-                }
-              ]
-            },
-            {
-              "claim_id": "mid-f92d67",
-              "claim": "Reviewers report that DLC content purchased on Steam fails to work due to launcher errors.",
-              "citation_verdict": "mixed",
-              "citation_split": {
-                "positive": 1,
-                "negative": 1
-              },
-              "citations": [
-                {
-                  "recommendationid": "232072780",
-                  "hours_at_review": 63.8,
-                  "voted_up": false,
-                  "date": "2026-08-04",
-                  "review_text": "Game is good. However, I cannot access half of the content I bought due to a Ubisoft launcher error that hasn't been fixed for quite some time. So, do not buy the DLCs on Steam, they do not work at all, so you will just end up wasting your money.",
-                  "truncated": false,
-                  "minutes_at_review": 3829
-                },
-                {
-                  "recommendationid": "232346510",
-                  "hours_at_review": 40.6,
-                  "voted_up": true,
-                  "date": "2026-08-08",
-                  "review_text": "I really liked this iteration of Watch Dogs. I was already a fan of the concept (hacking and combat) when the first one came out. With my PC specs I had no problem (nearly) running this game at maximum settings (everything). The story is pretty good (not a masterpiece but not bad either) and the game is frequently present at DEEP discount. The only problems I had were a few random crashes that I was able to resolve by running a bit lower performance settings and that damn Ubisoft Connect launcher which, for me, should be frigging eliminated for how bad it is. The typical case of modern Ubisoft creating a problem when there were none before.",
-                  "truncated": false,
-                  "minutes_at_review": 2438
-                }
-              ]
-            },
-            {
-              "claim_id": "mid-bf68c9",
-              "claim": "Reviewers experience issues with the Ubisoft launcher or accessing purchased downloadable content.",
-              "citation_verdict": "mixed",
-              "citation_split": {
-                "positive": 1,
-                "negative": 1
-              },
-              "citations": [
-                {
-                  "recommendationid": "232072780",
-                  "hours_at_review": 63.8,
-                  "voted_up": false,
-                  "date": "2026-08-04",
-                  "review_text": "Game is good. However, I cannot access half of the content I bought due to a Ubisoft launcher error that hasn't been fixed for quite some time. So, do not buy the DLCs on Steam, they do not work at all, so you will just end up wasting your money.",
-                  "truncated": false,
-                  "minutes_at_review": 3829
-                },
-                {
-                  "recommendationid": "232346510",
-                  "hours_at_review": 40.6,
-                  "voted_up": true,
-                  "date": "2026-08-08",
-                  "review_text": "I really liked this iteration of Watch Dogs. I was already a fan of the concept (hacking and combat) when the first one came out. With my PC specs I had no problem (nearly) running this game at maximum settings (everything). The story is pretty good (not a masterpiece but not bad either) and the game is frequently present at DEEP discount. The only problems I had were a few random crashes that I was able to resolve by running a bit lower performance settings and that damn Ubisoft Connect launcher which, for me, should be frigging eliminated for how bad it is. The typical case of modern Ubisoft creating a problem when there were none before.",
-                  "truncated": false,
-                  "minutes_at_review": 2438
+                  "date": "2026-11-25",
+                  "review_text": "📝 Roaming around a lively, detailed San Francisco while tackling missions with creative hacks and gadgets makes Watch_Dogs 2 enjoyable from start to finish.\n\n➕ Pros\nThe open world feels alive, colorful, and genuinely fun to explore. Using the RC jumper and quadcopter drone gives you tons of freedom to complete missions creatively without even stepping into restricted areas. The parkour movement is smooth, the DedSec crew has great chemistry, and fast travel is actually convenient this time.\n\n❌ Cons\nSome of the main missions follow a similar formula after a while, the story can feel a bit scattered at times, and the overall plot isn't particularly deep.\n\n⭐ Final Verdict: 8/10",
+                  "truncated": false
                 }
               ]
             }
@@ -659,146 +565,348 @@
           "theme": "performance",
           "claims": [
             {
-              "claim_id": "mid-904078",
-              "claim": "Reviewers note that the outdoor environment suffers from a visual flickering issue that requires community intervention or driver workarounds.",
-              "citation_verdict": "negative",
+              "claim_id": "ear-40564f",
+              "claim": "Players experience persistent graphical flickering and visual instability, particularly involving shadows, textures, and lighting.",
+              "citation_verdict": "positive",
               "citation_split": {
-                "positive": 1,
-                "negative": 2
+                "positive": 3,
+                "negative": 1
               },
               "citations": [
                 {
-                  "recommendationid": "233101791",
-                  "hours_at_review": 27.1,
-                  "voted_up": false,
-                  "date": "2026-08-18",
-                  "review_text": "Love this game on console, but god is the PC port bad. You have to do a stupid nvidia profile fix for the game to even be playable without flickering. And even after you fix that the game will serve you horrid performance even on high end systems with plenty of headroom left for some reason. I have a pretty good PC and want to max games like this out, but nope. I can't even launch MSI afterburner for whatever reason while this game is running but it I can tell it's nowhere near a playable 60 consistently. It's quite sad as I really like this game and I've beat it about 3 times at this point but it just perplexes me how poorly the game runs on modern hardware when this is a game made my a AAA studio.",
-                  "truncated": false,
-                  "minutes_at_review": 1623
-                },
-                {
-                  "recommendationid": "233036258",
-                  "hours_at_review": 64.5,
+                  "recommendationid": "243570608",
+                  "hours_at_review": 17.7,
+                  "minutes_at_review": 1063,
                   "voted_up": true,
-                  "date": "2026-08-17",
-                  "review_text": "yes i do recommend this game. to me personally the best in the trilogy as of far and kind of a personal favorite setting wise. takes everything from 1 and makes it so much better. although ubisoft still has yet to fix the flickering issue and will never get fixed and only patched by community",
-                  "truncated": false,
-                  "minutes_at_review": 3871
+                  "date": "2026-12-11",
+                  "review_text": "50/50 ngl\nglitch with light are so painful for your eyes i can't even play it for too long\nbut I can be patient when i have this kind of respesentation of a goal to take down ctos\n",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "229636286",
-                  "hours_at_review": 30.5,
+                  "recommendationid": "243103312",
+                  "hours_at_review": 7.7,
+                  "minutes_at_review": 462,
                   "voted_up": false,
-                  "date": "2026-07-05",
-                  "review_text": "Everything about the game is incredible. I'm absolutely enjoying playing this game.\n\nThe reason I wouldn't recommend this is Watch Dogs 2 is crazy broken right now and the entire outdoor environment has a constant flicker, and has had one for the entirety of my playtime. I love the game so much, I'll play it regardless but the only available fix online is to roll back my drivers and I'm not willing to break everything else to fix a broken game. This game is Ubisoft in it's prime. Too bad we don't have that anymore.\n\nEdit: Second update with bugs. Even with my PC specs I have this game crash outta nowhere. I literally have to play ten minutes at a time. C'mon Ubisoft.",
-                  "truncated": false,
-                  "minutes_at_review": 1831
+                  "date": "2026-12-05",
+                  "review_text": "Graphical Flickering and Visual Instability in Watch Dogs 2\r\n\r\nWhile playing Watch Dogs 2, I experience persistent graphical flickering and visual instability despite the game running smoothly with stable performance. Textures intermittently blink or flash, while the sky, buildings, foliage, and distant objects exhibit noticeable shimmering or vibrating effects. Shadows frequently fluctuate in brightness and position, and reflections and other shiny surfaces appear visually unstable. There also seems to be possible temporal aliasing, where visual details fluctuate between consecutive frames, and potential Z-fighting, where overlapping surfaces compete for rendering priority.\r\n\r\nThe issue persists regardless of whether the graphics settings are configured to Low, Medium, High, or Ultra. Interestingly, I do not experience similar graphical problems in other demanding AAA games on my PC. This suggests a possible game-specific graphical rendering bug, shader incompatibility, or GPU driver compatibility issue rather than a general hardware performance problem.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "242442055",
+                  "hours_at_review": 17.7,
+                  "minutes_at_review": 1061,
+                  "voted_up": true,
+                  "date": "2026-11-28",
+                  "review_text": "As someone who played the first game and really enjoyed it, I thought giving it a try and seeing if this one is as good  or maybe even better, unfortunately it doesn't seem to be as good imo but its still a pretty fun game, nice open world experience although it does have a pretty significant amount of bugs including shadow flickering and lots of times when you kill an npc their body bugs out and starts literally no clipping into the backrooms, which can be very annoying as other npcs can sometimes see it because it just teletransports right infront of them. Similar bugs happen with items when you drop them like guns but overall I like the story so far seems to have an active playerbase still or at least thats my experience as sometimes when I get bored I just try and cause a widespread manhunt and other players come to kill me, pretty cool for a 10yo game to still have players on it. Will be playing this until GTA 6 is available on PC.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "242086769",
+                  "hours_at_review": 12.1,
+                  "minutes_at_review": 724,
+                  "voted_up": true,
+                  "date": "2026-11-27",
+                  "review_text": "just replayed from originally playing the game back in 2016 on my ps4. I capped the game to 120fps and still noticed some glitches. the game is amazing but the weird flickering glitch on 40 series cards is still there sadly. other than that the game is so good and would recommend",
+                  "truncated": false
                 }
               ]
             },
             {
-              "claim_id": "mid-19ded9",
-              "claim": "Reviewers report unexpected application crashes during gameplay.",
-              "citation_verdict": "negative",
+              "claim_id": "ear-91a234",
+              "claim": "Reviewers report visual and graphical issues such as flickering shadows, shimmering objects, and sky or texture flashing.",
+              "citation_verdict": "positive",
               "citation_split": {
-                "positive": 1,
-                "negative": 4
-              },
-              "citations": [
-                {
-                  "recommendationid": "232553526",
-                  "hours_at_review": 29.4,
-                  "voted_up": true,
-                  "date": "2026-08-11",
-                  "review_text": "It's a good game, however, there are some things that can just really annoy you. Can't jump, only parkour when it decides you can and its very very hit or miss, like I can vault something but I'm smashing space and its not doing anything. The animations for this also REALLY slow down gameplay and can get you in trouble if you're trying to move quickly. I don't need a fancy backflip when I'm running from 2 different gangs at the same time. Using cover is cool, until it doesn't release like its supposed to by moving. Just make a button to leave cover. The entering hacker space animations, method of sleeping to save, etc. all take a ridiculous amount of time for something that should take 2 seconds. Key response, especially during gun fights can get you killed because it just decides not to register sometimes, especially if you need to be doing multiple things at once, you just end up standing there like an idiot getting shot. Lastly, for whatever reason, my game recently started crashing, like a lot, and it seems to be if the Nvidia control panel is active in taskbar. I exit it 3-4 times before it finally stays closed and then my game seems to stop crashing. Not sure what that's about. \n\nNow, with all that said, I'm still saying id recommend this game. It's got a pretty good story, lots of missions, side missions, and even DLC missions you can do and they're for the most part, very enjoyable, and at times challenging. There's also a lot of things you can collect around the city which adds little challenges as you're driving around. Driving is mid but they at least made it so it feels like it was designed for keyboard players which is nice, however some cars are just not that great to drive, and most are the faster cars in the game. Gun play is decent, only complaint is the lack of overall good weapons and a description stating 3-shot burst, full auto, etc. Bought a gun because it had a faster fire rate only to find out it was 3-shot burst and we already discussed how …",
-                  "truncated": true,
-                  "minutes_at_review": 1766
-                },
-                {
-                  "recommendationid": "232524322",
-                  "hours_at_review": 21.0,
-                  "voted_up": false,
-                  "date": "2026-08-10",
-                  "review_text": "this game keeps crashing its so annoying but the game itself is good",
-                  "truncated": false,
-                  "minutes_at_review": 1261
-                },
-                {
-                  "recommendationid": "232513209",
-                  "hours_at_review": 20.5,
-                  "voted_up": false,
-                  "date": "2026-08-10",
-                  "review_text": "Watch Dogs 2? More like Watch Bugs 2\r\nI really like the story and the gameplay of this game but the bugs that keep happening is annoying, it even causing my game crash",
-                  "truncated": false,
-                  "minutes_at_review": 1229
-                },
-                {
-                  "recommendationid": "232467324",
-                  "hours_at_review": 83.1,
-                  "voted_up": false,
-                  "date": "2026-08-09",
-                  "review_text": "Unfortunately, I have to leave a negative review, as I couldn't finish the entire game because it crashes a lot.\nCant even connect play multiplayer during 2 matches without crashing.",
-                  "truncated": false,
-                  "minutes_at_review": 4987
-                },
-                {
-                  "recommendationid": "229636286",
-                  "hours_at_review": 30.5,
-                  "voted_up": false,
-                  "date": "2026-07-05",
-                  "review_text": "Everything about the game is incredible. I'm absolutely enjoying playing this game.\n\nThe reason I wouldn't recommend this is Watch Dogs 2 is crazy broken right now and the entire outdoor environment has a constant flicker, and has had one for the entirety of my playtime. I love the game so much, I'll play it regardless but the only available fix online is to roll back my drivers and I'm not willing to break everything else to fix a broken game. This game is Ubisoft in it's prime. Too bad we don't have that anymore.\n\nEdit: Second update with bugs. Even with my PC specs I have this game crash outta nowhere. I literally have to play ten minutes at a time. C'mon Ubisoft.",
-                  "truncated": false,
-                  "minutes_at_review": 1831
-                }
-              ]
-            },
-            {
-              "claim_id": "mid-f84e82",
-              "claim": "Reviewers note that the game suffers from random crashes and performance instability during gameplay.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 1,
+                "positive": 4,
                 "negative": 2
               },
               "citations": [
                 {
-                  "recommendationid": "232553526",
-                  "hours_at_review": 29.4,
+                  "recommendationid": "243570608",
+                  "hours_at_review": 17.7,
+                  "minutes_at_review": 1063,
                   "voted_up": true,
-                  "date": "2026-08-11",
-                  "review_text": "It's a good game, however, there are some things that can just really annoy you. Can't jump, only parkour when it decides you can and its very very hit or miss, like I can vault something but I'm smashing space and its not doing anything. The animations for this also REALLY slow down gameplay and can get you in trouble if you're trying to move quickly. I don't need a fancy backflip when I'm running from 2 different gangs at the same time. Using cover is cool, until it doesn't release like its supposed to by moving. Just make a button to leave cover. The entering hacker space animations, method of sleeping to save, etc. all take a ridiculous amount of time for something that should take 2 seconds. Key response, especially during gun fights can get you killed because it just decides not to register sometimes, especially if you need to be doing multiple things at once, you just end up standing there like an idiot getting shot. Lastly, for whatever reason, my game recently started crashing, like a lot, and it seems to be if the Nvidia control panel is active in taskbar. I exit it 3-4 times before it finally stays closed and then my game seems to stop crashing. Not sure what that's about. \n\nNow, with all that said, I'm still saying id recommend this game. It's got a pretty good story, lots of missions, side missions, and even DLC missions you can do and they're for the most part, very enjoyable, and at times challenging. There's also a lot of things you can collect around the city which adds little challenges as you're driving around. Driving is mid but they at least made it so it feels like it was designed for keyboard players which is nice, however some cars are just not that great to drive, and most are the faster cars in the game. Gun play is decent, only complaint is the lack of overall good weapons and a description stating 3-shot burst, full auto, etc. Bought a gun because it had a faster fire rate only to find out it was 3-shot burst and we already discussed how …",
-                  "truncated": true,
-                  "minutes_at_review": 1766
+                  "date": "2026-12-11",
+                  "review_text": "50/50 ngl\nglitch with light are so painful for your eyes i can't even play it for too long\nbut I can be patient when i have this kind of respesentation of a goal to take down ctos\n",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "232513209",
-                  "hours_at_review": 20.5,
+                  "recommendationid": "243103312",
+                  "hours_at_review": 7.7,
+                  "minutes_at_review": 462,
                   "voted_up": false,
-                  "date": "2026-08-10",
-                  "review_text": "Watch Dogs 2? More like Watch Bugs 2\r\nI really like the story and the gameplay of this game but the bugs that keep happening is annoying, it even causing my game crash",
-                  "truncated": false,
-                  "minutes_at_review": 1229
+                  "date": "2026-12-05",
+                  "review_text": "Graphical Flickering and Visual Instability in Watch Dogs 2\r\n\r\nWhile playing Watch Dogs 2, I experience persistent graphical flickering and visual instability despite the game running smoothly with stable performance. Textures intermittently blink or flash, while the sky, buildings, foliage, and distant objects exhibit noticeable shimmering or vibrating effects. Shadows frequently fluctuate in brightness and position, and reflections and other shiny surfaces appear visually unstable. There also seems to be possible temporal aliasing, where visual details fluctuate between consecutive frames, and potential Z-fighting, where overlapping surfaces compete for rendering priority.\r\n\r\nThe issue persists regardless of whether the graphics settings are configured to Low, Medium, High, or Ultra. Interestingly, I do not experience similar graphical problems in other demanding AAA games on my PC. This suggests a possible game-specific graphical rendering bug, shader incompatibility, or GPU driver compatibility issue rather than a general hardware performance problem.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "232467324",
-                  "hours_at_review": 83.1,
+                  "recommendationid": "242472475",
+                  "hours_at_review": 9.8,
+                  "minutes_at_review": 589,
+                  "voted_up": true,
+                  "date": "2026-11-28",
+                  "review_text": "I recommend it, but the ragdoll isn't that good, and you need to browse the game's files and place in there files that will make the sky stop flickering",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "242442055",
+                  "hours_at_review": 17.7,
+                  "minutes_at_review": 1061,
+                  "voted_up": true,
+                  "date": "2026-11-28",
+                  "review_text": "As someone who played the first game and really enjoyed it, I thought giving it a try and seeing if this one is as good  or maybe even better, unfortunately it doesn't seem to be as good imo but its still a pretty fun game, nice open world experience although it does have a pretty significant amount of bugs including shadow flickering and lots of times when you kill an npc their body bugs out and starts literally no clipping into the backrooms, which can be very annoying as other npcs can sometimes see it because it just teletransports right infront of them. Similar bugs happen with items when you drop them like guns but overall I like the story so far seems to have an active playerbase still or at least thats my experience as sometimes when I get bored I just try and cause a widespread manhunt and other players come to kill me, pretty cool for a 10yo game to still have players on it. Will be playing this until GTA 6 is available on PC.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "242086769",
+                  "hours_at_review": 12.1,
+                  "minutes_at_review": 724,
+                  "voted_up": true,
+                  "date": "2026-11-27",
+                  "review_text": "just replayed from originally playing the game back in 2016 on my ps4. I capped the game to 120fps and still noticed some glitches. the game is amazing but the weird flickering glitch on 40 series cards is still there sadly. other than that the game is so good and would recommend",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "241257913",
+                  "hours_at_review": 2.6,
+                  "minutes_at_review": 155,
                   "voted_up": false,
-                  "date": "2026-08-09",
-                  "review_text": "Unfortunately, I have to leave a negative review, as I couldn't finish the entire game because it crashes a lot.\nCant even connect play multiplayer during 2 matches without crashing.",
-                  "truncated": false,
-                  "minutes_at_review": 4987
+                  "date": "2026-11-24",
+                  "review_text": "Flickering graphics on 3050, i love this game tho",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "theme": "access",
+          "claims": [
+            {
+              "claim_id": "ear-bcbd10",
+              "claim": "Reviewers note that launching and playing the game requires interacting with the Ubisoft launcher.",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 0,
+                "negative": 2
+              },
+              "citations": [
+                {
+                  "recommendationid": "242943063",
+                  "hours_at_review": 11.1,
+                  "minutes_at_review": 665,
+                  "voted_up": false,
+                  "date": "2026-12-02",
+                  "review_text": "The game is super nice, but its cursed with one of the worst curses ever: being published by ubisoft. Therefore youre forced to use ubishit launcher or whatever and it works horrendous. Expect waiting an hour for the game to launch properly and stuff",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "242903429",
+                  "hours_at_review": 10.0,
+                  "minutes_at_review": 601,
+                  "voted_up": false,
+                  "date": "2026-12-02",
+                  "review_text": "crashes all the time and no support from ubisoft launcher",
+                  "truncated": false
                 }
               ]
             }
           ]
         }
       ],
+      "single_points": [
+        {
+          "point_id": "one-2ba6f38d",
+          "text": "One reviewer says being forced to use the Ubisoft launcher results in horrible performance and waiting an hour for the game to launch properly.",
+          "theme": "access",
+          "citation": {
+            "recommendationid": "242943063",
+            "hours_at_review": 11.1,
+            "minutes_at_review": 665,
+            "voted_up": false,
+            "date": "2026-12-02",
+            "review_text": "The game is super nice, but its cursed with one of the worst curses ever: being published by ubisoft. Therefore youre forced to use ubishit launcher or whatever and it works horrendous. Expect waiting an hour for the game to launch properly and stuff",
+            "truncated": false
+          }
+        }
+      ],
       "sourcing": {
         "level": "baseline",
         "triggers": [],
-        "cited_reviews": 15,
-        "cited_recommend": 8,
-        "divergence_p": 0.000908,
+        "cited_reviews": 11,
+        "cited_recommend": 7,
+        "divergence_p": 0.128,
+        "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
+      }
+    },
+    {
+      "bucket": "mid",
+      "label": "20-100h",
+      "hours_range": "20-100 hours",
+      "pool_n": 471,
+      "pct_positive": 90.2,
+      "muted": false,
+      "n_note": null,
+      "summary": "Longer sessions reveal persistent crashes, performance instability, and intrusive launcher connections.",
+      "themes": [
+        {
+          "theme": "performance",
+          "claims": [
+            {
+              "claim_id": "mid-99663d",
+              "claim": "Reviewers report visual issues such as screen flickering and shadow blinking on NVIDIA graphics cards, requiring external fixes or workarounds.",
+              "citation_verdict": "mixed",
+              "citation_split": {
+                "positive": 3,
+                "negative": 2
+              },
+              "citations": [
+                {
+                  "recommendationid": "243806004",
+                  "hours_at_review": 27.5,
+                  "minutes_at_review": 1651,
+                  "voted_up": true,
+                  "date": "2026-12-14",
+                  "review_text": "**Pure fun!!!**\n\nWas skeptical about this one, considering how Ubisoft has been operating lately, but decided to give it a go since I liked the first instalment. The first hour felt like a chore, and I wasn't impressed at all. The characters seemed mediocre, and the story felt average. But a few more hours in, and I was proven completely wrong.\n\nDriving was pure fun, and the graphics looked absolutely brilliant. As I levelled up and improved my hacking skills, the game became a joyride. The characters gradually grew on me, and the storyline really opened up.\n\nThe only negatives were the screen flickering, which required an NVIDIA fix (shame the devs never addressed it), and some issues with the driving physics (for instance, when I crashed at full speed on a two-wheeler, I wouldn't even fall off, which felt pretty unrealistic). Side operations and online operations are okay but repetitive.\n\nWill score it 8/10!!!",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "242783123",
+                  "hours_at_review": 60.5,
+                  "minutes_at_review": 3631,
+                  "voted_up": true,
+                  "date": "2026-11-30",
+                  "review_text": "Nice game . But this game has flickring issue",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "242654743",
+                  "hours_at_review": 22.4,
+                  "minutes_at_review": 1344,
+                  "voted_up": false,
+                  "date": "2026-11-29",
+                  "review_text": "played this on an older beater laptop and never finished the game, came back to finish it but i was instantly turned away by that nasty light flickering, theres workarounds to it but im too damn lazy to spend time to fix an old problem.\r\n\r\nthe game overall is a solid 8.1/10 for me, great animations and a story that makes a lot of sense today.  i would recommend if you can tolerate the flickery lighting or care enough to fix the problem through workarounds, because the game is truly very fun, but because of the lighting issues i am leaving a negative review.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "242305378",
+                  "hours_at_review": 25.9,
+                  "minutes_at_review": 1555,
+                  "voted_up": true,
+                  "date": "2026-11-28",
+                  "review_text": "Good game. I've 100% it , and I can safely say I had a good time with it. The story has different intentions compared to the first game, but not in a bad way. While the first one focuses on revenge, this one focuses more on society, surveillance and technology, which is honestly quite interesting considering how relevant those topics still are today.\n\nThe hacking system is even better than before, so if you enjoyed it in the first game, you'll definitely love it here. Missions and side activities can get a bit tedious at times, but I really like the freedom you have to approach them however you want, whether that's going in guns blazing, sneaking around without killing anyone or using hacking to do all the work for you.\n\nGunplay isn't particularly impressive, though. The weapons don't feel very satisfying to use, so I found myself distracting enemies with my phone before running up to them and taking them down with my powerful yoyo.\n\nThe graphics are absolutely amazing for a 2016 game, San Francisco is very vibrant and colourful. It's a shame that newer RTX cards seem to have some annoying shadow flickering issues.\n\nAs for the online, unlike the previous game, this one actually worked, and I had quite a bit of fun with it. It's nothing crazy, but it's a nice addition. \n\nIt goes on discount quite often, so definitely pick it up if it is on offer. I'd absolutely recommend giving it a shot.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "242123190",
+                  "hours_at_review": 24.5,
+                  "minutes_at_review": 1468,
+                  "voted_up": false,
+                  "date": "2026-11-27",
+                  "review_text": "a buggy mess that does not boot first try.\r\n\r\nI stuck with the game for the achievements, last 5 achievements were DLC gated and steam/ubisoft dont communicate owned DLC's so even though i own the season pass on steam cannot play the DLC's without purchasing the season pass on Ubisoft connect. (this has been an issue for over 4 years from what i can tell with no fix)\r\n\r\n\"Prize Catch\" being gated behind the \"Off the hook\" operation which only shows 2 of 9 at a time missions, randomly swapping out every time you cycle between the main menu and the game, making it a gamble on getting the correct mission, also the game doesnt track which missions you have completed in this operation questline.\r\n\r\nSh0wd0wn as a mode is not enjoyable, spawns being unreliable and modes being heavily defender sided despite needing a 4 winstreak to get yet another achievement. (this was bugged also)\r\n\r\nhaving an FPS over 100 causes bodies to ragdoll and fly around ruining stealth entirely (stealth in this game is awful too, entire camps of enemies instantly spotting you when you taze someone who is just beginning to spot you)\r\nand again with the uncapped fps bugs, the cranes. the physics engine freaks the fuck out and turns any crane related item into a wrecking ball that can instantly kill you and block you from progressing.\r\n\r\nthere's a constant flicker issue with NVIDIA cards as mentioned by many other reviews, there is a fix for this available but honestly this is on ubisoft to fix, they have not and will not.\r\nthis bug should require a photosensitivity warning all by itself and it strains the eyes after extended exposure.\r\n\r\nthe missions are boring and repetitive. go to location, talk to person, hack server and dont get me started on all the \"climb this building\" objectives.\r\n\r\nmultiplayer modes are a mixed bag as there are many unbalanced weapons and the flying drone has remote bombs where people will sit in places they cant be killed and bomb you repeatedly. overall the only enjoyable…",
+                  "truncated": true
+                }
+              ]
+            },
+            {
+              "claim_id": "mid-3a8b7d",
+              "claim": "The game encounters frequent crashes and stability problems on PC.",
+              "citation_verdict": "mixed",
+              "citation_split": {
+                "positive": 2,
+                "negative": 3
+              },
+              "citations": [
+                {
+                  "recommendationid": "243631933",
+                  "hours_at_review": 71.4,
+                  "minutes_at_review": 4283,
+                  "voted_up": false,
+                  "date": "2026-12-12",
+                  "review_text": "Working on that second replay because I love this series. Game crashes on launch, need to wait for 30 seconds of Uplay bullshit before I'm allowed to watch the game crash again. Would be easier to troubleshoot without needless DRM.\n\nCharacters are forgettable, story is like a high school kid wrote it, dialog sounds so corny you can hear the CEOs laughing if you listen close enough.\n\nHacking mechanics are neat, its like assassins creed but in the future, not worth $50, or $10, maybe $5? I'd recommend a friend to buy the first game instead of this shit.\n\nGot it to start and each time it boots I have to close 4 different fullscreen ads for the game I'm already playing",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "243383492",
+                  "hours_at_review": 96.5,
+                  "minutes_at_review": 5787,
+                  "voted_up": true,
+                  "date": "2026-12-09",
+                  "review_text": "Good game just fix the showdown crash pls",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "241555717",
+                  "hours_at_review": 43.5,
+                  "minutes_at_review": 2609,
+                  "voted_up": false,
+                  "date": "2026-11-25",
+                  "review_text": "Do not get this game. Very frequent crashes and also crashes your drivers of your GPU. Only game to do so. It's also very laggy no matter what setting I set it at and it does so no matter what pc you have as I have read multiple articles of people having the same problems with also good pc specs. Dont waste your money on ubisoft slop",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240820611",
+                  "hours_at_review": 30.6,
+                  "minutes_at_review": 1834,
+                  "voted_up": true,
+                  "date": "2026-11-22",
+                  "review_text": "The game overall is pretty great and addictive! But 2 drawbacks are the issue on optimization and constant crashing, you can literally use dumbest way to finish the missions which I find it funny and I love it for this since am a slow learner, but the issue of constant inconsistent crashing make me kinda feel well like breaking the immersion, gotta reload and stuff or didn't save my checkpoints... and for the optimization part is quite disappointing, for a 3050 laptop is crazy that the max graphic tuning I can keep for the are low to medium, can play with high to ultra but may get random fps spike drop and fan just went jet mode. \r\n\r\nOverall, this is a great game to play with, fun online game modes, I will totally suggest this game if you got a good gaming rig or better spec of gaming laptop! Cheers!",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "theme": "access",
+          "claims": [
+            {
+              "claim_id": "mid-a22a36",
+              "claim": "The game requires launching through Ubisoft Connect or Uplay, which players describe as intrusive and problematic.",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 1,
+                "negative": 2
+              },
+              "citations": [
+                {
+                  "recommendationid": "243631933",
+                  "hours_at_review": 71.4,
+                  "minutes_at_review": 4283,
+                  "voted_up": false,
+                  "date": "2026-12-12",
+                  "review_text": "Working on that second replay because I love this series. Game crashes on launch, need to wait for 30 seconds of Uplay bullshit before I'm allowed to watch the game crash again. Would be easier to troubleshoot without needless DRM.\n\nCharacters are forgettable, story is like a high school kid wrote it, dialog sounds so corny you can hear the CEOs laughing if you listen close enough.\n\nHacking mechanics are neat, its like assassins creed but in the future, not worth $50, or $10, maybe $5? I'd recommend a friend to buy the first game instead of this shit.\n\nGot it to start and each time it boots I have to close 4 different fullscreen ads for the game I'm already playing",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "243555448",
+                  "hours_at_review": 23.6,
+                  "minutes_at_review": 1419,
+                  "voted_up": true,
+                  "date": "2026-12-11",
+                  "review_text": "Driving/gunplay/hacking are great and while some of the dialogue is perhaps a bit corny it's honestly incredible how prescient the politics of this game are (I know I'm not the first to say it but it really is true)\n\nBeautiful graphics despite it's age. I can achieve a fairly smooth 4k that looks incredible with a very cheap steamos build\n\nA lot of fun to play with friends but their obnoxious ubisoft connect is not ideal and has issues on linux. If you enjoy GTA like games you will certainly enjoy this, it seems far too slept on so I highly recommend it to everyone. I'm old enough to remember the disaster of WD1 but this ain't it! 10/10 grab this when it's on sale you won't regret",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "243069919",
+                  "hours_at_review": 34.1,
+                  "minutes_at_review": 2049,
+                  "voted_up": false,
+                  "date": "2026-12-04",
+                  "review_text": "Not sure I recommend this game. Stealth mechanics are terrible and just don't work. Yet many parts of the game seem to encourage stealth. Plot is full of holes, nothing makes sense in a hacker group all closed down in a location and the fact they meet in person. Ubisoft forced me to create an account just to play this game. Characters are all incredibly annoying, they all feel incredibly shallow and stupid. Feels like a game for a 6 year old, yet is rated 18+, I had to skip most cutscenes for the first time in my life in a game because I can't stand the characters. The fact that 99% of the time you are outside in this world climbing buildings makes no-sense with the main theme of the game. I played the game on \"realistic\" where you die after a couple of shots which is OK, however some enemies have cartoonish armors and even a bomb doesn't kill them. Many times the shooting parts of the game felt unfair with armored up enemies, that at the same time are stupid as a brick and don't offer any interesting action. RARELY it was fun. I kind of regret buying this.",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "single_points": [],
+      "sourcing": {
+        "level": "baseline",
+        "triggers": [],
+        "cited_reviews": 11,
+        "cited_recommend": 6,
+        "divergence_p": 0.00251,
         "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
       }
     },
@@ -806,19 +914,20 @@
       "bucket": "veteran",
       "label": "100h+",
       "hours_range": "over 100 hours",
-      "pool_n": 21,
-      "pct_positive": 95.2,
-      "muted": true,
-      "n_note": "n=19 - too few reviews to call",
+      "pool_n": 30,
+      "pct_positive": 86.7,
+      "muted": false,
+      "n_note": null,
       "summary": null,
       "themes": [],
+      "single_points": [],
       "sourcing": null
     }
   ],
   "footer": {
-    "pool_n": 1271,
-    "steam_total_reviews": 28731,
-    "cohort_count": 3,
+    "pool_n": 1200,
+    "steam_total_reviews": 30557,
+    "cohort_count": 4,
     "basis": "pre-quota pool swept at ingestion (a sample of Steam, not a census)"
   }
 }

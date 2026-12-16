@@ -1,7 +1,8 @@
 {
   "appid": "1282100",
   "game_name": "REMNANT II®",
-  "generated_at": "2026-08-18T11:54:30Z",
+  "generated_at": "2026-12-15T10:57:10Z",
+  "claims_verified": true,
   "art": {
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1282100/header.jpg?t=1764659459",
     "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1282100/capsule_231x87.jpg?t=1764659459",
@@ -12,49 +13,49 @@
     "synthesis": "gemini-3.5-flash-lite"
   },
   "cost": {
-    "model_calls": 12,
+    "model_calls": 16,
     "basis": "gemini requests charged to this appid on this quota day, on the machine that generated it. equals this run's cost on a fresh CI runner; a same-day regeneration on a dev machine accumulates. pipeline diagnostic - never rendered."
   },
   "verdict": {
     "word": "Wait",
-    "tagline": "Rough performance hides a sprawling and replayable shooter",
+    "tagline": "Rough technical performance mars an otherwise sprawling procedural shooter.",
     "for_you_if": [
-      "you want deeply replayable co-op combat",
-      "you enjoy hunting for obscure secrets"
+      "you enjoy re-rolling worlds for hidden secrets",
+      "you like procedural layouts that change across playthroughs"
     ],
     "not_for_you_if": [
-      "you need stable frame rates on release hardware",
-      "you experience severe launch crashes",
-      "you want clear in-game guidance for puzzles"
+      "you cannot tolerate technical instability and stuttering",
+      "you want clear waypoint navigation and objectives",
+      "you expect responsive movement and tight combat controls"
     ]
   },
   "split_bar": [
     {
       "bucket": "refund_window",
       "label": "<2h refund window",
-      "pool_n": 58,
-      "pct_positive": 25.9,
+      "pool_n": 70,
+      "pct_positive": 17.1,
       "muted": false
     },
     {
       "bucket": "early",
       "label": "2-20h",
-      "pool_n": 446,
-      "pct_positive": 65.2,
+      "pool_n": 475,
+      "pct_positive": 64.0,
       "muted": false
     },
     {
       "bucket": "mid",
       "label": "20-100h",
-      "pool_n": 499,
-      "pct_positive": 87.8,
+      "pool_n": 449,
+      "pct_positive": 84.4,
       "muted": false
     },
     {
       "bucket": "veteran",
       "label": "100h+",
-      "pool_n": 202,
-      "pct_positive": 92.1,
+      "pool_n": 206,
+      "pct_positive": 91.3,
       "muted": false
     }
   ],
@@ -64,44 +65,59 @@
       "type": "segmentation",
       "direction": null,
       "shape": "monotonic_increase",
-      "sentence": "Player sentiment shifts upward significantly as playtime increases from the opening hours into the endgame.",
+      "sentence": "Player sentiment shifts drastically from negative early impressions to highly favorable reviews among long-term players.",
       "evidence": {
         "sequence": [
           {
             "cohort": "refund_window",
             "label": "under 2 hours",
-            "pct_positive": 25.9,
-            "pool_n": 58
+            "pct_positive": 17.1,
+            "pool_n": 70
           },
           {
             "cohort": "early",
             "label": "2-20 hours",
-            "pct_positive": 65.2,
-            "pool_n": 446
+            "pct_positive": 64.0,
+            "pool_n": 475
           },
           {
             "cohort": "mid",
             "label": "20-100 hours",
-            "pct_positive": 87.8,
-            "pool_n": 499
+            "pct_positive": 84.4,
+            "pool_n": 449
           },
           {
             "cohort": "veteran",
             "label": "over 100 hours",
-            "pct_positive": 92.1,
-            "pool_n": 202
+            "pct_positive": 91.3,
+            "pool_n": 206
           }
         ],
         "shape": "monotonic_increase",
         "low_cohort": "refund_window",
         "low_cohort_label": "under 2 hours",
-        "low_pct_positive": 25.9,
-        "low_pool_n": 58,
+        "low_pct_positive": 17.1,
+        "low_pool_n": 70,
         "high_cohort": "veteran",
         "high_cohort_label": "over 100 hours",
-        "high_pct_positive": 92.1,
-        "high_pool_n": 202,
-        "gap_pts": 66.2
+        "high_pct_positive": 91.3,
+        "high_pool_n": 206,
+        "gap_pts": 74.2
+      }
+    },
+    {
+      "flag_id": "recency_shift",
+      "type": "recency",
+      "direction": "declined",
+      "shape": null,
+      "sentence": "Recent reviews reflect a noticeable drop in approval compared to the game's historical lifetime average.",
+      "evidence": {
+        "recent_pool_pct_positive": 73.6,
+        "recent_pool_n": 1200,
+        "recent_window_days": 365,
+        "steam_lifetime_pct_positive": 84.4,
+        "steam_total_reviews": 38923,
+        "delta_pts": -10.8
       }
     }
   ],
@@ -110,56 +126,18 @@
       "bucket": "refund_window",
       "label": "<2h refund window",
       "hours_range": "under 2 hours",
-      "pool_n": 58,
-      "pct_positive": 25.9,
+      "pool_n": 70,
+      "pct_positive": 17.1,
       "muted": false,
       "n_note": null,
-      "summary": "Early players encounter severe technical instability, startup crashes, and blocking bugs.",
+      "summary": "Early players hit severe technical instability and clunky combat right away.",
       "themes": [
         {
           "theme": "performance",
           "claims": [
             {
-              "claim_id": "ref-77df8d",
-              "claim": "Reviewers report technical issues including game freezes, lag spikes, and long loading times on startup.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 3
-              },
-              "citations": [
-                {
-                  "recommendationid": "232785580",
-                  "hours_at_review": 1.8,
-                  "voted_up": false,
-                  "date": "2026-08-14",
-                  "review_text": "If the first five minutes I would recommend this game, but after that this in-game part became a joke to withstand.\n\nThe first problem are the game freeze and lag spike over and over, and the huge times when loading the game on start, another big issue are the maps guiding system that couldn't found the NPC in-game, when in battle you can't found the next key place too.\n\nWhen come to the coop mode the whole game became disaster, this game already need huge time loading and this time became double in coop, since there only one hp bar, so when you fall down then die the whole match you end and can't got anything.\n\nThe story part seem the main advertisement for this game, but combined all above problem into this game, the story are you click over and over in all option dialog, just see the NPC dialog then move to next maps, that the sad news and ruined this game immersive.",
-                  "truncated": false,
-                  "minutes_at_review": 109
-                },
-                {
-                  "recommendationid": "227333452",
-                  "hours_at_review": 1.4,
-                  "voted_up": false,
-                  "date": "2026-06-06",
-                  "review_text": "If you are looking for a punishing, dark, atmospheric challenge that tests your mechanical skill and positioning like a proper FromSoftware title, you’ve been aggressively lied to. The marketing team pushing the \"Dark Souls with guns\" narrative needs to be banned from the industry for life.\n\nHere is the unoptimized reality of this game:\n\nPerformance is a joke: This game doesn't run; it struggles to survive on your hardware. The frame drops are completely erratic. It feels like the backend was held together by pure hope and duct tape. If you don't turn on three different upscalers simultaneously, your rig will literally melt before it achieves a stable frame rate.\n\nVisuals from 2015: The funniest part about the hardware demands is that the game looks ancient. The textures are flat, the environments feel plastic, and the overall visual fidelity reminds me of a mediocre mid-tier PS4 title rather than anything modern. There is absolutely no justification for this level of poor optimization.\n\nWhere are the Souls-like elements? Nowhere. Instead of a deep, rewarding combat system, intricate level design, or genuine atmosphere, you get a mindless, repetitive looter-shooter. This isn't a Souls game; it's a gray, depressing, uninspired Borderlands clone where challenge is replaced by an artificial, boring grind and endless waves of generic trash mobs.",
-                  "truncated": false,
-                  "minutes_at_review": 86
-                },
-                {
-                  "recommendationid": "222618679",
-                  "hours_at_review": 0.4,
-                  "voted_up": false,
-                  "date": "2026-04-05",
-                  "review_text": "If you aren't a fan of DLLS, upscaling, and frame generation stay far away. The game looked like a blurry pile of it so I turned off DLLS like I do in all games and usually I go from high to mediums and maybe some low shadows and foliage to get 100+ FPS on these newer titles. Remnant runs at all lows at an unstable 60fps, it feels terrible. \r\n\r\nI'm not usually one to complain about playing on lows but that was when I owned a potato, to be forced to play on settings labeled \"potato\" with the specs I have and not even have a stable 60fps at 1080p shows the incompetence that AI upscaling and frame generation brings. \r\n\r\nA lack of optimization and a disregard for the functional state of the game in favor of cost saving. The end user (you) receives a worse product and experience.\r\n\r\nSay no to AI in our games and lives, do not use AI nor promote it, refund games that abuse AI generation to worsen our favorite characters, stories, and experiences. \r\n\r\nIts a shame I was told this game was better than the first as far as the gameplay experience but I cannot look beyond the horrendous performance issues caused by a cheap developers who don't care for the end user.\r\n\r\nDLLS, frame generation, upscaling, it all looks like trash. I notice it instantly.\r\n\r\n",
-                  "truncated": false,
-                  "minutes_at_review": 22
-                }
-              ]
-            },
-            {
-              "claim_id": "ref-caf489",
-              "claim": "Reviewers experience severe crashes and lockups that prevent the game from running properly.",
+              "claim_id": "ref-da07f5",
+              "claim": "Reviewers report technical instability, including game freezing, lag spikes, stuttering, and persistent loading issues during startup and gameplay.",
               "citation_verdict": "negative",
               "citation_split": {
                 "positive": 0,
@@ -167,28 +145,28 @@
               },
               "citations": [
                 {
-                  "recommendationid": "227612052",
-                  "hours_at_review": 0.5,
+                  "recommendationid": "234749719",
+                  "hours_at_review": 1.5,
+                  "minutes_at_review": 92,
                   "voted_up": false,
-                  "date": "2026-06-10",
-                  "review_text": "This game did not launch no matter what, I spent hours trying to clear cashe's, update compatability, make sure everything on my computer was up to date and correctly working. didn't matter. got maybe 10 minutes of play time, the other 30 were spent constantly opening and closing the game due to crashes and self shutdown. It seems enjoyable and fun, but I have yet for the game to actually launch.",
-                  "truncated": false,
-                  "minutes_at_review": 29
+                  "date": "2026-09-08",
+                  "review_text": "Personally this game is trash! It doesn't load, then it does, then it doesn't, then it does, and then it doesn't. And, when it finally does load you start your play through, then it freezes during the intro section, or fails during the first chapter, and or freezes up during the second chapter. Also when it freezes/fails, many time your stuck replaying sections of the game you all ready played through. Sometimes you replay several times... Sorry but this game really sucks. However I know several folks have played through without any issues. Not me though.\r\nYes, I have tried many of the suggested fixes and for me none have worked!!!! Play it at your own risk!!!!! \r\nUninstall, Delete, Purge and move on to great playable games!",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "221617962",
-                  "hours_at_review": 0.9,
+                  "recommendationid": "232785580",
+                  "hours_at_review": 1.8,
+                  "minutes_at_review": 109,
                   "voted_up": false,
-                  "date": "2026-03-24",
-                  "review_text": "I admit that I have an odd system configuration; however, when every single game in my somewhat considerable library runs, and this one not only crashes so hard that I am unable to close the program, I am also unable to use any of my inputs, even to exit to tty. It crashes so hard that even after killing the process by remote SSH connection, the PC remains locked up. Impressively, even after I kill all graphics, the TTY is STILL SLUGGISH.\nI must unfortunately conclude, that if this course of events is at all possible, some developer along the pipeline has tremendously ♥♥♥♥♥♥ up.\n\nI once spent over a year troubleshooting a single game on and off. It was at least well behaved enough to crash.\nThis garbage has impressed me by being so broken from the get-go that I am unwilling to even work with it.\n\nDark Souls with guns and coop sounds really fun. For the love of God fix the tech.",
-                  "truncated": false,
-                  "minutes_at_review": 55
+                  "date": "2026-08-14",
+                  "review_text": "If the first five minutes I would recommend this game, but after that this in-game part became a joke to withstand.\n\nThe first problem are the game freeze and lag spike over and over, and the huge times when loading the game on start, another big issue are the maps guiding system that couldn't found the NPC in-game, when in battle you can't found the next key place too.\n\nWhen come to the coop mode the whole game became disaster, this game already need huge time loading and this time became double in coop, since there only one hp bar, so when you fall down then die the whole match you end and can't got anything.\n\nThe story part seem the main advertisement for this game, but combined all above problem into this game, the story are you click over and over in all option dialog, just see the NPC dialog then move to next maps, that the sad news and ruined this game immersive.",
+                  "truncated": false
                 }
               ]
             },
             {
-              "claim_id": "ref-642d5c",
-              "claim": "Reviewers report that the game relies heavily on upscaling, DLSS, and frame generation technologies to achieve playable frame rates.",
+              "claim_id": "ref-b5ed2a",
+              "claim": "Reviewers experience performance issues including heavy stutters, frame drops, and lag spikes during combat and enemy spawns.",
               "citation_verdict": "negative",
               "citation_split": {
                 "positive": 0,
@@ -196,60 +174,51 @@
               },
               "citations": [
                 {
-                  "recommendationid": "227333452",
-                  "hours_at_review": 1.4,
+                  "recommendationid": "236926899",
+                  "hours_at_review": 1.1,
+                  "minutes_at_review": 67,
                   "voted_up": false,
-                  "date": "2026-06-06",
-                  "review_text": "If you are looking for a punishing, dark, atmospheric challenge that tests your mechanical skill and positioning like a proper FromSoftware title, you’ve been aggressively lied to. The marketing team pushing the \"Dark Souls with guns\" narrative needs to be banned from the industry for life.\n\nHere is the unoptimized reality of this game:\n\nPerformance is a joke: This game doesn't run; it struggles to survive on your hardware. The frame drops are completely erratic. It feels like the backend was held together by pure hope and duct tape. If you don't turn on three different upscalers simultaneously, your rig will literally melt before it achieves a stable frame rate.\n\nVisuals from 2015: The funniest part about the hardware demands is that the game looks ancient. The textures are flat, the environments feel plastic, and the overall visual fidelity reminds me of a mediocre mid-tier PS4 title rather than anything modern. There is absolutely no justification for this level of poor optimization.\n\nWhere are the Souls-like elements? Nowhere. Instead of a deep, rewarding combat system, intricate level design, or genuine atmosphere, you get a mindless, repetitive looter-shooter. This isn't a Souls game; it's a gray, depressing, uninspired Borderlands clone where challenge is replaced by an artificial, boring grind and endless waves of generic trash mobs.",
-                  "truncated": false,
-                  "minutes_at_review": 86
+                  "date": "2026-10-04",
+                  "review_text": "3 year old game runs like poop, huge stutters and frame drops even on lowest settings in a game that makes you rely on reaction.\n\nFrom the short time i played it felt clunky and the only time it was hard was when it spammed enemies to lag the game and make you run out of ammo.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "222618679",
-                  "hours_at_review": 0.4,
+                  "recommendationid": "232785580",
+                  "hours_at_review": 1.8,
+                  "minutes_at_review": 109,
                   "voted_up": false,
-                  "date": "2026-04-05",
-                  "review_text": "If you aren't a fan of DLLS, upscaling, and frame generation stay far away. The game looked like a blurry pile of it so I turned off DLLS like I do in all games and usually I go from high to mediums and maybe some low shadows and foliage to get 100+ FPS on these newer titles. Remnant runs at all lows at an unstable 60fps, it feels terrible. \r\n\r\nI'm not usually one to complain about playing on lows but that was when I owned a potato, to be forced to play on settings labeled \"potato\" with the specs I have and not even have a stable 60fps at 1080p shows the incompetence that AI upscaling and frame generation brings. \r\n\r\nA lack of optimization and a disregard for the functional state of the game in favor of cost saving. The end user (you) receives a worse product and experience.\r\n\r\nSay no to AI in our games and lives, do not use AI nor promote it, refund games that abuse AI generation to worsen our favorite characters, stories, and experiences. \r\n\r\nIts a shame I was told this game was better than the first as far as the gameplay experience but I cannot look beyond the horrendous performance issues caused by a cheap developers who don't care for the end user.\r\n\r\nDLLS, frame generation, upscaling, it all looks like trash. I notice it instantly.\r\n\r\n",
-                  "truncated": false,
-                  "minutes_at_review": 22
+                  "date": "2026-08-14",
+                  "review_text": "If the first five minutes I would recommend this game, but after that this in-game part became a joke to withstand.\n\nThe first problem are the game freeze and lag spike over and over, and the huge times when loading the game on start, another big issue are the maps guiding system that couldn't found the NPC in-game, when in battle you can't found the next key place too.\n\nWhen come to the coop mode the whole game became disaster, this game already need huge time loading and this time became double in coop, since there only one hp bar, so when you fall down then die the whole match you end and can't got anything.\n\nThe story part seem the main advertisement for this game, but combined all above problem into this game, the story are you click over and over in all option dialog, just see the NPC dialog then move to next maps, that the sad news and ruined this game immersive.",
+                  "truncated": false
                 }
               ]
             },
             {
-              "claim_id": "ref-d1d944",
-              "claim": "Reviewers encounter crashes and freezing issues that prevent normal gameplay and launching.",
+              "claim_id": "ref-233c1c",
+              "claim": "Reviewers report loading and freezing issues, including game freezes during the intro and chapters, leading to repeated progress loss.",
               "citation_verdict": "negative",
               "citation_split": {
                 "positive": 0,
-                "negative": 3
+                "negative": 2
               },
               "citations": [
                 {
+                  "recommendationid": "234749719",
+                  "hours_at_review": 1.5,
+                  "minutes_at_review": 92,
+                  "voted_up": false,
+                  "date": "2026-09-08",
+                  "review_text": "Personally this game is trash! It doesn't load, then it does, then it doesn't, then it does, and then it doesn't. And, when it finally does load you start your play through, then it freezes during the intro section, or fails during the first chapter, and or freezes up during the second chapter. Also when it freezes/fails, many time your stuck replaying sections of the game you all ready played through. Sometimes you replay several times... Sorry but this game really sucks. However I know several folks have played through without any issues. Not me though.\r\nYes, I have tried many of the suggested fixes and for me none have worked!!!! Play it at your own risk!!!!! \r\nUninstall, Delete, Purge and move on to great playable games!",
+                  "truncated": false
+                },
+                {
                   "recommendationid": "232785580",
                   "hours_at_review": 1.8,
+                  "minutes_at_review": 109,
                   "voted_up": false,
                   "date": "2026-08-14",
                   "review_text": "If the first five minutes I would recommend this game, but after that this in-game part became a joke to withstand.\n\nThe first problem are the game freeze and lag spike over and over, and the huge times when loading the game on start, another big issue are the maps guiding system that couldn't found the NPC in-game, when in battle you can't found the next key place too.\n\nWhen come to the coop mode the whole game became disaster, this game already need huge time loading and this time became double in coop, since there only one hp bar, so when you fall down then die the whole match you end and can't got anything.\n\nThe story part seem the main advertisement for this game, but combined all above problem into this game, the story are you click over and over in all option dialog, just see the NPC dialog then move to next maps, that the sad news and ruined this game immersive.",
-                  "truncated": false,
-                  "minutes_at_review": 109
-                },
-                {
-                  "recommendationid": "227612052",
-                  "hours_at_review": 0.5,
-                  "voted_up": false,
-                  "date": "2026-06-10",
-                  "review_text": "This game did not launch no matter what, I spent hours trying to clear cashe's, update compatability, make sure everything on my computer was up to date and correctly working. didn't matter. got maybe 10 minutes of play time, the other 30 were spent constantly opening and closing the game due to crashes and self shutdown. It seems enjoyable and fun, but I have yet for the game to actually launch.",
-                  "truncated": false,
-                  "minutes_at_review": 29
-                },
-                {
-                  "recommendationid": "221617962",
-                  "hours_at_review": 0.9,
-                  "voted_up": false,
-                  "date": "2026-03-24",
-                  "review_text": "I admit that I have an odd system configuration; however, when every single game in my somewhat considerable library runs, and this one not only crashes so hard that I am unable to close the program, I am also unable to use any of my inputs, even to exit to tty. It crashes so hard that even after killing the process by remote SSH connection, the PC remains locked up. Impressively, even after I kill all graphics, the TTY is STILL SLUGGISH.\nI must unfortunately conclude, that if this course of events is at all possible, some developer along the pipeline has tremendously ♥♥♥♥♥♥ up.\n\nI once spent over a year troubleshooting a single game on and off. It was at least well behaved enough to crash.\nThis garbage has impressed me by being so broken from the get-go that I am unwilling to even work with it.\n\nDark Souls with guns and coop sounds really fun. For the love of God fix the tech.",
-                  "truncated": false,
-                  "minutes_at_review": 55
+                  "truncated": false
                 }
               ]
             }
@@ -259,60 +228,40 @@
           "theme": "content",
           "claims": [
             {
-              "claim_id": "ref-8df39b",
-              "claim": "Reviewers describe progression-blocking bugs during the opening areas, such as quests failing to flag or update properly.",
+              "claim_id": "ref-77ee12",
+              "claim": "Reviewers describe the opening dialogue and characters as annoying, specifically criticizing the writing style and interactions with early non-player characters.",
               "citation_verdict": "negative",
               "citation_split": {
                 "positive": 0,
-                "negative": 2
+                "negative": 3
               },
               "citations": [
                 {
-                  "recommendationid": "226746779",
-                  "hours_at_review": 1.0,
+                  "recommendationid": "243722811",
+                  "hours_at_review": 0.2,
+                  "minutes_at_review": 13,
                   "voted_up": false,
-                  "date": "2026-05-30",
-                  "review_text": "spent 30 mins stuck in the first town cuz it refused to flag the quest from hank.. finally after mutlabie reload, reinstalls. it flagged!!!! finally i can play the game right... right? nope. i donno what that beeping thing is but i never want to hear it again. killed the stuff that came when i clicked e on it. and it just beeped and beeped and beeped  and beeped. oh you are on a quest? whats a quest log? did you not hear what they said while they were telling you to do something improtent. good luck figureing that out",
-                  "truncated": false,
-                  "minutes_at_review": 58
+                  "date": "2026-12-13",
+                  "review_text": "it is an insanely rare skill - to make a game with such unbearable millenial marvel quip-oriented ahh writing that it's impossible to complete the tutorial without an urge to rip your ears off. in other words, \"this is bad with a side of broccoli\". prolly the fastest refund of my life",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "225298901",
-                  "hours_at_review": 1.4,
+                  "recommendationid": "243222062",
+                  "hours_at_review": 0.5,
+                  "minutes_at_review": 32,
                   "voted_up": false,
-                  "date": "2026-05-11",
-                  "review_text": "Why the glitch where you can't progress. I tried all ways to fix it and nothing. Couldn't get past first 30min. \n\nIt seemed fun though.",
-                  "truncated": false,
-                  "minutes_at_review": 82
-                }
-              ]
-            },
-            {
-              "claim_id": "ref-3aa827",
-              "claim": "Reviewers state that the opening section of the game features lengthy cutscenes and dialogue sequences.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "230640961",
-                  "hours_at_review": 0.6,
-                  "voted_up": false,
-                  "date": "2026-07-16",
-                  "review_text": "This is the most random and aimless game ive ever seen. It does not build on remnant 1 in a significant way that demands an entire sequel. the gunplay and combat is the exact same as the first game, but its just filled with this all this random trash. terrible story. terrible nonsensical cut scenes, etc. You start out in a \"the last of us\" style post apoc city, then you're in a sewer, then you're in an unnecessarily large hub, then all the sudden you're in an alien halo reach world with robot glider things. \n\nAt that point i had to stop myself and ask \"what the ♥♥♥♥ is going on\" it is just all over the place with the story and cutscene spamming. It feels like its trying to do and be a bunch of things at once but very softly delivering on all of it.\n\nBy the time i actually got to the first few check points i just had to stop playing it. it doesn't feel rewarding or impactful or good to play. 4/10 painfully average\n",
-                  "truncated": false,
-                  "minutes_at_review": 34
+                  "date": "2026-12-06",
+                  "review_text": "Really liked the first game, so I got this when it was on sale. Should've tested it right away so I would've been able to get a refund. The characters are atrociously annoying in that specific modern game writing type way and having been forced to interact with a couple of them, I have no desire to continue playing the game.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "226068205",
-                  "hours_at_review": 1.1,
+                  "recommendationid": "235506905",
+                  "hours_at_review": 1.6,
+                  "minutes_at_review": 95,
                   "voted_up": false,
-                  "date": "2026-05-21",
-                  "review_text": "This game hasnt bored me this much in a while. just run past all the enemies, the intro is just cutscene spam and walking simulator and the puzzles think im the smartest man alive. The voice acting makes me wanna turn my volume off at how much they whine. Remnant 1 was way better\n",
-                  "truncated": false,
-                  "minutes_at_review": 65
+                  "date": "2026-09-18",
+                  "review_text": "awful millennial ass dialogue and the story isnt interesting at all. Generic slop game",
+                  "truncated": false
                 }
               ]
             }
@@ -322,72 +271,68 @@
           "theme": "difficulty",
           "claims": [
             {
-              "claim_id": "ref-063e10",
-              "claim": "Reviewers report that multiplayer functionality fails to work properly when trying to play with friends.",
+              "claim_id": "ref-8e152b",
+              "claim": "Reviewers find the combat mechanics and controls feel clunky, unresponsive, or uninspired during early gameplay.",
               "citation_verdict": "negative",
               "citation_split": {
                 "positive": 0,
-                "negative": 2
+                "negative": 3
               },
               "citations": [
                 {
-                  "recommendationid": "231157838",
-                  "hours_at_review": 1.8,
+                  "recommendationid": "239455879",
+                  "hours_at_review": 1.2,
+                  "minutes_at_review": 73,
                   "voted_up": false,
-                  "date": "2026-07-23",
-                  "review_text": "Can't make multiplayer to work on my friends PC. Tried every single thing. Very frustrating and can't refund. Don't expect multiplayer to work flawlessly if you want to play with someone. Another poorly coded game.",
-                  "truncated": false,
-                  "minutes_at_review": 107
+                  "date": "2026-11-05",
+                  "review_text": "I bought this thinking the Journey would be long... but for some reason. the controls feel a touch clunky. Good game, I am just not good at thrills... I guess",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "221794260",
-                  "hours_at_review": 1.6,
+                  "recommendationid": "236926899",
+                  "hours_at_review": 1.1,
+                  "minutes_at_review": 67,
                   "voted_up": false,
-                  "date": "2026-03-27",
-                  "review_text": "Only got to play the game for an hour. Now both me and my boyfriend have to refund it cause we were supposed to play together but it doesn't work.",
-                  "truncated": false,
-                  "minutes_at_review": 94
-                }
-              ]
-            },
-            {
-              "claim_id": "ref-54c4dc",
-              "claim": "Reviewers state that the game lacks controller remapping options.",
-              "citation_verdict": "mixed",
-              "citation_split": {
-                "positive": 1,
-                "negative": 1
-              },
-              "citations": [
-                {
-                  "recommendationid": "230428888",
-                  "hours_at_review": 0.2,
-                  "voted_up": false,
-                  "date": "2026-07-14",
-                  "review_text": "Very disappointed in this. No controller remapping in 2026 is a deal breaker.",
-                  "truncated": false,
-                  "minutes_at_review": 13
+                  "date": "2026-10-04",
+                  "review_text": "3 year old game runs like poop, huge stutters and frame drops even on lowest settings in a game that makes you rely on reaction.\n\nFrom the short time i played it felt clunky and the only time it was hard was when it spammed enemies to lag the game and make you run out of ammo.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "229792659",
-                  "hours_at_review": 0.4,
-                  "voted_up": true,
-                  "date": "2026-07-06",
-                  "review_text": "it showcases the performance difference of \"new\" and old games, using some corridors and even those areas have low performance. hard to run on old cards even at 720p and if using upscaling. very big file size 80-90gb.\n\ngameplay is okey/fun, could be too annoying at times.\nstory/dialogue is like \"living with a black old dude, how odd!\", with story progression being too slow (more so in the tutorial). some areas can be hard to see what is going on and controls can sometimes be weird on KB and Mouse.\n\nwould be a mixed review, but combat doesn't seem too bad and might change my tune later.",
-                  "truncated": false,
-                  "minutes_at_review": 26
+                  "recommendationid": "236253004",
+                  "hours_at_review": 1.3,
+                  "minutes_at_review": 79,
+                  "voted_up": false,
+                  "date": "2026-09-26",
+                  "review_text": "has to be one of the most clunky game i've played, melee combat feels flat, not giving any satisfying punch or power, could only imagine how much worse it would be using a small axe compared to the giant sword i was using. shooting feels wack, on the first level, plus 5 shotgun point blank to fodder enemies and they still eat 5 - 6 shots. first and second difficulty feel exactly the same so enemies still deal an ungodly amount of damage and have so much health. the mixed melee and range combat system is a wet dream but this game made me fucking despise it with how bad it felt\n\noverall... a wet noodle would deals more damage than a shotgun at point blank, an old lady and her handbag hits harder than the big fuck swords and enemies in this game make pre patched consort radahn look easy (exaggerated but not a stretch to say)",
+                  "truncated": false
                 }
               ]
             }
           ]
         }
       ],
+      "single_points": [
+        {
+          "point_id": "one-29fbad74",
+          "text": "One reviewer says the game caused high CPU temperatures even when CPU and GPU usage were below fifty percent.",
+          "theme": "performance",
+          "citation": {
+            "recommendationid": "238010033",
+            "hours_at_review": 1.2,
+            "minutes_at_review": 70,
+            "voted_up": false,
+            "date": "2026-10-18",
+            "review_text": "I wouldnt recommend the game due to the nature of how it performs, even when using medium settings and low resolution the game was causing the cpu to high temps even though the cpu and gpu useage were below 50%",
+            "truncated": false
+          }
+        }
+      ],
       "sourcing": {
         "level": "baseline",
         "triggers": [],
-        "cited_reviews": 13,
-        "cited_recommend": 1,
-        "divergence_p": 0.113,
+        "cited_reviews": 8,
+        "cited_recommend": 0,
+        "divergence_p": 0.223,
         "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
       }
     },
@@ -395,70 +340,75 @@
       "bucket": "early",
       "label": "2-20h",
       "hours_range": "2-20 hours",
-      "pool_n": 446,
-      "pct_positive": 65.2,
+      "pool_n": 475,
+      "pct_positive": 64.0,
       "muted": false,
       "n_note": null,
-      "summary": "Players notice sluggish movement animations and communication hurdles in multiplayer.",
+      "summary": "Adventurers encounter random crashes, dense enemy spawns, and vague objectives.",
       "themes": [
+        {
+          "theme": "performance",
+          "claims": [
+            {
+              "claim_id": "ear-505b11",
+              "claim": "Reviewers describe the game as prone to random crashes during play or when transitioning between areas.",
+              "citation_verdict": "mixed",
+              "citation_split": {
+                "positive": 1,
+                "negative": 1
+              },
+              "citations": [
+                {
+                  "recommendationid": "243743069",
+                  "hours_at_review": 15.8,
+                  "minutes_at_review": 951,
+                  "voted_up": true,
+                  "date": "2026-12-13",
+                  "review_text": "Game ran fine for a while, then started randomly crashing. Found plenty of others posting about this issue in 2023. It's a fun game with a lot of content but for some reason crashes all the time after a while. A real shame as I'd like to explore the whole game. Unfortunately played well beyond the refund window before crashes started appearing.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "239071639",
+                  "hours_at_review": 12.4,
+                  "minutes_at_review": 742,
+                  "voted_up": false,
+                  "date": "2026-11-01",
+                  "review_text": "game keep crashing on going into another area often",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        },
         {
           "theme": "content",
           "claims": [
             {
-              "claim_id": "ear-ff892f",
-              "claim": "Reviewers report that the game lacks in-game chat and voice chat, forcing players to rely on a limited ping system for multiplayer communication.",
-              "citation_verdict": "mixed",
+              "claim_id": "ear-ff4104",
+              "claim": "Reviewers report that the campaign features procedurally generated level design that can feel repetitive or unrewarding.",
+              "citation_verdict": "negative",
               "citation_split": {
-                "positive": 1,
-                "negative": 1
+                "positive": 0,
+                "negative": 2
               },
               "citations": [
                 {
-                  "recommendationid": "232816018",
-                  "hours_at_review": 5.1,
-                  "voted_up": true,
-                  "date": "2026-08-14",
-                  "review_text": "beware: there is no chat. you have to comunicate with markers. and not the good way, like in ghost recon wiildlands. you have like 3 ways to signal something. no way to plan something in multiplayer, with random people. \n\nalso controller input is bugged with CachyOS + Proton 11.0\n\nwill update this review when i have some playtime.",
-                  "truncated": false,
-                  "minutes_at_review": 305
+                  "recommendationid": "239543823",
+                  "hours_at_review": 19.2,
+                  "minutes_at_review": 1151,
+                  "voted_up": false,
+                  "date": "2026-11-06",
+                  "review_text": "While the game looks nice, plays alright and can be ok in co-op there are some glaring problems. The proceedural generated level design is the main offender followed by the lack of punishment on death. there just becomes no reason to play, its grindy but without reward. the way the enemies spawn in from all angles was main gripe with first game in the series and this continues it. its like a 4-5 out of 10. its fine in many respects but so many other games do it much better",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "230962234",
-                  "hours_at_review": 7.9,
+                  "recommendationid": "239133257",
+                  "hours_at_review": 18.6,
+                  "minutes_at_review": 1116,
                   "voted_up": false,
-                  "date": "2026-07-21",
-                  "review_text": "this random guy joined me and it was really fun playing with him ....... but what i hate the most .... is that there is absoulotly no way of comunicating with ur teamate no voice chat no chat - you cant even add them as friends ...... its 2026 dude .... so stupid",
-                  "truncated": false,
-                  "minutes_at_review": 474
-                }
-              ]
-            },
-            {
-              "claim_id": "ear-4a19c0",
-              "claim": "Reviewers describe the story and voice acting as poor, with dialogue that feels like advertisement reads.",
-              "citation_verdict": "mixed",
-              "citation_split": {
-                "positive": 1,
-                "negative": 1
-              },
-              "citations": [
-                {
-                  "recommendationid": "232843372",
-                  "hours_at_review": 13.7,
-                  "voted_up": true,
-                  "date": "2026-08-14",
-                  "review_text": "Buy it cheap if you do, lots of replay value if you like to be punished for existing. The initial few hours is pretty interesting, everything feels strange and novel and like discovering something. Story is horrid and voice acting direction is completely wrong. It all sounds like ad reads. Problems show up quick when you start to want to dig into mechanics and tailor builds to suit your playstyle, suddenly it all falls apart. Also when you realize the way the devs expect you to play the game, i.e. puzzles. you realize how narrow their design vision was.\n\nI will never appreciate difficulty that stems from poor design. The game is in DESPERATE need of both movement speed and reload speed enhancements. The devs actively went out of their way to remove these as there are many places for them, particularly since the looter shooter genre is a standard now. No buffs for armor sets or individual pieces? Cool, would have been a nice way to allow players to tailor the game to their tastes. I'm not looking for easy, when it works well its really engaging, but when it stumbles over itself its absolutely insulting. There is a place where you fight an enemy high up, during that fight you can see where you need to shoot but THE GAME WONT LET YOU AIM UP FAR ENOUGH, you literally cannot aim within the range of any normal human. Reloading is PAINFULLY slow, sprint regularly fails to trigger despite the button press and it feels like your character is constantly moving as slowly as possible. Its all just a slog to play, and its heavily balanced towards coop - with little thought to single player. I'm often left wishing for things like shields or other mechanics (there are shields but they are a joke) to help offset the lack of coop teammates. The amount of fiddling you have to do to manage health and gameplay mechanics is unreal, especially with no pause or pause-select type functions. Healing animation takes 5 years to complete and any little pebble or gust of wind interrupts it. The…",
-                  "truncated": true,
-                  "minutes_at_review": 820
-                },
-                {
-                  "recommendationid": "232592020",
-                  "hours_at_review": 4.6,
-                  "voted_up": false,
-                  "date": "2026-08-11",
-                  "review_text": "Very low variety of enemies per level, boring progression, bare bones story with some of the worst voive acting i have ever heard. Characters i just don't care about and dialouge that just goes on forver just to say nothing.\n\nThe gun play is good, and thats about it.\n\nThe game also runs bad for somthing that looks like a slightly better fallout 4 with no option to turn off depth of field.\n\nIt's also another black woman strong White man dumb and weak slop woke game.\n\n3/10",
-                  "truncated": false,
-                  "minutes_at_review": 275
+                  "date": "2026-11-01",
+                  "review_text": "Remnant 1 was superior to this one bug time , rem 2 doesnt have voice chat which is crazy considering 1 did (downgraded lol), map design felt like it was done by ai, you have to explore huge spaces and its not rewarding at all, hud felt like its way worse than the original, but tbh last map was fun becasue it was similar to rem 1.",
+                  "truncated": false
                 }
               ]
             }
@@ -468,62 +418,8 @@
           "theme": "difficulty",
           "claims": [
             {
-              "claim_id": "ear-1d3bb1",
-              "claim": "Reviewers note that movement animations and traversal objects like ladders, doors, and elevators feel slow and act as time wasters.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "232620959",
-                  "hours_at_review": 5.0,
-                  "voted_up": false,
-                  "date": "2026-08-12",
-                  "review_text": "Honestly... the Gunplay is kinda fun. \n\nBut there's not enough guns. There's too much backtracking and it's hard to figure out where to go. A lot of wasted time waiting for elevators and doors to open and then close on you, forcing you to run out and back to reset the door. At least it's not intuitive for me to figure it out.\n\nThe bosses and combat is fun, but again, the direction provided is weak and lacks the polish you'd expect.",
-                  "truncated": false,
-                  "minutes_at_review": 303
-                },
-                {
-                  "recommendationid": "230777163",
-                  "hours_at_review": 12.4,
-                  "voted_up": false,
-                  "date": "2026-07-18",
-                  "review_text": "Can't recommend.\n\nJust to much... Tediousness?  It just has a lot of unfun design.\n\nYou have to backtrack a lot.  Through some pretty annoying level designs.  Like slow ladders, doors that take forever, this awful glider/updraft system, elevator animations, campfire animations.  Basically a lot of time wasters.  it feels like non-combat animations were designed to slow the game down in a really frustrating way.\n\nSome of the UIs are clunky.  Like joining a friends game, or \"fast travelin\" around the map if you can call it that.\n\nThe controls aren't the worst I've ever experienced but they are subpar.  Talking to NPCs or shopping should be much easier.  You can't jump, except when the game 'allows' you to for instance - in a game with LOTS of verticality.  Cant bind your weapons, you have to mousewheel or cycle through them.  Stuff like that.  \n\nLike nothing game breaking - but it all adds up to enough levels of frustration to drown out the joy that games are meant to bring.\n\nThere are things I like.  The art team killed it.  Really cool monster designs.  The weapons and builds seem diverse and there is a lot agency you have making your character choices.  The combat is good.  I'd give the combat a 6.5 out of 10.  Solid and enjoyable.\n\nBut all the good bits are just weighted down by... choices.\n",
-                  "truncated": false,
-                  "minutes_at_review": 742
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "sourcing": {
-        "level": "baseline",
-        "triggers": [],
-        "cited_reviews": 6,
-        "cited_recommend": 2,
-        "divergence_p": 0.115,
-        "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
-      }
-    },
-    {
-      "bucket": "mid",
-      "label": "20-100h",
-      "hours_range": "20-100 hours",
-      "pool_n": 499,
-      "pct_positive": 87.8,
-      "muted": false,
-      "n_note": null,
-      "summary": "Established players navigate random world layouts alongside performance stutters and hidden secrets.",
-      "themes": [
-        {
-          "theme": "content",
-          "claims": [
-            {
-              "claim_id": "mid-865554",
-              "claim": "Reviewers note that unlocking certain hidden items, secrets, or classes requires external guides or datamining.",
+              "claim_id": "ear-9685bd",
+              "claim": "Reviewers report that the game lacks a lock-on mechanic and does not allow remapping controller controls.",
               "citation_verdict": "negative",
               "citation_split": {
                 "positive": 1,
@@ -531,37 +427,28 @@
               },
               "citations": [
                 {
-                  "recommendationid": "232767239",
-                  "hours_at_review": 24.6,
+                  "recommendationid": "243689903",
+                  "hours_at_review": 19.6,
+                  "minutes_at_review": 1179,
                   "voted_up": false,
-                  "date": "2026-08-13",
-                  "review_text": "It is.... OK but this game, for some reason, do not respect your time at all.\nLenght of this game is bloated by randomly generated content and it is designed for grind and repeated gameplay.\nIn single playthrough i am not able to max out single item, class, weapon... or any other stuff.\nTons of things are hiddes, some even needed to be datamined cuz they were so hard to find.\nIf you want to spend 30 minutes just running around large map, searching for hidden spot, or do stupid riddles over and over, this game may be for you.\n\nFor me? No matter how good, this combination of souls-like bosses, grind, puzzles and pretty much zero story makes this game more bitter than sweet.",
-                  "truncated": false,
-                  "minutes_at_review": 1473
+                  "date": "2026-12-13",
+                  "review_text": "Fairly early in the game. Enjoyed the 1st, but this seems very janky\n\n*Movement is bad, slow, and heavy\n*Have to push a button to pick up drops\n*Slow 'normal' healing\n*No lock on\n*Stupid, random, protagonist blah blah (also janky)\n*Map is janky, looks like it needs a cursor arrow, or something to 'mouseover' the icons\n*The sprint is janky, and isn't fast (probably gets faster with right items etc)\n*Cannot change controller layout at all (wtf?)\n*Field of View is rubbish, can go out a bit, not much, and it fisheyes\n*Guess I am lucky that I have ultimate editon so I can at least go into adventure mode and gain items etc, because the world it rolled for me in campaign is clearly over the top for a new character, on single player.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "230956178",
-                  "hours_at_review": 97.9,
-                  "voted_up": true,
-                  "date": "2026-07-21",
-                  "review_text": "Co op centric souls-like with guns that has an absurd amount of secrets to find. What's not to like? This game is ridiculously fun if you have people to play with. My biggest gripes are that the game is very ugly by default (can be improved in settings big time) and that some of the 'secrets' are so insanely obscure that you need to look up datamined solutions. These, however, make up a very small portion of the hidden rewards, and you can solve most by yourself with a good head on your shoulders. 10/10 I hope we get a Remnant 3.",
-                  "truncated": false,
-                  "minutes_at_review": 5873
-                },
-                {
-                  "recommendationid": "231072818",
-                  "hours_at_review": 21.9,
+                  "recommendationid": "239885602",
+                  "hours_at_review": 8.9,
+                  "minutes_at_review": 537,
                   "voted_up": false,
-                  "date": "2026-07-22",
-                  "review_text": "REMNANT II is an action shooter centered on world-hopping survival. After saving a single world in the first game, the stakes are cranked up—now you're tasked with saving the entire multiverse using the giant red Worldstone.\n\n[b] The Short Answer: Is It Worth Buying?[/b]\nIf you genuinely enjoy hunting down obscure secrets, solving puzzles, and tight third-person shooting, it’s worth picking up. Otherwise, it’s probably not worth your time.\n\n[b] Do You Need a Wiki?[/b]\nIf you actually want to figure out what's hidden in the worlds and unlock secrets, then yes—absolutely.\n\n[b] Playtime [/b] 5/10\nThe main campaign takes around 20–25 hours, while any additional time depends entirely on how much you want to level up your builds and hunt down gear.\n\n[b] Story[/b] 5/10\nIn the first game, you saved one world; now you have to save everything using the red stone.\n\n[b] Music[/b] 4/10\nIt’s not bad by any means, but after about 3 hours, it starts getting repetitive and wearing on your nerves.\n\n[b] Graphics[/b] 5/10\nSolid AA quality presentation.\n\n[b] Mechanics[/b] 5/10\nThe gunplay is genuinely very good. There are several base archetypes (classes) to choose from, alongside a bunch of secret hidden classes that require specific, secret steps to unlock. On the downside, enemy design within each world feels repetitive—aside from the 3rd world, most mobs play identically despite having different models.\nExploration logic often feels absent; you'll naturally expect a chest, crate, or barrel around a dead-end turn, only to find completely empty space—not even a breakable pot. The core loop relies on dynamic generation where every Adventure mode roll builds a unique combination of locations, maps, and events (though for a single campaign run, this doesn't matter much). Primary weapon variety felt very lacking; I effectively ran through the entire game with the starting rifle (mainly because there wasn't a proper marksman rifle that fit my specific style). Sidearms, on the other hand, o…",
-                  "truncated": true,
-                  "minutes_at_review": 1316
+                  "date": "2026-11-10",
+                  "review_text": "While I mostly enjoyed my time with Remnant 1 it had two major issues that I felt NEEDED to be ironed out. Namely you can't remap the controls and enemies don't show up on the radar. The radar thing could have been fine if you could reliably use your ears to stop your self from getting attacked from off camera but that's not an option in either game. Remnant 2 suffers from refusing to fix these well documented issues. The game is over all good, but not being able to remap your controls(on controller) is unforgiveable in 2026 (or even 2023.)",
+                  "truncated": false
                 }
               ]
             },
             {
-              "claim_id": "mid-e07647",
-              "claim": "Reviewers describe the dialogue and story writing as poor or uninspired.",
+              "claim_id": "ear-1c510c",
+              "claim": "Reviewers state that enemies spawn frequently from behind or from previously cleared areas during combat encounters.",
               "citation_verdict": "positive",
               "citation_split": {
                 "positive": 2,
@@ -569,69 +456,270 @@
               },
               "citations": [
                 {
-                  "recommendationid": "232251822",
-                  "hours_at_review": 33.4,
+                  "recommendationid": "243737746",
+                  "hours_at_review": 6.0,
+                  "minutes_at_review": 363,
                   "voted_up": false,
-                  "date": "2026-08-07",
-                  "review_text": "[h1] ReMIDnant 2 [/h1]\r\n\r\nboss fight are 7/10 at best \r\n\r\nBut the mapping part... The game has zero enemy placement design. There’s nothing happens for awhile and then... the music starts, and enemies literally spawn from behind you and two other corners. It feels so lazy.\r\n\r\nThe story are so so but the dialogue...  Holy ♥♥♥♥! Are those Chatgpt before Chatgpt even a thing? >:(\r\n\r\n",
-                  "truncated": false,
-                  "minutes_at_review": 2002
+                  "date": "2026-12-13",
+                  "review_text": "Absolute trash. I don’t understand how games like this get good ratings from players.\nThis garbage isn’t designed for solo play, the balance is broken and enemies spawn from everywhere, even from areas you’ve already cleared. The levels look like they were generated by an AI on drugs, it’s impossible to tell where you’re supposed to go or what you’re supposed to do.\n\nTrash. 0 out of 10. I wish I could get a refund, but it’s too late for that now.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "231974173",
-                  "hours_at_review": 20.9,
+                  "recommendationid": "239878256",
+                  "hours_at_review": 8.6,
+                  "minutes_at_review": 514,
                   "voted_up": true,
-                  "date": "2026-08-03",
-                  "review_text": "This is a hesitant and caveated yes, if you have someone to play through the whole game with you.\n\nI wanted to love the game as the gameplay and art direction is incredible, however the story/writing comes across as \"Millennial marvel quips\" galore, completely ruining the serious tone and direction. It is beyond me why they did this. We spent the entire playthrough rolling our eyes at some of the nonsense the main character spews. \n\nGameplay is fun enough, but was a bit disappointed by the lack of armour/guns. It's incredibly depressing to basically not find any upgrades to your starting gear throughout the main campaign. I chose challenger as my class and I didn't find anything remotely better than what I was given at the start of the game until near the last boss, so there wasn't much \"carrot on a stick\" for me to keep playing post game. I feel like the game would have benefitted a lot more from having a heavier looter shooter loot system, which would have incentivised me more to keep playing.\n\nPuzzles are really cool and enjoyable, kind of fun to play something that actually puts a challenge in the puzzles without splashing yellow paint everywhere.\n\nThe worlds are really neat and again, I cannot commend the art direction enough, however I would have loved for the game to have one or two more maps than the 3 adventure mode selections.",
-                  "truncated": false,
-                  "minutes_at_review": 1251
-                },
-                {
-                  "recommendationid": "231864668",
-                  "hours_at_review": 43.5,
-                  "voted_up": true,
-                  "date": "2026-08-02",
-                  "review_text": "The most Born of Osiris eqsue games I've played in my recent memory. If you're a fan of some of the bands signed under Sumerian Records, Remnant 2 will hypnotize you\n\nThe dialogue writing and voice acting is done by 5 year olds however, literally every human (INCLUDING THE MAIN CHARACTER) talks like they have an underdeveloped prefrontal cortex. Its a shame you have to sit through so much  corniness to enjoy this otherwise amazing amazing game.",
-                  "truncated": false,
-                  "minutes_at_review": 2610
+                  "date": "2026-11-10",
+                  "review_text": "I have mixed feelings about this game.\nEven though the immersion and gameplay are great my biggest gripe comes from combat. It seems that every few steps you take you trigger a new encounter and enemies spawn randomly all around even from parts of the map that are behind you and you have cleared on your way there so while you are focusing on the enemies that show up and often there is an \"elite\" enemy charging to you there are also many more enemies swarming you from behind. This system ruins the game play for me because whats the point of taking it nice and slow to clear the map until i reach my objective when i can just run around until i trigger the encounter and then keep running until they are all stacked in front of me? This one single design completely ruins my enjoyment of the game and its a shame because in every other aspect its doing a very good job.",
+                  "truncated": false
                 }
               ]
             },
             {
-              "claim_id": "mid-fd8af6",
-              "claim": "Reviewers note that the game features random world generation and procedural layouts, which enables campaign re-rolling and finding new secrets across playthroughs.",
+              "claim_id": "ear-089265",
+              "claim": "Reviewers report that the game does not always clearly explain objectives or where the player is supposed to go next.",
               "citation_verdict": "positive",
               "citation_split": {
-                "positive": 3,
+                "positive": 2,
+                "negative": 1
+              },
+              "citations": [
+                {
+                  "recommendationid": "239187567",
+                  "hours_at_review": 2.4,
+                  "minutes_at_review": 143,
+                  "voted_up": true,
+                  "date": "2026-11-02",
+                  "review_text": "Dark Souls with guns. Sounds ridiculous, works surprisingly well.\n\nRemnant II has some seriously cool environments, satisfying gunplay and enough weird creatures trying to murder you to keep things interesting.\n\nThe difficulty can be a little unforgiving, and the game doesn't always explain what you're supposed to be doing. Apparently, getting lost is part of the experience.\n\nOnly 2.4 hours logged, so I'm not going to pretend I've seen everything.\n\nBut there's definitely something here worth coming back for.\n\nRecommended. Getting shot at would probably be easier than some of these encounters.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "239060774",
+                  "hours_at_review": 5.1,
+                  "minutes_at_review": 305,
+                  "voted_up": true,
+                  "date": "2026-11-01",
+                  "review_text": "Good but no always clear what the goals are.",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "single_points": [],
+      "sourcing": {
+        "level": "baseline",
+        "triggers": [],
+        "cited_reviews": 10,
+        "cited_recommend": 4,
+        "divergence_p": 0.107,
+        "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
+      }
+    },
+    {
+      "bucket": "mid",
+      "label": "20-100h",
+      "hours_range": "20-100 hours",
+      "pool_n": 449,
+      "pct_positive": 84.4,
+      "muted": false,
+      "n_note": null,
+      "summary": "Mid-game players appreciate randomized worlds despite abrupt difficulty spikes and weak narrative framing.",
+      "themes": [
+        {
+          "theme": "difficulty",
+          "claims": [
+            {
+              "claim_id": "mid-8eaa0c",
+              "claim": "Reviewers report that the final boss features a sudden difficulty spike and disruptive visual or phase mechanics compared to the rest of the campaign.",
+              "citation_verdict": "mixed",
+              "citation_split": {
+                "positive": 2,
+                "negative": 3
+              },
+              "citations": [
+                {
+                  "recommendationid": "243739947",
+                  "hours_at_review": 45.2,
+                  "minutes_at_review": 2710,
+                  "voted_up": false,
+                  "date": "2026-12-13",
+                  "review_text": "I really enjoyed most of Remnant 2, which makes the ending feel like a bit of a letdown.\r\nI’m familiar with Soulslike games—having played both the first Remnant and Mortal Shell—so I don't mind a fair challenge. My main issue here is the difficulty pacing. Almost the entire campaign feels fairly relaxed and approachable, so the sudden spike at the final boss feels a bit out of place.\r\nAdditionally, if you play the Handler class, your dog's damage isn't really effective in this fight since the boss stays airborne. After spending the whole game getting used to your companion's damage and relying on it, suddenly losing that part of your playstyle right at the end feels discouraging.\r\nWhile the rest of the game is fun, that abrupt jump in difficulty—combined with class mechanics not translating well to the final encounter—takes away from the overall enjoyment and leaves a slightly bitter taste at the very finish line.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240796490",
+                  "hours_at_review": 24.4,
+                  "minutes_at_review": 1462,
+                  "voted_up": true,
+                  "date": "2026-11-22",
+                  "review_text": "\"Remnant\" + (better graphics)\n\nBetter looking than the first game, with more interesting imagery and better graphical fidelity. There's also more story but not necessarily a better or stronger narrative. Still more fun with friends than solo. Being able to multi-class is a neat idea but there’s some class disparity (some are very useful and others are… less useful). Keep in mind that observation comes from someone who’s play time is primarily in multi-player. As with the first game, you'll want to play on a difficulty higher than 'Veteran.'\n\nThe first \"Remnant\" had a pretty hit or miss final phase for the final boss (first two phases were great and the soundtrack for that arena was aces), and this game's last challenge is similarly ungreat. The second phase contains a 'mechanic' that combines graphical disruption, visual noise, backgrounds that make detecting AoE a chore, and teleporting the player in a way that could charitably be described as obnoxious. First phase is fine (if somewhat lackluster), but that second phase makes it difficult to offer a full-throated recommendation. On the one hand, if you're just looking for a way to spend a few hours with a couple of friends for a beer and pretzels shooter, \"Remnant 2\" has enough sauce to get you there. But if you want to see the whole thing through? The last part of the last encounter is something you'll want to make an informed decision about. \n\nTepid thumb up, and that mostly due to the paucity of options for co-op third person shooters. Call it a 7/10 for the numbers crowd. \"Remnant 2\" is a sequel to its precursor in the truest sense: largely refinement and incremental improvements. Some continuations in the story department but very little that's truly novel (multi-classing being about the only 'new' thing). Recommended for: people who dug the first game; those in search of co-op third person shooters. Onto the DLCs, though I'm not convinced I'll see these all the way through.\n\nedit: forgot clever 'title.' ...y…",
+                  "truncated": true
+                },
+                {
+                  "recommendationid": "240679947",
+                  "hours_at_review": 23.1,
+                  "minutes_at_review": 1388,
+                  "voted_up": false,
+                  "date": "2026-11-21",
+                  "review_text": "Final boss might be the worst fight I've ever encountered in any game. A pretty good game otherwise, but seriously ruined by that fight. 95% of the game was somewhere between cakewalk and a light challenge, then the final boss turns on dark souls mode. Which would have been fine if it was well executed. It was not. Dimension shifts in the middle of boss attacks throwing off timing, visual spam to disorient watching the enemy, and literally teleporting behind you then launching 75% health bar attacks that you can't see. I've fought harder fights in other game that were nowhere near as frustrating because they were FAIR. \n\nVisuals are pretty good, and there are a ton of customization options/upgrades. But wow what a terrible finale.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "239843487",
+                  "hours_at_review": 31.4,
+                  "minutes_at_review": 1883,
+                  "voted_up": false,
+                  "date": "2026-11-10",
+                  "review_text": "Overall it was a semi okay game. The game has a response delay. So if you get knocked down it takes a while to get up. If you try to shoot your gun before the right moment you will be holding the button and nothing is happening. Then you might learn you have to reload.\n\nAvoid playing a summoner class, it does okay for basic mobs, but when it comes to bosses the pets just tend to bug out. I am surprised that the devs haven't fixed this by now. \n\nI found the Remnant final boss from the original game annoying, easy but tedious. The Remnant II final boss is a whole new level of annoying. It is a difficult boss, but not for the typical reasons. The 1st stage middle of the road difficulty. There are several things happening at the same time. If he knocks you down your character is so slow that you have to be on the defensive until he lets you breathe.\n\nPhase 2, sensory overload. Full scene shifts to an almost like a Beat Saber scene with 3 lanes. There is a lot happening graphically. Players have to spam dodge during parts of the 2nd stage. The boss also starts to shift your perspective between the first form and the second form including plane shifting. Almost like you are fighting an illusion. With everything going it started to mess with my eyes because the shifts were instant, I also noticed my eyes started to hurt and burn. \n\nUninstalled and never beat it. I value my eyes more.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "239344060",
+                  "hours_at_review": 32.6,
+                  "minutes_at_review": 1955,
+                  "voted_up": true,
+                  "date": "2026-11-04",
+                  "review_text": "7/10 overall. Storyline was boring and tedious. Didn't bother reading all the dialogue after about the halfway point. Only real game mechanic during fights is dodging attacks which is underwhelming. Played on nightmare mode which I'm assuming is the max difficulty for your first playthrough. Game exceeded on co op capabilities and progressing through the storyline with a friend. Mods for your gun was a neat enhancement as well as mutators. All loot found is given to the entirety of the group rather than just one person. Visuals were great but the prism mechanic wasn't taught well if at all nor was it intuitive to understand. Not a good variety of weapons to use throughout the game and finding galvanized iron was dreadful. Final boss fight was disproportionately harder than the pacing of the game's difficulty would suggest. Would not play the DLC for this game even if it were free but would play a potential remnant 3 if it were on sale.",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "mid-aaa6d8",
+              "claim": "Movement mechanics such as jumping, mantling ledges, and recovering from knockdowns are described as clunky and restrictive.",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 1,
+                "negative": 2
+              },
+              "citations": [
+                {
+                  "recommendationid": "240232928",
+                  "hours_at_review": 59.6,
+                  "minutes_at_review": 3575,
+                  "voted_up": true,
+                  "date": "2026-11-14",
+                  "review_text": "Good souls like shooter. I like that you do not have to deal with full inventory. So good too many games waste too much time for giving little inventory space and all the bs that goes with it.\r\nSome bosses with one shot stuff or stagger locked until dead is annoying.\r\n\r\nJump design in this game is literally one of the worst. You can't jump any time you want. You can only jump when you get near enough to the edge. And you have no control of how long the jump is. Maybe it is better with controler but with mouse and keyboard so clunky. Jump 1/10 I especially dislike it in Lament it jumps too much or does also a roll even thou you didn't press any command to roll it rolls automatically. \r\n\r\nYou have difficulty options it is just better. Once you learn enough you can go harder and it is harder.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "239843487",
+                  "hours_at_review": 31.4,
+                  "minutes_at_review": 1883,
+                  "voted_up": false,
+                  "date": "2026-11-10",
+                  "review_text": "Overall it was a semi okay game. The game has a response delay. So if you get knocked down it takes a while to get up. If you try to shoot your gun before the right moment you will be holding the button and nothing is happening. Then you might learn you have to reload.\n\nAvoid playing a summoner class, it does okay for basic mobs, but when it comes to bosses the pets just tend to bug out. I am surprised that the devs haven't fixed this by now. \n\nI found the Remnant final boss from the original game annoying, easy but tedious. The Remnant II final boss is a whole new level of annoying. It is a difficult boss, but not for the typical reasons. The 1st stage middle of the road difficulty. There are several things happening at the same time. If he knocks you down your character is so slow that you have to be on the defensive until he lets you breathe.\n\nPhase 2, sensory overload. Full scene shifts to an almost like a Beat Saber scene with 3 lanes. There is a lot happening graphically. Players have to spam dodge during parts of the 2nd stage. The boss also starts to shift your perspective between the first form and the second form including plane shifting. Almost like you are fighting an illusion. With everything going it started to mess with my eyes because the shifts were instant, I also noticed my eyes started to hurt and burn. \n\nUninstalled and never beat it. I value my eyes more.",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "theme": "content",
+          "claims": [
+            {
+              "claim_id": "mid-cb0521",
+              "claim": "The game features procedural world generation that randomizes maps, layouts, and bosses across playthroughs.",
+              "citation_verdict": "positive",
+              "citation_split": {
+                "positive": 5,
                 "negative": 0
               },
               "citations": [
                 {
-                  "recommendationid": "233016794",
-                  "hours_at_review": 27.4,
+                  "recommendationid": "243830832",
+                  "hours_at_review": 42.0,
+                  "minutes_at_review": 2518,
                   "voted_up": true,
-                  "date": "2026-08-17",
-                  "review_text": "Remnant 2- What can I say? It is a game steeped in mixed controversy, opinions, and results on various different consoles and parts. It is said to have many bugs, errors, and problems; and some even say it's been abandoned- not even affording the same positivity that Remnant 1 gets however many do agree it is a good game for its own reasons and some things most will agree on is the replayability factor the game has.\r\n\r\n- You can spend much time in the game and still find a new secret, game mechanic, or new way to play.\r\n\r\n- It is a great replay-ability factor, even upon finishing your campaign you can re-roll it and start over with a new play, new possibilities, and options for loot you never had the chance to get before when used with adventure mode too.\r\n\r\n- You have different difficulties to play upwards to apocalypse, and yes; even hardcore mode where you die even once your entire save gets delated. This is more advised after playing normally on a separate character, unlocking all your archtypes, your different difficulty accomplishments up to apocalypse because each difficulty as a different set of rewards for complete I believe, and anything your character accomplishes and clears in that regard- your hardcore character can buy those cleared rewards in weapons from the merchants at Ward 13 to start however you want. That is of course when you can afford them and the upgrades.\r\n\r\n- Plenty of ways to build your traits when you get enough, plenty of rings, amulets, armors, and weapons to mix up and try out. Will your build be good and carry you far? That takes time, hunting, and lots of loot and traits to figure out and if nothing else there are plenty communities out there that can offer insight.\r\n\r\n- In my 30 hours of gameplay I have experienced no bugs or issues and I am playing on a brand new Lenovo legion 5 with 1TB Hard-drive though I am sure I have a solid SSD as well that helps. It plays well on the graphics auto-set. Max? No, but still looks good and play…",
-                  "truncated": true,
-                  "minutes_at_review": 1647
+                  "date": "2026-12-15",
+                  "review_text": "My brother got me to play this with him, and I was pleasantly surprised. We often have different taste in games, but this was quite good. Unlike many multiplayer games which I find are short on story and quickly grow repetative, this game is awesome. There is a great variety to the terrain and enemies. The world is precedually generated, so while you may fight the same bosses, the levels, and story leading there changes with each playthrough. I would liken the gameplay to something like Farcry with a lovecraftian flavor.\n\nIt's worth the money at full price, so if you can get it on sale it is well worth it.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "232256235",
-                  "hours_at_review": 26.2,
+                  "recommendationid": "243084244",
+                  "hours_at_review": 29.9,
+                  "minutes_at_review": 1793,
                   "voted_up": true,
-                  "date": "2026-08-07",
-                  "review_text": "   I personally had a great time playing, the game impressed me with its challenging combat, interesting world design, and the amount of freedom it gives players to build their characters. Whether playing solo or with friends, every run felt exciting because the game constantly surprised me with new enemies, locations, and rewards.\n\n   I liked how each world feels unique and has its own atmosphere, secrets, and puzzles. The procedural generation keeps things fresh, making repeat playthroughs worthwhile instead of feeling repetitive. The boss fights are another highlight—they're challenging, creative, and satisfying to overcome after learning their mechanics.\n\nI also liked the variety of weapons, archetypes, and character builds. There are so many ways to customize your playstyle that experimenting never gets old. The progression system rewards exploration, and discovering hidden items or secret areas is always satisfying.\n\nI personally also appreciated the co-op experience. Playing with friends makes difficult encounters more enjoyable, and teamwork adds another layer of strategy. Even when playing alone, the game remains engaging thanks to its balanced difficulty.\n\nI disliked that the difficulty can sometimes feel overwhelming, especially for new players. Some boss fights may require multiple attempts before figuring out the right strategy, which can be frustrating. I also disliked that important items or quests can be easy to miss because of the game's randomly generated worlds, sometimes requiring additional playthroughs.\n\n Pros\n+ Excellent and satisfying combat.\n+ Great variety of weapons and character builds.\n+ Unique worlds with strong replay value.\n+ Challenging and memorable boss fights.\n+ Fun and rewarding co-op gameplay.\n+ Lots and LOTS of secrets, puzzles, and exploration.\n\nCons\n- Can be very difficult for newcomers and many mobs have too many stun attacks.\n- Random generation may hide important content and you have to retry generate another one...\n- Some…",
-                  "truncated": true,
-                  "minutes_at_review": 1570
+                  "date": "2026-12-05",
+                  "review_text": "I was somewhat apprehensive about this game being a Soulslike game, but it has honestly blown me away. \n\nThe fact that no two campaigns are alike, that you can face so many different bosses in different campaigns from solo to duo to trio is a huge plus for replayability and one of the key advantages of this game. The devs have done a GREAT job with the diversity of enemies and possibilities of the type of fights you can have. And even boss fights are extremely diverse. You have single target boss fights, with a variety of fighting styles, gauntlet style runs, where you fight waves of enemies. Some of the fights were VERY innovative, especially the vertical rooms. The three different lands in Yaesha, N'rud, and Losumn are quite disparate and the DLC content gives even more replayability. Being able to make decisions such as fighting or not fighting certain bosses, killing one boss in favour of the wishes of another was also great design. We can choose our own path. \n\nBoss mode and adventure mode are great for levelling up characters, discovering bosses you never ran into for your campaign, and helping you optimise for tougher campaigns. At lowest level difficulty you can be more liberal with your build, but needs to be tweaked as you go higher. \n\nSolo queue is tougher, but knowing the different classes strengths and weakness and being able to roll a campaign that works with your character, can all help. \n\nSpec and graphics situations: In my trios campaign, one of my buddies is on a low-end computer and can have freezes. Being on a high end computer, the only problem I had was defeating Alepsis Taura, as it exploded my game froze, went into slide show mode for 5 secs and then resumed normally. Outside that boss fight, zero problems anywhere else. \n\nPlot is linear but that is a blessing for the replayability and variety each campaign can bring. The concept of the Labyrinth and how it was laid out is also what makes this game unique. \n\nI had really been on a long hunt w…",
+                  "truncated": true
                 },
                 {
-                  "recommendationid": "230646138",
-                  "hours_at_review": 22.4,
+                  "recommendationid": "240741932",
+                  "hours_at_review": 25.8,
+                  "minutes_at_review": 1547,
                   "voted_up": true,
-                  "date": "2026-07-17",
-                  "review_text": "I've been playing this game since it was released, first on PS5, now on my gaming PC. Not only is this one of the greatest games I have ever played, it is also the most re-playable game I have ever played. If you like souls like games and you love shooters, look no further. The builds, game play, bosses, insane way it re-rolls campaigns-- there just isn't anything like it! Graphics- check. Amazing re-rollable campaigns- check. Interesting non-campaign play options- check. Great coop play option- check. Superb gun play with options of mele, souls like dodging/rolling- check. Deep RPG builds/loot- check. Interesting story- check. I could keep going on, but you get the point. Play Remnant II!",
-                  "truncated": false,
-                  "minutes_at_review": 1343
+                  "date": "2026-11-21",
+                  "review_text": "Cool game, here's why:\r\nCool thing 1:  You can choose difficulties!\r\nCool thing 2: Random playthrough everytime, the maps and bosses and what not are different each playthrough.\r\nCool thing 3: Co-op focused game. Play this co-op. Once I played it co-op the difficulty scaled with players. With that + the company = fun times!\r\nCool thing 4: The artstyle, my gosh its so good. You can tell they put a lot of effort to make it look good.\r\nCool thing 5: It is one of those \"dad games\", since the game takes around 20hours to beat if you play the campaign. Worth for you who got a little time to play.\r\nCool thing 6: There is an adventure mode AND a Boss Rush mode, see how I told you it is a co-op focuesed game?\r\n\r\nPlay it!",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "239506636",
+                  "hours_at_review": 99.4,
+                  "minutes_at_review": 5963,
+                  "voted_up": true,
+                  "date": "2026-11-06",
+                  "review_text": "On the one hand, Remnant II is much superior to the original. It has more refined gameplay. The dual archetype system is incredible for build crafting. The gunplay and especially melee is more visceral and snappier.\n\nOn another, it just lacks the content of the original sheer number and quality wise. The game defacto has just three biomes. The original had 5. For example Root Earth was a wholly fledged biome in Remnant from the Ashes. Not so much here, it's just a tiny non-randomized area at the end of the game. You can't even roll it in adventure mode.\n\nSo in the end you kind of just trade the content of the original for the more refined gameplay of the sequel, as the latter is just unquestionably more fun minute to minute.\n\nI also think that Gunfire Games perfected the D&D formula the original was aiming for. The randomization and the sheer, crazy amount of secrets makes every run unique. I genuinely don't get bored running through the same maps over and over again, because there's enough variation that the procedural generation offers. It genuinely feels like playing a third-person shooter D&D campaign, even more so than the original did. I just wish there were more content.\n\nIt is also probably the most fun I had co-op'ing with friends. There's some occasional networking issues, and even crashes, but it's a small price to pay for something of this high a quality. Also, be advised that it being an UE5 game, there's stutters, FPS drops and general choppiness on even the best gaming hardware one could get. It's sad that this is the state of affairs in the gaming industry, but unfortunately it's something we have to live with until developers wise up and start optimizing their games proper.\n\nAll in all, highly recommended whether you played/liked the original or not. But especially if you did. Genuinely we need more games like this.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "239889911",
+                  "hours_at_review": 23.8,
+                  "minutes_at_review": 1425,
+                  "voted_up": true,
+                  "date": "2026-11-10",
+                  "review_text": "Remnant 2 finds itself squarely between [Soulslike with gunplay] and [Horde shooter]. The classes (and multiclassing) are pretty satisfying, and the slow ramp up in difficulty as you upgrade weapons/level up is paced just right.\r\nThe easiest difficulty is a pretty fun, casual romp through some varied and interesting environments.\r\nThe \"normal\" difficulty offers a somewhat challenging experience where you're forced to use all of your resources, though not necessarily with significant strategy.\r\nThe \"hard\" mode is really tough. You have to plan your combats and be careful about managing stamina.\r\n\r\nThe boss fights are unique and generally well-designed, with some standout good and standout bad examples in the mix. The QoL is pretty excellent, the progression system can be either barebones and simple (if you don't do much optional content or don't explore everything) or really in-depth and rewarding. The variation in possible builds gives the game immense replayability, and being able to reset your main campaign progress to increase game difficulty is a brilliant move for people who find lower difficulties unsatisfying.\r\n\r\nWith a few exceptions, Remnant 2 runs really well on my rig, which isn't exactly top-of-the-line. The graphics are also robust and a really top-tier PC would do you well if you want all the fancy options turned on.\r\n\r\nOverall a really solid game. I think I can say it's in my top 10 co-op multiplayer games.",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "mid-d9f529",
+              "claim": "The campaign and story are described by reviewers as weak, uninspiring, or nonsensical.",
+              "citation_verdict": "mixed",
+              "citation_split": {
+                "positive": 2,
+                "negative": 3
+              },
+              "citations": [
+                {
+                  "recommendationid": "242373764",
+                  "hours_at_review": 32.2,
+                  "minutes_at_review": 1931,
+                  "voted_up": false,
+                  "date": "2026-11-28",
+                  "review_text": "People will claim this game has content, wrong. you will play 8 hours in 3 worlds respectively with, uninspired bosses with random modifiers. No loot, like guns, or armor, just consumables that do barely anything. you will walk to point A to B to C shooting low tier goons, just to have to fight one big guy who does way too much. Oh, AND THE STORY IS SO BAD IT GENUINLY MADE ME RED IN THE FACE. for real if youre reading this and want a looter shooter with character buildcrafting,  just play destiny. and i hate destiny.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "239319450",
+                  "hours_at_review": 47.1,
+                  "minutes_at_review": 2825,
+                  "voted_up": false,
+                  "date": "2026-11-04",
+                  "review_text": "I came back years later to finish this game after dropping it and just cannot give it a positive review. \r\n\r\nPros - The Archetypes are fun and add varied game play\r\n-Some fun weapons\r\n-There's well crafted and intriguing questlines here and there\r\n-There's not that many souls-like co-op games that work well. This game is way more fun on co-op. If you need to play a co-operative roguelike souls game then pick this game up.\r\n\r\nCons - The story is nonsensical. The locations, enemies, aesthetics are just all over the place and the whole thing feels like a fever dream. N'Erud was cool though.\r\n-The areas (except N'Erud) are just so ugly and repetitive. I feel like in my 46 hrs I was in the same fake london sewers for atleast 80hrs.\r\n-The bosses feel half baked (except N'Erud). I wouldn't say that the first game had way better bosses. But, they felt like they had more polish or maybe a souls-like with guns was more novel? Hard to say. Your millage may vary but the AOE slop and visual effects gore just took me out of it. I play Nightreign which slops it up but that game mostly does it without turning the game into a Temu brand Tool concert. \r\n\r\nThe last boss phase 2 was just so egregious I had to put it down. It legitimately looks like they ran out of budget and just skipped out on texturing the arena. You can just stand in one stop spamming neutral dodge while red diarrhea flies across the screen and \"audio cues\" make horrific industrial accident noises in your ears or you can do anything else with your free will and limited time on this earth.\r\n\r\nSummary:\r\nI was going to do a playthrough and then wait for a sale and pitch it to my gaming group but I just can't in good conscience do that. It's an older game at this point so the price isn't a problem. But baked into the design of the game is the idea that you will play through it multiple times with different world configurations. It just feels like with so many strong games in the field and with more coming out this one i…",
+                  "truncated": true
+                },
+                {
+                  "recommendationid": "239637256",
+                  "hours_at_review": 22.1,
+                  "minutes_at_review": 1323,
+                  "voted_up": false,
+                  "date": "2026-11-07",
+                  "review_text": "At first it was ok, bought it on sale to coop with friend but the performance is quite bad for me. The dlc is terrible to navigate which cause me and my friends headache to even try to explore. Bosses is ok but no sense of completion after you defeat them. The story sucks for me, didn't really get the ending. It an ok coop games if you get it on sale but not worth the full price for me",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "238964480",
+                  "hours_at_review": 34.6,
+                  "minutes_at_review": 2079,
+                  "voted_up": true,
+                  "date": "2026-10-31",
+                  "review_text": "The story is weak, but the game otherwise is good fun. The world is cool, but exploring isn't that exciting. It really excels more in its dungeons. It does impress me how well dungeons are laid out when they use randomization in their design. It still feels very intentional, and I think it's arguable the devs of Remnant and sequel are among the best at randomized world building.\n\nMost of the bosses were great, very few of them felt spammy or inflated difficulty. The final boss was very well done and incredibly cinematic. That fight felt monumental, and one of my favorite bosses in the souls-like genre.",
+                  "truncated": false
                 }
               ]
             }
@@ -641,43 +729,53 @@
           "theme": "performance",
           "claims": [
             {
-              "claim_id": "mid-a4dd05",
-              "claim": "Reviewers describe performance issues, including random stutters and frame rate drops in certain areas and DLC maps.",
+              "claim_id": "mid-e527f6",
+              "claim": "Reviewers note that the game runs poorly and suffers from performance issues such as stutters, frame drops, and unoptimized hardware scaling.",
               "citation_verdict": "positive",
               "citation_split": {
                 "positive": 2,
-                "negative": 0
+                "negative": 1
               },
               "citations": [
                 {
-                  "recommendationid": "232882373",
-                  "hours_at_review": 32.5,
+                  "recommendationid": "240658167",
+                  "hours_at_review": 92.0,
+                  "minutes_at_review": 5523,
                   "voted_up": true,
-                  "date": "2026-08-15",
-                  "review_text": "I really liked Remnant 2 overall. I played through the game on Veteran difficulty and honestly, the gameplay is probably the strongest part of it. The gunplay feels even smoother than Remnant 1, the weapons have more impact, and the movement and combat just feel really good. Shooting, dodging, switching weapons and messing around with different builds is genuinely fun.\n\nBut man, the optimization is rough. Some areas run perfectly fine and then you enter certain DLC maps and the performance just falls apart. The random stutters and FPS drops really take away from the experience, especially during fights where every frame matters.\n\nAnother thing I really wish they did better is the bosses. I'm not even comparing them to other Soulslikes, but after beating a lot of the bosses, I rarely got that \"holy sh*t, I actually did it\" feeling. Some fights are cool mechanically, but none of them felt truly iconic or memorable to me. I wish the bosses had more personality and those moments that stick with you long after the fight is over.\n\nThe story is also nothing special, and the procedural nature of the game can sometimes make exploration feel a little repetitive. The progression and traits aren't always that exciting either.\n\nStill, I'd recommend Remnant 2. The core gameplay is just too much fun to ignore. It has some rough edges, but when everything clicks, it's a really damn good shooter.",
-                  "truncated": false,
-                  "minutes_at_review": 1947
+                  "date": "2026-11-20",
+                  "review_text": "Cool Game, weird to get into If I'll be honest. Very Luck depended and can get frustrating, if trying to achieve a certain build. Very bad optimized, like holy you gotta have some juicy specs for it to run smoothly. Yet with all those downsides, I enjoyed the game alot and would recommend it to others, if you are willing to accept those downsides.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "232045626",
-                  "hours_at_review": 64.8,
+                  "recommendationid": "240256771",
+                  "hours_at_review": 28.2,
+                  "minutes_at_review": 1695,
+                  "voted_up": false,
+                  "date": "2026-11-15",
+                  "review_text": "This game has fairly decent shooting and gear balance. It's fine. But it falls short in two major areas. One, it chugs greatly in many areas, feeling massively unoptimized. \nSecondly, there are multiple bossfights that do NOT mesh well with ANY of the other mechanics in the damn game. The major one is the Labyrinth Guardian, a puzzle boss that requires footwork in a game with practically zero movement options and snap shooting in a game with Resident Evil style gunplay. The bosses are a major failing of this game. [b]This is a mandatory boss.[/b] if you have major tolerance for bullshit and poor mechanics, give it a try, but I don't think I'm going to continue my journey unless I have friends to share the misery.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "239506636",
+                  "hours_at_review": 99.4,
+                  "minutes_at_review": 5963,
                   "voted_up": true,
-                  "date": "2026-08-04",
-                  "review_text": "How have I NOT left a review for this game yet...? This game is absolute peak. Everything (except story...) is top notch. It's super fun solo or with friends, definitely give this game a try. Play the first game if you haven't already, they're both fantastic. Even with the cons, game is definitely worth a shot, get the DLC if you're going in.\n\nI will say performance is lacking on the PC version of this game, sometimes. Quite a bit of stuttering and crashes. Control wise, gunplay is better on M&K, but everything else feels better on controller. Overall, console is a better experience, IMO.\n\nNonetheless, I've played a lot on here and PS5 and it's one of my favorite games of all time. Super replayable, very fun alone or with others, it's just a great time. Get the deluxe and say bye to days of your life!\n\n9.5/10 game.",
-                  "truncated": false,
-                  "minutes_at_review": 3886
+                  "date": "2026-11-06",
+                  "review_text": "On the one hand, Remnant II is much superior to the original. It has more refined gameplay. The dual archetype system is incredible for build crafting. The gunplay and especially melee is more visceral and snappier.\n\nOn another, it just lacks the content of the original sheer number and quality wise. The game defacto has just three biomes. The original had 5. For example Root Earth was a wholly fledged biome in Remnant from the Ashes. Not so much here, it's just a tiny non-randomized area at the end of the game. You can't even roll it in adventure mode.\n\nSo in the end you kind of just trade the content of the original for the more refined gameplay of the sequel, as the latter is just unquestionably more fun minute to minute.\n\nI also think that Gunfire Games perfected the D&D formula the original was aiming for. The randomization and the sheer, crazy amount of secrets makes every run unique. I genuinely don't get bored running through the same maps over and over again, because there's enough variation that the procedural generation offers. It genuinely feels like playing a third-person shooter D&D campaign, even more so than the original did. I just wish there were more content.\n\nIt is also probably the most fun I had co-op'ing with friends. There's some occasional networking issues, and even crashes, but it's a small price to pay for something of this high a quality. Also, be advised that it being an UE5 game, there's stutters, FPS drops and general choppiness on even the best gaming hardware one could get. It's sad that this is the state of affairs in the gaming industry, but unfortunately it's something we have to live with until developers wise up and start optimizing their games proper.\n\nAll in all, highly recommended whether you played/liked the original or not. But especially if you did. Genuinely we need more games like this.",
+                  "truncated": false
                 }
               ]
             }
           ]
         }
       ],
+      "single_points": [],
       "sourcing": {
         "level": "baseline",
         "triggers": [],
-        "cited_reviews": 11,
-        "cited_recommend": 8,
-        "divergence_p": 0.142,
+        "cited_reviews": 17,
+        "cited_recommend": 10,
+        "divergence_p": 0.0103,
         "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
       }
     },
@@ -685,80 +783,248 @@
       "bucket": "veteran",
       "label": "100h+",
       "hours_range": "over 100 hours",
-      "pool_n": 202,
-      "pct_positive": 92.1,
+      "pool_n": 206,
+      "pct_positive": 91.3,
       "muted": false,
       "n_note": null,
-      "summary": "Long-term players rely on external guides to uncover hidden items and complex puzzles.",
+      "summary": "Long-term players embrace the grind for secret items and obscure puzzles despite recurring performance flaws.",
       "themes": [
         {
-          "theme": "difficulty",
+          "theme": "performance",
           "claims": [
             {
-              "claim_id": "vet-7e1518",
-              "claim": "Reviewers note that many secrets, puzzles, and hidden items lack in-game hints, requiring external guides or wikis to find specific classes and equipment.",
+              "claim_id": "vet-04a85e",
+              "claim": "Reviewers describe experiencing severe technical and performance problems, including low frame rates and stuttering on various hardware configurations.",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 1,
+                "negative": 2
+              },
+              "citations": [
+                {
+                  "recommendationid": "239777256",
+                  "hours_at_review": 140.2,
+                  "minutes_at_review": 8410,
+                  "voted_up": false,
+                  "date": "2026-11-09",
+                  "review_text": "10/10 game if it wasn't for the technical issues, runs like trash and looks awful due to baked in AA and basically requiring you to use upscaling in some form. The game has negative mouse acceleration (also baked in) and your sensitivity is tied to your fps, this means that your mouse polling rate AND fps mess with your sensitivity with no way to disable or mitigate the effects in game. From what i can tell the only fixes are mods that disable any online function and i can assume achievements as well. Genuinely one of the best games I've ever played if not the best and its made in the worst game engine that will ever exist in all of video game history.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "239475931",
+                  "hours_at_review": 107.1,
+                  "minutes_at_review": 6426,
+                  "voted_up": false,
+                  "date": "2026-11-06",
+                  "review_text": "What happened ? The game use to run great, now it's a slide show..  Not much of a review but it's all I have..",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "238738903",
+                  "hours_at_review": 183.7,
+                  "minutes_at_review": 11019,
+                  "voted_up": true,
+                  "date": "2026-10-28",
+                  "review_text": "OVERALL 8/10\nThis game has a lot of things I love. Tons of secrets, hard  but fair boss fights, and an amazing world with tons of time spent on developing a real story. \n\nTHE BAD\nThe only things I really didn't like about it was how poorly it ran on my equipment. Majority of my gameplay was on my laptop with an Intel 275 HX and a Laptop 5080 GPU, and the rest was on my desktop with a 7900xtx and 5700x3D. Both of my rigs had FPS problems and that was with settings on Low/Potato. As nice as some of the visuals were, those frame drops got me killed a few times that made me pretty salty. If the game simply didn't struggle for frames would've given it a 10/10. \n\nTHE GOOD\nWith that said, the gameplay itself is fluid/smooth, some of the boss fights had me on the edge of my seat with multiple low HP clutches on my end, and I strongly recommend this game to anybody with a good-great PC that enjoys souls-like games with guns and lots of secrets you can unlock. Easily over 100 hours of content, and when this game is on sale it SO worth the price. I could have 100%'d the achievements faster if I was only playing for that, but I got sucked into grinding for all of the secrets items, weapons and more. I now have every single item in the game -3 prisms you get from boss rush, most co-op items, and the hardcore specific items on my character.",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "theme": "content",
+          "claims": [
+            {
+              "claim_id": "vet-c53978",
+              "claim": "The procedural generation and randomized campaign require players to repeatedly re-roll maps and worlds to find specific items, bosses, or events.",
               "citation_verdict": "positive",
               "citation_split": {
-                "positive": 4,
+                "positive": 3,
                 "negative": 0
               },
               "citations": [
                 {
-                  "recommendationid": "232890852",
-                  "hours_at_review": 291.9,
+                  "recommendationid": "239508763",
+                  "hours_at_review": 328.5,
+                  "minutes_at_review": 19708,
                   "voted_up": true,
-                  "date": "2026-08-15",
-                  "review_text": "I loved the first one and this is just an overall improvement on it. The only negative thing is the secrets the devs hide, most of them don't have any hints in-game and you need to look up many stuff online if you want to get specific classes or weapons.\r\n\r\nI'd 100% recommend it. The DLCs are fun too. The story is interesting as well.",
-                  "truncated": false,
-                  "minutes_at_review": 17511
+                  "date": "2026-11-06",
+                  "review_text": "An improvement on the first game. They stripped the armor bonuses from the first game and made them into 14 different archetypes. There are a lot more items to collect and you have A LOT more customization over builds, but that comes with the price of having to replay the same areas. If you wanted to collect everything you would likely have to play each biome at least three times (and I would recommend getting the Remnant Save Guardian to scan what events are in your current save). There are a lot of secrets to find, though some you would never find without data mining or looking them up. \n\nThere was some controversy on the addition of the Prism system with the last DLC, since it took so much XP to finish and since everyone who just bought the last DLC finished pretty much everything else in the game it made it feel like the devs were just trying to force extra play time. The devs ended up listening and adding a reroll option and lowing the amount of XP needed. If you are starting from zero, it's not as much of a big deal as you will get XP from playing the game and not farming Boss Rush.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "232786088",
-                  "hours_at_review": 107.8,
+                  "recommendationid": "237435239",
+                  "hours_at_review": 4316.8,
+                  "minutes_at_review": 259009,
                   "voted_up": true,
-                  "date": "2026-08-14",
-                  "review_text": "Super underrated. So so so so much to do and find. Endless replay ability. 10/10. Hope for a 3rd\n\nAlso you are gonna need Google to figure out what to do since there is 100s of hours of things to find. Google is a great help",
-                  "truncated": false,
-                  "minutes_at_review": 6465
+                  "date": "2026-10-11",
+                  "review_text": "Remnant II is basically Dark Souls with guns, which sounds amazing until a giant tree-monster chucks a boulder at your head from across the map. The gunplay is incredibly tight, and perfectly dodge-rolling through an alien boss's laser beam just to blast them in the face with a double-barrel shotgun feels incredible. The class system is totally cracked, letting you mix and match weird combos—like pairing a dude who summons an angry dog with a cyborg that shoots space lasers.\n\nBut here is the massive catch if you're the type who likes to grind out every single achievement: the RNG is absolutely ruthless. The entire game is procedurally generated, meaning your maps, bosses, and loot drops are completely randomized every run. If you need one specific ring to finish your build or a certain boss for a trophy, you can't just go target-farm it. You literally have to reroll the world and just pray the game actually spawns it this time.\n\nIt’s an absolute blast when the combat is flowing and you're just melting bosses, but fighting the RNG gods for that one specific drop will make you want to rip your hair out.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "227394049",
-                  "hours_at_review": 637.3,
+                  "recommendationid": "238666873",
+                  "hours_at_review": 209.2,
+                  "minutes_at_review": 12549,
                   "voted_up": true,
-                  "date": "2026-06-07",
-                  "review_text": "Fun game can recommend, needs a wiki open on your second monitor tho if you wanna collect a bunch of stuff scattered throughout regular runs even.",
-                  "truncated": false,
-                  "minutes_at_review": 38240
+                  "date": "2026-10-27",
+                  "review_text": "When I played the first Remnant, my conclusion was that it was a game with very good fundamental third person shooter combat that was dragged down by most everything else about the game, especially the focus on repeated runs through randomized map design. Still, thanks to enjoying the combat that much, I eventually gave Remnant II a chance, and while the shooting was even better and the weakspots were improved... It's still a game with very good fundamental combat dragged down by a game loop based on repeated runs of randomly generated maps.\n\nSure, the layouts themselves are a bit better this time— the standard stupid, purposeless, meandering layouts that plague all random generation were a little less pointlessly meandering, with less time wasting random dead ends, and there are more totally hand-made, NOT randomized sections to be found this time, which were always the best or at least least bad sections. But then the need to re-roll the maps time after time after time, just to hopefully get layouts with random stuff that was exclusive of other random stuff for no good reason but to pad out play time by making you repeat the relatively small amount of actual content over and over to get the one different thing that world might, MIGHT have, was about as much of a step backward as the positives were a step forward. Though what else should I expect— the only reason game devs ever fall back on randomly generated maps instead of fully handmade game worlds is to get the maximum potential mileage out of the least actual map content creation possible, not because it makes for better games or is something most players actually want. So no surprise this randomized game used every trick possible to stretch the actual worthwhile content like unique NPC interactions or your literally 157th ring across as many repeated runs through the same small handfuls of unique chunks of content as possible. Using pointlessly different iterations of the same pieces as before as a replacemen…",
+                  "truncated": true
+                }
+              ]
+            },
+            {
+              "claim_id": "vet-951e56",
+              "claim": "Reviewers note that the main overarching story is weak or uninteresting compared to the individual worlds and lore found throughout the game.",
+              "citation_verdict": "positive",
+              "citation_split": {
+                "positive": 2,
+                "negative": 0
+              },
+              "citations": [
+                {
+                  "recommendationid": "240779998",
+                  "hours_at_review": 528.0,
+                  "minutes_at_review": 31678,
+                  "voted_up": true,
+                  "date": "2026-11-22",
+                  "review_text": "Greate game. for me, Replayability is fuled -alongside many other factors- by [b]stories & lore of [i]storylines[/i] [/b] ([spoiler]Losomn, N'Erud, and Yaesha[/spoiler]), despite shortcomings of the main narrative ([spoiler]The Labyrinth[/spoiler]),",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "226949487",
-                  "hours_at_review": 213.5,
+                  "recommendationid": "240733059",
+                  "hours_at_review": 114.7,
+                  "minutes_at_review": 6883,
                   "voted_up": true,
-                  "date": "2026-06-01",
-                  "review_text": "A good co-op shooter with lots of freedom to craft your own playstyle. The fun in this game is the gameplay loop, exploration and the puzzles although some can be quite cryptic to figure out.\n\nFew downside are that I won't be able to find everything on my own and I have to do a lot of wiki reading, and there's a lot of bugs present in this game like crashing because of memory leak, skills not triggering properly, etc.\n",
-                  "truncated": false,
-                  "minutes_at_review": 12809
+                  "date": "2026-11-21",
+                  "review_text": "Gameplay is incredibly fun and all the hidden secrets really make the game fun! Only gripe I have is the main story kinda sucks, individual worlds get ways better stories than the main game is a let down in that aspect",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "theme": "difficulty",
+          "claims": [
+            {
+              "claim_id": "vet-02bcca",
+              "claim": "The game features obscure secrets, puzzles, and hidden class unlocks that require consulting outside guides or wikis to complete.",
+              "citation_verdict": "positive",
+              "citation_split": {
+                "positive": 3,
+                "negative": 0
+              },
+              "citations": [
+                {
+                  "recommendationid": "243541265",
+                  "hours_at_review": 195.6,
+                  "minutes_at_review": 11734,
+                  "voted_up": true,
+                  "date": "2026-12-11",
+                  "review_text": "Overall a very fun game, both solo and co-op. Gunplay is satisfying, and trying to come up with the most broken item interactions you can is a lot of fun. There's tons of combinations you would think don't interact, and then they do in the most stupid way imaginable. \r\nThe randomized campaign is a really fun idea that encourages you to keep playing the game, either on new or existing characters. Trying to get every item on one character is a fun challenge.\r\n\r\nOn the top of items- while the gameplay itself is great, a LOT of things in this game are \"game design is my passion\" coded. Most notably certain weapons or classes are locked behind things ranging from \"walk in front of a certain grate that may or may not spawn and is different every time you load the map\" to \"have a specific piece of equipment equipped in every single slot and jump off the map in this exact spot\". Do not feel bad about playing this game with the wiki open at all times, I would consider it incredibly justified after, or honestly even during a first playthrough. I personally didn't mind it, and it added a strange sort of charm for me, but it might be a turn-off for you.\r\n\r\nAlso on the topic of 100%ing, a VERY SMALL portion of items do require co-op to get.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "243563130",
+                  "hours_at_review": 422.9,
+                  "minutes_at_review": 25375,
+                  "voted_up": true,
+                  "date": "2026-12-11",
+                  "review_text": "For a long time, I kept walking past the first part and every time I thought: “Well, of course, it’s like Dark Souls, but with an archer or mage, and they’ve even added co‑op.” How cruelly wrong I was...\n\nThe most important thing you should know is that it doesn’t matter what difficulty you’re playing on, and it doesn’t matter whether you’re in co‑op or not. And it’s almost not even important what build you’ll use.\nYou’ll suffer often, and you’ll die even more often.\n\nRemnant offers a standard formula that hasn’t stopped working — you can dodge, drink estus, resurrect at a campfire, and change your armor/weapons/rings. You can even use melee weapons and in the second part, this is especially effective. All of this is perceived a bit differently, but it still works great, and most importantly, it’s entertaining.\n\nIn this game, it’s very interesting to explore and replay maps in search of rare random events. Many of the puzzles are implemented so well that only very smart people will be able to complete them without guides (for example, after listening to a melody, you have to play it on improvised instruments).\n\nThe plot isn’t anything special, but it’s still very interesting to observe the game world and its characters, and your actions steer the story in one direction or another (killing bosses in different ways will also be rewarded somehow differently).\n\nIn conclusion, I highly recommend it to anyone who enjoys overcoming challenges, building good or broken builds, exploring a lot, and simply farming for the next upgrade.\nThe first part is good, especially because it has an endless mode. \nBut from a gameplay perspective, the second part is a true masterpiece.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "238817224",
+                  "hours_at_review": 117.6,
+                  "minutes_at_review": 7056,
+                  "voted_up": true,
+                  "date": "2026-10-29",
+                  "review_text": "I love the Remnant series. Played both games with my wife and we always had fun rising to the challenges that got  thrown at us. I definitely recommend playing this with someone else, even if just with randoms as it's nice to have some support in those tougher fights.\n\nYou start a Campaign, you run, shoot, dodge and engage in melee if you like it or are out of ammo. Your goal is to reach the end of the zone, face the final boss of the zone and move on to the next one until you complete the campaign. The re-roll the campaign and start again, because each zone has 2 variations (without the DLC's. Each DLC adds 1 more variation to it's respective zone).\n\nThe game offers 4 difficulty levels and you should start at the first. There is a lot of equipment to find and more than a few classes to unlock for both melee or ranged orientated combat. It will take some time before you power-up enough to feel confident and re-roll the campaign on a higher difficulty. \n\nThe devs went old-school with the difficulty of some secrets, even went one step beyond Hidetaka Miyazaki's infamous ways, as some puzzles are just not solvable without the help of the internet to unlock a secret class/weapon. \nConsequently, a collectionist/completionist run will require to you to play with the wiki open.",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "vet-1d5f4b",
+              "claim": "Reviewers note that unlocking certain items and secret classes requires navigating obscure RNG triggers or complex steps, leading to recommendations to keep a wiki open.",
+              "citation_verdict": "positive",
+              "citation_split": {
+                "positive": 3,
+                "negative": 0
+              },
+              "citations": [
+                {
+                  "recommendationid": "243541265",
+                  "hours_at_review": 195.6,
+                  "minutes_at_review": 11734,
+                  "voted_up": true,
+                  "date": "2026-12-11",
+                  "review_text": "Overall a very fun game, both solo and co-op. Gunplay is satisfying, and trying to come up with the most broken item interactions you can is a lot of fun. There's tons of combinations you would think don't interact, and then they do in the most stupid way imaginable. \r\nThe randomized campaign is a really fun idea that encourages you to keep playing the game, either on new or existing characters. Trying to get every item on one character is a fun challenge.\r\n\r\nOn the top of items- while the gameplay itself is great, a LOT of things in this game are \"game design is my passion\" coded. Most notably certain weapons or classes are locked behind things ranging from \"walk in front of a certain grate that may or may not spawn and is different every time you load the map\" to \"have a specific piece of equipment equipped in every single slot and jump off the map in this exact spot\". Do not feel bad about playing this game with the wiki open at all times, I would consider it incredibly justified after, or honestly even during a first playthrough. I personally didn't mind it, and it added a strange sort of charm for me, but it might be a turn-off for you.\r\n\r\nAlso on the topic of 100%ing, a VERY SMALL portion of items do require co-op to get.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "238817224",
+                  "hours_at_review": 117.6,
+                  "minutes_at_review": 7056,
+                  "voted_up": true,
+                  "date": "2026-10-29",
+                  "review_text": "I love the Remnant series. Played both games with my wife and we always had fun rising to the challenges that got  thrown at us. I definitely recommend playing this with someone else, even if just with randoms as it's nice to have some support in those tougher fights.\n\nYou start a Campaign, you run, shoot, dodge and engage in melee if you like it or are out of ammo. Your goal is to reach the end of the zone, face the final boss of the zone and move on to the next one until you complete the campaign. The re-roll the campaign and start again, because each zone has 2 variations (without the DLC's. Each DLC adds 1 more variation to it's respective zone).\n\nThe game offers 4 difficulty levels and you should start at the first. There is a lot of equipment to find and more than a few classes to unlock for both melee or ranged orientated combat. It will take some time before you power-up enough to feel confident and re-roll the campaign on a higher difficulty. \n\nThe devs went old-school with the difficulty of some secrets, even went one step beyond Hidetaka Miyazaki's infamous ways, as some puzzles are just not solvable without the help of the internet to unlock a secret class/weapon. \nConsequently, a collectionist/completionist run will require to you to play with the wiki open.",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "theme": "monetization",
+          "claims": [
+            {
+              "claim_id": "vet-5c08c5",
+              "claim": "The addition of the Prism system requires a substantial amount of experience point grinding to max out stats.",
+              "citation_verdict": "positive",
+              "citation_split": {
+                "positive": 2,
+                "negative": 0
+              },
+              "citations": [
+                {
+                  "recommendationid": "239978048",
+                  "hours_at_review": 167.4,
+                  "minutes_at_review": 10042,
+                  "voted_up": true,
+                  "date": "2026-11-12",
+                  "review_text": "Exelente juego para mi gusto.\r\nEl gameplay en si me gusto mucho, el personaje se siente super responsivo, puedes buildear el personaje de diversas maneras.\r\nCada mundo del juego tiene cierto azar en que dungeons, eventos, historia y jefes que enfrentaras, lo cual le da una buena cantidad de rejugabilidad.\r\nProbablemente lo unico que no me gusto fue el sistema de los prismas, que son random y requieren una cantidad de farmeo bastante grande para subirlos, aunque no es que necesites algo en especifico para terminar el juego incluso en la maxima dificultad, pero si quieres los mejores stats, necesitaras farmear bastante.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "239508763",
+                  "hours_at_review": 328.5,
+                  "minutes_at_review": 19708,
+                  "voted_up": true,
+                  "date": "2026-11-06",
+                  "review_text": "An improvement on the first game. They stripped the armor bonuses from the first game and made them into 14 different archetypes. There are a lot more items to collect and you have A LOT more customization over builds, but that comes with the price of having to replay the same areas. If you wanted to collect everything you would likely have to play each biome at least three times (and I would recommend getting the Remnant Save Guardian to scan what events are in your current save). There are a lot of secrets to find, though some you would never find without data mining or looking them up. \n\nThere was some controversy on the addition of the Prism system with the last DLC, since it took so much XP to finish and since everyone who just bought the last DLC finished pretty much everything else in the game it made it feel like the devs were just trying to force extra play time. The devs ended up listening and adding a reroll option and lowing the amount of XP needed. If you are starting from zero, it's not as much of a big deal as you will get XP from playing the game and not farming Boss Rush.",
+                  "truncated": false
                 }
               ]
             }
           ]
         }
       ],
+      "single_points": [],
       "sourcing": {
-        "level": "escalated",
-        "triggers": [
-          "thin"
-        ],
-        "cited_reviews": 4,
-        "cited_recommend": 4,
-        "divergence_p": 1.0,
+        "level": "baseline",
+        "triggers": [],
+        "cited_reviews": 12,
+        "cited_recommend": 10,
+        "divergence_p": 0.281,
         "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
       }
     }
   ],
   "footer": {
-    "pool_n": 1205,
-    "steam_total_reviews": 37963,
+    "pool_n": 1200,
+    "steam_total_reviews": 38923,
     "cohort_count": 4,
     "basis": "pre-quota pool swept at ingestion (a sample of Steam, not a census)"
   }

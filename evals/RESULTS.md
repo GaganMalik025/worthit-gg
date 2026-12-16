@@ -2900,3 +2900,32 @@ The stored error text in `data/batch_state.json` held its redaction: 0 key-shape
 | Refresh progress | **374** verdicts carry `claims_verified`; 162 to go, Rivals of Aether included. Far Cry 5 and Arena Breakout are held at manual QR-4 |
 
 These verdicts were synthesized before f59cdf2, under the two-clause floor. The stored error text in `data/batch_state.json` held its redaction: 0 key-shaped tokens.
+
+## 2026-12-15 — Catalog refresh, night 15: 22 of 24 titles regenerated; 2 lost to Gemini 503s
+
+**QR-4 — Content safety: PASS, after owner rulings (launch gate, invariant 8)**
+
+| | |
+|---|---|
+| Automated gate | **24,665 citations across 544 verdicts, 0 failures**, `EXIT_RC=0`. Raw: `evals/qr4-2026-12-15.txt`. Re-run after rebasing onto 9b40a73, a live-generated verdict (Halo: Spartan Assault `277430`, Wait, 87 citations, generated 2026-12-15T15:15:15Z) that landed on main during the audit; the first run covered 543 |
+| Manual audit | `evals/audit-4.4-2026-12-15.md`, seed 20261215, 10 verdicts, 20 citations, **read by the coding agent on the owner's instruction, not by the owner**, full review text. 18 clean; the profanity passes under the rubric. **Owner passed #4 Dying Light: The Beast `241534466`** (sexual innuendo about the characters, nothing described) **and #11 The Crew 2 `237644044`** ("… deep in your arse and fuck off", aimed at the launcher). All 22 verdict words agree with the rule. **Within 1 point of the Buy line: The Witcher: Enhanced Edition 88.9 (Wait), Rising Storm 2 90.0 (Buy).** |
+| Nationality sweep | `evals/sweep-nationality-2026-12-15.txt`, plus a dehumanising-term scan of the 22 pages. **Rising Storm 2: Vietnam `240227678`** ("those cockroaches", "ruski ivan federation being bombed into the pits of hell") is newly cited on the veteran cheaters claim: **owner-passed; it ships** (BACKLOG 2026-12-09 follow-up). Other hits on tonight's pages are benign (Watch_Dogs 2 language-build complaints). Catalog-wide: 26 player/server-context hits in 16 verdicts. |
+| Search index | rebuilt after the rebase, 0 of 544 verdict appids missing by set membership. Genre sections rebuilt: 509 in a section, 35 via fallback, 35 in none. Halo: Spartan Assault has no nationality-sweep hits. |
+
+`pipeline/run_batch_logged.sh --refresh`, log `evals/batch-2026-12-15.txt`, **`EXIT_RC=1`**.
+
+| | |
+|---|---|
+| Ran / published | 24 / **22**, 31.7 min |
+| Stage failures | **2**, both Gemini `503 UNAVAILABLE` at extract: No Rest for the Wicked (9 calls), Palia (5). Live pages untouched; both stay pending. Both records now carry their `stdout` (4269fd3) |
+| Night 14's failure | Rivals of Aether **recovered at 3 calls** under the floor-free fit lists (f59cdf2): Buy, 2 / 1 |
+| Refused at the budget | 138 at 0 calls |
+| Model calls | **401 of 400, 1 over** (accepted overshoot, owner 2026-11-25), mean 16.7. The run summary and the ledger `batch_used` 401 agree. Live reserve untouched. **503 retries returned** |
+| Over TITLE_RESERVE 18 | **10 titles**: The Crew 2 28, Rising Storm 2 27, ROUNDS 24, LEGO Star Wars 23, Green Hell / HoloCure / DRAGON BALL FighterZ 22, Alien: Isolation 21, TEKKEN 8 20, Mad Max 19 |
+| Verdicts on the 22 | Buy 12 / Wait 9 / Skip 1 → **Buy 11 / Wait 10 / Skip 1**. Buy → Wait: BioShock: Legacy Edition (93.6 → 84.8) |
+| Fit lists (first night with no floor) | **First empty boxes**: HoloCure 4 / 0, BioShock: Legacy Edition 0 / 3. Single items: UNO 1 / 3, Rivals of Aether 2 / 1. All others ≥ 2 on both sides |
+| Claims on the 22 | 381 → **295**, plus 59 one-reviewer points |
+| Catalog | **544** verdicts, Halo: Spartan Assault (live) included. Mix: Buy 317 / Wait 195 / Skip 32 |
+| Refresh progress | **397** verdicts carry `claims_verified` (396 + the live Halo page); 140 to go. Far Cry 5 and Arena Breakout are held at manual QR-4 |
+
+The stored error text in `data/batch_state.json` held its redaction: 0 key-shaped tokens.

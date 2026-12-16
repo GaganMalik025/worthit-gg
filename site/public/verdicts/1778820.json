@@ -1,7 +1,8 @@
 {
   "appid": "1778820",
   "game_name": "TEKKEN 8",
-  "generated_at": "2026-08-18T11:52:37Z",
+  "generated_at": "2026-12-15T10:55:07Z",
+  "claims_verified": true,
   "art": {
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1778820/8518523e6bea615ba8127c6fc215fd1eac966501/header.jpg?t=1782460158",
     "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1778820/capsule_231x87.jpg?t=1782460158",
@@ -12,68 +13,90 @@
     "synthesis": "gemini-3.5-flash-lite"
   },
   "cost": {
-    "model_calls": 9,
+    "model_calls": 20,
     "basis": "gemini requests charged to this appid on this quota day, on the machine that generated it. equals this run's cost on a fresh CI runner; a same-day regeneration on a dev machine accumulates. pipeline diagnostic - never rendered."
   },
   "verdict": {
     "word": "Wait",
-    "tagline": "High-flying combat meets steep pricing and technical stumbles.",
+    "tagline": "Stunning combat and deep movesets hit a wall of microtransactions and technical friction.",
     "for_you_if": [
-      "you want deep combo practice tools",
-      "you master aggressive rushdown tactics",
-      "you love high-end fighting action"
+      "you master steep learning curves",
+      "you enjoy deep character customisation"
     ],
     "not_for_you_if": [
-      "you need stable frame rates on release hardware",
-      "you want to practice against locked fighters",
-      "you expect reliable online match connections",
-      "you avoid heavy downloadable content pricing"
+      "you are frustrated by microtransactions",
+      "you experience persistent matchmaking disconnections",
+      "you want stable performance without crashes"
     ]
   },
   "split_bar": [
     {
       "bucket": "refund_window",
       "label": "<2h refund window",
-      "pool_n": 25,
-      "pct_positive": 48.0,
+      "pool_n": 17,
+      "pct_positive": 41.2,
       "muted": true
     },
     {
       "bucket": "early",
       "label": "2-20h",
-      "pool_n": 419,
-      "pct_positive": 83.1,
+      "pool_n": 298,
+      "pct_positive": 84.6,
       "muted": false
     },
     {
       "bucket": "mid",
       "label": "20-100h",
-      "pool_n": 395,
-      "pct_positive": 73.2,
+      "pool_n": 390,
+      "pct_positive": 64.4,
       "muted": false
     },
     {
       "bucket": "veteran",
       "label": "100h+",
-      "pool_n": 392,
-      "pct_positive": 62.5,
+      "pool_n": 495,
+      "pct_positive": 53.9,
       "muted": false
     }
   ],
   "distortion_flags": [
     {
-      "flag_id": "recency_shift",
-      "type": "recency",
-      "direction": "improved",
-      "shape": null,
-      "sentence": "Recent reviews trend higher than historical averages over the lifetime of the game.",
+      "flag_id": "cohort_divergence",
+      "type": "segmentation",
+      "direction": null,
+      "shape": "monotonic_decrease",
+      "sentence": "Review positivity declines steadily as playtime increases from the early hours to the veteran stage.",
       "evidence": {
-        "recent_pool_pct_positive": 72.6,
-        "recent_pool_n": 1231,
-        "recent_window_days": 365,
-        "steam_lifetime_pct_positive": 56.6,
-        "steam_total_reviews": 43364,
-        "delta_pts": 16.0
+        "sequence": [
+          {
+            "cohort": "early",
+            "label": "2-20 hours",
+            "pct_positive": 84.6,
+            "pool_n": 298
+          },
+          {
+            "cohort": "mid",
+            "label": "20-100 hours",
+            "pct_positive": 64.4,
+            "pool_n": 390
+          },
+          {
+            "cohort": "veteran",
+            "label": "over 100 hours",
+            "pct_positive": 53.9,
+            "pool_n": 495
+          }
+        ],
+        "shape": "monotonic_decrease",
+        "low_cohort": "veteran",
+        "low_cohort_label": "over 100 hours",
+        "low_pct_positive": 53.9,
+        "low_pool_n": 495,
+        "high_cohort": "early",
+        "high_cohort_label": "2-20 hours",
+        "high_pct_positive": 84.6,
+        "high_pool_n": 298,
+        "gap_pts": 30.7
       }
     }
   ],
@@ -82,91 +105,110 @@
       "bucket": "refund_window",
       "label": "<2h refund window",
       "hours_range": "under 2 hours",
-      "pool_n": 25,
-      "pct_positive": 48.0,
+      "pool_n": 17,
+      "pct_positive": 41.2,
       "muted": true,
-      "n_note": "n=19 - too few reviews to call",
+      "n_note": "n=11 - too few reviews to call",
       "summary": null,
       "themes": [],
+      "single_points": [],
       "sourcing": null
     },
     {
       "bucket": "early",
       "label": "2-20h",
       "hours_range": "2-20 hours",
-      "pool_n": 419,
-      "pct_positive": 83.1,
+      "pool_n": 298,
+      "pct_positive": 84.6,
       "muted": false,
       "n_note": null,
-      "summary": "Reviewers find learning difficult and report technical flaws alongside steep pricing for fighters.",
+      "summary": "Early players enjoy fast loads and visual quality, noting complex move lists and added in-game purchases.",
       "themes": [
         {
-          "theme": "performance",
+          "theme": "monetization",
           "claims": [
             {
-              "claim_id": "ear-20644e",
-              "claim": "Reviewers report encountering technical problems including Nvidia driver issues and memory leaks.",
-              "citation_verdict": "negative",
+              "claim_id": "ear-98eb54",
+              "claim": "Reviewers note the presence of in-game purchases, battle passes, and paid DLC characters and stages.",
+              "citation_verdict": "mixed",
               "citation_split": {
-                "positive": 0,
+                "positive": 3,
                 "negative": 2
               },
               "citations": [
                 {
-                  "recommendationid": "232911529",
-                  "hours_at_review": 16.3,
+                  "recommendationid": "243691067",
+                  "hours_at_review": 4.0,
+                  "minutes_at_review": 241,
                   "voted_up": false,
-                  "date": "2026-08-15",
-                  "review_text": "Trash game, has Nvidia drivers issues",
-                  "truncated": false,
-                  "minutes_at_review": 978
+                  "date": "2026-12-13",
+                  "review_text": "Childish, eye tiring, so chaotic menu and combat visuals, so many in-game purchase, miss old tekken versions, will go back there, won't buy tekken 9 thing.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "232211035",
-                  "hours_at_review": 7.9,
+                  "recommendationid": "243669354",
+                  "hours_at_review": 3.2,
+                  "minutes_at_review": 191,
                   "voted_up": false,
-                  "date": "2026-08-06",
-                  "review_text": "Too many particle effects and camera cut slow motion shots that disturb the flow of the game. Too much brainrot, basically. Tekken 7 was SO much better than this. They made every male character a bodybuilder for some reason?? My boy Hwoarang looks so bad and generic. Really disappointed.\r\n\r\nPlus there is a memory leak issue and the game runs pathetically bad compared to how average it looks. Granted I have a low end PC but still, Tekken 7 and MK11 looked pretty nice and ran really well. Unreal engine games run so pathetic.",
-                  "truncated": false,
-                  "minutes_at_review": 475
+                  "date": "2026-12-12",
+                  "review_text": "The game is great! Downside is other characters are DLC, you need to purchase them.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "243585605",
+                  "hours_at_review": 16.0,
+                  "minutes_at_review": 959,
+                  "voted_up": true,
+                  "date": "2026-12-11",
+                  "review_text": "This game can be frustrating and make me want to commit crimes... but when it slaps, IT SLAPS! Plus character customization is really good. I made Mr Ant Tenna Heihachi :]\r\nMonetization kinda sucks. We already have DLC characters and stages and now we have an item shop and battle pass!? Fuck you Bandai Namco >:[\r\nIf you're brand new to fighting games or Tekken, play ranked TRUST ME. You'll actually find people of your skill level and you can actually win.\r\n\r\nI might write more later but I don't wanna do more now so bye. \r\nBuy the game for fun, not for competition. Tekken players will complain about things but just enjoy the game. Don't be a Helldiver on Reddit (if you know, you know)",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "243464126",
+                  "hours_at_review": 9.9,
+                  "minutes_at_review": 597,
+                  "voted_up": true,
+                  "date": "2026-12-10",
+                  "review_text": "I have mixed feelings on this game, on one hand I do enjoy the \"core\" gameplay of TEKKEN, however the new heat mechanics and general mindset on how the developers want the game to played leave a sour taste in my mouth at times. I personally do have fun playing this game but with the bloated roaster, hundreds of moves, and this more \"aggressive\" playstyle, it creates a lot situations where someone could be carried with almost any character to god 3, and not have any match up knowledge for a majority of the characters. \n   And to add to that, this game demands a lot of your time to be a better player with little payback, because someone else is able replicate your efforts with little effort from themselves with the new heat mechanics and over tuned moves. I want this game to be a much better competitive fighting game but it doesn't seem like it will be anytime soon. I will keep playing this game on and off until then.\n   Overall I'd recommend getting this game when on sale, because of it's lack of single player content and expensive dlc. If the game looks cool to you, I'd say get it, there really is no telling if you'll like it until you try it.\n   I have over 200 hours on PlayStation and moved to pc.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "241318943",
+                  "hours_at_review": 3.6,
+                  "minutes_at_review": 214,
+                  "voted_up": true,
+                  "date": "2026-11-24",
+                  "review_text": "[b]I've sunk a few hours into Tekken 8 on PC since launch, and honestly, it is easily the best-looking and fastest-feeling 3D fighter out right now. Jumping from Tekken 7 to this feels like a massive generational leap, mostly because the Unreal Engine 5 visuals and particle effects make every single electric or counter-hit feel heavy. Even better, the load times are basically instant, you hit rematch and you're back in the fight before you can even take a sip of water.\n\nGameplay-wise, the Heat system completely changes the pace by rewarding nonstop aggression over the defensive turtle-style Tekken used to be known for. At first, getting trapped in endless 50/50 mix-ups at the wall made me want to throw my controller, though recent balance patches have finally toned down some of the worst Heat abuse. Newcomers like Reina fit right into the roster like they've been here for decades, and the Replay Takeover feature in practice mode is genuinely one of the best learning tools any fighting game has ever added.\n\nIf you're playing casually or just want single-player content, there is actually a surprising amount to do here. The main story mode goes full ridiculous anime in the best way possible, and Arcade Quest acts as a pretty solid, low-stress tutorial before you brave ranked matches. Plus, having the Jukebox mode on PC to swap out stage tracks for classic Tekken 3 and Tekken 5 bangers is an automatic win.\n\nThat said, Bandai Namco's monetization still leaves a sour taste in my mouth. Slipping in a paid cosmetic shop and a battle pass after launch, while charging extra for legacy characters and locking DLC fighters out of Replay Takeover, feels pretty greedy for a full-priced game. On top of that, PC optimization can still hiccup on certain stages if your shaders aren't fully cached, though turning down a few post-processing settings usually keeps it locked at 60 FPS.\n\nOverall, it's a complicated recommendation, though I still lean positive if you love fighting games. Yo…",
+                  "truncated": true
                 }
               ]
             },
             {
-              "claim_id": "ear-35f611",
-              "claim": "Reviewers report performance issues including Nvidia driver errors, memory leaks, and frame rates failing to maintain a stable 60 fps on qualifying hardware.",
-              "citation_verdict": "negative",
+              "claim_id": "ear-742c65",
+              "claim": "Reviewers note that characters and stages are sold as downloadable content, and describe the inclusion of an in-game item shop and battle pass as negative aspects.",
+              "citation_verdict": "mixed",
               "citation_split": {
-                "positive": 0,
-                "negative": 3
+                "positive": 1,
+                "negative": 1
               },
               "citations": [
                 {
-                  "recommendationid": "232911529",
-                  "hours_at_review": 16.3,
+                  "recommendationid": "243669354",
+                  "hours_at_review": 3.2,
+                  "minutes_at_review": 191,
                   "voted_up": false,
-                  "date": "2026-08-15",
-                  "review_text": "Trash game, has Nvidia drivers issues",
-                  "truncated": false,
-                  "minutes_at_review": 978
+                  "date": "2026-12-12",
+                  "review_text": "The game is great! Downside is other characters are DLC, you need to purchase them.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "232211035",
-                  "hours_at_review": 7.9,
-                  "voted_up": false,
-                  "date": "2026-08-06",
-                  "review_text": "Too many particle effects and camera cut slow motion shots that disturb the flow of the game. Too much brainrot, basically. Tekken 7 was SO much better than this. They made every male character a bodybuilder for some reason?? My boy Hwoarang looks so bad and generic. Really disappointed.\r\n\r\nPlus there is a memory leak issue and the game runs pathetically bad compared to how average it looks. Granted I have a low end PC but still, Tekken 7 and MK11 looked pretty nice and ran really well. Unreal engine games run so pathetic.",
-                  "truncated": false,
-                  "minutes_at_review": 475
-                },
-                {
-                  "recommendationid": "230909303",
-                  "hours_at_review": 2.6,
-                  "voted_up": false,
-                  "date": "2026-07-20",
-                  "review_text": "Over half of my playtime as of writing this review was spent trying to get this game to launch. When it finally did, I was furious. My rig clearly meets the minimum requirements to hit 60 fps, but I can't even break 40 consistently during a fight, or even 30 depending on the stage. Yet as CLEARLY stated in the System Requirements section:\n\n\"*\"FPS (frame rate/second): Stable over 60\" is guaranteed and selected under the graphic settings by default when the game is launched for the first time.*\"\n\n100+ gigabytes on what? A story mode people will look up on youtube, graphics only a cutting edge PC can render, and loading in 8k textures? plus locking 4 (FOUR) members of the cast behind paid DLC that costs 75% of the game's total cost... that's just wrong. I bought this through a steam key reseller for half the listed price, and it still wasn't worth that much.\n\nNamco, go back to making Pac-Man, because there's no way you can screw that up any worse than you did with the ghostly adventures.",
-                  "truncated": false,
-                  "minutes_at_review": 159
+                  "recommendationid": "243585605",
+                  "hours_at_review": 16.0,
+                  "minutes_at_review": 959,
+                  "voted_up": true,
+                  "date": "2026-12-11",
+                  "review_text": "This game can be frustrating and make me want to commit crimes... but when it slaps, IT SLAPS! Plus character customization is really good. I made Mr Ant Tenna Heihachi :]\r\nMonetization kinda sucks. We already have DLC characters and stages and now we have an item shop and battle pass!? Fuck you Bandai Namco >:[\r\nIf you're brand new to fighting games or Tekken, play ranked TRUST ME. You'll actually find people of your skill level and you can actually win.\r\n\r\nI might write more later but I don't wanna do more now so bye. \r\nBuy the game for fun, not for competition. Tekken players will complain about things but just enjoy the game. Don't be a Helldiver on Reddit (if you know, you know)",
+                  "truncated": false
                 }
               ]
             }
@@ -176,37 +218,8 @@
           "theme": "difficulty",
           "claims": [
             {
-              "claim_id": "ear-763c26",
-              "claim": "Reviewers note that the game features an arcade mode that provides tips on combos for preferred fighters.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 2,
-                "negative": 0
-              },
-              "citations": [
-                {
-                  "recommendationid": "232812664",
-                  "hours_at_review": 5.7,
-                  "voted_up": true,
-                  "date": "2026-08-14",
-                  "review_text": "It’s a good fighting game. I’d it beginner friendly? Not really but you can adapt with the modes it gives you especially that arcade mode, it gives you some good tips on combos with your preferred fighter. Only problem is the input feels delayed a bit and rank can be a little annoying but overall it’s a good ass fighting game I give it a  8/10 oh and the community is nice, people are willing to spar with you and give you pointers after kicking your ass",
-                  "truncated": false,
-                  "minutes_at_review": 343
-                },
-                {
-                  "recommendationid": "226124538",
-                  "hours_at_review": 18.2,
-                  "voted_up": true,
-                  "date": "2026-05-22",
-                  "review_text": "As a Tekken instalment it's fun enough, the arcade campaign is nice and I liked the visual style. it's great having all the music and checking out old favorites in the story with the nonsensical canon.\n\nThe game systems themselves just don't feel good though, and only got worse after the initial season. It just feels like a weak entry when your actually playing matches. Still enjoyable but wait for sales.",
-                  "truncated": false,
-                  "minutes_at_review": 1094
-                }
-              ]
-            },
-            {
-              "claim_id": "ear-62679f",
-              "claim": "Reviewers describe the learning curve as difficult for beginners starting the game for the first time.",
+              "claim_id": "ear-898527",
+              "claim": "Reviewers describe a steep learning curve and high complexity due to each character having hundreds of moves and tight input timing.",
               "citation_verdict": "positive",
               "citation_split": {
                 "positive": 3,
@@ -214,162 +227,131 @@
               },
               "citations": [
                 {
-                  "recommendationid": "232812664",
-                  "hours_at_review": 5.7,
+                  "recommendationid": "243690739",
+                  "hours_at_review": 3.4,
+                  "minutes_at_review": 202,
                   "voted_up": true,
-                  "date": "2026-08-14",
-                  "review_text": "It’s a good fighting game. I’d it beginner friendly? Not really but you can adapt with the modes it gives you especially that arcade mode, it gives you some good tips on combos with your preferred fighter. Only problem is the input feels delayed a bit and rank can be a little annoying but overall it’s a good ass fighting game I give it a  8/10 oh and the community is nice, people are willing to spar with you and give you pointers after kicking your ass",
-                  "truncated": false,
-                  "minutes_at_review": 343
+                  "date": "2026-12-13",
+                  "review_text": "I'm not exactly a Tekken enthusiast like a lot of other people. I despise the huge list of combos and how tight the timing is for everything but I understand why long time vets would dislike this entry. I myself can say this is probably the best Tekken has ever felt to play. Very enjoyable, I enjoy the aggressive fights, its as fun as ever when playing with friends. Recommend so far though I will say the visuals are not what expected and if you're wanting it to look as clean as the trailer did you'll have to mod it.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "232601774",
-                  "hours_at_review": 3.0,
+                  "recommendationid": "243464126",
+                  "hours_at_review": 9.9,
+                  "minutes_at_review": 597,
                   "voted_up": true,
-                  "date": "2026-08-11",
-                  "review_text": "The Game is so good, but it is hard to play for beginners who are starting this game for the first time 🙃",
-                  "truncated": false,
-                  "minutes_at_review": 179
+                  "date": "2026-12-10",
+                  "review_text": "I have mixed feelings on this game, on one hand I do enjoy the \"core\" gameplay of TEKKEN, however the new heat mechanics and general mindset on how the developers want the game to played leave a sour taste in my mouth at times. I personally do have fun playing this game but with the bloated roaster, hundreds of moves, and this more \"aggressive\" playstyle, it creates a lot situations where someone could be carried with almost any character to god 3, and not have any match up knowledge for a majority of the characters. \n   And to add to that, this game demands a lot of your time to be a better player with little payback, because someone else is able replicate your efforts with little effort from themselves with the new heat mechanics and over tuned moves. I want this game to be a much better competitive fighting game but it doesn't seem like it will be anytime soon. I will keep playing this game on and off until then.\n   Overall I'd recommend getting this game when on sale, because of it's lack of single player content and expensive dlc. If the game looks cool to you, I'd say get it, there really is no telling if you'll like it until you try it.\n   I have over 200 hours on PlayStation and moved to pc.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "230454357",
-                  "hours_at_review": 2.8,
+                  "recommendationid": "240754872",
+                  "hours_at_review": 12.9,
+                  "minutes_at_review": 777,
                   "voted_up": true,
-                  "date": "2026-07-14",
-                  "review_text": "I can dress Kazuya as Kiryu from Yakuza and fight people online\n\n9/10.As a Tekken begginer and a casual fighting game enthusiast i've been loving this game so far. Yeah, i might suck it and the learning curve is a bit more challenging from what i've been used to but damn, is it still fun. Would recommend to everyone, espacially fighting game enthusiast and Tekken fans.",
-                  "truncated": false,
-                  "minutes_at_review": 168
+                  "date": "2026-11-22",
+                  "review_text": "Ok\r\nRumor has it that Tekken has gone downhill\r\nBut as a total newcoming to the series...\r\nGod, Tekken is so much fun.\r\n\r\nOk, for those of you *seriously* thinking about getting into Tekken:\r\nTekken is one of the most complicated fighting games I've ever played.\r\nEvery character has like 200 different moves. Every one of them is important.\r\nThat means that this game has a *massive* learning curve, but that's the appeal.  It really *feels* like martial arts. There is *so much* room to grow, with every single practice, fight, and move tutorial.\r\nPlaying online really does feel like you're entering a sport with a quarter-century of history and development. And when you go up against someone else that's been training in that same world, manage to pull all your training together, and actually *win*? WHAT A RUSH.",
+                  "truncated": false
                 }
               ]
             },
             {
-              "claim_id": "ear-1079a7",
-              "claim": "Reviewers report that side stepping does not function as intended because characters can rotate mid-animation to land hits.",
-              "citation_verdict": "mixed",
+              "claim_id": "ear-7e4011",
+              "claim": "Reviewers report that characters have large move lists containing hundreds of moves, creating a steep learning curve for newcomers.",
+              "citation_verdict": "positive",
               "citation_split": {
-                "positive": 1,
-                "negative": 1
+                "positive": 3,
+                "negative": 0
               },
               "citations": [
                 {
-                  "recommendationid": "232051833",
-                  "hours_at_review": 16.8,
-                  "voted_up": false,
-                  "date": "2026-08-04",
-                  "review_text": "O mesmo problema de Street Fighter 6, o preço do jogo é alto pra um jogo que te empurra uma porrada de DLC chinfrin a preços de jogos cheios, patchs estranhos onde problemas nunca são arrumados, pelo menos aqui alguns personagens que quebraram o jogo foram nerfados, mas não foram todo, mas o maior problema é o que fizeram com o side step, ao invés de dar um whiff quando você usa o sidestep o personagem simplesmente gira 90 graus no meio da animação e o golpe te acerta. Não é um jogo ruim, acho até mais divertido que SF 6 mas simplesmente não vale a pena, você paga quase 200 reais no jogo e tem mais 400 em DLC, chega a ser abusivo,",
-                  "truncated": false,
-                  "minutes_at_review": 1006
+                  "recommendationid": "243464126",
+                  "hours_at_review": 9.9,
+                  "minutes_at_review": 597,
+                  "voted_up": true,
+                  "date": "2026-12-10",
+                  "review_text": "I have mixed feelings on this game, on one hand I do enjoy the \"core\" gameplay of TEKKEN, however the new heat mechanics and general mindset on how the developers want the game to played leave a sour taste in my mouth at times. I personally do have fun playing this game but with the bloated roaster, hundreds of moves, and this more \"aggressive\" playstyle, it creates a lot situations where someone could be carried with almost any character to god 3, and not have any match up knowledge for a majority of the characters. \n   And to add to that, this game demands a lot of your time to be a better player with little payback, because someone else is able replicate your efforts with little effort from themselves with the new heat mechanics and over tuned moves. I want this game to be a much better competitive fighting game but it doesn't seem like it will be anytime soon. I will keep playing this game on and off until then.\n   Overall I'd recommend getting this game when on sale, because of it's lack of single player content and expensive dlc. If the game looks cool to you, I'd say get it, there really is no telling if you'll like it until you try it.\n   I have over 200 hours on PlayStation and moved to pc.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "230679903",
-                  "hours_at_review": 11.4,
+                  "recommendationid": "240909176",
+                  "hours_at_review": 10.4,
+                  "minutes_at_review": 624,
                   "voted_up": true,
-                  "date": "2026-07-17",
-                  "review_text": "I really love how 90% of the hours spent learning characters on tekken 5-7 are now useless cuz of some fraud ass character with that bs dirt bar abuser #skinaliveharada",
-                  "truncated": false,
-                  "minutes_at_review": 684
+                  "date": "2026-11-23",
+                  "review_text": "I've played since release on PS5. But I'm mad at Sony so switched to PC. Guess I'm a smurf now.\n\nGameplay:\nAfter a somewhat disasterous season 2 the game has improved alot since then. There are 32 characters (even more with dlc). Everyone has 100+ moves. This makes Tekken a very daunting fighting game to learn. Of course there's cheese in the game that's always been in Tekken games. But you can learn how to deal with it instead of getting upset and it rewards you the more you learn about all the characters and what they can do. Practice mode is there for a reason. Pick a character you think is cool, learn their most important moves and how to do combos from launchers. Practice punishment and throw breaks. Other fighting games you can't react to throws you have to guess. But in Tekken you can break them on reaction when you get good at it. Most moves that launch you for huge combo damage are mids and highs which means most often you want to stand and block. Low sweeps that launch you are mostly reactable so look out for those. Also helps to check guides or watch how top players play to improve your own gameplay. For those who stick with it there's no other deeper fighting game experience than Tekken.\n\nPerformace:\nIt runs very well with my PC and Bazzite. I can play in 4K with all settings on ultra and stable 60 fps. It looks even better than it did on my PS5. You also might have to change proton version to experimental on a Linux system.\nIt also runs on Steam Deck but the graphics have to be turned down pretty significantly, like medium settings on everything.\nTo play online matchmaking on a Linux system you might have to manually change your locale by inputting\n\nHOST_LC_ALL=<locale>.UTF-8 %command%\n\nin launch options and then replace <locale> with the code for your region for example en_US for America, en_UK for United Kingdom etc (Windows users can ignore all of this as the game does this automatically for Windows)",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240754872",
+                  "hours_at_review": 12.9,
+                  "minutes_at_review": 777,
+                  "voted_up": true,
+                  "date": "2026-11-22",
+                  "review_text": "Ok\r\nRumor has it that Tekken has gone downhill\r\nBut as a total newcoming to the series...\r\nGod, Tekken is so much fun.\r\n\r\nOk, for those of you *seriously* thinking about getting into Tekken:\r\nTekken is one of the most complicated fighting games I've ever played.\r\nEvery character has like 200 different moves. Every one of them is important.\r\nThat means that this game has a *massive* learning curve, but that's the appeal.  It really *feels* like martial arts. There is *so much* room to grow, with every single practice, fight, and move tutorial.\r\nPlaying online really does feel like you're entering a sport with a quarter-century of history and development. And when you go up against someone else that's been training in that same world, manage to pull all your training together, and actually *win*? WHAT A RUSH.",
+                  "truncated": false
                 }
               ]
             }
           ]
         },
         {
-          "theme": "monetization",
+          "theme": "performance",
           "claims": [
             {
-              "claim_id": "ear-8cc68d",
-              "claim": "Reviewers complain about high prices for downloadable content characters.",
-              "citation_verdict": "negative",
+              "claim_id": "ear-8505a4",
+              "claim": "Reviewers praise the game's fast load times and high visual quality powered by Unreal Engine 5.",
+              "citation_verdict": "positive",
               "citation_split": {
-                "positive": 1,
-                "negative": 3
+                "positive": 2,
+                "negative": 0
               },
               "citations": [
                 {
-                  "recommendationid": "232051833",
-                  "hours_at_review": 16.8,
-                  "voted_up": false,
-                  "date": "2026-08-04",
-                  "review_text": "O mesmo problema de Street Fighter 6, o preço do jogo é alto pra um jogo que te empurra uma porrada de DLC chinfrin a preços de jogos cheios, patchs estranhos onde problemas nunca são arrumados, pelo menos aqui alguns personagens que quebraram o jogo foram nerfados, mas não foram todo, mas o maior problema é o que fizeram com o side step, ao invés de dar um whiff quando você usa o sidestep o personagem simplesmente gira 90 graus no meio da animação e o golpe te acerta. Não é um jogo ruim, acho até mais divertido que SF 6 mas simplesmente não vale a pena, você paga quase 200 reais no jogo e tem mais 400 em DLC, chega a ser abusivo,",
-                  "truncated": false,
-                  "minutes_at_review": 1006
-                },
-                {
-                  "recommendationid": "230909303",
-                  "hours_at_review": 2.6,
-                  "voted_up": false,
-                  "date": "2026-07-20",
-                  "review_text": "Over half of my playtime as of writing this review was spent trying to get this game to launch. When it finally did, I was furious. My rig clearly meets the minimum requirements to hit 60 fps, but I can't even break 40 consistently during a fight, or even 30 depending on the stage. Yet as CLEARLY stated in the System Requirements section:\n\n\"*\"FPS (frame rate/second): Stable over 60\" is guaranteed and selected under the graphic settings by default when the game is launched for the first time.*\"\n\n100+ gigabytes on what? A story mode people will look up on youtube, graphics only a cutting edge PC can render, and loading in 8k textures? plus locking 4 (FOUR) members of the cast behind paid DLC that costs 75% of the game's total cost... that's just wrong. I bought this through a steam key reseller for half the listed price, and it still wasn't worth that much.\n\nNamco, go back to making Pac-Man, because there's no way you can screw that up any worse than you did with the ghostly adventures.",
-                  "truncated": false,
-                  "minutes_at_review": 159
-                },
-                {
-                  "recommendationid": "226323920",
-                  "hours_at_review": 5.3,
-                  "voted_up": false,
-                  "date": "2026-05-24",
-                  "review_text": "Plays like Tekken. I like the roster. Mechanics feel fine. \n\nGame is AGGRESIVELY monetized. DLC prices are ridiculous, even on sale, can't even test locked characters in practice. Full priced game trying to shill battle passes.\n\nThis much greed gets the downthumb.",
-                  "truncated": false,
-                  "minutes_at_review": 317
-                },
-                {
-                  "recommendationid": "226204516",
-                  "hours_at_review": 9.5,
+                  "recommendationid": "241318943",
+                  "hours_at_review": 3.6,
+                  "minutes_at_review": 214,
                   "voted_up": true,
-                  "date": "2026-05-23",
-                  "review_text": "The game is fun (especially with friends) and way better than the last chapter, but 30 bucks for a DLC is insane. I mean, if the entire game costs 40 bucks, how the hell can they charge almost the same price for just 4 3D models with the same movesets from the previous games?",
-                  "truncated": false,
-                  "minutes_at_review": 570
-                }
-              ]
-            },
-            {
-              "claim_id": "ear-3bad57",
-              "claim": "Reviewers state that characters are locked behind paid DLC and that downloadable fighters cannot be tested in practice mode.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 3
-              },
-              "citations": [
-                {
-                  "recommendationid": "232051833",
-                  "hours_at_review": 16.8,
-                  "voted_up": false,
-                  "date": "2026-08-04",
-                  "review_text": "O mesmo problema de Street Fighter 6, o preço do jogo é alto pra um jogo que te empurra uma porrada de DLC chinfrin a preços de jogos cheios, patchs estranhos onde problemas nunca são arrumados, pelo menos aqui alguns personagens que quebraram o jogo foram nerfados, mas não foram todo, mas o maior problema é o que fizeram com o side step, ao invés de dar um whiff quando você usa o sidestep o personagem simplesmente gira 90 graus no meio da animação e o golpe te acerta. Não é um jogo ruim, acho até mais divertido que SF 6 mas simplesmente não vale a pena, você paga quase 200 reais no jogo e tem mais 400 em DLC, chega a ser abusivo,",
-                  "truncated": false,
-                  "minutes_at_review": 1006
+                  "date": "2026-11-24",
+                  "review_text": "[b]I've sunk a few hours into Tekken 8 on PC since launch, and honestly, it is easily the best-looking and fastest-feeling 3D fighter out right now. Jumping from Tekken 7 to this feels like a massive generational leap, mostly because the Unreal Engine 5 visuals and particle effects make every single electric or counter-hit feel heavy. Even better, the load times are basically instant, you hit rematch and you're back in the fight before you can even take a sip of water.\n\nGameplay-wise, the Heat system completely changes the pace by rewarding nonstop aggression over the defensive turtle-style Tekken used to be known for. At first, getting trapped in endless 50/50 mix-ups at the wall made me want to throw my controller, though recent balance patches have finally toned down some of the worst Heat abuse. Newcomers like Reina fit right into the roster like they've been here for decades, and the Replay Takeover feature in practice mode is genuinely one of the best learning tools any fighting game has ever added.\n\nIf you're playing casually or just want single-player content, there is actually a surprising amount to do here. The main story mode goes full ridiculous anime in the best way possible, and Arcade Quest acts as a pretty solid, low-stress tutorial before you brave ranked matches. Plus, having the Jukebox mode on PC to swap out stage tracks for classic Tekken 3 and Tekken 5 bangers is an automatic win.\n\nThat said, Bandai Namco's monetization still leaves a sour taste in my mouth. Slipping in a paid cosmetic shop and a battle pass after launch, while charging extra for legacy characters and locking DLC fighters out of Replay Takeover, feels pretty greedy for a full-priced game. On top of that, PC optimization can still hiccup on certain stages if your shaders aren't fully cached, though turning down a few post-processing settings usually keeps it locked at 60 FPS.\n\nOverall, it's a complicated recommendation, though I still lean positive if you love fighting games. Yo…",
+                  "truncated": true
                 },
                 {
-                  "recommendationid": "230909303",
-                  "hours_at_review": 2.6,
-                  "voted_up": false,
-                  "date": "2026-07-20",
-                  "review_text": "Over half of my playtime as of writing this review was spent trying to get this game to launch. When it finally did, I was furious. My rig clearly meets the minimum requirements to hit 60 fps, but I can't even break 40 consistently during a fight, or even 30 depending on the stage. Yet as CLEARLY stated in the System Requirements section:\n\n\"*\"FPS (frame rate/second): Stable over 60\" is guaranteed and selected under the graphic settings by default when the game is launched for the first time.*\"\n\n100+ gigabytes on what? A story mode people will look up on youtube, graphics only a cutting edge PC can render, and loading in 8k textures? plus locking 4 (FOUR) members of the cast behind paid DLC that costs 75% of the game's total cost... that's just wrong. I bought this through a steam key reseller for half the listed price, and it still wasn't worth that much.\n\nNamco, go back to making Pac-Man, because there's no way you can screw that up any worse than you did with the ghostly adventures.",
-                  "truncated": false,
-                  "minutes_at_review": 159
-                },
-                {
-                  "recommendationid": "226323920",
-                  "hours_at_review": 5.3,
-                  "voted_up": false,
-                  "date": "2026-05-24",
-                  "review_text": "Plays like Tekken. I like the roster. Mechanics feel fine. \n\nGame is AGGRESIVELY monetized. DLC prices are ridiculous, even on sale, can't even test locked characters in practice. Full priced game trying to shill battle passes.\n\nThis much greed gets the downthumb.",
-                  "truncated": false,
-                  "minutes_at_review": 317
+                  "recommendationid": "240909176",
+                  "hours_at_review": 10.4,
+                  "minutes_at_review": 624,
+                  "voted_up": true,
+                  "date": "2026-11-23",
+                  "review_text": "I've played since release on PS5. But I'm mad at Sony so switched to PC. Guess I'm a smurf now.\n\nGameplay:\nAfter a somewhat disasterous season 2 the game has improved alot since then. There are 32 characters (even more with dlc). Everyone has 100+ moves. This makes Tekken a very daunting fighting game to learn. Of course there's cheese in the game that's always been in Tekken games. But you can learn how to deal with it instead of getting upset and it rewards you the more you learn about all the characters and what they can do. Practice mode is there for a reason. Pick a character you think is cool, learn their most important moves and how to do combos from launchers. Practice punishment and throw breaks. Other fighting games you can't react to throws you have to guess. But in Tekken you can break them on reaction when you get good at it. Most moves that launch you for huge combo damage are mids and highs which means most often you want to stand and block. Low sweeps that launch you are mostly reactable so look out for those. Also helps to check guides or watch how top players play to improve your own gameplay. For those who stick with it there's no other deeper fighting game experience than Tekken.\n\nPerformace:\nIt runs very well with my PC and Bazzite. I can play in 4K with all settings on ultra and stable 60 fps. It looks even better than it did on my PS5. You also might have to change proton version to experimental on a Linux system.\nIt also runs on Steam Deck but the graphics have to be turned down pretty significantly, like medium settings on everything.\nTo play online matchmaking on a Linux system you might have to manually change your locale by inputting\n\nHOST_LC_ALL=<locale>.UTF-8 %command%\n\nin launch options and then replace <locale> with the code for your region for example en_US for America, en_UK for United Kingdom etc (Windows users can ignore all of this as the game does this automatically for Windows)",
+                  "truncated": false
                 }
               ]
             }
           ]
         }
       ],
+      "single_points": [
+        {
+          "point_id": "one-617de4a2",
+          "text": "One reviewer says that despite having a direct and strong internet connection, the game constantly disconnects them mid-match in the fight lounge and flags them with a penalty.",
+          "theme": "performance",
+          "citation": {
+            "recommendationid": "240046109",
+            "hours_at_review": 19.3,
+            "minutes_at_review": 1159,
+            "voted_up": false,
+            "date": "2026-11-12",
+            "review_text": "I really wanted to enjoy this game, but with a direct internet connection, it still kept disconnecting me constantly. \r\nI would be in the fight lounge, it disconnects me mid match, I stay in the fight lounge, but I still get a penalty for \"disconnecting\".\r\nMeaning I don't go offline, but the game still decides that I should be flagged for disconnecting, when I clearly am not.\r\nI have a strong internet connection and it's this terrible for me. If your connection is any bit shaky, don't bother buying this one.",
+            "truncated": false
+          }
+        }
+      ],
       "sourcing": {
         "level": "baseline",
         "triggers": [],
-        "cited_reviews": 11,
+        "cited_reviews": 8,
         "cited_recommend": 6,
-        "divergence_p": 0.0259,
+        "divergence_p": 0.355,
         "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
       }
     },
@@ -377,18 +359,18 @@
       "bucket": "mid",
       "label": "20-100h",
       "hours_range": "20-100 hours",
-      "pool_n": 395,
-      "pct_positive": 73.2,
+      "pool_n": 390,
+      "pct_positive": 64.4,
       "muted": false,
       "n_note": null,
-      "summary": "Combat flow faces interruptions from lengthy animations while extra content remains heavily priced.",
+      "summary": "Players with more time encounter network disconnections, frame drops, and frustrating microtransactions alongside customisation.",
       "themes": [
         {
-          "theme": "content",
+          "theme": "performance",
           "claims": [
             {
-              "claim_id": "mid-a096fe",
-              "claim": "Mid-match cutscenes, rage arts, and long combos interrupt the flow of combat.",
+              "claim_id": "mid-620f52",
+              "claim": "Reviewers report match disconnections on the VS screen during ranked queues and ongoing matchmaking connection issues.",
               "citation_verdict": "negative",
               "citation_split": {
                 "positive": 0,
@@ -396,22 +378,109 @@
               },
               "citations": [
                 {
-                  "recommendationid": "231692171",
-                  "hours_at_review": 76.2,
+                  "recommendationid": "242112077",
+                  "hours_at_review": 28.7,
+                  "minutes_at_review": 1721,
                   "voted_up": false,
-                  "date": "2026-07-30",
-                  "review_text": "Wish i could give this game a like.\n\nI don't have the largest playtime, But its enough for me to say its not enjoyable anymore. It seems like it'd be good to get into but gets worse and worse, they introduced some new mechanics that are dandy the first few hours in but then it gets stale very quickly after seeing them constantly. The mid-match cutscenes burn the flow of combat and kill the vibe. The game suffers from over-aggression in fights and despite the idea of quick matches being ideal to get you pumped up. This does NOT deliver. Make a mistake and your roped into a combo that pretty much ends the fight/prolongs it to an unsavory amount of time. Its just not exciting.\n\nCouple that with the online play, (which understandably is toxic like many games) you don't get room to grow, Ranked matches can only be played to sets of three, meaning you can't just enjoy having fun with your foe for some ungodly reason, many of the players ragequit with no time penalty to halt them from messing with other honest player, Its a disaster. Like if the only fans left are immature children.\n\nI guess to top this off... I can say i was mostly here for online competitive play, but its not worth it, Its just an echo of what it used to be after a while of gameplay. I come back every now and then but find myself quitting after two matches because i recall why i left in the first place. I'm upset to see how much worse it got with each update, its clear monetization was the main goal of this game. More effort is put into making costumes and cosmetics than actually balancing the game and making it worthwhile.",
-                  "truncated": false,
-                  "minutes_at_review": 4575
+                  "date": "2026-11-27",
+                  "review_text": "I was trying to get back into Tekken because it's been so long. I skipped season 1 and 2, but I missed playing fighting games. Got some matches here and there but then after one day playing ranked matches, I keep getting disconnected on the VS screen when queued up against another player in ranked. My PC meets and exceeds the recommended requirements and frame rates still drop like crazy. Tekken 7 was the peak for this series..",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "230884614",
-                  "hours_at_review": 50.1,
+                  "recommendationid": "241647798",
+                  "hours_at_review": 38.6,
+                  "minutes_at_review": 2319,
                   "voted_up": false,
-                  "date": "2026-07-20",
-                  "review_text": "The most garbage Tekken game I ever played. It's full of slow annoying cut scenes that constantly fill the screen with blue every single round. You spend half the match watching blue cut scenes, rage arts, and 20 second long combos. It's 30% gameplay, and 70% watching a cut scene or combo. Horrendous fighting game that needs to go back to the drawing board. At this rate Tekken 9 will probably be a QTE fighter. Older Tekken games used to be SO FAST PACED with zero cut scenes. They really ruined Tekken 8 with this horrendously slow and vomit inducing \"gameplay\".",
-                  "truncated": false,
-                  "minutes_at_review": 3008
+                  "date": "2026-11-25",
+                  "review_text": "It has been 1 year since the matchmaking keeps disconnecting problem has started and to this day you guys never bothered to fix it? we have to fix it ourselves are you that lazy? ive tried the methods and it still dont work",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "mid-0a3141",
+              "claim": "Reviewers report performance issues including stutters, lag, and optimization problems on PC using Unreal Engine 5.",
+              "citation_verdict": "mixed",
+              "citation_split": {
+                "positive": 1,
+                "negative": 1
+              },
+              "citations": [
+                {
+                  "recommendationid": "241425684",
+                  "hours_at_review": 65.5,
+                  "minutes_at_review": 3928,
+                  "voted_up": true,
+                  "date": "2026-11-24",
+                  "review_text": "Shouldve been more optimized, i believe there would be many more players if it didnt lag, but i like that they keep adding more content.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240638438",
+                  "hours_at_review": 76.0,
+                  "minutes_at_review": 4559,
+                  "voted_up": false,
+                  "date": "2026-11-20",
+                  "review_text": "Uses Unreal Engine 5 which is an absolute joke of an engine.  It's very hard to optimize without absolutely cratering the graphical quality into a visually displeasing, dithery blur, and even then it's hard to get a consistent framerate.  Whether it's the engine itself or just the game in particular is poorly optimized on PC I can't get it to run GOOD despite having more than the minimum requirements to run the game.  Stutters and lag can make a fighting game unplayable, it's one of the worst genres to have that in and it just makes you not want to play a game even if you like it.",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "mid-63468f",
+              "claim": "Reviewers describe multiplayer netcode issues, including sudden frame drops and connection losses during matches.",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 0,
+                "negative": 2
+              },
+              "citations": [
+                {
+                  "recommendationid": "243146098",
+                  "hours_at_review": 25.3,
+                  "minutes_at_review": 1518,
+                  "voted_up": false,
+                  "date": "2026-12-05",
+                  "review_text": "Play some ranked match and found this one guy I found him during matchmaking 3 TIMES and when I play with him my frame suddenly lag while the input fps shown at my monitor still normal last match I almost win with one more hit(almost hit) and suddenly the connection just lose WOW THIS GAME IS SO GOOD I FEEL HAPPY BEING PLAYED LIKE THAT KEEP IT UP BANDAI AND FOR YOU SKILL ISSUE CHEATER GO FUCK YOURSELF I TAKE 20 HOURS JUST TO LEARN THE COMBO, PARRY ETC AND THERE YOU ARE JUST DEPEND ON YOUR FRAME LAG GG BRO GG FUCKKKKKK",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "242953915",
+                  "hours_at_review": 42.1,
+                  "minutes_at_review": 2526,
+                  "voted_up": false,
+                  "date": "2026-12-03",
+                  "review_text": "The netcode for multiplayer is comparatively worse compared to the last generation, T7. I could play over wifi in T7 with pretty much zero issues. In T8, there are times where it is literally unplayable and ruins the entire experience, plus there is just too much going on with T8 in comparison to T7 and T6 that it just seems like an entirely different game. Nobody asked for 2 command spam 'accessible combos' or 'Special Mode' or 'Heat Drives'. The pacing is awful, and strategy has taken a nose dive to the extent that I truly believe there is rank inflation. I am an average and/ or below average player and should not be able to make it to Tekken King in less than 36 hours. It is silly. \n\nThe DLC and micro transactions are also horribly done. Locking Heihachi and others behind a paywall is an absolutely ludicrous decision, and the Nike brand collab, I literally could not give a singular f*ck.\n\nFundamental skills such as pacing, movement, teching grapples, are overshadowed and pushed to the side for flashy cut scene abilities and huge amounts of statistic power creep. Its like BAMCO is ashamed of what Tekken is and is trying to turn it into something else. \n\nThe menu and user interface is at times clunky and confusing with to many needs for the player to \"confirm\" decisions and/ or too many screens to delve into from another screen from another screen from the title screen. \n\nIts a damn shame.",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "mid-7da843",
+              "claim": "Reviewers report frame rate drops and stuttering issues on PC hardware meeting or exceeding minimum requirements.",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 0,
+                "negative": 2
+              },
+              "citations": [
+                {
+                  "recommendationid": "242112077",
+                  "hours_at_review": 28.7,
+                  "minutes_at_review": 1721,
+                  "voted_up": false,
+                  "date": "2026-11-27",
+                  "review_text": "I was trying to get back into Tekken because it's been so long. I skipped season 1 and 2, but I missed playing fighting games. Got some matches here and there but then after one day playing ranked matches, I keep getting disconnected on the VS screen when queued up against another player in ranked. My PC meets and exceeds the recommended requirements and frame rates still drop like crazy. Tekken 7 was the peak for this series..",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240638438",
+                  "hours_at_review": 76.0,
+                  "minutes_at_review": 4559,
+                  "voted_up": false,
+                  "date": "2026-11-20",
+                  "review_text": "Uses Unreal Engine 5 which is an absolute joke of an engine.  It's very hard to optimize without absolutely cratering the graphical quality into a visually displeasing, dithery blur, and even then it's hard to get a consistent framerate.  Whether it's the engine itself or just the game in particular is poorly optimized on PC I can't get it to run GOOD despite having more than the minimum requirements to run the game.  Stutters and lag can make a fighting game unplayable, it's one of the worst genres to have that in and it just makes you not want to play a game even if you like it.",
+                  "truncated": false
                 }
               ]
             }
@@ -421,74 +490,116 @@
           "theme": "monetization",
           "claims": [
             {
-              "claim_id": "mid-dab4fb",
-              "claim": "Reviewers note that the game features high-priced downloadable content.",
-              "citation_verdict": "positive",
+              "claim_id": "mid-814662",
+              "claim": "The game features a battle pass and microtransactions, which reviewers criticize after paying for the full-price release.",
+              "citation_verdict": "negative",
               "citation_split": {
-                "positive": 2,
-                "negative": 0
+                "positive": 0,
+                "negative": 3
               },
               "citations": [
                 {
-                  "recommendationid": "231444009",
-                  "hours_at_review": 92.1,
-                  "voted_up": true,
-                  "date": "2026-07-27",
-                  "review_text": "Easily the most aggressive, fast paced Tekken yet. I am no master, I play a few fighting games but I never connect with them, like I connect with Tekken. If you're a fan of the series, this is just an absolute blast. \r\n\r\nThe story is as insane as always, your mileage may vary in regards to how many silly haircuts you can see in one cutscene. It was enjoyable though and the last fight was a cinematic explosion of over the top action. \r\n\r\nThe roster is huge, varied and like all Tekken games, deep as an ocean. There are good options for online and offline play, as well as ghosts of players you have played and some of the best tutorial/training systems going. You can watch a replay of your last match and it will tell you where you messed up and how you might be able to counter it. \r\n\r\nThe DLC is very expensive, I understand making and balancing characters is difficult and that is fairly reflected. The cost of the extra maps and cosmetics is a bit rich for me.\r\n\r\nNonetheless, this is an amazing game, I hope to see you out there, at the end of my fist.",
-                  "truncated": false,
-                  "minutes_at_review": 5527
+                  "recommendationid": "241747997",
+                  "hours_at_review": 35.7,
+                  "minutes_at_review": 2143,
+                  "voted_up": false,
+                  "date": "2026-11-25",
+                  "review_text": "Man I am still dissapointed by this one, I bought on launch and sunk my teeth in hard. Had such a good time playing and practicing, the game felt like it had integrity. Then they retroactively added cash shop and battlepass. FUCK that noise give your time to developers and companies who respect it.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "226517475",
-                  "hours_at_review": 77.3,
-                  "voted_up": true,
-                  "date": "2026-05-27",
-                  "review_text": "I like the game but the main negative points \n\n*prices are too high for every DLC and if you have to pay for full package\nin gameplay \n*Staying in the air for 10 to 15 seconds every round is too boring -.- make it 4 or 5 hits for 50% better than 15 hits for 50%  reduce the air time",
-                  "truncated": false,
-                  "minutes_at_review": 4638
+                  "recommendationid": "240770723",
+                  "hours_at_review": 51.0,
+                  "minutes_at_review": 3059,
+                  "voted_up": false,
+                  "date": "2026-11-22",
+                  "review_text": "bought game for 70 dollars during release. after getting good reviews and sales, a battle pass and microtransactions get released?",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240227507",
+                  "hours_at_review": 33.6,
+                  "minutes_at_review": 2019,
+                  "voted_up": false,
+                  "date": "2026-11-14",
+                  "review_text": "esse jogo não vale o dinheiro que é cobrado, você gasta 180 reais para ser completamente molestado por um king que só sabe grabar e spammer, além das microtransções e passe de batalha que não fazem o menor sentido, só acha partida rápida quando o jogo atualiza ou se você for rank alto.",
+                  "truncated": false
                 }
               ]
             },
             {
-              "claim_id": "mid-4dff51",
-              "claim": "Reviewers state that additional maps, cosmetic items, and DLC packages are priced too high.",
-              "citation_verdict": "positive",
+              "claim_id": "mid-422956",
+              "claim": "Reviewers note that the game features a cash shop, battle pass, and microtransactions.",
+              "citation_verdict": "negative",
               "citation_split": {
-                "positive": 2,
-                "negative": 0
+                "positive": 0,
+                "negative": 2
               },
               "citations": [
                 {
-                  "recommendationid": "231444009",
-                  "hours_at_review": 92.1,
-                  "voted_up": true,
-                  "date": "2026-07-27",
-                  "review_text": "Easily the most aggressive, fast paced Tekken yet. I am no master, I play a few fighting games but I never connect with them, like I connect with Tekken. If you're a fan of the series, this is just an absolute blast. \r\n\r\nThe story is as insane as always, your mileage may vary in regards to how many silly haircuts you can see in one cutscene. It was enjoyable though and the last fight was a cinematic explosion of over the top action. \r\n\r\nThe roster is huge, varied and like all Tekken games, deep as an ocean. There are good options for online and offline play, as well as ghosts of players you have played and some of the best tutorial/training systems going. You can watch a replay of your last match and it will tell you where you messed up and how you might be able to counter it. \r\n\r\nThe DLC is very expensive, I understand making and balancing characters is difficult and that is fairly reflected. The cost of the extra maps and cosmetics is a bit rich for me.\r\n\r\nNonetheless, this is an amazing game, I hope to see you out there, at the end of my fist.",
-                  "truncated": false,
-                  "minutes_at_review": 5527
+                  "recommendationid": "241747997",
+                  "hours_at_review": 35.7,
+                  "minutes_at_review": 2143,
+                  "voted_up": false,
+                  "date": "2026-11-25",
+                  "review_text": "Man I am still dissapointed by this one, I bought on launch and sunk my teeth in hard. Had such a good time playing and practicing, the game felt like it had integrity. Then they retroactively added cash shop and battlepass. FUCK that noise give your time to developers and companies who respect it.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "226517475",
-                  "hours_at_review": 77.3,
+                  "recommendationid": "240770723",
+                  "hours_at_review": 51.0,
+                  "minutes_at_review": 3059,
+                  "voted_up": false,
+                  "date": "2026-11-22",
+                  "review_text": "bought game for 70 dollars during release. after getting good reviews and sales, a battle pass and microtransactions get released?",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "theme": "content",
+          "claims": [
+            {
+              "claim_id": "mid-e34ca0",
+              "claim": "Reviewers state that character customisation is an enjoyable feature.",
+              "citation_verdict": "mixed",
+              "citation_split": {
+                "positive": 1,
+                "negative": 1
+              },
+              "citations": [
+                {
+                  "recommendationid": "243006964",
+                  "hours_at_review": 49.4,
+                  "minutes_at_review": 2961,
                   "voted_up": true,
-                  "date": "2026-05-27",
-                  "review_text": "I like the game but the main negative points \n\n*prices are too high for every DLC and if you have to pay for full package\nin gameplay \n*Staying in the air for 10 to 15 seconds every round is too boring -.- make it 4 or 5 hits for 50% better than 15 hits for 50%  reduce the air time",
-                  "truncated": false,
-                  "minutes_at_review": 4638
+                  "date": "2026-12-03",
+                  "review_text": "Online mode felt smoother in tekken 7, gameplay and free customisation generally better in tekken 7, history mode, graphics great, practice and options  better in tekken 8",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240680032",
+                  "hours_at_review": 62.7,
+                  "minutes_at_review": 3760,
+                  "voted_up": false,
+                  "date": "2026-11-21",
+                  "review_text": "It's definitely a good fighting game if you want to feel devastated or miserable for a day. Winning feels like a 50/50 chance, regardless of how good you are. You'll probably get smurfed anyway. The story is decent, and the character customization is one of the few things I genuinely enjoy. However, some characters have ridiculously advantageous moves that make the roster feel unbalanced. The match mechanics, especially the Heat system, can also feel downright broken, making certain characters even more overpowered.\n\nI'll give it 4/10. it's a good Tekken if you're a masochist or just looking for a quick gaming-induced crashout. >:cc",
+                  "truncated": false
                 }
               ]
             }
           ]
         }
       ],
+      "single_points": [],
       "sourcing": {
-        "level": "escalated",
-        "triggers": [
-          "thin"
-        ],
-        "cited_reviews": 4,
+        "level": "baseline",
+        "triggers": [],
+        "cited_reviews": 11,
         "cited_recommend": 2,
-        "divergence_p": 0.292,
+        "divergence_p": 0.00234,
         "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
       }
     },
@@ -496,18 +607,18 @@
       "bucket": "veteran",
       "label": "100h+",
       "hours_range": "over 100 hours",
-      "pool_n": 392,
-      "pct_positive": 62.5,
+      "pool_n": 495,
+      "pct_positive": 53.9,
       "muted": false,
       "n_note": null,
-      "summary": "Long-term players highlight aggressive mechanics overtaking defense alongside random online disconnections and locked downloadable characters.",
+      "summary": "Veterans highlight crashing issues and balance complaints regarding attack tracking and aggressive mixups.",
       "themes": [
         {
           "theme": "performance",
           "claims": [
             {
-              "claim_id": "vet-66d409",
-              "claim": "Reviewers note that online matches suffer from unexpected disconnections on Steam that mimic manual player plug-outs.",
+              "claim_id": "vet-bb9a61",
+              "claim": "Reviewers report technical instability, noting that the game freezes and crashes frequently, particularly at the start or end of matches.",
               "citation_verdict": "mixed",
               "citation_split": {
                 "positive": 1,
@@ -515,114 +626,22 @@
               },
               "citations": [
                 {
-                  "recommendationid": "232712075",
-                  "hours_at_review": 118.8,
+                  "recommendationid": "243626964",
+                  "hours_at_review": 200.3,
+                  "minutes_at_review": 12018,
                   "voted_up": true,
-                  "date": "2026-08-13",
-                  "review_text": "Season 3 patch is great but still has some issues\r\n\r\nAs of season 3 Tekken feels balanced as they the nerfed heat mechanic and every characters heat smash and a lot of nerfs across the board. Some characters will feel too oppressive, but that could be skill issue or just need some labbing to get matchup knowledge.\r\n\r\nMy issue is that on a few occassions Steam will disconnect me from an ongoing online match, making me look like I plugged out. Tekken is the only game that does this to me.",
-                  "truncated": false,
-                  "minutes_at_review": 7130
+                  "date": "2026-12-12",
+                  "review_text": "It's a fun game but its the most rage inducing game ever ngl. Also its pretty broken. Sometimes when queing online it keeps saying \"Connecting to player\" but it just won't connect. To the point where you have to go to the main menu and start queing again. Sometimes three times in a row. Also the game freezes and crasher quite a bit. Alt-Tabbing is also almost non existen and booting the game up is sometimes clunky.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "226819972",
-                  "hours_at_review": 241.9,
+                  "recommendationid": "242699354",
+                  "hours_at_review": 239.9,
+                  "minutes_at_review": 14397,
                   "voted_up": false,
-                  "date": "2026-05-30",
-                  "review_text": "So this will be biased in some way but also this is me completely chewing them out as a fan...\r\nI love tekken and have played it since i was a little girl,\r\nbut like the crashes on startup is ridiculous and its been a problem for months now on higher end PC's...\r\nI honestly would love to talk about and tell people about how engaging and challenging the game is especially online,but i cant even do that because for the past 2 months maybe more im getting nothing but a video allocation error and a fatal error? \r\nMuch time spent in this game but please...if consoles can handle this game better...whats the point?",
-                  "truncated": false,
-                  "minutes_at_review": 14514
-                }
-              ]
-            },
-            {
-              "claim_id": "vet-a28add",
-              "claim": "Reviewers report that Steam randomly disconnects them during online matches.",
-              "citation_verdict": "mixed",
-              "citation_split": {
-                "positive": 1,
-                "negative": 1
-              },
-              "citations": [
-                {
-                  "recommendationid": "232712075",
-                  "hours_at_review": 118.8,
-                  "voted_up": true,
-                  "date": "2026-08-13",
-                  "review_text": "Season 3 patch is great but still has some issues\r\n\r\nAs of season 3 Tekken feels balanced as they the nerfed heat mechanic and every characters heat smash and a lot of nerfs across the board. Some characters will feel too oppressive, but that could be skill issue or just need some labbing to get matchup knowledge.\r\n\r\nMy issue is that on a few occassions Steam will disconnect me from an ongoing online match, making me look like I plugged out. Tekken is the only game that does this to me.",
-                  "truncated": false,
-                  "minutes_at_review": 7130
-                },
-                {
-                  "recommendationid": "226819972",
-                  "hours_at_review": 241.9,
-                  "voted_up": false,
-                  "date": "2026-05-30",
-                  "review_text": "So this will be biased in some way but also this is me completely chewing them out as a fan...\r\nI love tekken and have played it since i was a little girl,\r\nbut like the crashes on startup is ridiculous and its been a problem for months now on higher end PC's...\r\nI honestly would love to talk about and tell people about how engaging and challenging the game is especially online,but i cant even do that because for the past 2 months maybe more im getting nothing but a video allocation error and a fatal error? \r\nMuch time spent in this game but please...if consoles can handle this game better...whats the point?",
-                  "truncated": false,
-                  "minutes_at_review": 14514
-                }
-              ]
-            },
-            {
-              "claim_id": "vet-01e130",
-              "claim": "Reviewers note that the game suffers from technical stability issues, including random online disconnections during matches and startup crashes with video allocation errors on high-end PCs.",
-              "citation_verdict": "mixed",
-              "citation_split": {
-                "positive": 1,
-                "negative": 1
-              },
-              "citations": [
-                {
-                  "recommendationid": "232712075",
-                  "hours_at_review": 118.8,
-                  "voted_up": true,
-                  "date": "2026-08-13",
-                  "review_text": "Season 3 patch is great but still has some issues\r\n\r\nAs of season 3 Tekken feels balanced as they the nerfed heat mechanic and every characters heat smash and a lot of nerfs across the board. Some characters will feel too oppressive, but that could be skill issue or just need some labbing to get matchup knowledge.\r\n\r\nMy issue is that on a few occassions Steam will disconnect me from an ongoing online match, making me look like I plugged out. Tekken is the only game that does this to me.",
-                  "truncated": false,
-                  "minutes_at_review": 7130
-                },
-                {
-                  "recommendationid": "226819972",
-                  "hours_at_review": 241.9,
-                  "voted_up": false,
-                  "date": "2026-05-30",
-                  "review_text": "So this will be biased in some way but also this is me completely chewing them out as a fan...\r\nI love tekken and have played it since i was a little girl,\r\nbut like the crashes on startup is ridiculous and its been a problem for months now on higher end PC's...\r\nI honestly would love to talk about and tell people about how engaging and challenging the game is especially online,but i cant even do that because for the past 2 months maybe more im getting nothing but a video allocation error and a fatal error? \r\nMuch time spent in this game but please...if consoles can handle this game better...whats the point?",
-                  "truncated": false,
-                  "minutes_at_review": 14514
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "theme": "monetization",
-          "claims": [
-            {
-              "claim_id": "vet-24263c",
-              "claim": "Reviewers state that DLC characters are locked and cannot be practiced against without purchasing them.",
-              "citation_verdict": "mixed",
-              "citation_split": {
-                "positive": 1,
-                "negative": 1
-              },
-              "citations": [
-                {
-                  "recommendationid": "232453472",
-                  "hours_at_review": 873.7,
-                  "voted_up": false,
-                  "date": "2026-08-09",
-                  "review_text": "Multiplayer is disapointing because of the negatives aspects of the game. The positive ones do not compensate those in my oppinion. Therefore it is not worth paying your money for this game.\n\nVery bad matchmacking which is the main reason of taking away the joy of playing multiplayer (being matched 9 of 10 times vs other ranks instead of the same rank), \nPayed DLC which you cannot disable or practice against without paying. Players using these have an advantage.\nLame playstyle pays off, players can use a keyboard or leverless pads to have an advantage over players using a controller. Especially for the fast movement this works in their advantage.\n\nIf the matchmaking was not so bad many of these negative points would be compensated and wouldn't matter but this is not the case.\n\nWould not recommend to buy unless you play offline only or only against friends. Got many hours in this game just with friends and for that it can be enjoyable.",
-                  "truncated": false,
-                  "minutes_at_review": 52423
-                },
-                {
-                  "recommendationid": "231299546",
-                  "hours_at_review": 137.3,
-                  "voted_up": true,
-                  "date": "2026-07-25",
-                  "review_text": "\"PLUS ON BLOCK\"\n\nEven with \"modern tekken\" characters, the game is still fundamentally the same as I remember from 3 and 5, it's just a lot flashier, (a hell of a lot greedier with their pricing, character customization and locking DLC characters from training), a lot heaver on GPUs thanks to UE5, and a hell of a lot faster. This is one of the most aggressive fighters on the market - pick this one if you like spamming buttons and aren't too concerned about frame data and getting frame-perfect special inputs or \"links.\" They exist, but you don't always need them.\n\nI dislike 6 button fighters, this 4 button fighter feels intuitive. There are actually very few combo strings - Most attacks flow into other stances or other attacks, and you can generally find out what these stances do pretty quickly and string together your own mixups and combos fluidly without needing to spend time learning strict frame data. There's over 100 attacks based on stances - standing up, back turned, while side stepping, from the ground, in various stances, pressing two buttons together... It sounds intimidating but it flows pretty well, and keeps every fight fresh - every fight you'll discover new things about your character and your opponent. \n\nWhile it's slid much further away from its classic martial arts style into a more stylish anything goes weapons and guns are OK type fighter (excluding Yoshimitsu), it's such a fun aggressive fighter that still has the core of what made tekken great. There are so many options you have that new players are able to execute combos and expert players are able to counter with heavy mixup hits.\n\nHeat sucks. Then you get better, and you like it. Then it sucks. Then it rocks again.\n\nThe best to Harada's new ventures",
-                  "truncated": false,
-                  "minutes_at_review": 8237
+                  "date": "2026-11-30",
+                  "review_text": "Jogo crashando constantemente, coisa que não acontecia antes.\r\nJá fiz de tudo, windows atualizado, drivers atualizados, reinstalei, verifiquei os arquivos pela steam, coloquei pra rodar como administrador, como modo compatibilidade, modo janela sem bordas, gráficos no mínimo (costuma rodar no medium), diversas opções de upscalling diferentes, o jogo continua crashando, geralmente no início ou no final de alguma partida. Joguei esse jogo um bocado quando lançou mas agora o jogo simplesmente não funciona mais.",
+                  "truncated": false
                 }
               ]
             }
@@ -632,77 +651,109 @@
           "theme": "difficulty",
           "claims": [
             {
-              "claim_id": "vet-120b79",
-              "claim": "Reviewers report that defensive mechanics such as sidesteps, backdashes, and blocking have been made obsolete or worse, while gameplay heavily rewards aggressive button mashing and rushdown tactics.",
+              "claim_id": "vet-875e65",
+              "claim": "Reviewers report that tracking on attacks is excessive, allowing moves to hit targets even when sidestepping.",
               "citation_verdict": "negative",
               "citation_split": {
                 "positive": 0,
-                "negative": 5
+                "negative": 3
               },
               "citations": [
                 {
-                  "recommendationid": "233010931",
-                  "hours_at_review": 868.5,
+                  "recommendationid": "243360907",
+                  "hours_at_review": 508.1,
+                  "minutes_at_review": 30483,
                   "voted_up": false,
-                  "date": "2026-08-16",
-                  "review_text": "I've been playing tekken since Tekken Tag 1 of the PS2 days, and I've had nothing but fond memories leading up to now. Ever since the season 2 patch, it's been nothing but downhill.\n\nCharacters are all homogenized where almost everyone is rushdown. Combos are way longer than it really needs to be, EVERYONE has some sort of string into a stance which leads to another string then stance, etc. Characters transition from previous tekken games to tekken 8 go through some drastic change, which made me drop several of my roster (ex. Steve, Anna, Devil Jin, Jin, Lee, etc.). And there's hardly ANY neutral in the game, it's just rushdown rushdown rushdown.\n\nI really want to love Tekken 8, I really do. But with so many changes made to the game, I'm ready for Tekken to either come up with a new game and start from scratch, or just wait for the end of Tekken.",
-                  "truncated": false,
-                  "minutes_at_review": 52108
+                  "date": "2026-12-08",
+                  "review_text": "Nothing to save here in three f seasons except maybe sound design, i could talk about sticky pressure, tracking, the fact that conditioning doesn't exist etc\r\nThe problem with older tekken's turtling is fixed by an absurd system that only values arbitrary conditioning and zero readability of move physics. The actual best way to ruin whatever was good with tekken... worst fighting game experience i have ever had",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "232757846",
-                  "hours_at_review": 164.3,
+                  "recommendationid": "243261291",
+                  "hours_at_review": 125.9,
+                  "minutes_at_review": 7556,
                   "voted_up": false,
-                  "date": "2026-08-13",
-                  "review_text": "Tekken 8 started out incredibly strong, and with a pretty strong campaign (50% fan services executed wonderfully well) and strong new systems movesets. There was promise. \n\nAfter season 2 though, the game's mechanics have all learned so hard into aggression that there's not really any tactics left. Sidesteps, Backdashes, Blocking. Essentially all defensive tech was made either worse or downright obsolete. Worse of all, the updated movesets, which could've been a way to increase player expression have devolved into giving each character 50/50 moves that makes things less about strategy and more random. \n\nThe singleplayer campaign got one expansion that actively made Tekken 7's ending less meaningful. No new game modes, not even something as simple as survival and gold battles, mainstays of previous entries. \n\nIt's Tekken at its flashiest, but at its least intentional. If, like me, you played for engaging battles that required thinking and strategies, that's long gone. \n\n",
-                  "truncated": false,
-                  "minutes_at_review": 9858
+                  "date": "2026-12-07",
+                  "review_text": "tracking 8 came with some new bullshit as a steve main i have 3 and 4 as my main buttons which are the weaves is also being tracked crazy ass game ,\nthis game supposed to have well balanced characters but most of them are carried",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "232381506",
-                  "hours_at_review": 137.8,
+                  "recommendationid": "243223035",
+                  "hours_at_review": 3114.8,
+                  "minutes_at_review": 186885,
                   "voted_up": false,
-                  "date": "2026-08-08",
-                  "review_text": "This game has been hyped from the very start of the game. It has been enjoyable but once you start getting to the point of understanding the frustration and the button mashing of the game which is the sole purpose of this game, then it's just burn out from the game and no longer wanting to play the game at all. \n\nI Know i got 137 hours in the game, but tekken 7 i have 100 hours more added to that game and there's a reason why i love Tekken 7 than this tekken 8 trash. The reason is Tekken 7 have more defensive mechanics, more rewarding gameplay and the low parries are something that is spectacular. In Tekken 8, it's all just mashing the buttons and play the aggressor and you win the game in which you might enjoy for a few months then it all starts crashing down from the view point of mechanics being trash and condescending.\n\nI Will leave my review like this for now. Until then i don't want to play this game anymore as this has burnt me out in just 4 months of playing the game.",
-                  "truncated": false,
-                  "minutes_at_review": 8266
+                  "date": "2026-12-06",
+                  "review_text": "Terrible fighting game. Just about every character is a mixup, stance-slop monster with homing, plus-on-block mids and moves out of stance to counter any and every counterplay option. Sidestepping has improved, but every character has a plethora of moves and strings that have no problem tracking you despite you stepping to their weak side. This game is ass. Play anything else.",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "theme": "content",
+          "claims": [
+            {
+              "claim_id": "vet-248ef1",
+              "claim": "Reviewers describe character kits and updates featuring heavy use of stances, mixups, tracking, and unpunishable or plus-on-block moves that overshadow traditional defensive mechanics.",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 0,
+                "negative": 2
+              },
+              "citations": [
+                {
+                  "recommendationid": "243223035",
+                  "hours_at_review": 3114.8,
+                  "minutes_at_review": 186885,
+                  "voted_up": false,
+                  "date": "2026-12-06",
+                  "review_text": "Terrible fighting game. Just about every character is a mixup, stance-slop monster with homing, plus-on-block mids and moves out of stance to counter any and every counterplay option. Sidestepping has improved, but every character has a plethora of moves and strings that have no problem tracking you despite you stepping to their weak side. This game is ass. Play anything else.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "231487319",
-                  "hours_at_review": 245.7,
+                  "recommendationid": "243203387",
+                  "hours_at_review": 1145.9,
+                  "minutes_at_review": 68754,
                   "voted_up": false,
-                  "date": "2026-07-28",
-                  "review_text": "The developers of this game seem to want to cater to a certain demographic. Not the players that focus on improving fundamentals (Sidestepping, Whiff punishment, Blocking). Instead they would rather cater to players that want to turn their brains off and just mash their way to victory. They do not want their precious coco melon casuals to feel bad when being punished for a mistake, rather, they want to make them feel good, so they make every move safe on block, every move have insane tracking, and when a move isn't safe on block, they rely on power crush to cover for their mistakes AND THEN THAT is safe on block. And of course, they make ranking up easier to satisfy the casuals into believing they are improving, when in reality, they just get punished less. JUST LIKE HOW THEY PLAY. They need to nerf all these obnoxious strings that auto track, nerf the power crushes to were they ALL are launch punishable and then MAYBE, this game will feel rewarding to players who actually put the time into learning, not the players who rely on gimmicks and having their hands held.",
-                  "truncated": false,
-                  "minutes_at_review": 14742
-                },
-                {
-                  "recommendationid": "226493442",
-                  "hours_at_review": 510.1,
-                  "voted_up": false,
-                  "date": "2026-05-26",
-                  "review_text": "Tekken 8 has taken a turn for the worst encouraging braindead aggression and encouraging skilless defense/comeback mechanics like rage arts and safe high power crushes. I miss the good days of tekken from tekken 5 to tekken 7. Unfortunately, the game keeps getting dumbed down with each iteration. I feel like Tekken is starting to lose its skill expression. Been playing for years and reached God of Destruction with Steve.",
-                  "truncated": false,
-                  "minutes_at_review": 30607
+                  "date": "2026-12-06",
+                  "review_text": "This isn't Tekken anymore. The devs took the Tekken out of Tekken. Rodger Jr made me quit. They really don't understand what makes Tekken TEKKEN. Stance City, Mixup city, no weaknesses, no sidestepping, bs heat smash moves, homing lows, homing anything, wall splat easy moves, Anna mirror match EVO '25, insane hitboxes from behind, easy launching lows, wild unpunishable mids that launch, etc. \nGet rid of heat and maybe Ill see it's going the right way.\n\nAlso, that reminds me: get rid of the storage space for the bloated story installment as an option.",
+                  "truncated": false
                 }
               ]
             }
           ]
         }
       ],
+      "single_points": [
+        {
+          "point_id": "one-283100eb",
+          "text": "One reviewer says that online queuing gets stuck on connecting to players, requiring a return to the main menu to start again.",
+          "theme": "performance",
+          "citation": {
+            "recommendationid": "243626964",
+            "hours_at_review": 200.3,
+            "minutes_at_review": 12018,
+            "voted_up": true,
+            "date": "2026-12-12",
+            "review_text": "It's a fun game but its the most rage inducing game ever ngl. Also its pretty broken. Sometimes when queing online it keeps saying \"Connecting to player\" but it just won't connect. To the point where you have to go to the main menu and start queing again. Sometimes three times in a row. Also the game freezes and crasher quite a bit. Alt-Tabbing is also almost non existen and booting the game up is sometimes clunky.",
+            "truncated": false
+          }
+        }
+      ],
       "sourcing": {
         "level": "baseline",
         "triggers": [],
-        "cited_reviews": 9,
-        "cited_recommend": 2,
-        "divergence_p": 0.017,
+        "cited_reviews": 6,
+        "cited_recommend": 1,
+        "divergence_p": 0.0769,
         "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
       }
     }
   ],
   "footer": {
-    "pool_n": 1231,
-    "steam_total_reviews": 43364,
+    "pool_n": 1200,
+    "steam_total_reviews": 44711,
     "cohort_count": 3,
     "basis": "pre-quota pool swept at ingestion (a sample of Steam, not a census)"
   }
