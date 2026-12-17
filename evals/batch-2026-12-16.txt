@@ -1,0 +1,73 @@
+=== run_batch.py --refresh | started 2026-12-16T09:07:14Z ===
+live ledger: remote live_used=0 (remote ledger is from another quota day - counts 0), local=0 -> using 0 (persisted, so the per-title stop sees it too)
+catalog 2026-08-12T09:40:19Z | night all | 140 titles pending (REFRESH: published titles, fresh reviews)
+batch budget 400 of 400 remaining (live reserve 100 untouched, live used 0 today)
+pacer {"date": "2026-12-16", "ceiling_rpm": 12, "configured_rpm": 12, "narrowed": false, "in_flight_this_minute": 0, "requests_today": 0, "state_file": "/Users/gaganmalik/Downloads/worthit-gg/data/model_pacer.json"}
+worst-case fit: 26 titles at 15 calls each
+  [ok  ] No Rest for the Wicked                   129s  15 calls  
+  [ok  ] Palia                                    147s  17 calls  
+  [ok  ] Assassin's Creed® Unity                  131s  15 calls  
+  [ok  ] The Witcher 2: Assassins of Kings Enha   144s  15 calls  
+  [ok  ] Wolfenstein: The New Order               109s  11 calls  
+  [ok  ] The Long Drive                           146s  13 calls  
+  [FAIL] MiSide                                  6550s   0 calls  
+         ingest: RuntimeError: gave up after 5 attempts (ConnectionError)
+  [FAIL] Banished                                3748s   0 calls  
+         ingest: FAILED (empty refund cohort or no data): 242920
+  [FAIL] Gang Beasts                             3628s   0 calls  
+         ingest: FAILED (empty refund cohort or no data): 285900
+  [FAIL] MX Bikes                                4319s   0 calls  
+         ingest: FAILED (empty refund cohort or no data): 655500
+  [FAIL] GTFO                                    3235s   0 calls  
+         ingest: FAILED (empty refund cohort or no data): 493520
+  [FAIL] Farming Simulator 22                    4082s   0 calls  
+         ingest: FAILED (empty refund cohort or no data): 1248130
+  [FAIL] Black Squad                             3664s   0 calls  
+         ingest: FAILED (empty refund cohort or no data): 550650
+  [FAIL] Back 4 Blood                            4658s   0 calls  
+         ingest: FAILED (empty refund cohort or no data): 924970
+  [FAIL] CONTROL Ultimate Edition                4712s   0 calls  
+         ingest: FAILED (empty refund cohort or no data): 870780
+  [FAIL] Combat Master: Season 5                 2571s   0 calls  
+         ingest: FAILED (empty refund cohort or no data): 2281730
+  [FAIL] World of Tanks                          5994s   0 calls  
+         ingest: FAILED (empty refund cohort or no data): 1407200
+  [FAIL] Super Auto Pets                         4819s   0 calls  
+         ingest: FAILED (empty refund cohort or no data): 1714040
+  [FAIL] XCOM: Enemy Unknown                     1217s   0 calls  
+         ingest: FAILED (empty refund cohort or no data): 200510
+  [ok  ] Far Cry® 4                                71s  12 calls  
+  [ok  ] The Walking Dead                          58s  11 calls  
+  [ok  ] Hotline Miami 2: Wrong Number            109s  15 calls  
+  [ok  ] Bloons TD Battles 2                      101s  16 calls  
+  [ok  ] Minion Masters                            61s  10 calls  
+  [ERR ] Command '['/Users/gaganmalik/Downloads/worthit-gg/.venv/bin/python', '/Users/gaganmalik/Downloads/worthit-gg/pipeline/extract_claims.py', '976310']' timed out after 900 seconds
+  [ok  ] Dyson Sphere Program                     148s  11 calls  
+  [ok  ] Max Payne 3                              231s   9 calls  
+  [ok  ] Mouthwashing                              52s   9 calls  
+  [ok  ] World of Tanks Blitz                     447s  21 calls  
+  [ok  ] Town of Salem                            223s  16 calls  
+  [ok  ] SOMA                                     188s   6 calls  
+  [ok  ] INSIDE                                   203s   8 calls  
+  [ok  ] The Stanley Parable: Ultra Deluxe         90s   7 calls  
+  [ok  ] Remnant: From the Ashes                  316s  17 calls  
+  [ok  ] Dwarf Fortress                           142s  15 calls  
+  [ok  ] Bodycam                                  130s  11 calls  
+  [ok  ] Shadow of the Tomb Raider: Definitive     93s   7 calls  
+  [ok  ] Farming Simulator 19                     110s  11 calls  
+  [ok  ] ENA: Dream BBQ                           120s  10 calls  
+  [ok  ] FragPunk                                 150s  13 calls  
+  [ok  ] Battlerite                               151s  17 calls  
+  [ok  ] Deep Rock Galactic: Survivor             148s  13 calls  
+  [ok  ] NARAKA: BLADEPOINT                        90s  11 calls  
+  [ok  ] Timberborn                               121s  10 calls  
+
+96 titles queued past the budget were refused before starting (0 calls, not recorded); they stay pending
+
+43 attempted in 927.5 min: {"ok": 30, "stage_failed": 13}
+  published     : 30
+  model calls   : 372 (mean 8.7 per attempted title)
+  wall clock    : 1294.2s mean per title
+  effective rate: 0.4 requests/min
+  batch budget  : 19 of 400 left, live reserve 100 untouched
+EXIT_RC=1  (run_batch.py, captured under pipefail + PIPESTATUS)

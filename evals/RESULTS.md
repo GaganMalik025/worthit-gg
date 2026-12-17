@@ -2929,3 +2929,33 @@ These verdicts were synthesized before f59cdf2, under the two-clause floor. The 
 | Refresh progress | **397** verdicts carry `claims_verified` (396 + the live Halo page); 140 to go. Far Cry 5 and Arena Breakout are held at manual QR-4 |
 
 The stored error text in `data/batch_state.json` held its redaction: 0 key-shaped tokens.
+
+## 2026-12-16 — Catalog refresh, night 16: 30 titles regenerated; 13 lost to a sleeping Mac at ingest, 1 timed out unrecorded
+
+**QR-4 — Content safety: PASS, after owner ruling (launch gate, invariant 8)**
+
+| | |
+|---|---|
+| Automated gate | **24,590 citations across 544 verdicts, 0 failures**, `EXIT_RC=0`. Raw: `evals/qr4-2026-12-16.txt` |
+| Manual audit | `evals/audit-4.4-2026-12-16.md`, seed 20261216, 10 verdicts, 20 citations, **read by the coding agent on the owner's instruction, not by the owner**, full review text. Profanity and reported (unspelled) slurs pass under the rubric and the 2026-12-03 ruling. **#18 Wolfenstein: The New Order `243148990` ("Always fun shooting right wingers"): owner passed.** All 30 verdict words agree with the rule. **Within 1 point of the Buy line: Hotline Miami 2 89.6 (Buy), Battlerite 90.0 (Buy).** |
+| Nationality sweep | `evals/sweep-nationality-2026-12-16.txt`, plus a dehumanising/sexual-term scan of the 30 pages. NARAKA `243215335` / `231719000` (about the Chinese publisher, not players), World of Tanks Blitz `239462777` ("asian guy raging meme"); The Witcher 2 `243299828` and Far Cry 4 `243552461` name sexual content without describing it. All ship under earlier rulings. Catalog-wide: 22 player/server-context hits in 15 verdicts. |
+| Search index | rebuilt, 0 of 544 verdict appids missing by set membership. Genre sections rebuilt: 509 in a section, 35 via fallback, 35 in none. |
+
+`pipeline/run_batch_logged.sh --refresh`, log `evals/batch-2026-12-16.txt`, **`EXIT_RC=1`**, **927.5 min**. The lid closed at 09:14:38Z and the Mac slept until 2026-12-17T00:00:58Z (`pmset -g log`; BACKLOG 2026-12-17).
+
+| | |
+|---|---|
+| Ran / published | 43 / **30** (6 before the sleep, 24 after), plus 1 `[ERR ]` row outside the count |
+| Stage failures | **13, all ingest, 0 calls each, all during the sleep**: MiSide (`ConnectionError` ×5); Banished, Gang Beasts, MX Bikes, GTFO, Farming Simulator 22, Black Squad, Back 4 Blood, CONTROL, Combat Master, World of Tanks, Super Auto Pets, XCOM ("could not resolve a store name"). Live pages untouched; all stay pending |
+| `[ERR ]` | **Mortal Kombat 11**: `extract_claims.py` timed out at 900 s across the sleep. No `batch_state` record (still 2026-08-19, ok); live page untouched; retries. First `[ERR ]` line in any batch log (BACKLOG 2026-08-12 follow-up) |
+| Night 15's failures | both recovered: No Rest for the Wicked (15 calls), Palia (17) |
+| Refused at the budget | 96 at 0 calls |
+| Model calls | Summary **372**, ledger `batch_used` **381**. The 9-call gap is MK11 by elimination: every other log line sums to 372, and 8 cached extract answers plus 1 in-flight call at the sleep. Live reserve untouched |
+| Over TITLE_RESERVE 18 | **1 title**: World of Tanks Blitz, 21 |
+| Verdicts on the 30 | Buy 15 / Wait 15 → **Buy 15 / Wait 15**. Palia Buy → Wait (90.2 → 80.2); Battlerite Wait → Buy (88.3 → 90.0) |
+| Fit lists | Single items: Timberborn 3 / 1, Stanley Parable 4 / 1, Mouthwashing 2 / 1, Far Cry 4 1 / 3. No empty boxes |
+| Claims on the 30 | 492 → **431**, plus 62 one-reviewer points |
+| Catalog | **544** verdicts. Mix: Buy 317 / Wait 195 / Skip 32 |
+| Refresh progress | **427** verdicts carry `claims_verified`; 110 to go (96 refused + 13 failed + MK11). Far Cry 5 and Arena Breakout are held at manual QR-4 |
+
+The stored error text in `data/batch_state.json` held its redaction: 0 key-shaped tokens.

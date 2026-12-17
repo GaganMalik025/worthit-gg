@@ -62,6 +62,21 @@ before the case study is published.
 
 <!-- Append below. Format: date | item | source | why it's here and not in the code -->
 
+2026-12-17 | **A batch keeps running while the Mac sleeps, and every title it starts in
+that window fails at ingest** | refresh night 16, `evals/batch-2026-12-16.txt`;
+`pmset -g log` | The lid closed ('Clamshell Sleep') at 2026-12-16T09:14:38Z, 7 min
+into the run, and the Mac did not fully wake until 2026-12-17T00:00:58Z. During
+that window the process advanced only in the short maintenance DarkWakes, with no
+network. 13 titles ended `stage_failed` at ingest, 0 calls each, between 11:03Z and
+00:01Z: MiSide "gave up after 5 attempts (ConnectionError)"; the other 12 "FAILED
+(empty refund cohort or no data)", the stdout reason being "could not resolve a
+store name … appdetails returned nothing usable". The run took 927.5 min against
+about 30 normally. No quota was lost to it and `stage_failed` titles retry, so
+the cost is one night's slots. Nothing in `run_batch_logged.sh` holds the machine
+awake (no `caffeinate`), and ingest reads a dead network as a per-title failure
+rather than a reason to stop. Not fixed: record only.
+
+
 2026-12-13 | **Rivals of Aether cannot meet the fit-list floor, and its failure left no
 error text** | refresh night 14, `evals/batch-2026-12-13.txt`; replay
 `evals/replay-synthesis-383980-2026-12-13.txt` | The title ended `stage_failed` at
@@ -1516,6 +1531,16 @@ retries so a permanent failure becomes visible instead of silent.
 > `timed_out` outcome in a `finally`, leave it non-terminal, count retries — is
 > unaffected by any of this and would make the next instance visible instead of
 > silent. Still not done. Related: [[verify-the-verifier]].
+> **2026-12-17, refresh night 16: the first recurrence.** Mortal Kombat 11
+> (`976310`): `extract_claims.py` timed out after 900 seconds, giving the log's first
+> `[ERR ]` line since this entry. The title has no night-16 record (its `batch_state`
+> entry is still 2026-08-19, ok) and it is not in the summary's 43 attempted. The
+> summary reports 372 calls against the ledger's 381. The 9 missing calls are
+> attributed to MK11 by elimination, since every other line's calls sum to 372.
+> `data/refresh/976310/data/cache/extract/` holds 8 cached answers written 09:13 to
+> 09:14Z; the ninth call was in flight when the Mac slept at 09:14:38Z (entry above).
+> So this timeout is the sleep, not the title. The live page is untouched, and the
+> title returns to `todo` and retries.
 
 2026-08-12 | **The live and batch quota ledgers are two independent counters of
 one 500/day budget** | build, pre-batch LIVE_QUOTA check | Tonight's parity check

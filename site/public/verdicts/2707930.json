@@ -1,7 +1,8 @@
 {
   "appid": "2707930",
   "game_name": "Palia",
-  "generated_at": "2026-08-19T16:57:19Z",
+  "generated_at": "2026-12-16T09:09:41Z",
+  "claims_verified": true,
   "art": {
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2707930/9684b2812591bfafc0085adfd1e7128e9203385e/header.jpg?t=1778603601",
     "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2707930/031e3a2dd724debaa59977d6dc77319aec99b5b1/capsule_231x87.jpg?t=1778603601",
@@ -12,50 +13,49 @@
     "synthesis": "gemini-3.5-flash-lite"
   },
   "cost": {
-    "model_calls": 11,
+    "model_calls": 17,
     "basis": "gemini requests charged to this appid on this quota day, on the machine that generated it. equals this run's cost on a fresh CI runner; a same-day regeneration on a dev machine accumulates. pipeline diagnostic - never rendered."
   },
   "verdict": {
-    "word": "Buy",
-    "tagline": "A welcoming cooperative haven wrapped in heavy monetization and early friction.",
+    "word": "Wait",
+    "tagline": "Charming open-world gathering overshadowed by server troubles and aggressive monetization.",
     "for_you_if": [
-      "you enjoy relaxing farming and crafting loops",
-      "you want a kind and welcoming community",
-      "you prefer free-to-play progression"
+      "you enjoy relaxing exploration and crafting loops",
+      "you want a gentle open world to explore"
     ],
     "not_for_you_if": [
-      "you will not create a separate external account",
-      "you mind expensive cosmetic microtransactions",
-      "you need stable performance without crashes"
+      "you mind expensive cosmetic paywalls",
+      "you need reliable server connections",
+      "you are short on storage space"
     ]
   },
   "split_bar": [
     {
       "bucket": "refund_window",
       "label": "<2h refund window",
-      "pool_n": 74,
-      "pct_positive": 44.6,
+      "pool_n": 59,
+      "pct_positive": 33.9,
       "muted": false
     },
     {
       "bucket": "early",
       "label": "2-20h",
-      "pool_n": 294,
-      "pct_positive": 88.4,
+      "pool_n": 272,
+      "pct_positive": 79.0,
       "muted": false
     },
     {
       "bucket": "mid",
       "label": "20-100h",
-      "pool_n": 387,
-      "pct_positive": 93.0,
+      "pool_n": 298,
+      "pct_positive": 88.3,
       "muted": false
     },
     {
       "bucket": "veteran",
       "label": "100h+",
-      "pool_n": 458,
-      "pct_positive": 88.9,
+      "pool_n": 571,
+      "pct_positive": 76.5,
       "muted": false
     }
   ],
@@ -65,49 +65,64 @@
       "type": "segmentation",
       "direction": null,
       "shape": "rise_then_fall",
-      "sentence": "Player sentiment shifts from initial frustration with technical barriers and monetization toward positive community engagement as playtime increases.",
+      "sentence": "Positive sentiment rises sharply after the opening hours before declining among long-term players.",
       "evidence": {
         "sequence": [
           {
             "cohort": "refund_window",
             "label": "under 2 hours",
-            "pct_positive": 44.6,
-            "pool_n": 74
+            "pct_positive": 33.9,
+            "pool_n": 59
           },
           {
             "cohort": "early",
             "label": "2-20 hours",
-            "pct_positive": 88.4,
-            "pool_n": 294
+            "pct_positive": 79.0,
+            "pool_n": 272
           },
           {
             "cohort": "mid",
             "label": "20-100 hours",
-            "pct_positive": 93.0,
-            "pool_n": 387
+            "pct_positive": 88.3,
+            "pool_n": 298
           },
           {
             "cohort": "veteran",
             "label": "over 100 hours",
-            "pct_positive": 88.9,
-            "pool_n": 458
+            "pct_positive": 76.5,
+            "pool_n": 571
           }
         ],
         "shape": "rise_then_fall",
         "low_cohort": "refund_window",
         "low_cohort_label": "under 2 hours",
-        "low_pct_positive": 44.6,
-        "low_pool_n": 74,
+        "low_pct_positive": 33.9,
+        "low_pool_n": 59,
         "high_cohort": "mid",
         "high_cohort_label": "20-100 hours",
-        "high_pct_positive": 93.0,
-        "high_pool_n": 387,
-        "gap_pts": 48.4,
+        "high_pct_positive": 88.3,
+        "high_pool_n": 298,
+        "gap_pts": 54.4,
         "peak_cohort": "mid",
-        "peak_pct_positive": 93.0,
+        "peak_pct_positive": 88.3,
         "post_peak_low_cohort": "veteran",
-        "post_peak_low_pct_positive": 88.9,
-        "drop_after_peak_pts": 4.1
+        "post_peak_low_pct_positive": 76.5,
+        "drop_after_peak_pts": 11.8
+      }
+    },
+    {
+      "flag_id": "recency_shift",
+      "type": "recency",
+      "direction": "declined",
+      "shape": null,
+      "sentence": "Recent reviews reflect a drop in positive sentiment compared to the lifetime average.",
+      "evidence": {
+        "recent_pool_pct_positive": 77.9,
+        "recent_pool_n": 1200,
+        "recent_window_days": 365,
+        "steam_lifetime_pct_positive": 88.1,
+        "steam_total_reviews": 28097,
+        "delta_pts": -10.2
       }
     }
   ],
@@ -116,59 +131,131 @@
       "bucket": "refund_window",
       "label": "<2h refund window",
       "hours_range": "under 2 hours",
-      "pool_n": 74,
-      "pct_positive": 44.6,
+      "pool_n": 59,
+      "pct_positive": 33.9,
       "muted": false,
       "n_note": null,
-      "summary": "Early reviewers report mandatory external accounts, expensive cosmetic items, and restricted cooperative features alongside display bugs.",
+      "summary": "Initial impressions are marred by server connection failures and restrictive account management.",
       "themes": [
+        {
+          "theme": "difficulty",
+          "claims": [
+            {
+              "claim_id": "ref-98b86b",
+              "claim": "Reviewers describe issues with character management, stating that characters cannot be deleted directly within the game and require contacting support.",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 0,
+                "negative": 3
+              },
+              "citations": [
+                {
+                  "recommendationid": "240856663",
+                  "hours_at_review": 0.5,
+                  "minutes_at_review": 30,
+                  "voted_up": false,
+                  "date": "2026-11-23",
+                  "review_text": "Holy crap man, can't delete character, HDR only works in Fullscreen mode and the HDR preview is rendered as a screenshot through UI so you can't actually test the sliders on that screen (the fact you even have to use sliders still is pretty cringe since windows saves an HDR profile a program can just load anyway), allegedly supports gamepad but almost every menu loses gamepad focus CONSTANTLY... This game is actually worse than when it first came out.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "238697173",
+                  "hours_at_review": 1.5,
+                  "minutes_at_review": 92,
+                  "voted_up": false,
+                  "date": "2026-10-27",
+                  "review_text": "I've tried a few times to get into this, and just can't. I can't delete the character I created whenever I tried the first time, and can't create a new one, so I can't replay the tutorial. Without that, I have no idea what I am doing other than running around in a world with no tools, and no idea where to go or how to make anything. \n\nI created a character I don't even know how long ago because someone wanted something they would get from a referral code. I don't even remember who it was, or if they still play this game. \n\nIf there was any way to start over, I might give this game another shot. Since there's not, it just doesn't seem like a worthy investment of time or money.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "234424365",
+                  "hours_at_review": 1.5,
+                  "minutes_at_review": 92,
+                  "voted_up": false,
+                  "date": "2026-09-04",
+                  "review_text": "Palia sounded interesting when it was first announced and various gaming YouTube channels started covering it. When I built my new PC I got back into WoW, but after awhile I needed a break. So, I decided to give Palia a chance, and I was disappointed. The character design and quests are uninspiring. The monetization becomes obvious quickly, and is a huge turnoff. The cute and fuzzy look masks a shocking amount of Karen energy and degeneracy.\n\nAnd worst of all? You can't just create and play multiple characters. You can't even just delete and recreate your own character. You have to log into a website, go into the support section, and request that they do it. And it can take a week or more. Are you kidding me? Who came up with such a moronic design? And then the braindead explanation is that characters aren't stored locally, they're stored on Palia servers. As if that idiocy is a reasonable explanation.\n\nEverything about this game screams slop. And you know exactly what kind of slop I'm referring to. Don't play this garbage.",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "ref-68261c",
+              "claim": "Reviewers note that character deletion is restricted, requiring users to submit a support request through an external website rather than handling it directly in-game.",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 0,
+                "negative": 3
+              },
+              "citations": [
+                {
+                  "recommendationid": "240856663",
+                  "hours_at_review": 0.5,
+                  "minutes_at_review": 30,
+                  "voted_up": false,
+                  "date": "2026-11-23",
+                  "review_text": "Holy crap man, can't delete character, HDR only works in Fullscreen mode and the HDR preview is rendered as a screenshot through UI so you can't actually test the sliders on that screen (the fact you even have to use sliders still is pretty cringe since windows saves an HDR profile a program can just load anyway), allegedly supports gamepad but almost every menu loses gamepad focus CONSTANTLY... This game is actually worse than when it first came out.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "238697173",
+                  "hours_at_review": 1.5,
+                  "minutes_at_review": 92,
+                  "voted_up": false,
+                  "date": "2026-10-27",
+                  "review_text": "I've tried a few times to get into this, and just can't. I can't delete the character I created whenever I tried the first time, and can't create a new one, so I can't replay the tutorial. Without that, I have no idea what I am doing other than running around in a world with no tools, and no idea where to go or how to make anything. \n\nI created a character I don't even know how long ago because someone wanted something they would get from a referral code. I don't even remember who it was, or if they still play this game. \n\nIf there was any way to start over, I might give this game another shot. Since there's not, it just doesn't seem like a worthy investment of time or money.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "234424365",
+                  "hours_at_review": 1.5,
+                  "minutes_at_review": 92,
+                  "voted_up": false,
+                  "date": "2026-09-04",
+                  "review_text": "Palia sounded interesting when it was first announced and various gaming YouTube channels started covering it. When I built my new PC I got back into WoW, but after awhile I needed a break. So, I decided to give Palia a chance, and I was disappointed. The character design and quests are uninspiring. The monetization becomes obvious quickly, and is a huge turnoff. The cute and fuzzy look masks a shocking amount of Karen energy and degeneracy.\n\nAnd worst of all? You can't just create and play multiple characters. You can't even just delete and recreate your own character. You have to log into a website, go into the support section, and request that they do it. And it can take a week or more. Are you kidding me? Who came up with such a moronic design? And then the braindead explanation is that characters aren't stored locally, they're stored on Palia servers. As if that idiocy is a reasonable explanation.\n\nEverything about this game screams slop. And you know exactly what kind of slop I'm referring to. Don't play this garbage.",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        },
         {
           "theme": "access",
           "claims": [
             {
-              "claim_id": "ref-09c0c2",
-              "claim": "Reviewers report that the game requires creating a separate external account before playing, with no option to bypass or add one later.",
+              "claim_id": "ref-116a84",
+              "claim": "Reviewers experience login failures, server connection issues, and an inability to get past the account linking or creation screens.",
               "citation_verdict": "negative",
               "citation_split": {
                 "positive": 0,
-                "negative": 4
+                "negative": 3
               },
               "citations": [
                 {
-                  "recommendationid": "231609616",
-                  "hours_at_review": 0.1,
+                  "recommendationid": "239315239",
+                  "hours_at_review": 0.3,
+                  "minutes_at_review": 18,
                   "voted_up": false,
-                  "date": "2026-07-29",
-                  "review_text": "After 20 minutes of creating accounts and watching tedious, unskippable animations that you cannot even SILENCE, it crashed my computer.",
-                  "truncated": false,
-                  "minutes_at_review": 6
+                  "date": "2026-11-04",
+                  "review_text": "When i first got it i couldn't even load it. when i got a new pc and was able to load it i couldnt make an account because im in the US but you need an account to play smh",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "229289194",
-                  "hours_at_review": 0.1,
+                  "recommendationid": "234726040",
+                  "hours_at_review": 0.4,
+                  "minutes_at_review": 24,
                   "voted_up": false,
-                  "date": "2026-07-01",
-                  "review_text": "If you love another account which will clog up your emails then this is the game for you, I am tired of having to make a new account with games. I am playing it on my STEAM account so use that not have to make another account. The game itself looks great and for what I have seen fun but I will never know. Sick of having to make new accounts for to junk up my email.",
-                  "truncated": false,
-                  "minutes_at_review": 5
+                  "date": "2026-09-07",
+                  "review_text": "game wont let me play. i try to skip from linking and it wont let me and when i make an account it wont let me and say i dont have access and wont let me update bday",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "228592111",
-                  "hours_at_review": 0.6,
-                  "voted_up": false,
-                  "date": "2026-06-22",
-                  "review_text": "One of the worst games in User interface/user firendliness. even before starting the game it popped a window telling me i have wrong drivers. I downloaded the ones it suggested and even after that it gave me the pop up, so ihad to force it to load in DX11 through steam. \nYou start the game, watch a custcene and the first thing you see is the game telling you it needs to restart. After the restart it suggests you make an account. After making the account i had to reset password 3 times (i had it right every time 100%) and then had to make a second account just for it to work because it kept telling me error 404 email and password dont match (even thought they did, literaly had it open on my phone) and guess what? you cant even skip the fuss because you cant add an account later like in 90% of modern games lol. Also had to restart like 5 times for all character customization things to load properly. \n0/10 didnt even get to gameplay because it 1. bored me to death 2. Always loaded inproperly and had to restart (yes, it palys the custcene every time you start the game and DEL being the button to skip didnt help it, had to find it every time. Who uses DEL as a skip button??)\n\nThe game gives me feeling of a cheap copy something i cant even recall of how boring it was. The only thing you could add to make it worse is in game shop, i dont know if it has one because the game literaly didnt even allow me to play it enough lol.",
-                  "truncated": false,
-                  "minutes_at_review": 38
-                },
-                {
-                  "recommendationid": "227914760",
+                  "recommendationid": "234549411",
                   "hours_at_review": 0.1,
+                  "minutes_at_review": 9,
                   "voted_up": false,
-                  "date": "2026-06-14",
-                  "review_text": "Do not bother with this game. Didnt even make it past the title screen because it tried to make me create an account with no option to bypass even though it said it was optional. I am tired of games wanting accounts and personal information. Immediate uninstall.",
-                  "truncated": false,
-                  "minutes_at_review": 7
+                  "date": "2026-09-05",
+                  "review_text": "I would love to write an honest review but I cannot login to the servers. Try to find server status and welp good luck. Uninstall and zero stars.",
+                  "truncated": false
                 }
               ]
             }
@@ -178,8 +265,8 @@
           "theme": "content",
           "claims": [
             {
-              "claim_id": "ref-ad269d",
-              "claim": "Reviewers state that multiplayer features are shallow, pointing out that quest progress and gathering are handled individually rather than collaboratively.",
+              "claim_id": "ref-e9c409",
+              "claim": "Reviewers report that multiplayer features are lacking, noting that players cannot share homes or progress together on a shared plot.",
               "citation_verdict": "negative",
               "citation_split": {
                 "positive": 0,
@@ -187,94 +274,31 @@
               },
               "citations": [
                 {
-                  "recommendationid": "232063133",
-                  "hours_at_review": 1.2,
+                  "recommendationid": "239314293",
+                  "hours_at_review": 1.4,
+                  "minutes_at_review": 85,
                   "voted_up": false,
-                  "date": "2026-08-04",
-                  "review_text": "I started playing the game and quickly stopped soon after. I didn't remember why until I downloaded this game again to give it another try.\n\n- There is no real co-op. You can get into a party with your friends and gather a specific resource together. That seems to be about it. As I remember, quest progress is not shared so if you're both on a quest to talk to a specific NPC, you both need to talk to that NPC. If a quest asks you to gather a set number of resources, you need to gather those resources individually.\n\n- Little to no direction. If you have ADHD, do NOT play this game. The quest log is absolutely clogged with quests and always has been. There are as many MSQ quests as there are side quests and other quests, none of which seem consequential, none of which feel like they have any weight. You're going to feel somehow both over and underwhelmed -- underwhelmed by the impact the quests have and overwhelmed by their sheer number.\n\n- Bad Map Design. I was trying to figure out how to go get a horse so I could get around faster. If you try to see where that particular quest starts, it takes you to a view of the world map and shows you. However, if you bring up your own map and try to figure out how to get there... yeah, no. Good luck with that. It only shows you a map of the current region you're in and gives you no direction on how to get where you're trying to go.\n\n- Chest Monster: You only need to place down one chest to shove all of your stuff into. Its inventory seems to expand forever and you can craft from chests. These are good things, except for the fact that opening that chest and seeing all the stuff that you've collected at once is overwhelming. They at least gave you tabs you can click on to see only items of a specific type, but opening the chest on my home lot for the first time after awhile had me focusing ONLY on what I perceived as a mess and it took me a moment of forcing myself to focus on the UI to see the tabs.\n\n- No Quick Stack Option: If yo…",
-                  "truncated": true,
-                  "minutes_at_review": 71
+                  "date": "2026-11-04",
+                  "review_text": "got the game to play with my fiance but there is literally no reason for this game to be multiplayer. there is no reason to gather or share resources together as you cant share a home or progress together. its a chat room with minigames and a mind numbing gameplay loop. no combat is laughable giving the time you spend building yourself up feel empty. I'd never recommend this game to anyone.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "228625615",
-                  "hours_at_review": 1.7,
+                  "recommendationid": "235584740",
+                  "hours_at_review": 1.4,
+                  "minutes_at_review": 83,
                   "voted_up": false,
-                  "date": "2026-06-23",
-                  "review_text": "This game has beautiful art direction and a cozy atmosphere but beneath that is a VERY shallow experience and despite being marketed as an MMO almost all meaningful progression is individual: your house, quests, relationships, storage, and unlocks. Playing with friends feels more like standing next to each other while doing separate chores than actually building something together and the game's multiplayer features remain far behind what many smaller co-op games already offer. \n\nAnd that's not even the worst part, the worst part is the cash shop which extremely predatory by all means and yeah sure it's all cosmetic whatever but I'm talking about the tactics they employ to make you spend more than you'd have to if there were upfront costs instead of a transition currency where you're left with bits after buying what you want. Or the cosmetics that you unlock via questing (like that one flaming horse) BUT NEED A PAID LICENSE TO RIDE IT, and at no point you're being told that until the end.\n\nI wouldn't even mind the blatant anti-consumer mtx but the lack of deeper coop progression, the huge paid cosmetics emphasis at the expense of actual gameplay elements and the hacking issues that are basically left untouched since beta makes this a hard no for me. I've played this as soon as it was available and was massively disappointed and I came back now hoping that it's better. It's not, and it's not worth your time, even if it's free.",
-                  "truncated": false,
-                  "minutes_at_review": 102
+                  "date": "2026-09-19",
+                  "review_text": "Palia advertises itself as an online co-op life sim, but it constantly keeps you and your friends separated from the parts that actually matter. You cannot truly build, progress, and grow a shared home together, so everyone ends up working on their own isolated plot.\n\nThat completely defeats the purpose of multiplayer in this type of game. The main appeal should be creating something together, sharing resources, and building a community, not occasionally seeing your friends while everyone independently develops their own world.\n\nUntil meaningful shared building and progression are added, Palia feels like a single-player life sim with other players wandering around in the background, not a genuine co-op experience.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "227148684",
-                  "hours_at_review": 1.0,
+                  "recommendationid": "234256880",
+                  "hours_at_review": 1.3,
+                  "minutes_at_review": 77,
                   "voted_up": false,
-                  "date": "2026-06-04",
-                  "review_text": "still no house sharing.... but dlc's? yes please!\n\ngrindy af and they dont want you to share and work together cause that would mean you could actually progress in a fast way without microtransactions which they dont want... just go play stardew valley at least that has a real working and fleshed out mp component without trying to get every cent you own.",
-                  "truncated": false,
-                  "minutes_at_review": 60
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "theme": "performance",
-          "claims": [
-            {
-              "claim_id": "ref-17ff75",
-              "claim": "Reviewers describe the display and resolution settings as buggy, specifically reporting that resolution changes and dual-monitor window placement fail to save properly.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "230389642",
-                  "hours_at_review": 1.7,
-                  "voted_up": false,
-                  "date": "2026-07-13",
-                  "review_text": "[h2]TL;DR: Screen resolution bug; the in-game display settings and resolution options are terrible—buggy and unfixable...[/h2]\n\n[list]\n[*]The game handles dual-monitor setups very poorly; changing the monitor selection in the game settings doesn't actually move the window—it stays stuck on the initial screen.\n[*]For me, the resolution is locked to 4K 16:9 in the settings, even though I play on a 2560x1080 (UWFHD 21:9) monitor. Changing and saving the settings does nothing; the game reverts to a 4K resolution that has no relation to my actual screen...\n[*]These display and resolution issues are apparently well-known; there are plenty of reports and requests for help regarding this online.\n[/list]\n\nAnyway, I spent over an hour trying to fix the problem; I had to disable my main monitor and manually force the resolution in the \"GameUserSettings\" file located in the AppData/Palia/... folder, then change settings in AMD software.\n\nSo, if it doesn't work for you right off the bat, seriously ask yourself:\n\n[i]\"Do I really want to spend an hour fighting with a game without being sure of the outcome or even knowing if I'll be able to play in the end?\"[/i]\n\nFor me, the answer is clearly NO",
-                  "truncated": false,
-                  "minutes_at_review": 100
-                },
-                {
-                  "recommendationid": "228592111",
-                  "hours_at_review": 0.6,
-                  "voted_up": false,
-                  "date": "2026-06-22",
-                  "review_text": "One of the worst games in User interface/user firendliness. even before starting the game it popped a window telling me i have wrong drivers. I downloaded the ones it suggested and even after that it gave me the pop up, so ihad to force it to load in DX11 through steam. \nYou start the game, watch a custcene and the first thing you see is the game telling you it needs to restart. After the restart it suggests you make an account. After making the account i had to reset password 3 times (i had it right every time 100%) and then had to make a second account just for it to work because it kept telling me error 404 email and password dont match (even thought they did, literaly had it open on my phone) and guess what? you cant even skip the fuss because you cant add an account later like in 90% of modern games lol. Also had to restart like 5 times for all character customization things to load properly. \n0/10 didnt even get to gameplay because it 1. bored me to death 2. Always loaded inproperly and had to restart (yes, it palys the custcene every time you start the game and DEL being the button to skip didnt help it, had to find it every time. Who uses DEL as a skip button??)\n\nThe game gives me feeling of a cheap copy something i cant even recall of how boring it was. The only thing you could add to make it worse is in game shop, i dont know if it has one because the game literaly didnt even allow me to play it enough lol.",
-                  "truncated": false,
-                  "minutes_at_review": 38
-                }
-              ]
-            },
-            {
-              "claim_id": "ref-ccd552",
-              "claim": "Reviewers describe display and resolution settings as buggy, noting issues with dual-monitor handling and forced resolutions.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "230389642",
-                  "hours_at_review": 1.7,
-                  "voted_up": false,
-                  "date": "2026-07-13",
-                  "review_text": "[h2]TL;DR: Screen resolution bug; the in-game display settings and resolution options are terrible—buggy and unfixable...[/h2]\n\n[list]\n[*]The game handles dual-monitor setups very poorly; changing the monitor selection in the game settings doesn't actually move the window—it stays stuck on the initial screen.\n[*]For me, the resolution is locked to 4K 16:9 in the settings, even though I play on a 2560x1080 (UWFHD 21:9) monitor. Changing and saving the settings does nothing; the game reverts to a 4K resolution that has no relation to my actual screen...\n[*]These display and resolution issues are apparently well-known; there are plenty of reports and requests for help regarding this online.\n[/list]\n\nAnyway, I spent over an hour trying to fix the problem; I had to disable my main monitor and manually force the resolution in the \"GameUserSettings\" file located in the AppData/Palia/... folder, then change settings in AMD software.\n\nSo, if it doesn't work for you right off the bat, seriously ask yourself:\n\n[i]\"Do I really want to spend an hour fighting with a game without being sure of the outcome or even knowing if I'll be able to play in the end?\"[/i]\n\nFor me, the answer is clearly NO",
-                  "truncated": false,
-                  "minutes_at_review": 100
-                },
-                {
-                  "recommendationid": "228592111",
-                  "hours_at_review": 0.6,
-                  "voted_up": false,
-                  "date": "2026-06-22",
-                  "review_text": "One of the worst games in User interface/user firendliness. even before starting the game it popped a window telling me i have wrong drivers. I downloaded the ones it suggested and even after that it gave me the pop up, so ihad to force it to load in DX11 through steam. \nYou start the game, watch a custcene and the first thing you see is the game telling you it needs to restart. After the restart it suggests you make an account. After making the account i had to reset password 3 times (i had it right every time 100%) and then had to make a second account just for it to work because it kept telling me error 404 email and password dont match (even thought they did, literaly had it open on my phone) and guess what? you cant even skip the fuss because you cant add an account later like in 90% of modern games lol. Also had to restart like 5 times for all character customization things to load properly. \n0/10 didnt even get to gameplay because it 1. bored me to death 2. Always loaded inproperly and had to restart (yes, it palys the custcene every time you start the game and DEL being the button to skip didnt help it, had to find it every time. Who uses DEL as a skip button??)\n\nThe game gives me feeling of a cheap copy something i cant even recall of how boring it was. The only thing you could add to make it worse is in game shop, i dont know if it has one because the game literaly didnt even allow me to play it enough lol.",
-                  "truncated": false,
-                  "minutes_at_review": 38
+                  "date": "2026-09-01",
+                  "review_text": "I played Palia when it first launched years ago both on their launcher and Nintendo Switch. The game was fun and most of the monetization was focused on cosmetics. I decided it was time to return and see what new stuff had been added and was immediately turned off by the aggressive monetization. What was once a market full of outfits is now the bulk of the game. Animals, outfits, skins... just about anything you'd want earn through play and progression is now hidden behind some form of a paywall. This isn't inherently a bad thing but the price of entry for a single outfit can often start at around $15. Honestly at that price I can buy a different farm sim style game and have all the fun I want. I even tried to get my friend to play with me and we both were like \"this feels like a single player game that is online\" so it's not even a good multiplayer game.",
+                  "truncated": false
                 }
               ]
             }
@@ -284,8 +308,8 @@
           "theme": "monetization",
           "claims": [
             {
-              "claim_id": "ref-b807c7",
-              "claim": "Reviewers report that character customization options and clothing are restricted behind paywalls with high prices.",
+              "claim_id": "ref-6ca5fd",
+              "claim": "Reviewers complain about aggressive monetization practices, specifically pointing to paid storage space and expensive cosmetic outfits.",
               "citation_verdict": "negative",
               "citation_split": {
                 "positive": 0,
@@ -293,43 +317,140 @@
               },
               "citations": [
                 {
-                  "recommendationid": "228666218",
-                  "hours_at_review": 1.1,
+                  "recommendationid": "242695048",
+                  "hours_at_review": 0.6,
+                  "minutes_at_review": 36,
                   "voted_up": false,
-                  "date": "2026-06-23",
-                  "review_text": "Obviously this review is purely based on my own perceptions, neurotic tendencies and opinions. Make up your own minds and try it for yourselves. It's just not for me.\n\nI don't get a good vibe from the game, sadly. It feels very generic, uninspired, bland and monotonous. Nothing really stands out about it and I know I haven't played for long, but I can size up a game fairly quickly and make up my mind whether or not I will like it.\n\nUsed to enjoy games like this, where you can spend months grinding and building something. Now I shudder at the amount of time that will tick away, as I gather small amounts of materials and ingredients endlessly. It looks more like a decorating game, rather than a fleshed-out RPG.\n\nThe social side of these games doesn't interest me either, so that's another negative. I don't play online anymore and the fact this is always connected isn't a good thing in my eyes.\n\nLooking at the shop, the game is heavily monetised and it appears that lots of content is locked behind rather large paywalls. The free options are few, so don't expect to get far without putting a hand in your pocket.\n\nProbably a good thing I sized it up within the first hour. I'd hate to invest time into a game that wanted to bleed my wallet dry just to ride a horse or have a new piece of clothing.\n\nIt's also riddled with bugs and issues. That says a lot, when a game is very buggy yet has an expensive cash shop. They'll try to milk the hell out of it, before eventually just closing it down without a single care with regards to those who have invested lots of time and money.\n\nI've been around long enough to see this happen with far too many games over the years.\n\nBullet dodged and onto the next game!",
-                  "truncated": false,
-                  "minutes_at_review": 64
+                  "date": "2026-11-30",
+                  "review_text": "seems like the devs lied about only adding cosmetic content to the store.  now you can pay money for more storage space.\n\nL game.  will change review if they revert/acknowledge their lie.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "228048670",
-                  "hours_at_review": 1.8,
+                  "recommendationid": "236210669",
+                  "hours_at_review": 1.2,
+                  "minutes_at_review": 72,
                   "voted_up": false,
-                  "date": "2026-06-15",
-                  "review_text": "Honestly, I really liked the gameplay mechanics, this game's hunting and fishing are probably my favorite of all the games I've played so far. But accessible f2p character customization is just as important to me, if not a make-or-break. \r\nI would at least have liked SOME accessible and decent customizations you have to work for outside initial character creation, but everything in customization is locked behind a paywall (which, yes, this is a free game that makes money off customization than locking gameplay, but damn I would at least like a fair share of f2p earnable stuff).\r\nIf character customization is just a bonus for you though, ignore my review.",
-                  "truncated": false,
-                  "minutes_at_review": 110
+                  "date": "2026-09-26",
+                  "review_text": "Absolute grind fest and with the recent aggressive monetization regards to paid storage I have removed this from my library.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "227619724",
-                  "hours_at_review": 1.7,
+                  "recommendationid": "234256880",
+                  "hours_at_review": 1.3,
+                  "minutes_at_review": 77,
                   "voted_up": false,
-                  "date": "2026-06-10",
-                  "review_text": "Almost every cosmetic equals out to about $23 USD so if you wanted custom clothing, a custom pet and some custom tools you are spending close to $100 USD just so that you can look at your character and be a bit happier. Don't get me wrong I'd be glad to pay for cosmetics, but at such a steep price? I got about halfway through the tutorial, it's very slow and methodic but that's not technically bad I just wish I could enjoy more about the world during that, not much to see though unless you plan to spend a lot of money.",
-                  "truncated": false,
-                  "minutes_at_review": 102
+                  "date": "2026-09-01",
+                  "review_text": "I played Palia when it first launched years ago both on their launcher and Nintendo Switch. The game was fun and most of the monetization was focused on cosmetics. I decided it was time to return and see what new stuff had been added and was immediately turned off by the aggressive monetization. What was once a market full of outfits is now the bulk of the game. Animals, outfits, skins... just about anything you'd want earn through play and progression is now hidden behind some form of a paywall. This isn't inherently a bad thing but the price of entry for a single outfit can often start at around $15. Honestly at that price I can buy a different farm sim style game and have all the fun I want. I even tried to get my friend to play with me and we both were like \"this feels like a single player game that is online\" so it's not even a good multiplayer game.",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "ref-183848",
+              "claim": "Reviewers state that storage space and various items are locked behind a paid store or premium currency.",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 0,
+                "negative": 3
+              },
+              "citations": [
+                {
+                  "recommendationid": "242695048",
+                  "hours_at_review": 0.6,
+                  "minutes_at_review": 36,
+                  "voted_up": false,
+                  "date": "2026-11-30",
+                  "review_text": "seems like the devs lied about only adding cosmetic content to the store.  now you can pay money for more storage space.\n\nL game.  will change review if they revert/acknowledge their lie.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "236210669",
+                  "hours_at_review": 1.2,
+                  "minutes_at_review": 72,
+                  "voted_up": false,
+                  "date": "2026-09-26",
+                  "review_text": "Absolute grind fest and with the recent aggressive monetization regards to paid storage I have removed this from my library.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "234256880",
+                  "hours_at_review": 1.3,
+                  "minutes_at_review": 77,
+                  "voted_up": false,
+                  "date": "2026-09-01",
+                  "review_text": "I played Palia when it first launched years ago both on their launcher and Nintendo Switch. The game was fun and most of the monetization was focused on cosmetics. I decided it was time to return and see what new stuff had been added and was immediately turned off by the aggressive monetization. What was once a market full of outfits is now the bulk of the game. Animals, outfits, skins... just about anything you'd want earn through play and progression is now hidden behind some form of a paywall. This isn't inherently a bad thing but the price of entry for a single outfit can often start at around $15. Honestly at that price I can buy a different farm sim style game and have all the fun I want. I even tried to get my friend to play with me and we both were like \"this feels like a single player game that is online\" so it's not even a good multiplayer game.",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "theme": "performance",
+          "claims": [
+            {
+              "claim_id": "ref-bf0660",
+              "claim": "Reviewers report technical issues including game crashes, long loading times, freezing, and difficulty maintaining connection with friends.",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 0,
+                "negative": 3
+              },
+              "citations": [
+                {
+                  "recommendationid": "237996096",
+                  "hours_at_review": 1.2,
+                  "minutes_at_review": 72,
+                  "voted_up": false,
+                  "date": "2026-10-18",
+                  "review_text": "Crashes, Friend list issues, join game issues, unplayable.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "236922315",
+                  "hours_at_review": 1.4,
+                  "minutes_at_review": 84,
+                  "voted_up": false,
+                  "date": "2026-10-04",
+                  "review_text": "The game is too laggy to play! It took 20 minutes to even spawn into the world due to the game freezing and glitching, forcing me to restart it 3 times before finally introducing me to one the laggiest, poorly rendered and mid games I've ever played honestly.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "235335594",
+                  "hours_at_review": 0.9,
+                  "minutes_at_review": 52,
+                  "voted_up": false,
+                  "date": "2026-09-15",
+                  "review_text": "For a game so highly recommended, you would think male and female characters would have different animations, but no. Even if you choose the male character as your base, he has only animations specifically made for a female character. It looks uncanny, not in a funny way. He looks like he broke most of his bones or is posing for an OF ad. \nIn first minutes i also encountered a glitch, the notification about \"being a good neighbour\" popped out 2 times, and since i didnt skip it the second time, the game crashed, hardlocking me since i didnt complete the character selection yet. The glitch caused a black screen and my pc having to be restarted (the game didnt want to close at all in the dark screen state)\n\nThe game seems to be made specifically for girl players who play girl characters. Wouldnt really recommed it for anyone who prefers playing as a male character.",
+                  "truncated": false
                 }
               ]
             }
           ]
         }
       ],
+      "single_points": [
+        {
+          "point_id": "one-2448b676",
+          "text": "One reviewer says HDR only works in Fullscreen mode and gamepad focus is constantly lost in menus.",
+          "theme": "performance",
+          "citation": {
+            "recommendationid": "240856663",
+            "hours_at_review": 0.5,
+            "minutes_at_review": 30,
+            "voted_up": false,
+            "date": "2026-11-23",
+            "review_text": "Holy crap man, can't delete character, HDR only works in Fullscreen mode and the HDR preview is rendered as a screenshot through UI so you can't actually test the sliders on that screen (the fact you even have to use sliders still is pretty cringe since windows saves an HDR profile a program can just load anyway), allegedly supports gamepad but almost every menu loses gamepad focus CONSTANTLY... This game is actually worse than when it first came out.",
+            "truncated": false
+          }
+        }
+      ],
       "sourcing": {
         "level": "baseline",
         "triggers": [],
-        "cited_reviews": 11,
+        "cited_reviews": 14,
         "cited_recommend": 0,
-        "divergence_p": 0.00151,
+        "divergence_p": 0.00304,
         "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
       }
     },
@@ -337,788 +458,56 @@
       "bucket": "early",
       "label": "2-20h",
       "hours_range": "2-20 hours",
-      "pool_n": 294,
-      "pct_positive": 88.4,
+      "pool_n": 272,
+      "pct_positive": 79.0,
       "muted": false,
       "n_note": null,
-      "summary": "Players moving past the opening hours experience slow pacing and technical crashes while exploring housing customization.",
-      "themes": [
-        {
-          "theme": "content",
-          "claims": [
-            {
-              "claim_id": "ear-fc56b4",
-              "claim": "Reviewers note that character creation options are minimal and lack variety for free players.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "232914017",
-                  "hours_at_review": 6.8,
-                  "voted_up": false,
-                  "date": "2026-08-15",
-                  "review_text": "It feels like someone tried building an entire game out of a crafting mini-game. Controls and UI are surprisingly clunky for something that's been out for a few years. Character customization is disappointing. Someone literally thought: Let's create a world populated by diverse, unique, highly customized elven NPCs with a variety of body shapes, skin colors, unique facial features... and we'll let the players be humans with the same exact body and three skin color choices. Apparently, Palia sold out to Daybreak Games, and Daybreak is a subsidiary of Enad Global 7 which is a Swedish holding company that's been hoovering up game studios, sucking value from them, and then barely maintaining the acquired games while adding massive cash shops. It's too bad, it was nice playing an RPG without a health or mana bar for a minute.",
-                  "truncated": false,
-                  "minutes_at_review": 409
-                },
-                {
-                  "recommendationid": "231325289",
-                  "hours_at_review": 9.6,
-                  "voted_up": false,
-                  "date": "2026-07-26",
-                  "review_text": "I've been playing this game since it released in closed beta, my steam hours don't reflect how many hours I actually have in this game as I was playing it before it came to steam. I really liked it at first, until they started pushing paid cosmetic bundles and then it really just left a bad taste in my mouth. I'll start by saying that I fully acknowledge that this game is free-to-play, and that the Devs need to make their money somehow. I don't mind paid cosmetics or battle passes in games, and if I like a game enough I am obviously going to support it as most people do too. But there's something that very much bothers me about a game that does absolutely nothing to update it's base character customization options as it grows, especially in a game where customization, crafting and building are some of the key points, while continuing to push out load after load of paid for cosmetics that on top of it are quite expensive. I guess it would be more okay if Palia had an armor or clothing crafting system, if there were more options to learn and to access for free instead of just the very minimal options offered to you at the start of the game, but it doesn't, so your character just feels like the one thing in the world that's entirely flavorless and without personality. Unless you pay 40$ to not look like a thumb.",
-                  "truncated": false,
-                  "minutes_at_review": 578
-                }
-              ]
-            },
-            {
-              "claim_id": "ear-c64755",
-              "claim": "Reviewers note that the game features housing customization and decoration systems.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 2,
-                "negative": 0
-              },
-              "citations": [
-                {
-                  "recommendationid": "232999545",
-                  "hours_at_review": 4.6,
-                  "voted_up": true,
-                  "date": "2026-08-16",
-                  "review_text": "Don't let my 4 hours playtime fool you, I have over 400 hours on my other account. I just felt like posting another review. This game is something I have been wanting for years. It's so cozy, yet there is always something to do. I really like that you can decide whether you want to participate in certain aspects of the game. For example, if you don't like hunting, you can just buy the stuff you may need from the guy that hunts. You can then just make money by doing something you DO like. You can just fish for eternity if you want and buy all the stuff you wouldn't get by fishing. ♥♥♥♥♥♥♥ sick. \n\nLove decorating my own plot, and how detailed you can get. \nSo cool how you can also tour other people's plots for inspiration, love that feature!\n\nWhat I maybe love most about this game, is how much the devs care about it. They listen to what their players want, and I feel like that's kind of rare nowadays. \nI was yearning for horses (or other mounts) and I know other people were as well. And what got added a few months back? Thats right. Horses.\n\nThe only part I don't really like is the ability to play with your friends. It is ofcourse a MMO, and I love seeing other players just running about and doing  their own thing. I just wish there were more options to REALLY play together with your friends. Right now it just feels like you're both kind of doing your own thing together, instead of really doing something together. If you know what I mean.\n\nBut to make a long story short, I totally recommend this game. \n",
-                  "truncated": false,
-                  "minutes_at_review": 276
-                },
-                {
-                  "recommendationid": "232394511",
-                  "hours_at_review": 6.0,
-                  "voted_up": true,
-                  "date": "2026-08-09",
-                  "review_text": "Honestly a great game with lots to do. You can put hundreds of hours into this game with quests, fishing, foraging, farming, mining, etc. Romance included but it could be better, really its just dialogue but I'd like something a bit more interactive. Housing customization is amazing and super cozy. The recent Ranching addition is slightly confusing and requires regular logins but still cute and fun. Elderwoods map started to get too complex and grindy for me personally, but I think it's good for those with more commitment to the game. Overall this is an amazing free game worth trying.",
-                  "truncated": false,
-                  "minutes_at_review": 361
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "theme": "difficulty",
-          "claims": [
-            {
-              "claim_id": "ear-348c1d",
-              "claim": "Reviewers describe the game's initial pacing as very slow.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 2,
-                "negative": 0
-              },
-              "citations": [
-                {
-                  "recommendationid": "232792251",
-                  "hours_at_review": 10.4,
-                  "voted_up": true,
-                  "date": "2026-08-14",
-                  "review_text": "So far I've played about 10 hours, and I've really enjoyed the game, I will admit though that it is very slow at first so try to keep that in mind and give it a little bit to reel you in. Once you get the hang of the mechanics (fishing, bug catching, gardening, foraging, mining, etc.) it becomes much easier. Its very relaxing and so far I haven't had any issues with anyone in game. I highly recommend using the Wiki for it. <3 I am kinda excited to see where this goes and I'm now ready to actually spend some real money on it. <3",
-                  "truncated": false,
-                  "minutes_at_review": 623
-                },
-                {
-                  "recommendationid": "232765463",
-                  "hours_at_review": 3.1,
-                  "voted_up": true,
-                  "date": "2026-08-13",
-                  "review_text": "The game is cute and cozy but very slow paced. I played for 3 hours and it still felt like the tutorial. Probably a wonderful game for younger players.",
-                  "truncated": false,
-                  "minutes_at_review": 186
-                }
-              ]
-            },
-            {
-              "claim_id": "ear-556f13",
-              "claim": "Reviewers mention that character creation options are limited to human models with restricted skin color choices.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "232914017",
-                  "hours_at_review": 6.8,
-                  "voted_up": false,
-                  "date": "2026-08-15",
-                  "review_text": "It feels like someone tried building an entire game out of a crafting mini-game. Controls and UI are surprisingly clunky for something that's been out for a few years. Character customization is disappointing. Someone literally thought: Let's create a world populated by diverse, unique, highly customized elven NPCs with a variety of body shapes, skin colors, unique facial features... and we'll let the players be humans with the same exact body and three skin color choices. Apparently, Palia sold out to Daybreak Games, and Daybreak is a subsidiary of Enad Global 7 which is a Swedish holding company that's been hoovering up game studios, sucking value from them, and then barely maintaining the acquired games while adding massive cash shops. It's too bad, it was nice playing an RPG without a health or mana bar for a minute.",
-                  "truncated": false,
-                  "minutes_at_review": 409
-                },
-                {
-                  "recommendationid": "231325289",
-                  "hours_at_review": 9.6,
-                  "voted_up": false,
-                  "date": "2026-07-26",
-                  "review_text": "I've been playing this game since it released in closed beta, my steam hours don't reflect how many hours I actually have in this game as I was playing it before it came to steam. I really liked it at first, until they started pushing paid cosmetic bundles and then it really just left a bad taste in my mouth. I'll start by saying that I fully acknowledge that this game is free-to-play, and that the Devs need to make their money somehow. I don't mind paid cosmetics or battle passes in games, and if I like a game enough I am obviously going to support it as most people do too. But there's something that very much bothers me about a game that does absolutely nothing to update it's base character customization options as it grows, especially in a game where customization, crafting and building are some of the key points, while continuing to push out load after load of paid for cosmetics that on top of it are quite expensive. I guess it would be more okay if Palia had an armor or clothing crafting system, if there were more options to learn and to access for free instead of just the very minimal options offered to you at the start of the game, but it doesn't, so your character just feels like the one thing in the world that's entirely flavorless and without personality. Unless you pay 40$ to not look like a thumb.",
-                  "truncated": false,
-                  "minutes_at_review": 578
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "theme": "monetization",
-          "claims": [
-            {
-              "claim_id": "ear-8278ca",
-              "claim": "Reviewers point out that cosmetic outfits and store items are very expensive.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 1,
-                "negative": 3
-              },
-              "citations": [
-                {
-                  "recommendationid": "232307697",
-                  "hours_at_review": 3.0,
-                  "voted_up": false,
-                  "date": "2026-08-08",
-                  "review_text": "At first seemed a nice sandboxish game UNTIL I checked out the store. How on gods greed sorry green earth are the skins almost 30 or 20ish bucks idk no hate to whoever plays this but it feels like a game catered for disney adults with adult money...its playable without buying anything though.",
-                  "truncated": false,
-                  "minutes_at_review": 180
-                },
-                {
-                  "recommendationid": "231577572",
-                  "hours_at_review": 3.0,
-                  "voted_up": false,
-                  "date": "2026-07-29",
-                  "review_text": "I'm new to the game, tbh I would like to love the game but I've noticed some issues.\n\nI keep on getting crashes every 5-10 mins, like others. I thought it had something to do with my driver but after updating and reinstalling it the same issue persist. I'm not sure if this is a recent update issue but so far... not so very fun.\n\nI also checked out the IAPs of the game and must say that it feels like such a money grabber as you look at it. If I remember correctly I opened the IAPs and there was a skin for 60€? now THats a lot of money that I will not be spending, especially on a skin.\n\nI could already tell from playing the amount that I have so far that this game will have a FOMO issue and the constant grinding (farming) is also going to be an issue.",
-                  "truncated": false,
-                  "minutes_at_review": 177
-                },
-                {
-                  "recommendationid": "231484879",
-                  "hours_at_review": 19.9,
-                  "voted_up": true,
-                  "date": "2026-07-28",
-                  "review_text": "It still needs a decent amount of work, Crashes and optimization needs attention. Other than that, it's been good. Should be pretty lit in 5-10 years. My only real compliant is store items are a bit overpriced for what the game currently offers. That, and first-time setup is a real pain - lots of black screens, shader loadings, etc.\n\nEdit: This game has given me the feeling I first had when playing BOTW, Warframe, and SWTOR. It's great, it's got amazing potential, they just need to make sure they're providing a good balance of player-experience and profit so they can stay afloat. The $30 outfits are bit insane, yet I would pay $30 to buy this Free-To-Play game at the same time, due to it's vast content. I imagine I will be sinking in many hundreds of hours into this game.",
-                  "truncated": false,
-                  "minutes_at_review": 1195
-                },
-                {
-                  "recommendationid": "231325289",
-                  "hours_at_review": 9.6,
-                  "voted_up": false,
-                  "date": "2026-07-26",
-                  "review_text": "I've been playing this game since it released in closed beta, my steam hours don't reflect how many hours I actually have in this game as I was playing it before it came to steam. I really liked it at first, until they started pushing paid cosmetic bundles and then it really just left a bad taste in my mouth. I'll start by saying that I fully acknowledge that this game is free-to-play, and that the Devs need to make their money somehow. I don't mind paid cosmetics or battle passes in games, and if I like a game enough I am obviously going to support it as most people do too. But there's something that very much bothers me about a game that does absolutely nothing to update it's base character customization options as it grows, especially in a game where customization, crafting and building are some of the key points, while continuing to push out load after load of paid for cosmetics that on top of it are quite expensive. I guess it would be more okay if Palia had an armor or clothing crafting system, if there were more options to learn and to access for free instead of just the very minimal options offered to you at the start of the game, but it doesn't, so your character just feels like the one thing in the world that's entirely flavorless and without personality. Unless you pay 40$ to not look like a thumb.",
-                  "truncated": false,
-                  "minutes_at_review": 578
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "theme": "performance",
-          "claims": [
-            {
-              "claim_id": "ear-7191a9",
-              "claim": "Reviewers report experiencing game crashes during play.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "231577572",
-                  "hours_at_review": 3.0,
-                  "voted_up": false,
-                  "date": "2026-07-29",
-                  "review_text": "I'm new to the game, tbh I would like to love the game but I've noticed some issues.\n\nI keep on getting crashes every 5-10 mins, like others. I thought it had something to do with my driver but after updating and reinstalling it the same issue persist. I'm not sure if this is a recent update issue but so far... not so very fun.\n\nI also checked out the IAPs of the game and must say that it feels like such a money grabber as you look at it. If I remember correctly I opened the IAPs and there was a skin for 60€? now THats a lot of money that I will not be spending, especially on a skin.\n\nI could already tell from playing the amount that I have so far that this game will have a FOMO issue and the constant grinding (farming) is also going to be an issue.",
-                  "truncated": false,
-                  "minutes_at_review": 177
-                },
-                {
-                  "recommendationid": "231564939",
-                  "hours_at_review": 3.3,
-                  "voted_up": false,
-                  "date": "2026-07-29",
-                  "review_text": "i cant in good conscious recommend a game that is infamous for constantly crashing even tho it came out 2 years ago. wich is a shame cause i was enjoying it. but the crashes happen too frequently. i even updated my graphics cards and they still keep crashing",
-                  "truncated": false,
-                  "minutes_at_review": 200
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "sourcing": {
-        "level": "baseline",
-        "triggers": [],
-        "cited_reviews": 10,
-        "cited_recommend": 5,
-        "divergence_p": 0.00319,
-        "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
-      }
-    },
-    {
-      "bucket": "mid",
-      "label": "20-100h",
-      "hours_range": "20-100 hours",
-      "pool_n": 387,
-      "pct_positive": 93.0,
-      "muted": false,
-      "n_note": null,
-      "summary": "Mid-game reviewers highlight extensive crafting and farming systems while noting visual glitches and technical issues.",
+      "summary": "Players experience smooth performance while navigating map quests and expensive storefronts.",
       "themes": [
         {
           "theme": "monetization",
           "claims": [
             {
-              "claim_id": "mid-13f6d4",
-              "claim": "The game features cosmetic items and premium currency packs that reviewers describe as overly expensive.",
+              "claim_id": "ear-c29140",
+              "claim": "Reviewers report that clothing sets and cosmetics in the in-game store cost real money and carry high prices.",
               "citation_verdict": "positive",
               "citation_split": {
-                "positive": 4,
+                "positive": 2,
                 "negative": 1
               },
               "citations": [
                 {
-                  "recommendationid": "226278938",
-                  "hours_at_review": 22.3,
-                  "voted_up": true,
-                  "date": "2026-05-24",
-                  "review_text": "Played this first on my Nintendo Switch before moving to PC. It’s such a cozy and relaxing game, though I personally enjoy it more as a solo experience since co-op can get a bit laggy at times.\n\nOne thing I appreciate is that you can fully enjoy the game without spending money on packs, although the cosmetics and bundles can feel pretty pricey depending on your budget. Of course, everyone has their own way of exploring and supporting a game.\n\nOverall, Palia is a great game with a charming atmosphere. My only wish is for the storage limit to expand beyond 10,000 items. I know furniture storage is unlimited, but regular storage still fills up pretty quickly.",
-                  "truncated": false,
-                  "minutes_at_review": 1336
-                },
-                {
-                  "recommendationid": "231517101",
-                  "hours_at_review": 92.3,
+                  "recommendationid": "243540405",
+                  "hours_at_review": 3.7,
+                  "minutes_at_review": 223,
                   "voted_up": false,
-                  "date": "2026-07-28",
-                  "review_text": "Look...I really wanted to love this game but i cant get over the cost of cosmetics($12-25 each). I know the team works hard but having a cosmetic cost so much with no way to work toward those cosmetics for free is a real downer for me. I never change my characters clothes cause none of the free stuff outside of what i have already picked fits my character.  everything fun looking is locked behind a paywall. \n\nReally feel the team should take a page out of Warframes book. \n\nAlso  cant recycle furtiture...I spend all this time grinding for mats i should get stuff back for it but the dev team really expects you to store it or throw it away. Heck you cant even trade it to friends!\n\nThis game does not respect the players time.  If you want a community game that respects your time, Play Spirit Crossing. At least everything is free and it feels like the devs care and respect the players time.",
-                  "truncated": false,
-                  "minutes_at_review": 5536
+                  "date": "2026-12-11",
+                  "review_text": "I cant understand the positiv rating of this game. it sucks so bad.\nIt's a game that focuses on design and appearance. But you have to buy all the clothing sets with real money. You only get those few ugly outfits from character creation, and that's it. And the clothing sets are absolutely overpriced—about 30€ for one! And then there's all the other stuff on top of that, which you can only buy with real money. More colors, pets, licenses to own a pet. Even the Luna Trails, where you can earn items, require you to first purchase a Premium subscription. So if you really want to enjoy the game, you'll have to budget around 500€, and it's absolutely not worth it.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "231513581",
-                  "hours_at_review": 30.3,
+                  "recommendationid": "243371486",
+                  "hours_at_review": 13.3,
+                  "minutes_at_review": 797,
                   "voted_up": true,
-                  "date": "2026-07-28",
-                  "review_text": "I have so far enjoyed playing Palia. The story line so far has got me hooked and curious to see where it goes! I love open world games so this is perfect for that. The good but no so good part is I sit and play the game for hours upon hours!! I would have also much preferred alternative ways to get Palia coins such as a reasonably priced monthly membership or at least more options in regards to the amount of coins you can buy. I just feel as though the price for the amount of Palia coins you would get is ridiculous, as the items in the shop you would then use the Palia coins to purchase are expensive (for the good stuff anyway), so you buying the pack to get 850 coins or buying 425 coins will not get you very far at all. That is my only complaint other than that the game is super fun and very enjoyable to play! I have so far been playing for a week so we shall see if my opinion stays the same?....",
-                  "truncated": false,
-                  "minutes_at_review": 1820
+                  "date": "2026-12-08",
+                  "review_text": "It's really fun and I really like how you arent soft locked by your level, I do dislike that it costs a lot of money to be able to buy cosmetics like pets, horses, and outfits. It's very expensive for even 2 things. If I wanted to buy a pet dog and a dress it'd be over $30. But other than the prices for cosmetics and slightly confusing beginings for me (But that's just because I'm not smart) I think that the game is really fun!",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "232374587",
-                  "hours_at_review": 31.2,
+                  "recommendationid": "242512517",
+                  "hours_at_review": 5.2,
+                  "minutes_at_review": 310,
                   "voted_up": true,
-                  "date": "2026-08-08",
-                  "review_text": "gameplay is fun and easy to understand. story is engaging and interesting, and i love how every NPC has their own personality. leveling up skills can be tedious but if you're patient it's no big deal. my only real complaint is the price of Palia coins--far too high a price for what feels like very little in-game currency, in my opinion. get your bag devs, but dang. give us poorer gamers a break. ;-; we like cute stuff for our characters, too! lol \r\n\r\nanyway, the visuals are phenomenal and i love the artstyle in this game. the colors are vibrant and i do love the more cartoony aspects. have noticed a few issues with dialogue (like weird player responses that don't exactly align with what the character has said/asked (a character (i won't say who as not to spoil it) asked me what i wanted on my congee and all i could respond with was what i thought her congee toppings said about her, for example, but the next dialogue she asked me again what i wanted and i was able to say), or repeated dialogue (Hekla said something twice in one dialogue tree)), but it's not so off-putting that it takes away from the gameplay. just minor formatting mistakes. \r\n\r\ni highly recommend this game to anyone who enjoys the \"cozy\" genre. it's fun and cute and i think you'll have a good time. if you like Stardew Valley or Starsand Island (two of my other favorites), you'll enjoy this game.\r\n\r\nno comment on the MMO aspect as i tend to play alone, but i'm sure it's extra fun with friends. <:\r\n\r\nLove,\r\nReth's future wife. \r\n\r\nehehehehehehehehe.",
-                  "truncated": false,
-                  "minutes_at_review": 1871
-                },
-                {
-                  "recommendationid": "232939689",
-                  "hours_at_review": 72.2,
-                  "voted_up": true,
-                  "date": "2026-08-16",
-                  "review_text": "I wish I could give a neutral review. It's a free game and decorating your lot is fun, but tbh I spend all my time running around following quests that involve running back and forth over massive maps and by the time I'm done playing don't have much to show for it and have forgotten what I even was wanting to do. 70 hours in and I'm still on the basic quests.  \n\nI would say it's a fun game to pick up when you're bored with other games, the maps are very pretty though barren. The cost of outfits is way too expensive especially compared to similar games, the only thing I've bought is the backdrops which are quite pretty. \n\nI'd say, sure play it since it's free, but don't expect too much, it's pretty much a walking game with crafting and decorating if you eventually accumulate enough money to buy some recipes for the more interesting furniture and buildings \nI do think the game still has potential if they flesh out the world a bit more and make it feel more alive. The characters are quite charming and it is very pretty. \n\n",
-                  "truncated": false,
-                  "minutes_at_review": 4335
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "theme": "performance",
-          "claims": [
-            {
-              "claim_id": "mid-f75d21",
-              "claim": "Players describe visual glitches where NPCs clip or lag halfway into the ground.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 2,
-                "negative": 0
-              },
-              "citations": [
-                {
-                  "recommendationid": "232965390",
-                  "hours_at_review": 43.0,
-                  "voted_up": true,
-                  "date": "2026-08-16",
-                  "review_text": "I am addicted. I picked this up barely a week ago, and I've played this every chance I've gotten. If you like cozy games, you'd definitely like this! Once you get tired of leveling up your regular skills, there are minigames you can play. I haven't spent any time decorating my house, but I'm looking forward to it! If you're looking for a new cozy farming game, definitely check this out! Any paid features are cosmetic, so this is not pay-to-win. There are a few bugs, such as villagers clipped halfway into the ground or it being hard to interact with certain objects. I haven't come across any game-breaking bugs, so kudos. If you get motion-sick easily (like I do), I turned off all the screen shake settings and turned on fixed point which definitely helps. The only time I started getting motion sick again was in close quarters (maze-like structures), and I wished I could zoom the camera out. Other than that, great game! Can't wait to see how this grows!",
-                  "truncated": false,
-                  "minutes_at_review": 2580
-                },
-                {
-                  "recommendationid": "231519840",
-                  "hours_at_review": 66.3,
-                  "voted_up": true,
-                  "date": "2026-07-28",
-                  "review_text": "I have played this game on PS5 and on PC. It really is a cute little game. It has all aspects: Mining, Hunting, Gathering, Fishing, Planting Crops, Tending to animals, Building furniture, Organizing/decorating your plot, Cooking,  and Catching bugs. That is just the day to day stuff you can do or focus on one thing. It also has a TON of quest that you can do to keep you busy or like me just do what ever I'm feeling at the time to do. Its a very chill game that you can get lost in for hours especially the character involvement.  The romance aspect I do really enjoy as well. Even the friendships are nice. Just being able to help out friends or try to advance the romance is fun. It takes time and just a really cute experience! The NPC can sometimes lag through the ground which is wild but really nothing crazy or inconvenient. Especially this game being Free i recommend this game.",
-                  "truncated": false,
-                  "minutes_at_review": 3981
+                  "date": "2026-11-29",
+                  "review_text": "Os mesmos princípios do Stardew Valley, só que com gráficos mais elaborados, versão mundo aberto e muitos pedidos pra gastar dinheiro com roupinhas e etc",
+                  "truncated": false
                 }
               ]
             },
             {
-              "claim_id": "mid-d96ec8",
-              "claim": "Reviewers report experiencing game crashes and technical issues following updates and patches.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "231596329",
-                  "hours_at_review": 70.3,
-                  "voted_up": false,
-                  "date": "2026-07-29",
-                  "review_text": "New update causes the game to crash every 3 minutes",
-                  "truncated": false,
-                  "minutes_at_review": 4218
-                },
-                {
-                  "recommendationid": "231557444",
-                  "hours_at_review": 28.9,
-                  "voted_up": false,
-                  "date": "2026-07-29",
-                  "review_text": "Went thru my first patch....now I'm getting crashes every 2 or 3 minutes. Come on people! Don't you have testers?",
-                  "truncated": false,
-                  "minutes_at_review": 1735
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "theme": "content",
-          "claims": [
-            {
-              "claim_id": "mid-78273a",
-              "claim": "Reviewers note that the game includes features for farming, crafting, fishing, hunting, bug catching, and house decorating.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 5,
-                "negative": 0
-              },
-              "citations": [
-                {
-                  "recommendationid": "231519840",
-                  "hours_at_review": 66.3,
-                  "voted_up": true,
-                  "date": "2026-07-28",
-                  "review_text": "I have played this game on PS5 and on PC. It really is a cute little game. It has all aspects: Mining, Hunting, Gathering, Fishing, Planting Crops, Tending to animals, Building furniture, Organizing/decorating your plot, Cooking,  and Catching bugs. That is just the day to day stuff you can do or focus on one thing. It also has a TON of quest that you can do to keep you busy or like me just do what ever I'm feeling at the time to do. Its a very chill game that you can get lost in for hours especially the character involvement.  The romance aspect I do really enjoy as well. Even the friendships are nice. Just being able to help out friends or try to advance the romance is fun. It takes time and just a really cute experience! The NPC can sometimes lag through the ground which is wild but really nothing crazy or inconvenient. Especially this game being Free i recommend this game.",
-                  "truncated": false,
-                  "minutes_at_review": 3981
-                },
-                {
-                  "recommendationid": "232945861",
-                  "hours_at_review": 80.7,
-                  "voted_up": true,
-                  "date": "2026-08-16",
-                  "review_text": "very relaxing, music is soothing, colors are vibrant. interesting story line. quest upon quest to include side quests. there is fishing, hunting, forging, foraging, farming the list goes on.",
-                  "truncated": false,
-                  "minutes_at_review": 4839
-                },
-                {
-                  "recommendationid": "232243003",
-                  "hours_at_review": 82.6,
-                  "voted_up": true,
-                  "date": "2026-08-07",
-                  "review_text": "I’m only 82 hours into Palia, but it has already become one of those games where I log in thinking, “I’ll just play for an hour…” and suddenly several hours have disappeared. 😂\n\nI absolutely love collecting, looting, gathering and being rewarded for exploring and doing things. Farming games have always been my thing, and Palia gives me a little bit of everything I enjoy: farming, crafting, gathering resources, fishing, decorating, exploring, completing quests… there is always something to do.\n\nBut what really surprised me is how much I enjoy the online aspect. I’ve already met some genuinely lovely people, and teamwork actually feels important here. Instead of competing for everything, there are so many moments where working together benefits everyone – and I love that.\n\nIt’s cozy without feeling empty, relaxing without becoming boring, and there’s always another little goal waiting for me.\n\nPalia is simply a game I genuinely enjoy coming back to. I log in, start doing “one quick thing”… and somehow I’m still there hours later.\n\n82 hours so far – and definitely many more to come. 💚",
-                  "truncated": false,
-                  "minutes_at_review": 4958
-                },
-                {
-                  "recommendationid": "232681338",
-                  "hours_at_review": 28.1,
-                  "voted_up": true,
-                  "date": "2026-08-12",
-                  "review_text": "vary cozy, a lot to do, map it divided in to sections so the game is a lot bigger then you think. i really like the community as well.",
-                  "truncated": false,
-                  "minutes_at_review": 1683
-                },
-                {
-                  "recommendationid": "232965390",
-                  "hours_at_review": 43.0,
-                  "voted_up": true,
-                  "date": "2026-08-16",
-                  "review_text": "I am addicted. I picked this up barely a week ago, and I've played this every chance I've gotten. If you like cozy games, you'd definitely like this! Once you get tired of leveling up your regular skills, there are minigames you can play. I haven't spent any time decorating my house, but I'm looking forward to it! If you're looking for a new cozy farming game, definitely check this out! Any paid features are cosmetic, so this is not pay-to-win. There are a few bugs, such as villagers clipped halfway into the ground or it being hard to interact with certain objects. I haven't come across any game-breaking bugs, so kudos. If you get motion-sick easily (like I do), I turned off all the screen shake settings and turned on fixed point which definitely helps. The only time I started getting motion sick again was in close quarters (maze-like structures), and I wished I could zoom the camera out. Other than that, great game! Can't wait to see how this grows!",
-                  "truncated": false,
-                  "minutes_at_review": 2580
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "sourcing": {
-        "level": "baseline",
-        "triggers": [],
-        "cited_reviews": 12,
-        "cited_recommend": 9,
-        "divergence_p": 0.0468,
-        "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
-      }
-    },
-    {
-      "bucket": "veteran",
-      "label": "100h+",
-      "hours_range": "over 100 hours",
-      "pool_n": 458,
-      "pct_positive": 88.9,
-      "muted": false,
-      "n_note": null,
-      "summary": "Long-term players praise a welcoming community and accessible progression despite expensive shop items and intermittent bugs.",
-      "themes": [
-        {
-          "theme": "monetization",
-          "claims": [
-            {
-              "claim_id": "vet-5b54f0",
-              "claim": "Reviewers note that the game features cosmetic items and outfits in the premium shop that are expensive.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 5,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "233058400",
-                  "hours_at_review": 673.4,
-                  "voted_up": false,
-                  "date": "2026-08-17",
-                  "review_text": "I have 730+ hours of play. I started a few years back when Palia had only a few npcs to interact with, but I had so much fun exploring the world and doing activities with other players. At this point, I have all the quests completed and most of the achievements done, but I kept coming back for enjoyable time. However, starting about a year ago, when this game became overpopular, something happened to the devs - they just stopped caring. Now all I see when logging in is a new expensive set of cosmetics or a paid path if you really want cool things, not trash. As many already said, instead of fixing insane amount of bugs, they just keep pushing new paid items or really stupid board bundles that you have to work hard for just to receive another portion of trash. I've been waiting so long for this game to get better, but it only got worse. Finally, I just uninstalled it. To be fair, I did purchase a lot of cosmetics in the beginning to support the devs since the game is free, but at this point, I regret each of the purchase.",
-                  "truncated": false,
-                  "minutes_at_review": 40406
-                },
-                {
-                  "recommendationid": "232889460",
-                  "hours_at_review": 104.3,
-                  "voted_up": true,
-                  "date": "2026-08-15",
-                  "review_text": "Considering it's in EA and already has about a hundred plus hours of content I'm looking forward to seeing this in it's final form. Great cozy game, lot's of things to do, somewhat grindy, MTX are too expensive, some bugs and glitches, but it's addicting and fun and I lose time like crazy when I play. Wish the party/community/social aspects were more fleshed out and the game had more built-in mini games and events to participate in, but the seasonal events and bundle boards are always fun to grind out.",
-                  "truncated": false,
-                  "minutes_at_review": 6260
-                },
-                {
-                  "recommendationid": "232680335",
-                  "hours_at_review": 109.8,
-                  "voted_up": true,
-                  "date": "2026-08-12",
-                  "review_text": "a bit grindy for item drops as all MMOs are, but it's cozier and easier to get help from others with a request system and buffs for cooperation. i used to use the Palia launcher before switching to steam, so i have a LOT more hours in than is displayed here. i've been wanting mounts for ages and they finally delivered, and i couldn't be more pleased with how it turned out given the ranching system, too.\r\n\r\nmy biggest gripe with the game is its premium store and how expensive everything is. sure, it's just cosmetics, but spending over $30 on premium currency for a single item is insane... the only thing worth spending money on is Zeki's Loyalty Club if you're a regular player, which gives you a steep discount in exchange for delayed gratification.\r\n\r\ni also have issue with the number of mf TYPOS and misspellings that can be found in the game's dialogue! please, hire someone to proofread it first!!\r\n\r\nother than that, nice game, beautiful music... good time with friends and strangers alike.",
-                  "truncated": false,
-                  "minutes_at_review": 6589
-                },
-                {
-                  "recommendationid": "232404985",
-                  "hours_at_review": 250.1,
-                  "voted_up": true,
-                  "date": "2026-08-09",
-                  "review_text": "Palia is my soulmate of the game world. Cozy, play at your own pace, and keeps me busy.\n\nHere are my thoughts more in depth:\n\n-House building and decorating is unmatched, however I wish more house pieces were able to connect to each other.\n\n- Free to play and your choice to purchase from the premium shop does not hinder your ability to advance in the game which is great for those who don't or can't spend money.\n          - I will say, the premium shop is excessively expensive and the fact that single pieces of clothing can't be purchased without purchasing the entire outfit has always been absurd to me.\n\n- I love the interactions with the villagers and all their different personalities. The downfall to this however is their dialogue gets SUPER repetitive especially after you've maxed out the friendships and romance.\n\n- I ADORE the map and the open world exploration. There are so many creatures to find and random activities to do in each of the areas.\n          - I will say though, the new expansion of the Royal Highlands was kind of disappointing to me. It took me so long to fully explore the Elderwood and get my bearings in that area, but the Royal Highlands didn't really add much in my opinion and it was super easy to get through despite it being the biggest exploration area. (Crab Wars helped me like the Royal Highlands more)\n\n- There is ALWAYS something to do in this game and it keeps me locked in for HOURS upon hours.\n\n- I'm addicted to Hotpot.\n\n- When a new update comes out the new main story quests take me all of 30 minutes to complete which is a little sad. I like doing the story quests more than anything else because it gives me something to actually work towards, and now after being caught up with everything it's kind of a let down. I will say it did take a long time to get caught up with the main story when I first started playing the game, but I still wish more of the story was added in the updates.\n\n- I can't get hurt. I'm not the kind of person who pla…",
-                  "truncated": true,
-                  "minutes_at_review": 15008
-                },
-                {
-                  "recommendationid": "231970526",
-                  "hours_at_review": 169.8,
-                  "voted_up": true,
-                  "date": "2026-08-03",
-                  "review_text": "Stardew Valley meets Animal Crossing as an MMO. Probably the best cozy game experience I've had since the pandemic-fueled New Horizon craze. I genuninely adore this game. Has some fun co-op activities and generally satisfying game systems and a super charming cast of villagers. The world is surprisingly beautiful for its simplified style, owing to the gorgeous lighting and skyboxes and tight artistic vision. The music is phenomenal. It does feel like the potential is somewhat hamstrung by the Switch (1) support, if rumours of the neglected rain/weather system truly is due to the limitations of the Switch.\n\nI just wish the individual cosmetic items in the (optional) in game store were cheaper, to better justify spending and supporting the team. There is no game where €20-30 outfit price-tags are justified. I want to feel good about regularly spending to support the creators and upkeep of this otherwise free game, but the pricing makes that less frequent as I get decision paralysis due to the steep prices.\n\nThankfully the packs are good value, but I don't see myself making additional purchases outside of those. Other than that, the game is an 11/10 for me.",
-                  "truncated": false,
-                  "minutes_at_review": 10190
-                },
-                {
-                  "recommendationid": "226988193",
-                  "hours_at_review": 425.4,
-                  "voted_up": false,
-                  "date": "2026-06-02",
-                  "review_text": "I really want to like this game, it has good bones, but has a few aspects that completely sour the experience:\n- The late game quickly becomes incredibly grindy and many of the late game challenges are heavily dependent on RNG\n- Story updates are few and far between with minimal additional content. Expect only a few hours of new quests a year\n- Cosmetics are quite pricey (even by free-to-play game standards) and the game is slowly moving towards pay-to-win content\n- If you're unlucky bugs can completely cripple your account. I'm stuck on the main story quest and support is unwilling / unable to help outside completely resetting my account with 100s of hours on it.",
-                  "truncated": false,
-                  "minutes_at_review": 25522
-                },
-                {
-                  "recommendationid": "227039609",
-                  "hours_at_review": 629.5,
-                  "voted_up": true,
-                  "date": "2026-06-02",
-                  "review_text": "Great player community, cute animals, building/decorating, fun story lines. What more could you want from a free cozy mmo? Are there bugs? Yup. Do you complain about them all the time? Yes. Does it keep you from coming back the next day? Nope. Only negative is the cosmetics have gotten really expensive.",
-                  "truncated": false,
-                  "minutes_at_review": 37767
-                }
-              ]
-            },
-            {
-              "claim_id": "vet-593b7e",
-              "claim": "Reviewers state that the game is free to play and does not require purchases to progress or enjoy the core experience.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 6,
-                "negative": 0
-              },
-              "citations": [
-                {
-                  "recommendationid": "232913792",
-                  "hours_at_review": 115.5,
-                  "voted_up": true,
-                  "date": "2026-08-15",
-                  "review_text": "I enjoy this cozy game, many things to do and decorate. Plus you don't have to purchase items to be able to play or decorate.",
-                  "truncated": false,
-                  "minutes_at_review": 6927
-                },
-                {
-                  "recommendationid": "232852969",
-                  "hours_at_review": 163.8,
-                  "voted_up": true,
-                  "date": "2026-08-15",
-                  "review_text": "This game is everything it promises and more. I have played off and on for a couple of years now, and have always found it to be very fun. The other players are kind, and there is always someone nearby who is happy to help or answer questions for beginners (and ppl who are bad at games like me... haha), and plenty to do even when you're not a beginner. The world is beautiful, the characters are well-thought out with complex and thought-provoking backstories. I truly truly love this game, and I've never spent a dime on it! If you want to spend money they have lots of cool ways to customize your Avatar and add to your experience, but there is plenty to do and enjoy at the free level.",
-                  "truncated": false,
-                  "minutes_at_review": 9831
-                },
-                {
-                  "recommendationid": "232404985",
-                  "hours_at_review": 250.1,
-                  "voted_up": true,
-                  "date": "2026-08-09",
-                  "review_text": "Palia is my soulmate of the game world. Cozy, play at your own pace, and keeps me busy.\n\nHere are my thoughts more in depth:\n\n-House building and decorating is unmatched, however I wish more house pieces were able to connect to each other.\n\n- Free to play and your choice to purchase from the premium shop does not hinder your ability to advance in the game which is great for those who don't or can't spend money.\n          - I will say, the premium shop is excessively expensive and the fact that single pieces of clothing can't be purchased without purchasing the entire outfit has always been absurd to me.\n\n- I love the interactions with the villagers and all their different personalities. The downfall to this however is their dialogue gets SUPER repetitive especially after you've maxed out the friendships and romance.\n\n- I ADORE the map and the open world exploration. There are so many creatures to find and random activities to do in each of the areas.\n          - I will say though, the new expansion of the Royal Highlands was kind of disappointing to me. It took me so long to fully explore the Elderwood and get my bearings in that area, but the Royal Highlands didn't really add much in my opinion and it was super easy to get through despite it being the biggest exploration area. (Crab Wars helped me like the Royal Highlands more)\n\n- There is ALWAYS something to do in this game and it keeps me locked in for HOURS upon hours.\n\n- I'm addicted to Hotpot.\n\n- When a new update comes out the new main story quests take me all of 30 minutes to complete which is a little sad. I like doing the story quests more than anything else because it gives me something to actually work towards, and now after being caught up with everything it's kind of a let down. I will say it did take a long time to get caught up with the main story when I first started playing the game, but I still wish more of the story was added in the updates.\n\n- I can't get hurt. I'm not the kind of person who pla…",
-                  "truncated": true,
-                  "minutes_at_review": 15008
-                },
-                {
-                  "recommendationid": "232197293",
-                  "hours_at_review": 161.0,
-                  "voted_up": true,
-                  "date": "2026-08-06",
-                  "review_text": "It's so much fun! And then in game purchases are 100% optiional!\r\nMultiplayer is easy and fun\r\nand the community vibe is off the charts!",
-                  "truncated": false,
-                  "minutes_at_review": 9661
-                },
-                {
-                  "recommendationid": "232164592",
-                  "hours_at_review": 170.7,
-                  "voted_up": true,
-                  "date": "2026-08-06",
-                  "review_text": "I've played a few MMOs with others but never stuck around long term because I am simply not a combat person... If you are like me, you will love this game. It's all the fun of open world, gathering, and crafting without boss fights. That being said, there are significant opportunities for \"quality of play\" improvements, and a significant portion of the aesthetic aspects are paywalled. I still recommend, this is a fantastic free game and a great addition to my line up.",
-                  "truncated": false,
-                  "minutes_at_review": 10241
-                },
-                {
-                  "recommendationid": "232014140",
-                  "hours_at_review": 443.3,
-                  "voted_up": true,
-                  "date": "2026-08-04",
-                  "review_text": "can very comfortably play for free. Yes, the outfits and pets and horses are enviable, but I don't think there's anything you can't do without paying a cent\r\n\r\nif on PC, control the horse with W for forward, then the cursor keys for direction. S for slow to stop, X to mount and dismount",
-                  "truncated": false,
-                  "minutes_at_review": 26599
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "theme": "content",
-          "claims": [
-            {
-              "claim_id": "vet-d7f330",
-              "claim": "Reviewers describe the community as helpful, kind, and welcoming to players.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 13,
-                "negative": 0
-              },
-              "citations": [
-                {
-                  "recommendationid": "233081084",
-                  "hours_at_review": 258.3,
-                  "voted_up": true,
-                  "date": "2026-08-17",
-                  "review_text": "Love everything about this game! My favorite part is all of the quests and mini games. Friendly community and willing to help new players.",
-                  "truncated": false,
-                  "minutes_at_review": 15497
-                },
-                {
-                  "recommendationid": "233016463",
-                  "hours_at_review": 181.6,
-                  "voted_up": true,
-                  "date": "2026-08-17",
-                  "review_text": "Really good and fun game, cozy, and in general good comunity. The only bad thing is that you lose track of time lol",
-                  "truncated": false,
-                  "minutes_at_review": 10897
-                },
-                {
-                  "recommendationid": "232852969",
-                  "hours_at_review": 163.8,
-                  "voted_up": true,
-                  "date": "2026-08-15",
-                  "review_text": "This game is everything it promises and more. I have played off and on for a couple of years now, and have always found it to be very fun. The other players are kind, and there is always someone nearby who is happy to help or answer questions for beginners (and ppl who are bad at games like me... haha), and plenty to do even when you're not a beginner. The world is beautiful, the characters are well-thought out with complex and thought-provoking backstories. I truly truly love this game, and I've never spent a dime on it! If you want to spend money they have lots of cool ways to customize your Avatar and add to your experience, but there is plenty to do and enjoy at the free level.",
-                  "truncated": false,
-                  "minutes_at_review": 9831
-                },
-                {
-                  "recommendationid": "232777660",
-                  "hours_at_review": 480.4,
-                  "voted_up": true,
-                  "date": "2026-08-14",
-                  "review_text": "one of my fav games ever! i love the art, the characters, the coziness, the lore, and how sweet the community is! it's my little safe space and i'll always keep coming back, even if i take a break for a few months!",
-                  "truncated": false,
-                  "minutes_at_review": 28821
-                },
-                {
-                  "recommendationid": "232537411",
-                  "hours_at_review": 274.2,
-                  "voted_up": true,
-                  "date": "2026-08-10",
-                  "review_text": "It’s amazing that this game is free. There’s so much to do: quests, NPC relationship building, bug/fish/gem collection, crafting/building, decorating, cooking, etc. the list goes on! This is the nicest MMO community I’ve experienced as well. Pretty much everyone is welcoming and helpful, and the developers work to keep it this way. I love that the game is designed to reward working together, but you can do things solo as well. Honestly I don’t have anything negative to say about this game. It is perfect for those of us who love cozy games!",
-                  "truncated": false,
-                  "minutes_at_review": 16452
-                },
-                {
-                  "recommendationid": "232434357",
-                  "hours_at_review": 174.6,
-                  "voted_up": true,
-                  "date": "2026-08-09",
-                  "review_text": "10/10. I have a horse called Banjo and Eshe still doesn’t like me.\r\n\r\nI didn’t get into Palia the first time I played it. Nearly 200 hours later, I have a strict ranching routine, dress as a cowboy, own a horse called Banjo, and have a standing appointment with Reth at 4am round the back of Jel’s shop.\r\n\r\nSo that’s going well.\r\n\r\nPalia is wholesome, laid-back and properly cosy. It has that same feeling as Stardew Valley, a little world of its own that you can disappear into for a few hours. The community is lovely without being overbearing, and the biggest crisis you’ll face is missing the two-hour window to catch a Rainbow Butterfly because you were busy having an intense game of Spam Pot.\r\n\r\nIt’s perfectly acceptable to take three weeks to finish a quest because you ran out of inventory space picking up unopened oysters. There’s no rush. You can fish, farm, hunt, mine, romance people, hoard an unreasonable amount of money or just wander about doing whatever takes your fancy.\r\n\r\nMy house is an absolute mess because apparently decorating is less important than accumulating wealth. My best friend is a K-pop princess and every time we play together we perform a k-pop routine until someone else joins in. I've walked for a good half hours worth of real time on horse back with total strangers to help someone else complete the mission that gets them the horse, more than once. Eshe still doesn’t like me, despite my best efforts.\r\n\r\nAnd the best bit? It’s free. Obviously there are cosmetics you can buy, because the developers presumably enjoy having electricity and food. They’ve got to make money somehow.\r\n\r\nIt’s peaceful, pretty and genuinely lovely to spend time in.\r\n\r\nAnyway, I’m off to see Reth at 4am.\r\n\r\nEshe won't approve.",
-                  "truncated": false,
-                  "minutes_at_review": 10474
-                },
-                {
-                  "recommendationid": "232440015",
-                  "hours_at_review": 767.4,
-                  "voted_up": true,
-                  "date": "2026-08-09",
-                  "review_text": "Beautiful and so many different ways to enjoy playing. Palia has a generous, cozy community to team up with but can also be enjoyed solo. The sunrise in Bahari is breath taking!",
-                  "truncated": false,
-                  "minutes_at_review": 46044
-                },
-                {
-                  "recommendationid": "232454990",
-                  "hours_at_review": 466.6,
-                  "voted_up": true,
-                  "date": "2026-08-09",
-                  "review_text": "This is a fun and engaging FREE MORPG game. It has a huge grip on me so that I keep playing the game. It has an interesting storyline, and you can date ALL the dateable NPC's at the same time if you really wanted to without repercussions. I keep coming back for more with this game, and I might be a bit addicted to the game right now lol. There is no combat in the game, which is nice change of pace. The community, as far as I have experienced, is very helpful and kind.\r\n\r\nI do have some issues with lagging in the game, but I am playing on my 10 year old gaming laptop.",
-                  "truncated": false,
-                  "minutes_at_review": 27993
-                },
-                {
-                  "recommendationid": "232423422",
-                  "hours_at_review": 196.4,
-                  "voted_up": true,
-                  "date": "2026-08-09",
-                  "review_text": "Idek what to write here, I'm just addicted fr",
-                  "truncated": false,
-                  "minutes_at_review": 11786
-                },
-                {
-                  "recommendationid": "232197293",
-                  "hours_at_review": 161.0,
-                  "voted_up": true,
-                  "date": "2026-08-06",
-                  "review_text": "It's so much fun! And then in game purchases are 100% optiional!\r\nMultiplayer is easy and fun\r\nand the community vibe is off the charts!",
-                  "truncated": false,
-                  "minutes_at_review": 9661
-                },
-                {
-                  "recommendationid": "231833741",
-                  "hours_at_review": 300.2,
-                  "voted_up": true,
-                  "date": "2026-08-01",
-                  "review_text": "Strangers help strangers in this game. After a lifetime of online games where I don't feel comfortable, Palia is the answer for me. The community is stellar and I cannot even begin to describe the amount of good things I have seen (player interaction wise) while just running around and catching bugs. The game is free, and it is beautiful. Sometimes yes it has a little glitch or lag here and there, but it is free and honestly most of the time on PC the issues are not bad. Things will always need to be fixed but I believe in the devs. LOVE this game. Love this community. Glad to be here.",
-                  "truncated": false,
-                  "minutes_at_review": 18010
-                },
-                {
-                  "recommendationid": "231527963",
-                  "hours_at_review": 114.5,
-                  "voted_up": true,
-                  "date": "2026-07-28",
-                  "review_text": "I love the community! everyone is so welcoming and informant, open to questions and very generous if you need supplies. Such a cute and cozy game and so easy to make friends. 100% recommend for anyone wanting a cozy single player game but also to join the community for plush hunts and so on!",
-                  "truncated": false,
-                  "minutes_at_review": 6867
-                },
-                {
-                  "recommendationid": "226894231",
-                  "hours_at_review": 163.0,
-                  "voted_up": true,
-                  "date": "2026-05-31",
-                  "review_text": "LOVE this game. It's so beautiful, calm, and straight up addictive. No stress, No rivalry. And the player community is so nice, helpful and friendly.",
-                  "truncated": false,
-                  "minutes_at_review": 9781
-                }
-              ]
-            },
-            {
-              "claim_id": "vet-fcb31e",
-              "claim": "Reviewers mention that the game receives regular updates and new content additions.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 5,
-                "negative": 0
-              },
-              "citations": [
-                {
-                  "recommendationid": "233143142",
-                  "hours_at_review": 535.6,
-                  "voted_up": true,
-                  "date": "2026-08-18",
-                  "review_text": "I adore this game. I love that you can play at your own pace. They are constantly adding new things. and I can't wait till they add more to the story.",
-                  "truncated": false,
-                  "minutes_at_review": 32137
-                },
-                {
-                  "recommendationid": "232307720",
-                  "hours_at_review": 128.2,
-                  "voted_up": true,
-                  "date": "2026-08-08",
-                  "review_text": "I have played this game for less than a month, and have put in just under 130hrs. I adore this game, there's tons of story, the core gameplay loop is mega fun, it looks gorgeous, and the characters are super interesting and cute! It is also very much a social game, though you can do much solo. This game has helped me be more social while still respecting my anxieties around it. My only complaints are that there are tons of in-game purchases that make the game much easier and/or far cuter, and that it triggers my carpal tunnel badly (running, etc. However, that is definitely a me issue! Auto-run and some other features do help but it's not a cure-all). The community is great overall (few issues, and you can block players that are. There are bugs, and the in game news is not as communicative as the official discord (for example, the bug lures causing crashes for a period of time was communicated on discord, but not in in-game news leading to people unknowingly using them). It does appear the game also gets frequent updates with new content and challenges. It does also have some element of real time events (in-game monthly 'Maji Market' or seasonal bulletin board quests and weekly wants/gifts from characters!).",
-                  "truncated": false,
-                  "minutes_at_review": 7694
-                },
-                {
-                  "recommendationid": "232006007",
-                  "hours_at_review": 121.5,
-                  "voted_up": true,
-                  "date": "2026-08-03",
-                  "review_text": "I mean, I don't sink 121 hours into a game that I don't like. Palia scratches the cozy game & MMO itch really well. The updates are incredible, and you get so much content for free that other developers would easily charge for. The devs are also very communicative and listen to the community. \r\n\r\nIt can be a bit slow, especially if you're a more quest-motivated person, but I don't find it to be too bad.\r\n\r\nThis game has brought so many wonderful people into my life. I would absolutely recommend it.",
-                  "truncated": false,
-                  "minutes_at_review": 7290
-                },
-                {
-                  "recommendationid": "231541295",
-                  "hours_at_review": 1302.5,
-                  "voted_up": true,
-                  "date": "2026-07-28",
-                  "review_text": "I can’t believe this a free game. it is so much fun, so much to do, 1300 hours in and I’m not running out of steam anytime soon. love the lore. \n\nI have met so many friends playing this game. There are nearly monthly updates with new content. and it’s still technically in beta. yes, there can be bugs, especially on patch day, but again: a free game. and the devs work hard to fix problems. they have fixed a couple issues for me in a very timely manner. and they listen to player feedback. \n\nlove you palia devs <3\n\n",
-                  "truncated": false,
-                  "minutes_at_review": 78151
-                },
-                {
-                  "recommendationid": "226034316",
-                  "hours_at_review": 768.3,
-                  "voted_up": true,
-                  "date": "2026-05-21",
-                  "review_text": "Been playing everyday for about a year and Palia has easily become my #1 favorite game! Everything from the quests, lore, community, and frequent patches + updates they put out for us, I never get bored and there's always something for me to enjoy doing. It's great for solo play and even better with others. Just all around super fun, rewarding, and it has become my happy place haha. Highest recommendation!",
-                  "truncated": false,
-                  "minutes_at_review": 46097
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "theme": "difficulty",
-          "claims": [
-            {
-              "claim_id": "vet-0e1917",
-              "claim": "Reviewers describe the opening phase of the game as an intense grind with a lack of clear instructions or direction for new players.",
+              "claim_id": "ear-906406",
+              "claim": "Reviewers describe the game as heavily monetized with expensive cosmetic items and premium currency requirements for features like pets and specific clothing sets.",
               "citation_verdict": "mixed",
               "citation_split": {
                 "positive": 1,
@@ -1126,22 +515,22 @@
               },
               "citations": [
                 {
-                  "recommendationid": "232208359",
-                  "hours_at_review": 139.2,
+                  "recommendationid": "243540405",
+                  "hours_at_review": 3.7,
+                  "minutes_at_review": 223,
                   "voted_up": false,
-                  "date": "2026-08-06",
-                  "review_text": "So fair warning, this review is coming from a new player (Started less than 2 months ago w/ <200 hours) who got into this game after seeing videos of the mounts and farm animals with breedable cosmetic and non cosmetic traits  and the content surrounding it. As a die hard horse girl from the time I could walk, I have searched for the perfect horse game that has that \"pick up and play\" feel with a good community. \r\n\r\nNow saying all that, this is not a horse game and do not expect that, but if you are willing to sacrifice the realistic horse/animal aspect of a game this fantasy MMO will scratch that itch. Not in the satisfying way that this game absolutely can and should, but I would safely say it could replace a lot of player's daily games until that game comes around.\r\n\r\nHere is my short list of grievances:\r\n1. Start of game is an absolute grind-fest and lack of direction is a real issue. Thankfully the community has helped with this so asking for help is very easy and there are walkthroughs posted by multiple people for anything you have trouble with.\r\n\r\n2. Lack of instruction/direction by itself. It's important to list this as it's own point because tutorials literally guide players on how to play your game, and you CANNOT just give them half the instructions and let them guess the rest. i.e. Placing one of each cooking station down and thinking you can cook whatever you want now when in reality, some recipes require duplicates of certain stations. The current set up/indicator does not work new players trying to figure things out.\r\n\r\n3. Reasonable Storage/Capacity limits. Now again, I'm a new player who just unlocked paladian storage chests, so I'm not feeling squeezed there at the moment (however I can definitely see where later on down the line when I start decorating my plot and getting into money making etc. that there will need to be some management on my own hoarding tendencies to stay happy there).  My REAL issue with this game is HOW ARE YOU GOING TO CAP O…",
-                  "truncated": true,
-                  "minutes_at_review": 8352
+                  "date": "2026-12-11",
+                  "review_text": "I cant understand the positiv rating of this game. it sucks so bad.\nIt's a game that focuses on design and appearance. But you have to buy all the clothing sets with real money. You only get those few ugly outfits from character creation, and that's it. And the clothing sets are absolutely overpriced—about 30€ for one! And then there's all the other stuff on top of that, which you can only buy with real money. More colors, pets, licenses to own a pet. Even the Luna Trails, where you can earn items, require you to first purchase a Premium subscription. So if you really want to enjoy the game, you'll have to budget around 500€, and it's absolutely not worth it.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "231936356",
-                  "hours_at_review": 160.9,
+                  "recommendationid": "243371486",
+                  "hours_at_review": 13.3,
+                  "minutes_at_review": 797,
                   "voted_up": true,
-                  "date": "2026-08-03",
-                  "review_text": "It took a while to get the hang of the whole game.but the community is so nice and strong that the struggles were fun and never too tiring. If you grind enought you get to have cool looking clothes and fun things which i like. I hated the limited chest space before ,but now i like how it forces you to use your items and never keep much so you have to go out more often. The events are fun and the whole hunting and gardening systems are my favourite ! lovely game.",
-                  "truncated": false,
-                  "minutes_at_review": 9653
+                  "date": "2026-12-08",
+                  "review_text": "It's really fun and I really like how you arent soft locked by your level, I do dislike that it costs a lot of money to be able to buy cosmetics like pets, horses, and outfits. It's very expensive for even 2 things. If I wanted to buy a pet dog and a dress it'd be over $30. But other than the prices for cosmetics and slightly confusing beginings for me (But that's just because I'm not smart) I think that the game is really fun!",
+                  "truncated": false
                 }
               ]
             }
@@ -1151,86 +540,557 @@
           "theme": "performance",
           "claims": [
             {
-              "claim_id": "vet-a55a07",
-              "claim": "Reviewers report encountering bugs and glitches while playing.",
+              "claim_id": "ear-8d3d5f",
+              "claim": "Reviewers experience technical performance where the game runs smoothly on their PCs.",
               "citation_verdict": "positive",
               "citation_split": {
-                "positive": 5,
+                "positive": 2,
+                "negative": 0
+              },
+              "citations": [
+                {
+                  "recommendationid": "239394322",
+                  "hours_at_review": 12.1,
+                  "minutes_at_review": 726,
+                  "voted_up": true,
+                  "date": "2026-11-04",
+                  "review_text": "Great & fun game, beautiful graphics, runs smooth, lots of cool things for sale in store, and all around a fantastic game to play. Would recommend for anyone who wants an open-world RPG game with plenty of quests but not overwhelming and wants to build their own little world with a beautiful house and thriving garden. Can also fish, hunt, gather, sell, cook, make furniture, and explore.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "239184901",
+                  "hours_at_review": 4.7,
+                  "minutes_at_review": 283,
+                  "voted_up": true,
+                  "date": "2026-11-02",
+                  "review_text": "this game is adorable. it runs smoothly on my PC",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "theme": "difficulty",
+          "claims": [
+            {
+              "claim_id": "ear-9cd256",
+              "claim": "Reviewers report that tracking quests and navigating map regions can be confusing or poorly guided.",
+              "citation_verdict": "mixed",
+              "citation_split": {
+                "positive": 1,
                 "negative": 1
               },
               "citations": [
                 {
-                  "recommendationid": "233058400",
-                  "hours_at_review": 673.4,
+                  "recommendationid": "243600693",
+                  "hours_at_review": 19.4,
+                  "minutes_at_review": 1163,
+                  "voted_up": true,
+                  "date": "2026-12-12",
+                  "review_text": "It is a very cozy sim MMO. I like the casualness of the game and there are never-ending things to do. I do wish there was a better way of tracking your current tasks (specifically how to get to them) but that may be due to the fact that I just started the game and not used to the mechanics yet.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240302907",
+                  "hours_at_review": 10.7,
+                  "minutes_at_review": 643,
                   "voted_up": false,
-                  "date": "2026-08-17",
-                  "review_text": "I have 730+ hours of play. I started a few years back when Palia had only a few npcs to interact with, but I had so much fun exploring the world and doing activities with other players. At this point, I have all the quests completed and most of the achievements done, but I kept coming back for enjoyable time. However, starting about a year ago, when this game became overpopular, something happened to the devs - they just stopped caring. Now all I see when logging in is a new expensive set of cosmetics or a paid path if you really want cool things, not trash. As many already said, instead of fixing insane amount of bugs, they just keep pushing new paid items or really stupid board bundles that you have to work hard for just to receive another portion of trash. I've been waiting so long for this game to get better, but it only got worse. Finally, I just uninstalled it. To be fair, I did purchase a lot of cosmetics in the beginning to support the devs since the game is free, but at this point, I regret each of the purchase.",
-                  "truncated": false,
-                  "minutes_at_review": 40406
-                },
-                {
-                  "recommendationid": "232889460",
-                  "hours_at_review": 104.3,
-                  "voted_up": true,
-                  "date": "2026-08-15",
-                  "review_text": "Considering it's in EA and already has about a hundred plus hours of content I'm looking forward to seeing this in it's final form. Great cozy game, lot's of things to do, somewhat grindy, MTX are too expensive, some bugs and glitches, but it's addicting and fun and I lose time like crazy when I play. Wish the party/community/social aspects were more fleshed out and the game had more built-in mini games and events to participate in, but the seasonal events and bundle boards are always fun to grind out.",
-                  "truncated": false,
-                  "minutes_at_review": 6260
-                },
-                {
-                  "recommendationid": "231912611",
-                  "hours_at_review": 150.0,
-                  "voted_up": true,
-                  "date": "2026-08-02",
-                  "review_text": "Its a very chill game that's about community and helping others through building relationships with other players, both human and NPC.  I recommend it for anyone who wants to just play and build something and not worry about getting it torn down.  The game is still technically in beta and there are sometimes issues and glitches, but overall the experience is good and I'm enjoying it.  I come from other RPG, like WOW, Diablo and Star Trek Online, and this game does set itself apart from those in a good way.",
-                  "truncated": false,
-                  "minutes_at_review": 8998
-                },
-                {
-                  "recommendationid": "231833741",
-                  "hours_at_review": 300.2,
-                  "voted_up": true,
-                  "date": "2026-08-01",
-                  "review_text": "Strangers help strangers in this game. After a lifetime of online games where I don't feel comfortable, Palia is the answer for me. The community is stellar and I cannot even begin to describe the amount of good things I have seen (player interaction wise) while just running around and catching bugs. The game is free, and it is beautiful. Sometimes yes it has a little glitch or lag here and there, but it is free and honestly most of the time on PC the issues are not bad. Things will always need to be fixed but I believe in the devs. LOVE this game. Love this community. Glad to be here.",
-                  "truncated": false,
-                  "minutes_at_review": 18010
-                },
-                {
-                  "recommendationid": "231558829",
-                  "hours_at_review": 886.6,
-                  "voted_up": true,
-                  "date": "2026-07-29",
-                  "review_text": "As an experienced (yet tired) \"Genshin\" player, I found this game quite healing. It doesn't force you to grind through tons of quests, you can just explore the map and have fun~ It also gives you an easy way to meet new people, kind of similar to \"Sky\". Although from time to time it can have some serious bugs, it still is a game that's worth checking out.",
-                  "truncated": false,
-                  "minutes_at_review": 53197
-                },
-                {
-                  "recommendationid": "227039609",
-                  "hours_at_review": 629.5,
-                  "voted_up": true,
-                  "date": "2026-06-02",
-                  "review_text": "Great player community, cute animals, building/decorating, fun story lines. What more could you want from a free cozy mmo? Are there bugs? Yup. Do you complain about them all the time? Yes. Does it keep you from coming back the next day? Nope. Only negative is the cosmetics have gotten really expensive.",
-                  "truncated": false,
-                  "minutes_at_review": 37767
+                  "date": "2026-11-15",
+                  "review_text": "My playtime isn’t right since I play it on my Nintendo.\n\nThis game has potential, but there is so much annoying things about this game that is supposed to be cozy and relaxing\n\n-tracking quests are really really bad. You have the flag that sends you into a different map and once you go in there it tells you to go back. The quest don’t tell you where to go so when those flags are bugged it is impossible.\n-some quest are so hidden that it is even impossible to find even as an adult. I don’t like watching YouTube to find out. Imagine being a kid trying to figure things out\n-the areas you are supposed to searched are way to big. There are no hints, and the object so small sometimes with no sound or anything to alert you being close\n- still after sooo many hours I don’t know where I am. Don’t let it say just «map» on the top. Name the map and then the quest atleast can guide you to the right map\n- when you find and track the person you are supposed to find and you are close to them, BOOM they are gone to a different place. They can’t even be found on the map anymore. It rages me actually after so many times.\n\n-it’s to little rewarding. I am taking it into consideration that it is a free game. Sure you can find a lot of entertaining in it, but there should be a different model than this to make money and engaging players. There is a lot of hard work for to little.\nDevelopers tries to make games that keep the player in the game, and I would prefer grinding over this. Maybe not make it easy, but after so and so many points people get a new outfit or other item,  and rewards in the middle of them can be pay item. This makes people see them and maybe actually want to buy it. Now I press minus to see the map and often accidentally press minus again to go back, but it takes me to the store. And it is annoying. Seeing the store is a big annoying thing instead of something you want to visit.\n\nIt’s a no for me now even in free version, but it can get there…. If they want",
+                  "truncated": false
                 }
               ]
             }
           ]
         }
       ],
+      "single_points": [
+        {
+          "point_id": "one-1f1bc7cb",
+          "text": "One reviewer says that what they dislike about the game is there is no manual save button.",
+          "theme": "difficulty",
+          "citation": {
+            "recommendationid": "240384325",
+            "hours_at_review": 7.0,
+            "minutes_at_review": 419,
+            "voted_up": true,
+            "date": "2026-11-16",
+            "review_text": "what i dislike about the game is there is no manual save button.",
+            "truncated": false
+          }
+        },
+        {
+          "point_id": "one-6c719755",
+          "text": "One reviewer notes that every time you leave one area of the map and arrive in another, you land in a new server.",
+          "theme": "content",
+          "citation": {
+            "recommendationid": "239085194",
+            "hours_at_review": 19.0,
+            "minutes_at_review": 1142,
+            "voted_up": false,
+            "date": "2026-11-01",
+            "review_text": "I have to say that Palia feels rather like a mixed bag in it's current state. Despite releasing in 2024, it's been in development since 2018-- and it doesn't feel like a game that has had nearly 10 years of development time.\n\nIf you're looking for a single-player, Sims-like experience where you build your own house, farm crops and build relationships (albeit the social aspect is limited to \"chat\" or \"flirt\"), you'll enjoy it it for what it is.\n\nI would NOT recommend this for anyone looking to make friends or socialise. Each server reportedly supports as many as 25-50 players, but I cannot confirm this because there's only ever about 8-10 people online in each server and every time you leave one area of the map and arrive in another, you land in a new server...\n\nIn terms of gameplay, this means that anyone you happen to meet in chat is likely to disappear in the next few minutes. So you can either add them as a friend immediately or say goodbye. Most players' response to this is to simply not talk at all. The only people who do use the chat are the diehard groups grinding weeklies / monthlies. Unfortunately, parties only support 4 people so more often than not the server wide chat is hijacked by those groups of players.\n\nThe one thing that annoys me the most is that there is NO in-game Community (Guild) browser... if you go to the Community page, the only option is to create your own. You can NOT browse the available Communities or request to join any of them-- you have to wait until someone invites you or speak to someone directly.\n\nThis leads me to my final complaint... how are you supposed to find groups and communities to join then?\n\nThe official Palia discord, which is an absolute un-moderated mess. The channels have been designed poorly, the mods are hardly ever active, and although there are a few genuinely nice and supportive people in there are also a few trolls, bullies and condescending people in there. It's not a pleasant space at all to meet people and e…",
+            "truncated": true
+          }
+        }
+      ],
       "sourcing": {
         "level": "baseline",
         "triggers": [],
-        "cited_reviews": 32,
-        "cited_recommend": 29,
-        "divergence_p": 0.705,
+        "cited_reviews": 7,
+        "cited_recommend": 5,
+        "divergence_p": 0.451,
+        "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
+      }
+    },
+    {
+      "bucket": "mid",
+      "label": "20-100h",
+      "hours_range": "20-100 hours",
+      "pool_n": 298,
+      "pct_positive": 88.3,
+      "muted": false,
+      "n_note": null,
+      "summary": "Mid-game explorers find an engaging world and activities offset by technical bugs and customization paywalls.",
+      "themes": [
+        {
+          "theme": "performance",
+          "claims": [
+            {
+              "claim_id": "mid-ac7f10",
+              "claim": "Reviewers describe experiencing various bugs, such as characters getting stuck in parts of the map, objects spawning outside map boundaries, and game-freezing issues when attempting to gift specific items to NPCs.",
+              "citation_verdict": "positive",
+              "citation_split": {
+                "positive": 2,
+                "negative": 0
+              },
+              "citations": [
+                {
+                  "recommendationid": "243526952",
+                  "hours_at_review": 89.5,
+                  "minutes_at_review": 5373,
+                  "voted_up": true,
+                  "date": "2026-12-11",
+                  "review_text": "The game is really cool, but it has a lot of bugs; characters get stuck in certain parts of the map, and there’s no way to fix it without losing progress, which is very frustrating.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "243347549",
+                  "hours_at_review": 91.3,
+                  "minutes_at_review": 5477,
+                  "voted_up": true,
+                  "date": "2026-12-08",
+                  "review_text": "Probabaly the only time I will ever write a review for a game. If there was a nuetral option I would pick it. This game is okay even good sometimes, but it has quite a few bugs and probably the worst climbing mechanics I have ever seen for any game. Shit has spawned outside of the map before and I straight up cant collect it. Like why the fuck is there even a spawn point outside of the of the map. Climbing is weird because there are some platforms you can and can't climb and even the ones you can climb act janky. I understand all I did was complain but the game is still in open beta, I have hope.",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "mid-2e70e9",
+              "claim": "Reviewers report that the game suffers from technical performance issues including lagging, rubber-banding, timeout problems, and wrong-warps while playing in the online world.",
+              "citation_verdict": "positive",
+              "citation_split": {
+                "positive": 2,
+                "negative": 1
+              },
+              "citations": [
+                {
+                  "recommendationid": "243496019",
+                  "hours_at_review": 95.2,
+                  "minutes_at_review": 5709,
+                  "voted_up": true,
+                  "date": "2026-12-10",
+                  "review_text": "I personally really love the interactions (and cute romantic options) with villagers and the decorating bit. However, the game can get laggy as online players play in the same village as you. The village does not feel realistic and calm because there are a ton of players with weird haircuts running around like maniacs lol.\r\n\r\nStill a really nice game for a free one.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "242893834",
+                  "hours_at_review": 54.9,
+                  "minutes_at_review": 3295,
+                  "voted_up": false,
+                  "date": "2026-12-02",
+                  "review_text": "I can't recommend this game for how downright laggy this game is, there is constant rubber-banding, timeout issues, and frequent wrong-warps among a myriad of day 1 bugs that still haven't been addressed. And despite being aware of these issues since LAUNCH, the parent company chooses to push out paid cosmetics instead of actually fixing the game.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240297787",
+                  "hours_at_review": 31.4,
+                  "minutes_at_review": 1886,
+                  "voted_up": true,
+                  "date": "2026-11-15",
+                  "review_text": "I've been playing for 2 to 3 years now and it's fun and I like the quests and the characters (hassian my boy<3), but it's veryyyyyyyy buggy and laggy. (I previously played on another steam account so I have definitly have 100+ hours into the game)",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "mid-d438e5",
+              "claim": "Reviewers report encountering bugs where characters become stuck in parts of the map or specific actions freeze the game.",
+              "citation_verdict": "positive",
+              "citation_split": {
+                "positive": 2,
+                "negative": 0
+              },
+              "citations": [
+                {
+                  "recommendationid": "243526952",
+                  "hours_at_review": 89.5,
+                  "minutes_at_review": 5373,
+                  "voted_up": true,
+                  "date": "2026-12-11",
+                  "review_text": "The game is really cool, but it has a lot of bugs; characters get stuck in certain parts of the map, and there’s no way to fix it without losing progress, which is very frustrating.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "243300225",
+                  "hours_at_review": 28.7,
+                  "minutes_at_review": 1723,
+                  "voted_up": true,
+                  "date": "2026-12-08",
+                  "review_text": "I was going to give this game a thumbs down because overall I find it not very fun, but I changed my mind because after reading over my list of likes and dislikes, I realized that there were more items on the likes list. Also, I'm a jaded adult, and this is clearly a game geared towards children, so I can reign in my expectations a bit.\r\n\r\nMy Dislikes:\r\n\r\nThe quests aren't fun. Not only are the NPC interactions annoying (they all over-emote), but the quests themselves are almost all fetch quests. Go get this thing and bring it to this person. Yay.\r\n\r\nThere are long-standing game-crashing bugs that are being ignored by the dev team, like how the game freezes up when you try to gift a pinecone or an acorn to Ashura. \r\n\r\nThere's no satisfying way to build a curated collection of items. You can keep starred items out of the crafting pool, and you can display them all over your house (which makes it look cluttered, which I hate), but you can't fill in a UI showcase or stamp book or even a simple text-based list of bugs and fish that exist in the game. Since something like 90% of this game is gathering items, that seems like a huge oversight to me.\r\n\r\nMy Likes:\r\n\r\nYou get your own private housing plot right off the bat, without having to wait for it or even pay for it. That's a big plus compared to other MMO games that treat housing as a late-game luxury.\r\n\r\nThe system for managing and decorating your housing plot is very detailed and pretty satisfying to use. You can really spend a lot of time getting your house and grounds looking exactly the way you want without feeling like you're fighting the user interface. This is, in my opinion, the best part of the game.\r\n\r\nYou don't have to spend a dime to play the full game. Paid features are cosmetic only, and I'm including the mounts in that assessment, since you can easily get around without a mount. The game doesn't even push much attention towards its paid features.\r\n\r\nUnlike all of the other crafting systems, some effort …",
+                  "truncated": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "theme": "content",
+          "claims": [
+            {
+              "claim_id": "mid-402519",
+              "claim": "Reviewers highlight that the open world features extensive exploration, a variety of activities like fishing, mining, and crafting, and an engaging main story quest.",
+              "citation_verdict": "positive",
+              "citation_split": {
+                "positive": 3,
+                "negative": 0
+              },
+              "citations": [
+                {
+                  "recommendationid": "243286279",
+                  "hours_at_review": 62.0,
+                  "minutes_at_review": 3717,
+                  "voted_up": true,
+                  "date": "2026-12-07",
+                  "review_text": "Palia is probably the most coziest online multiplayer game I've ever played. It's like a combination of a few games into it's own thing so if you like elements of Stardew Valley, The Legend of Zelda: Breath of the wild (exploration, foraging, climbing, gliding specifically), and Animal Crossing you will most definitely love this game. The game encourages cooperation, but never requires it. There is no PvP, there are no leaderboards. The game itself is not competitive and in turn the community is very wholesome. Probably the best gaming community I've ever been apart of to date. There is also a main story quest which has been very interesting so far. \r\n\r\nPalia has many things you CAN do if you choose to do them, including foraging, wood cutting, mining, fishing, home building and decorating, furniture making, bug catching, hunting, gardening, horse back riding, ranching (including several animal types), questing, romancing and more. They have been continually improving the game slowly as well and adding new things like Spellcrafting, which, as of the date of this review, comes out tomorrow. It's so much fun to login and maybe have something in mind to do, but then get totally side tracked by someone calling out an in-game event, or rare item to grab. You can play with friends and earn bonus XP for doing so. Any resources gathered in a party everyone receives so it's very generous too. There is a lot of progression to your tools and villagers. There is so much that's easy to say that I love this game. It feels like a virtual third-space where you can do what you want. \r\n\r\nIt's totally free to play and the only premium items are cosmetic only which is great. It's multi-platform as well, so you can have a friend playing on PS5, another on Switch, and you on PC and all play together. I have heard of lag issues sometimes especially on lower end PC's and the Switch especially. I find that if you have a solid state drive to run the game on and a good connection that usually…",
+                  "truncated": true
+                },
+                {
+                  "recommendationid": "242288218",
+                  "hours_at_review": 50.9,
+                  "minutes_at_review": 3056,
+                  "voted_up": true,
+                  "date": "2026-11-28",
+                  "review_text": "Good game.\nThe game is very cozy and enjoyable. It features some very nice environments to explore and allows for activities that can be quite fun with friends. Probably the best part about the game is the fact that you have so many different activities and all of this in a free to play game. You can fish, hunt, chop trees, mine ores, plant crops, catch bugs and more. It also features quests and story lines you can follow.\nWhat I enjoy most about the game is the creativity that the game offers you. You are given a plot with a house, and over your play time you will be free to design it with lots of decorative furniture, some functional machines and kitchen appliances that have real functionality in the game, plants, wall and floor textures, tints for your furniture and so much more. There is quite a lot of content here, and the mechanic to unlock the crafting recipes for furniture items is also quite fun. \nWhat I found to be rather sad about the game are some of the quests. I would say they are of varying quality. Some quests are engaging, fun and often have the right amount of \"difficulty\" to complete while still being fun. The problem I have is, some quests are too easy to really be engaging, others are too tedious or unclear to be fun. There usually is not any real \"difficulty\" to the quests as there is no complex combat or similar in this game, but there are quests for example where you are supposed to look in large areas for tiny items or quests where you do rather repetitive tasks for a really long time. This for me just is not engaging, and kind of killed the fun of some quests.\nAnother smaller criticism I have is that some the different areas in the game are just not really that fun to navigate. This might be my personal preference, but I enjoy the open fields of Kilima and Bahari way more than the Royal Highlands or Elderwood where it feels like you have to take so many detours in what feels like a maze. I need to check the map many times just to confirm I …",
+                  "truncated": true
+                },
+                {
+                  "recommendationid": "239792505",
+                  "hours_at_review": 39.9,
+                  "minutes_at_review": 2394,
+                  "voted_up": true,
+                  "date": "2026-11-09",
+                  "review_text": "This is my favorite game in the cozy genre. I don't know if I can exactly put my finger on why, but it constantly pulls me back. I do have some quibbles with the monetization and wish there were more customization options available through gameplay, but not so much that the experience is soured. Gaming is still a business and for a dev to make the game I like to play they have to sell players ways they like to look, and that makes sense. Apart from that, though, the core experience is fantastic. It never feels like a slog or Sisyphean task to harvest resources, the characters are likable and fun to interact with, and the community is one of the most wholesome, welcoming, cooperative, and friendly communities I've seen in an online game in a long time. It also never feels like you'll be punished for taking breaks. Sometimes I'll go a few weeks or months between playing, and coming back always feels like finding something new more than catching up on what I missed. The narrative and dungeon exploration aspect, even without any real form of combat, feels so immersive and engaging as well. The cosmetic monetization can, at least for me, be easily forgiven when there's so much meat on this free-to-play game in terms of actual gameplay.",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "theme": "monetization",
+          "claims": [
+            {
+              "claim_id": "mid-36f6b0",
+              "claim": "Reviewers complain that many character customization options, outfits, and cosmetic items are locked behind expensive paywalls.",
+              "citation_verdict": "positive",
+              "citation_split": {
+                "positive": 2,
+                "negative": 1
+              },
+              "citations": [
+                {
+                  "recommendationid": "241011732",
+                  "hours_at_review": 97.9,
+                  "minutes_at_review": 5874,
+                  "voted_up": false,
+                  "date": "2026-11-23",
+                  "review_text": "This game had me addicted when I first started, however its packed with bugs, its coded very lazily and a lot of the event content is ptw. I wanted to love this game and I did the first 50h but then it just became repetitive. The quests are dogshit, the main storyline is mega boring, all good looking customisations you have to pay for, and not like hihi 5 euro, its minimum 30 euro for one outfit, which is ridiculous. I get it, the game is free so they have to make money somehow, but id rather pay 30 euro for the game and be able to earn the gear in game rather than having to pay for the extra content that they keep pumping. It doesn't feel like a multiplayer as there is limited stuff you can do with someone other than messing around. Overall 4/10 experience for me. Will likely never play it again.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "239245326",
+                  "hours_at_review": 72.1,
+                  "minutes_at_review": 4327,
+                  "voted_up": true,
+                  "date": "2026-11-03",
+                  "review_text": "I really enjoy this game. The story, game mechanics, and overall feel of the game is great! Even decorating your house is a joy to do. The characters all have pretty fully flushed personalitys and backstory that doesnt feel weird or out of place. All of them are enjoyable in one way or another.\nThe main story, while i havent finished yet, is interesting and engaging. (no spoilers) It has you interacting with everyone and exploring every place you can go. It is really cool for lack of a better description. \n\nThe players and community playing Palia tend to be very nice people who will help you if you ask for it, it feels very refreshing. At the odd times there are people who are strange or creepy the people playing tend to quickly report and encourage the people who are obviously younger to ignore anything they say and mute them. Which in my opinon is a wonderful change from the usual negitivity and hostile chats games tend to foster.  \n\nGame runs great on my PC and I havent had any issues with lag or slow loading.\n\nThe only thing i dislike is the fact that many customization options are behind a paywall. There are free clothes of course but a lot of things are pay to get and the coins to get them arent cheap either! Most pets, glider customization, and mounts are also pay to get. There is also no way to get the coins for them any other way then to buy them.\nMost of the customization is about 1000 coins per which (canadian) is around $21 at the closest bundle (1,700) :')\n\nOther than that I have nothing else bad to say about the game. It is still in beta and their are some bugs that show up now and then with some known issues. Overall its a good game if youre not concerned with player motifs and like cozy questing games! (Jel is my favourite character)\n10/10",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "mid-110fcb",
+              "claim": "Reviewers point out that clothing and customization items are locked behind a paywall with high prices.",
+              "citation_verdict": "mixed",
+              "citation_split": {
+                "positive": 1,
+                "negative": 1
+              },
+              "citations": [
+                {
+                  "recommendationid": "243455302",
+                  "hours_at_review": 83.0,
+                  "minutes_at_review": 4982,
+                  "voted_up": false,
+                  "date": "2026-12-10",
+                  "review_text": "This game is getting as bad as modern Gacha. There is so much HILARIOUSLY OVERPRICED crap. I have been here from the beginning and a friend of mine has had a bug with an NPC sitting in their housing area stopping them from completing a main quest for TWO YEARS. \n\nThey don't care at all about how the game feels to play. They just want more money. Just check the $200 DLC list that doesn't include most of the cash shop extras. The Riffroc is a prime example. That's the free non-horse mount and the feathers are just a PNG stapled on the neck. But you can buy much better versions.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "239245326",
+                  "hours_at_review": 72.1,
+                  "minutes_at_review": 4327,
+                  "voted_up": true,
+                  "date": "2026-11-03",
+                  "review_text": "I really enjoy this game. The story, game mechanics, and overall feel of the game is great! Even decorating your house is a joy to do. The characters all have pretty fully flushed personalitys and backstory that doesnt feel weird or out of place. All of them are enjoyable in one way or another.\nThe main story, while i havent finished yet, is interesting and engaging. (no spoilers) It has you interacting with everyone and exploring every place you can go. It is really cool for lack of a better description. \n\nThe players and community playing Palia tend to be very nice people who will help you if you ask for it, it feels very refreshing. At the odd times there are people who are strange or creepy the people playing tend to quickly report and encourage the people who are obviously younger to ignore anything they say and mute them. Which in my opinon is a wonderful change from the usual negitivity and hostile chats games tend to foster.  \n\nGame runs great on my PC and I havent had any issues with lag or slow loading.\n\nThe only thing i dislike is the fact that many customization options are behind a paywall. There are free clothes of course but a lot of things are pay to get and the coins to get them arent cheap either! Most pets, glider customization, and mounts are also pay to get. There is also no way to get the coins for them any other way then to buy them.\nMost of the customization is about 1000 coins per which (canadian) is around $21 at the closest bundle (1,700) :')\n\nOther than that I have nothing else bad to say about the game. It is still in beta and their are some bugs that show up now and then with some known issues. Overall its a good game if youre not concerned with player motifs and like cozy questing games! (Jel is my favourite character)\n10/10",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "single_points": [
+        {
+          "point_id": "one-c92146ef",
+          "text": "One reviewer states that Palia does not allow your character to swim.",
+          "theme": "content",
+          "citation": {
+            "recommendationid": "243361377",
+            "hours_at_review": 35.8,
+            "minutes_at_review": 2147,
+            "voted_up": true,
+            "date": "2026-12-08",
+            "review_text": "I love going around and doing quests as the story progresses. You get a house at the beginning of the game and over time when you get more gold you can expand your house. You buy recipes as your skills progress that you can use with the crafting table. Fishing is a bit hard at first, but I am getting the hang of it. You mine and explore the world and gather supplies to make money. You can also make furniture as you start crafting more. You give gifts and build friendship with the villagers living in Palia. \r\n\r\nDespite loving that the game has mining, crafting, cooking, and foraging, Palia does not allow your character to swim. I would like to see swimming introduced to the world of Palia. I could see one of the villagers teaching you how to swim or it being introduced another way. There are some bugs that could be fixed. One being, when I stand a certain way I cannot harvest my crops. Minor issues, which I know can be worked out. That is all of the feedback I have at the moment.",
+            "truncated": false
+          }
+        },
+        {
+          "point_id": "one-5fd529aa",
+          "text": "One reviewer reports that climbing mechanics feel janky, noting that certain platforms cannot be climbed and that items can spawn outside reachable map boundaries.",
+          "theme": "difficulty",
+          "citation": {
+            "recommendationid": "243347549",
+            "hours_at_review": 91.3,
+            "minutes_at_review": 5477,
+            "voted_up": true,
+            "date": "2026-12-08",
+            "review_text": "Probabaly the only time I will ever write a review for a game. If there was a nuetral option I would pick it. This game is okay even good sometimes, but it has quite a few bugs and probably the worst climbing mechanics I have ever seen for any game. Shit has spawned outside of the map before and I straight up cant collect it. Like why the fuck is there even a spawn point outside of the of the map. Climbing is weird because there are some platforms you can and can't climb and even the ones you can climb act janky. I understand all I did was complain but the game is still in open beta, I have hope.",
+            "truncated": false
+          }
+        },
+        {
+          "point_id": "one-c1ab4f94",
+          "text": "One reviewer notes that the game features climbing and movement mechanics that can feel janky or frustrating to use.",
+          "theme": "difficulty",
+          "citation": {
+            "recommendationid": "243347549",
+            "hours_at_review": 91.3,
+            "minutes_at_review": 5477,
+            "voted_up": true,
+            "date": "2026-12-08",
+            "review_text": "Probabaly the only time I will ever write a review for a game. If there was a nuetral option I would pick it. This game is okay even good sometimes, but it has quite a few bugs and probably the worst climbing mechanics I have ever seen for any game. Shit has spawned outside of the map before and I straight up cant collect it. Like why the fuck is there even a spawn point outside of the of the map. Climbing is weird because there are some platforms you can and can't climb and even the ones you can climb act janky. I understand all I did was complain but the game is still in open beta, I have hope.",
+            "truncated": false
+          }
+        }
+      ],
+      "sourcing": {
+        "level": "baseline",
+        "triggers": [],
+        "cited_reviews": 12,
+        "cited_recommend": 9,
+        "divergence_p": 0.158,
+        "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
+      }
+    },
+    {
+      "bucket": "veteran",
+      "label": "100h+",
+      "hours_range": "over 100 hours",
+      "pool_n": 571,
+      "pct_positive": 76.5,
+      "muted": false,
+      "n_note": null,
+      "summary": "Long-term players encounter persistent progression-blocking bugs and monetization locking basic features.",
+      "themes": [
+        {
+          "theme": "monetization",
+          "claims": [
+            {
+              "claim_id": "vet-85933a",
+              "claim": "Reviewers report that mounts require purchasing specific riding licenses with real money in order to ride them, even when the mount itself is earned through in-game progression.",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 1,
+                "negative": 3
+              },
+              "citations": [
+                {
+                  "recommendationid": "243841404",
+                  "hours_at_review": 198.6,
+                  "minutes_at_review": 11916,
+                  "voted_up": false,
+                  "date": "2026-12-15",
+                  "review_text": "The game itself has a lot of value, easy to make friends and genuinly enjoyable. But then you run into arguably the worst microstransaction store in gaming. The game sets you up with so much joy only to hit you with side cost and infuriating RIDING LISCENSES! its beyond scummy to give a way free horse voucher then lock the ability to RIDE the type of horse behind a second paywall, one where you have to buy the FULL BUNDLE just to ride the horse and its about $20. This game took an enjoyable peacfull experience and threw it away because of greed. Please uninstall it and boycott these greedy bastards!",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "243813188",
+                  "hours_at_review": 110.3,
+                  "minutes_at_review": 6616,
+                  "voted_up": false,
+                  "date": "2026-12-14",
+                  "review_text": "So you telling me, I am given the ability to ride a horse as a mount. Then you show me a cool horse in the bundle, that I can get for free, logically thinking, I believe I will be able to ride it, as a mount, because I have unlocked that ability, but then, when I get it, I can't ride. I am sorry, but WTF is that logic, why do i need a riding license for a specific TYPE of horse, why does the Frozen horse need a different license from the FIRE horse, that literally makes no sense, why do I need to buy the same thing twice, come on people. You already make each us buy 4 color for the cost of 5 Eur, which is actually a decent price. I am fine with paying. then you make outfits that cost around 30 Eur on average, which I am fine with buying they look cool and have good design choices, as well as customizability, also you make Lunar paths, for quite the reasonable price and a lot of free stuff actually. But THEN you make a damn horse riding license that costs 30 Eur that you have to buy with EVERY new horse that comes out, the horse that usually get's seen quite not so often, since you can't shoot the bow while sitting on the horse, btw recommend implementing this, would be sick, I just don't see why you would shoot yourself in the leg like this, just give us a possibility to get the ridable version of the horse in the free to get bundle and believe me, you will get even more money from me that way, then when you put this ridable version of the horse behind a payed bundle.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "243787227",
+                  "hours_at_review": 432.4,
+                  "minutes_at_review": 25947,
+                  "voted_up": false,
+                  "date": "2026-12-14",
+                  "review_text": "Palia is not what it used to be. It has become a cash grab with some of the most unfair pricing I've ever seen. You can get a flaming horse, a brown horse, an ice horse, a flaming griffin thing. Can you ride it? Sure, if you shell out 2,550 palia coins per each animal (an insta-grow cookie included so the devs could call it a bundle). \r\n1,700 palia coins (1,405 +295 bonus) costs $16.49 \r\n850 palia coins (724 + 126 bonus) = $8.49 \r\n25 bucks so you could ride one(!) type of horse. They give small speed/stamina buffs for the group as well. A feature you will not have with free mounts.\r\nWould you like your farm animal to become your pet? That'll cost ya 1000+ palia coins per each farm animal type. \r\nOutfits are... well they are nice. Some cost 850 palia coins, while others go up to 3,500. Some only have slight texture variations, yet each is sold separately. Still, paying that much for a skin just doesn't sit right with me.\r\n\r\nSupporter packs gave nice outfits, palia coins and extra slots for my companion pet to carry home. But they became pricier while offeering less. \r\n\r\nbtw, did you know they sell storage slots now? \r\n\r\nThe game itself is nice overall. You’ll finish your quests and the main storyline pretty quickly, leaving bundle boards, paths, and events to grind for. I like my little garden, my crowded animal farm, and the echo expeditions. I just wish the devs cared a little bit more. I used to want to buy cosmetics to support this game. Now, I regret buying my packs and slots even with regional pricing making them cheaper for my country.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "243438592",
+                  "hours_at_review": 208.2,
+                  "minutes_at_review": 12494,
+                  "voted_up": true,
+                  "date": "2026-12-09",
+                  "review_text": "I really, really love this game overall, but there are some issues. It was super buggy on my Nintendo Switch and would crash so much that it was unplayable (maybe the Switch 2 can handle it better), so I switched to playing it on PC and ended up getting a Steam Deck to be able to play it handheld. So, Palia is what made me cave to buying a Steam Deck haha. It's SO much better on PC or Steam Deck! (using the chat feature can be tricky on steam deck though and wish it was easier). \r\n\r\nI really don't love that for some of the mounts, you grind to get the mount (like the Valhäst), but then they still require you to purchase the riding license to be able to ride it? If you grind for a mount you should be able to ride it... not even World of Warcraft makes you spend money to ride mounts you grind for in-game. If people want to pay money separately to not grind for a mount, that's great and Singularity 6 can still make money that way, amongst the other cosmetic upgrades/items people can pay for. \r\n\r\nNow for the things I love and appreciate. I didn't know it was an MMO when I first started playing and it was a pleasant surprise. I found out other friends play and and it's nice we can hang out on Palia and play together. I love that there a cooking parties and people can group up, and that we can have an in-game community with other players.  \r\n\r\nThe game is beautiful (especially on PC) and really expansive. Being able to get a horse really changed the game for me and made it even more fun. I love the storylines and the characters (even if I really dislike toxic Tamala most of the time), and that it's okay to romance all of the ones that are available for romance. The expansion areas are beautiful and I hope the developers are able to keep developing the game with more areas and events. I love that there are seasonal events. \r\n\r\nBeing able to have a housing plot is awesome and one of my favorite parts of the game. Some player's plot are so creative and beautiful, and I hope …",
+                  "truncated": true
+                }
+              ]
+            },
+            {
+              "claim_id": "vet-436d20",
+              "claim": "Reviewers state that storage expansion and character slots require real-money purchases instead of being earned entirely in-game.",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 1,
+                "negative": 4
+              },
+              "citations": [
+                {
+                  "recommendationid": "243805444",
+                  "hours_at_review": 800.1,
+                  "minutes_at_review": 48005,
+                  "voted_up": false,
+                  "date": "2026-12-14",
+                  "review_text": "I've played over 800 hours of this game. There was once a time I actively encouraged my friends to play with me. It was great fun but alas, things have changed.\n\nPalia is a shadow of what it once was, of what it could have been. Each very ambitious update is filled with bugs. New content not working or imbalanced, bugged new quests or 'features' that only half work.  It's hugely disappointing to be unable to enjoy new content because it doesn't work.\n\nThe two main reasons I will rarely be playing the game anymore are below:\n\n1) Ridiculous GRIND required. It's as if the game has been skewed toward the content creators whose Twitch drops bring people to the game. Content creators need content, lazy game development forces hours and hours of grinding to collect items. Rare spawns, infrequent spawns or just massive volumes of collected items to complete. Good luck if you play solo or with a random friend or two or have only an hour to play.  You have now been excluded.  To say nothing of the CASH required to expand your storage to even store these required items!\n\n2) Cash grab. If you look at the Palia reviews you'll see many hot takes on the cash shop's insane prices but add to that some things like the 'paths' also require cash shop purchase of gems in order to unlock all items. While most of the extra items are mid, locking housing, mounts or other items behind a paywall is a dealbreaker for me. Add to that expanding your storage is a cash purchase.\n\nIt's heartbreaking to say but Palia no longer deserves my time and certainly not my money.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "243787227",
+                  "hours_at_review": 432.4,
+                  "minutes_at_review": 25947,
+                  "voted_up": false,
+                  "date": "2026-12-14",
+                  "review_text": "Palia is not what it used to be. It has become a cash grab with some of the most unfair pricing I've ever seen. You can get a flaming horse, a brown horse, an ice horse, a flaming griffin thing. Can you ride it? Sure, if you shell out 2,550 palia coins per each animal (an insta-grow cookie included so the devs could call it a bundle). \r\n1,700 palia coins (1,405 +295 bonus) costs $16.49 \r\n850 palia coins (724 + 126 bonus) = $8.49 \r\n25 bucks so you could ride one(!) type of horse. They give small speed/stamina buffs for the group as well. A feature you will not have with free mounts.\r\nWould you like your farm animal to become your pet? That'll cost ya 1000+ palia coins per each farm animal type. \r\nOutfits are... well they are nice. Some cost 850 palia coins, while others go up to 3,500. Some only have slight texture variations, yet each is sold separately. Still, paying that much for a skin just doesn't sit right with me.\r\n\r\nSupporter packs gave nice outfits, palia coins and extra slots for my companion pet to carry home. But they became pricier while offeering less. \r\n\r\nbtw, did you know they sell storage slots now? \r\n\r\nThe game itself is nice overall. You’ll finish your quests and the main storyline pretty quickly, leaving bundle boards, paths, and events to grind for. I like my little garden, my crowded animal farm, and the echo expeditions. I just wish the devs cared a little bit more. I used to want to buy cosmetics to support this game. Now, I regret buying my packs and slots even with regional pricing making them cheaper for my country.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "243555194",
+                  "hours_at_review": 645.4,
+                  "minutes_at_review": 38721,
+                  "voted_up": false,
+                  "date": "2026-12-11",
+                  "review_text": "I used to love this game. Played since open beta in 2023 started, waaay before it was released on steam. The buyout of S6 by Daybreak, and then firing most if not all original developers of the game, ridiculous prices in the store, barely expanding the story and instead mostly focusing on premium store, adding PAID GAMEPLAY elements (paid storage, licenses to use majority of mounts, which give you buffs - free mounts give none; rentable servers, additional paid character slots, lets not even mention lunar paths, where the free path gives absolutely dogshit rewards not worth your time) and endless grind. So much of that grind idk even where to begin with lmao \nThe game offers nothing for long time players. New quests to continue the main story get added once per sometime and you can complete it in one evening, because very little of it is being added. But they always make sure to fix bugs with the premium store and always adding new items to it. \nOver time game gets buggier and buggier, barely any bugs are being fixed, but every new update introduces more bugs (last time I've checked the patch notes, list of known bugs was twice the size of bugfixes :\"))\nAlso developers are ignoring players feedback and are actually censoring any negative feedback by deleting comments and posts on palia subreddit and discord. \nI regret spending my money on this game.\nCan't recommend this game to anyone anymore.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "243350273",
+                  "hours_at_review": 318.9,
+                  "minutes_at_review": 19135,
+                  "voted_up": false,
+                  "date": "2026-12-08",
+                  "review_text": "I have spent a solid 318 hours in this game, and for a long time, I genuinely loved it. However, the more you play, the harder it becomes to ignore issues that the developers refuse to address.\n\nSupport is completely unresponsive with constant backlog of tickets (i wonder why), and instead of fixing existing bugs, the devs only seem focused on pushing out new \"battle passes\" and other paid features. For example, special effects on PAID PREMIUM items have been left broken for months without a fix or adressing the issue. \n\nThey recently introduced paid storage. Now they are adding paid character slots. Soon probably paid ranching space and farming plots.\n\nThere is a fine line between \"pay for convenience\" and a blatant cash grab. \nI would have gladly recommended to anyone, but in its current state, I can't recommend it at all.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "242446359",
+                  "hours_at_review": 263.8,
+                  "minutes_at_review": 15827,
+                  "voted_up": true,
+                  "date": "2026-11-28",
+                  "review_text": "**Positives:**\n- A large variety of quests to go through, many of which can be discovered naturally while exploring, interacting with objects and/or talking to NPCs. Overall a beautiful world with an interesting overarching story, hidden lore/secrets and puzzles to discover.\n- Plenty of relaxing and cozy activities; fishing, hunting, foraging, gardening, cooking, ranching and exploring. + rewards/trophies along the way :)\n- Room for creativity and personalization on your housing plot- both indoors and outdoors.\n- A generally welcoming and helpful community, especially when it comes to finding rare resources or helping newer players. + the game rewards completing certain tasks, like cooking or hunting, together<3\n- The freedom to progress at your own pace and prioritize whichever skills or activities you enjoy the most.\n- Plenty of collectibles, achievements and skill-related goals to work towards.\n- A surprising amount of content for a free-to-play game- such as fun community events!\n\n\n**Downsides:**\n- A large portion (most-) of the more unique/fun/desirable cosmetics (outfits, pets, glider skins and housing plot landscapes) are locked behind microtransactions. I find most of these quite expensive, but there are sales though.\n- Monetization has gradually expanded beyond purely cosmetic items.. with additional storage capacity now also available for real money.\n- Certain quests can become repetitive, particularly the \"bring me these items\"/fetch type of quests, especially when the required items are rare or heavily reliant on RNG.\n- Obtaining certain collectibles and resources can become unnecessarily grindy, sometimes making the gameplay feel more tedious than relaxing imo.\n- Occasional bugs, lag and performance issues, but it's not a big issue.\n- Some updates seem to prioritize premium shop additions and new collectibles over meaningful story progression, character development and improvements to existing gameplay mechanics.\n\n\nDespite certain flaws, I genuinely enj…",
+                  "truncated": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "theme": "performance",
+          "claims": [
+            {
+              "claim_id": "vet-ff7c09",
+              "claim": "Reviewers encounter persistent, long-standing bugs that block main quest progression and remain unfixed across multiple updates.",
+              "citation_verdict": "mixed",
+              "citation_split": {
+                "positive": 2,
+                "negative": 2
+              },
+              "citations": [
+                {
+                  "recommendationid": "243347479",
+                  "hours_at_review": 110.8,
+                  "minutes_at_review": 6649,
+                  "voted_up": true,
+                  "date": "2026-12-08",
+                  "review_text": "The game is very interesting,  but there are a lot of bugs that are not being fixed properly before new content is deployed.    Just go give 1 example that I am currently dealing with, is a 2 year old bug that is still to this day not fixed.  In the MAIN quest, it takes a village I am stuck at the Cloudminow part so I can not go to the final island.  The fish do are not in the pond and nowhere to be found through my storage, locked storage or property.   This bug does not allow me to go farther anywhere and everything else is complete on the main parts but that one for me.  So in other words i am stuck there.    I have an opened ticket on this issue that is around 2 weeks now, without even an acknowledgement and it's a VERY easy fix.  There are a lot of other bugs, Giving a pinecone to Ashura seems to bug the game and it freezes and have to close and restart.    But overall the game is still fun, graphics are nice, but would be so much more enjoyable  if the bugs were fixe\n\nSo far the quests were interesting and some features  of crafting are fun and different, but the game overall need's some polishing and a lot of bug spray before creating new content.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "243264531",
+                  "hours_at_review": 233.3,
+                  "minutes_at_review": 13997,
+                  "voted_up": false,
+                  "date": "2026-12-07",
+                  "review_text": "Save yourself the disappointment, the cost of this game is more than free if you fall in love and then it breaks, completely locking away more than half of the story content.\n\nI've loved playing Palia for the past few months, and I even made a couple in game friends with other people which was so cute!! I've encountered dozens and dozens of bugs in this game, but as a free to play game I found them very tolerable and occasionally funny!! But then I encountered a bug during the \"Silver-Winging It\" quest of the main plot line that has completly prevented me from being able to progress the main story line.\n\nI have not been able to identify any solutions, but I have found reports online from up to 2 YEARS AGO from other players encountering different errors that also made this quest impossible to complete. This means the developers have failed to patch a main plot-line quest for multiple years which is extremely disappointing considering the consistent updates for new cosmetics and other items in the premium store which cost real world money.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "243147536",
+                  "hours_at_review": 425.4,
+                  "minutes_at_review": 25525,
+                  "voted_up": true,
+                  "date": "2026-12-05",
+                  "review_text": "The game is very interesting,  but there are a lot of bugs that are not being fixed properly before new content is deployed.    Just go give 1 example that I am currently dealing with, is a 2 year old bug that is still to this day not fixed.  In the MAIN quest, it takes a village I am stuck at the Cloudminow part so I can not go to the final island.  The fish do are not in the pond and nowhere to be found through my storage, locked storage or property.   This bug does not allow me to go farther anywere and everything else is complete on the main parts but that one for me.  So in other words i am stuck there.    I have an opened ticket on this issue that is around 2 weeks now, without even an acknowledgement and it's a VERY easy fix.  There are a lot of other bugs, Giving a pinecone to Ashura seems to bug the game and it freezes and have to close and restart.    But overall the game is still fun, graphics are nice, but would be so much more enjoyable  if the bugs were fixed.",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "single_points": [],
+      "sourcing": {
+        "level": "baseline",
+        "triggers": [],
+        "cited_reviews": 11,
+        "cited_recommend": 4,
+        "divergence_p": 0.00524,
         "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
       }
     }
   ],
   "footer": {
-    "pool_n": 1213,
-    "steam_total_reviews": 26788,
+    "pool_n": 1200,
+    "steam_total_reviews": 28097,
     "cohort_count": 4,
     "basis": "pre-quota pool swept at ingestion (a sample of Steam, not a census)"
   }
