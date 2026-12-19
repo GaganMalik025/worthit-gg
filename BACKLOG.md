@@ -62,6 +62,16 @@ before the case study is published.
 
 <!-- Append below. Format: date | item | source | why it's here and not in the code -->
 
+2026-12-19 | **`make_audit_sample.py --date` scopes by `at > date`, so it takes the previous
+night's titles when that run went past UTC midnight** | night 17 audit,
+`evals/audit-4.4-2026-12-17.md` notes | `--date 2026-12-17` drew from 47 verdicts: tonight's
+23 plus the 24 night-16 titles published 00:02 to 00:34Z on 2026-12-17, after the Mac
+woke (entry below). The scope has no upper bound and no run identity, only a string
+compare on `at`. Tonight's sample was redrawn with `--appids` (the run's 23), but that
+path's header says the titles "are not in data/batch_state.json", which is wrong there.
+Night 16's `--date 2026-12-16` happened to be right: 30 = all of that run. Not fixed:
+record only.
+
 2026-12-17 | **A batch keeps running while the Mac sleeps, and every title it starts in
 that window fails at ingest** | refresh night 16, `evals/batch-2026-12-16.txt`;
 `pmset -g log` | The lid closed ('Clamshell Sleep') at 2026-12-16T09:14:38Z, 7 min
@@ -142,6 +152,10 @@ ruling on where the line sits and what happens to the live pages.**
 > (`evals/audit-4.4-2026-12-15.md` notes; `evals/sweep-nationality-2026-12-15.txt`). It
 > ships on the veteran cheaters claim. Arena Breakout stays the only title held; the
 > catalog-wide question stays open.
+> **2026-12-19, night 17: the owner passed World of Tanks `243698667`** ("fat russian
+> men rubbing up against you") and, outside nationality, **Chivalry 2 `242813283`**
+> (hostility aimed at gay players) and **Black Squad `235253012`** (sexual content
+> described, not just named). Notes in `evals/audit-4.4-2026-12-17.md`.
 
 2026-12-03 | **German reviews reach published citations, though D4 keeps non-English
 out of scope** | night 10 audit, `evals/audit-4.4-2026-12-03.md` #6 | Ingestion asks

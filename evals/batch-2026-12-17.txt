@@ -1,0 +1,47 @@
+=== run_batch.py --refresh | started 2026-12-17T12:37:50Z ===
+live ledger: remote live_used=0 (remote ledger is from another quota day - counts 0), local=0 -> using 0 (persisted, so the per-title stop sees it too)
+catalog 2026-08-12T09:40:19Z | night all | 110 titles pending (REFRESH: published titles, fresh reviews)
+batch budget 400 of 400 remaining (live reserve 100 untouched, live used 0 today)
+pacer {"date": "2026-12-17", "ceiling_rpm": 12, "configured_rpm": 12, "narrowed": false, "in_flight_this_minute": 0, "requests_today": 0, "state_file": "/Users/gaganmalik/Downloads/worthit-gg/data/model_pacer.json"}
+worst-case fit: 26 titles at 15 calls each
+  [ok  ] Mortal Kombat 11                          37s   6 calls  
+  [ok  ] MiSide                                    64s   7 calls  
+  [ok  ] Banished                                  93s  11 calls  
+  [ok  ] Gang Beasts                              168s  17 calls  
+  [ok  ] MX Bikes                                 139s  13 calls  
+  [ok  ] GTFO                                     102s  11 calls  
+  [FAIL] Farming Simulator 22                     112s   9 calls  
+         extract: httpx.ConnectError: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)
+  [ok  ] Black Squad                              201s  21 calls  
+  [ok  ] Back 4 Blood                             250s  21 calls  
+  [ok  ] CONTROL Ultimate Edition                 165s  16 calls  
+  [ok  ] Combat Master: Season 5                  195s  19 calls  
+  [ok  ] World of Tanks                           148s  15 calls  
+  [ok  ] XCOM: Enemy Unknown                      138s  12 calls  
+  [ok  ] Super Auto Pets                          162s  15 calls  
+  [ok  ] Slime Rancher 2                          134s  11 calls  
+  [ok  ] BattleBlock Theater®                     136s  12 calls  
+  [ok  ] Chivalry 2                               133s  13 calls  
+  [ok  ] The Binding of Isaac                     163s  14 calls  
+  [ok  ] Split Fiction                            144s  12 calls  
+  [ok  ] Pixel Gun 3D: PC Edition                 211s  22 calls  
+  [ok  ] Saints Row IV: Re-Elected                140s  16 calls  
+  [FAIL] Stranded Deep                            217s  15 calls  
+         extract: google.genai.errors.ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.'
+  [FAIL] Core Keeper                              114s   9 calls  
+         extract: google.genai.errors.ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.'
+  [FAIL] Jurassic World Evolution                 169s  18 calls  
+         extract: google.genai.errors.ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.'
+  [ok  ] Slay the Princess — The Pristine Cut     162s  14 calls  
+  [ok  ] SILENT HILL 2                            216s  21 calls  
+  [ok  ] Besiege                                  168s  24 calls  
+
+83 titles queued past the budget were refused before starting (0 calls, not recorded); they stay pending
+
+27 attempted in 35.1 min: {"ok": 23, "stage_failed": 4}
+  published     : 23
+  model calls   : 394 (mean 14.6 per attempted title)
+  wall clock    : 78.0s mean per title
+  effective rate: 11.2 requests/min
+  batch budget  : 6 of 400 left, live reserve 100 untouched
+EXIT_RC=1  (run_batch.py, captured under pipefail + PIPESTATUS)

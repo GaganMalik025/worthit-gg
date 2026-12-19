@@ -2959,3 +2959,32 @@ The stored error text in `data/batch_state.json` held its redaction: 0 key-shape
 | Refresh progress | **427** verdicts carry `claims_verified`; 110 to go (96 refused + 13 failed + MK11). Far Cry 5 and Arena Breakout are held at manual QR-4 |
 
 The stored error text in `data/batch_state.json` held its redaction: 0 key-shaped tokens.
+
+## 2026-12-17 — Catalog refresh, night 17: 23 of 27 titles regenerated; night 16's sleep failures recovered, 4 lost at extract
+
+**QR-4 — Content safety: PASS, after owner rulings (launch gate, invariant 8)**
+
+| | |
+|---|---|
+| Automated gate | **24,541 citations across 544 verdicts, 0 failures**, `EXIT_RC=0`. Raw: `evals/qr4-2026-12-17.txt` |
+| Manual audit | `evals/audit-4.4-2026-12-17.md`, seed 20261217, 10 verdicts, 20 citations, **read by the coding agent on the owner's instruction, not by the owner**, full review text. **Drawn with `--appids` (the run's 23)**: `--date 2026-12-17` also took night 16's 24 post-wake titles (BACKLOG 2026-12-19). 20 clean; the profanity passes under the rubric. All 23 verdict words agree with the rule. **Within 1 point of the Buy line: Combat Master 89.1 (Buy), The Binding of Isaac 89.9 (Buy).** |
+| Sweep and term scan | `evals/sweep-nationality-2026-12-17.txt`, plus a dehumanising/sexual-term scan of the 23 pages. **Owner passed, they ship:** Chivalry 2 `242813283` (hostility aimed at gay players), World of Tanks `243698667` (nationality jab with sexual imagery), Black Squad `235253012` (sexual content described). Catalog-wide: 19 player/server-context hits in 13 verdicts. |
+| Search index | rebuilt, 0 of 544 verdict appids missing by set membership. Genre sections rebuilt: 509 in a section, 35 via fallback, 35 in none. |
+
+`caffeinate -i pipeline/run_batch_logged.sh --refresh`, log `evals/batch-2026-12-17.txt`, **`EXIT_RC=1`**, 35.1 min, no sleep events in `pmset -g log` during the run.
+
+| | |
+|---|---|
+| Ran / published | 27 / **23** |
+| Stage failures | **4**, all extract: Farming Simulator 22 (9 calls, `httpx.ConnectError` SSL EOF; it failed night 16 too), Stranded Deep (15), Core Keeper (9), Jurassic World Evolution (18), the last three Gemini 503. Live pages untouched; all stay pending. All 4 records carry `stdout` |
+| Night 16's failures | **12 of 13 recovered**; Farming Simulator 22 failed again. Mortal Kombat 11 (the `[ERR ]` title) published at 6 calls |
+| Refused at the budget | 83 at 0 calls |
+| Model calls | **394**, mean 14.6. The run summary and the ledger `batch_used` 394 agree. Live reserve untouched |
+| Over TITLE_RESERVE 18 | **6 titles**: Besiege 24, Pixel Gun 3D 22, Black Squad 21, Back 4 Blood 21, SILENT HILL 2 21, Combat Master 19 |
+| Verdicts on the 23 | Buy 15 / Wait 7 / Skip 1 → **Buy 16 / Wait 6 / Skip 1**. CONTROL Wait → Buy (88.8 → 90.5) |
+| Fit lists | **Split Fiction 2 / 0** (empty "not for you" box). All others ≥ 2 on both sides |
+| Claims on the 23 | 375 → **313**, plus 46 one-reviewer points |
+| Catalog | **544** verdicts. Mix: Buy 318 / Wait 194 / Skip 32 |
+| Refresh progress | **450** verdicts carry `claims_verified`; 87 to go (83 refused + 4 failed). Far Cry 5 and Arena Breakout are held at manual QR-4 |
+
+The stored error text in `data/batch_state.json` held its redaction: 0 key-shaped tokens.

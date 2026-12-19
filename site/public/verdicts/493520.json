@@ -1,7 +1,8 @@
 {
   "appid": "493520",
   "game_name": "GTFO",
-  "generated_at": "2026-08-19T17:15:01Z",
+  "generated_at": "2026-12-17T12:43:26Z",
+  "claims_verified": true,
   "art": {
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/493520/header.jpg?t=1773842359",
     "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/493520/a90c1895f07c2ea0075f3295540701a17981a83a/capsule_231x87.jpg?t=1773842359",
@@ -12,49 +13,51 @@
     "synthesis": "gemini-3.5-flash-lite"
   },
   "cost": {
-    "model_calls": 9,
+    "model_calls": 11,
     "basis": "gemini requests charged to this appid on this quota day, on the machine that generated it. equals this run's cost on a fresh CI runner; a same-day regeneration on a dev machine accumulates. pipeline diagnostic - never rendered."
   },
   "verdict": {
     "word": "Wait",
-    "tagline": "Dark, unforgiving cooperative shooter demanding absolute coordination over casual fun.",
+    "tagline": "Brutal tactical cooperation where a single misstep ruins hours of progress.",
     "for_you_if": [
-      "you have a dedicated squad of tactical players",
-      "you thrive on brutal difficulty and stealth"
+      "you relish punishing stealth and demanding tactical coordination",
+      "you already have a dedicated group to play with",
+      "you enjoy grueling challenges that require absolute precision"
     ],
     "not_for_you_if": [
-      "you rely on matchmaking or companion bots",
-      "you lack hours for uninterrupted missions",
-      "you expect robust controller support"
+      "you expect a working in-game matchmaking system",
+      "you need mid-session save checkpoints during lengthy missions",
+      "you are looking for an accessible solo experience with competent bots",
+      "you run into technical instability or broken controller mapping"
     ]
   },
   "split_bar": [
     {
       "bucket": "refund_window",
       "label": "<2h refund window",
-      "pool_n": 101,
-      "pct_positive": 36.6,
+      "pool_n": 109,
+      "pct_positive": 33.9,
       "muted": false
     },
     {
       "bucket": "early",
       "label": "2-20h",
-      "pool_n": 515,
-      "pct_positive": 79.2,
+      "pool_n": 423,
+      "pct_positive": 75.7,
       "muted": false
     },
     {
       "bucket": "mid",
       "label": "20-100h",
-      "pool_n": 260,
-      "pct_positive": 90.4,
+      "pool_n": 237,
+      "pct_positive": 89.0,
       "muted": false
     },
     {
       "bucket": "veteran",
       "label": "100h+",
-      "pool_n": 124,
-      "pct_positive": 90.3,
+      "pool_n": 131,
+      "pct_positive": 89.3,
       "muted": false
     }
   ],
@@ -64,44 +67,59 @@
       "type": "segmentation",
       "direction": null,
       "shape": "monotonic_increase",
-      "sentence": "Initial reviews lean heavily negative due to technical and controller hurdles, while longer play reveals high praise for coordinated team tactical challenges.",
+      "sentence": "Review positivity increases sharply as players transition from initial hours to longer sessions.",
       "evidence": {
         "sequence": [
           {
             "cohort": "refund_window",
             "label": "under 2 hours",
-            "pct_positive": 36.6,
-            "pool_n": 101
+            "pct_positive": 33.9,
+            "pool_n": 109
           },
           {
             "cohort": "early",
             "label": "2-20 hours",
-            "pct_positive": 79.2,
-            "pool_n": 515
+            "pct_positive": 75.7,
+            "pool_n": 423
           },
           {
             "cohort": "mid",
             "label": "20-100 hours",
-            "pct_positive": 90.4,
-            "pool_n": 260
+            "pct_positive": 89.0,
+            "pool_n": 237
           },
           {
             "cohort": "veteran",
             "label": "over 100 hours",
-            "pct_positive": 90.3,
-            "pool_n": 124
+            "pct_positive": 89.3,
+            "pool_n": 131
           }
         ],
         "shape": "monotonic_increase",
         "low_cohort": "refund_window",
         "low_cohort_label": "under 2 hours",
-        "low_pct_positive": 36.6,
-        "low_pool_n": 101,
-        "high_cohort": "mid",
-        "high_cohort_label": "20-100 hours",
-        "high_pct_positive": 90.4,
-        "high_pool_n": 260,
-        "gap_pts": 53.8
+        "low_pct_positive": 33.9,
+        "low_pool_n": 109,
+        "high_cohort": "veteran",
+        "high_cohort_label": "over 100 hours",
+        "high_pct_positive": 89.3,
+        "high_pool_n": 131,
+        "gap_pts": 55.4
+      }
+    },
+    {
+      "flag_id": "recency_shift",
+      "type": "recency",
+      "direction": "declined",
+      "shape": null,
+      "sentence": "Recent reviews reflect a slight decline in positivity compared to lifetime averages.",
+      "evidence": {
+        "recent_pool_pct_positive": 76.1,
+        "recent_pool_n": 900,
+        "recent_window_days": 365,
+        "steam_lifetime_pct_positive": 85.0,
+        "steam_total_reviews": 37013,
+        "delta_pts": -8.9
       }
     }
   ],
@@ -110,261 +128,225 @@
       "bucket": "refund_window",
       "label": "<2h refund window",
       "hours_range": "under 2 hours",
-      "pool_n": 101,
-      "pct_positive": 36.6,
+      "pool_n": 109,
+      "pct_positive": 33.9,
       "muted": false,
       "n_note": null,
-      "summary": "Early impressions cite severe difficulty, broken controller support, and stark atmospheric design.",
+      "summary": "Early sessions present a steep learning curve with sparse tutorials, broken controller mapping, dark environments, and severe matchmaking hurdles.",
       "themes": [
         {
           "theme": "difficulty",
           "claims": [
             {
-              "claim_id": "ref-dffe56",
-              "claim": "Reviewers report that ammo is severely limited and gunplay feels clunky or unsatisfying.",
+              "claim_id": "ref-abbbc8",
+              "claim": "Reviewers describe the game as excessively difficult for new players, particularly noting that early missions and first-time attempts lead to repeated failures.",
               "citation_verdict": "negative",
               "citation_split": {
                 "positive": 0,
-                "negative": 3
+                "negative": 6
               },
               "citations": [
                 {
+                  "recommendationid": "243820099",
+                  "hours_at_review": 0.8,
+                  "minutes_at_review": 51,
+                  "voted_up": false,
+                  "date": "2026-12-14",
+                  "review_text": "Seems like good fun, but not for me. Might have had a skill issue but generally just seemed too hard to get into if I didn't play with a full team and experienced players.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "243698813",
+                  "hours_at_review": 2.0,
+                  "minutes_at_review": 119,
+                  "voted_up": false,
+                  "date": "2026-12-13",
+                  "review_text": "This game is insanely too difficult. The tutorial lacks putting a good 40% of the stealth mechanics into perspective and leaves you high and dry on understanding the enemy and how to get around them in just the first mission. Failed every mission attempt until I went into matchmaking with a friend (we're both new to the game) and it is highly unforgiving. 900 players online makes this game almost completely dead in finding a server to play, and when you do find a host, they are always the top 1% of players without a mic so the communication is left to some small font you can hardly read, with the majority of the time nobody communicating outside of the games options to use quick commands. The pings and interface are far too small and blend in with 1000 of the 10 millions shaders in the game. Other than that, the concept of the game is cool but highly unrewarding as a first time play with 3 missions and absolutely no idea of whats going 80% of the time a newbie like me joins a seasoned player without a mic. Its no wonder this game is almost dead after 5 years. Outlast trials is far more fun and not going to beat you up every time you try learning a new mechanic or objective or command or mission map layout. If I wanted to get thrown around for free I'd rather have fun and laugh at it, this game is just torture until you \"GET GUD\".",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "243501842",
+                  "hours_at_review": 0.6,
+                  "minutes_at_review": 34,
+                  "voted_up": false,
+                  "date": "2026-12-10",
+                  "review_text": "not really  recommeding it its super Hardcore not casual game  not recomended for standard FPS players",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "237471541",
+                  "hours_at_review": 1.0,
+                  "minutes_at_review": 62,
+                  "voted_up": false,
+                  "date": "2026-10-11",
+                  "review_text": "Way too difficult for no reason. Couldn't even get past the first level. Skill issue? Yup, because the game does a poor job of a tutorial. For instance, it asks you to setup a turret but the turret doesn't have ammo. It doesn't tell you how to load the thing so you just die to a wave of about 30 monsters but they only give you like 20 bullets for your gun.... and that's the TUTORIAL.",
+                  "truncated": false
+                },
+                {
                   "recommendationid": "231370444",
                   "hours_at_review": 1.5,
+                  "minutes_at_review": 88,
                   "voted_up": false,
                   "date": "2026-07-26",
                   "review_text": "The game atmosphere is great and all, but that's about it. \nAnything else feels utterly awful and not worth it's money. \nThe gameplay feels like you're playing left 4 dead 2 except on abysmal difficulty and with \"roadblocks\" called as doors that you have to WAIT for minutes to open in a tight dark corridor and not much space to go and you would literally suffer by how LIMITED your ammo is. \nThere is a lot of problems such as path finding and where am I supposed to go to find an objective and there is NO hints whatsover even while using a therminal that's completely useless. \n(it just simply doesn't ping a keycard anywhere else so you would spend at least an hour to find it)\nEven if you do find a requested item you would most likely die to a horde because of roadblocks in this stupid ass game. \nI've seen better difficult games that are at least playable and make you learn from mistakes, but this game? Nah. You can try to play stealthy, but you would still stumble upon many issues with the game that turns it into a rage loop.",
-                  "truncated": false,
-                  "minutes_at_review": 88
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "230944779",
-                  "hours_at_review": 1.4,
+                  "recommendationid": "228886598",
+                  "hours_at_review": 1.0,
+                  "minutes_at_review": 62,
                   "voted_up": false,
-                  "date": "2026-07-21",
-                  "review_text": "Game looks good and has a great premise, but fails at everything else. \nGameplay is extremely clunky, probably the clunkiest game i have played in a while. Also the \"Horror\" is just not there as i am more scared at how clunky my character feels and not the monsters themselves.",
-                  "truncated": false,
-                  "minutes_at_review": 85
-                },
-                {
-                  "recommendationid": "223980067",
-                  "hours_at_review": 0.6,
-                  "voted_up": false,
-                  "date": "2026-04-24",
-                  "review_text": "I wanted to like this game but it's just awful. \n\n- You ran out of bullets too quickly and stealth doesn't feel viable either.\n- The bots are stupid and playing this without a full competent group is just impossible.\n- The combat isn't smooth and snappy. It's laggy and incoherent.\n- It feels like the server run on 15 ticks per minute.\n\nNo, thanks!",
-                  "truncated": false,
-                  "minutes_at_review": 35
+                  "date": "2026-06-26",
+                  "review_text": "its just SO bad its too hard but its not like a souls game where its hard but fair its just hard cos theres no scaling for damage so unless you have a 4 person squad to play with theres pretty much no point in buying so glad i could refund\nDO NOT RECOMMEND",
+                  "truncated": false
                 }
               ]
             },
             {
-              "claim_id": "ref-6b2e79",
-              "claim": "Reviewers report issues with controller support, including unmapped buttons and an inability to turn off the gyroscope.",
+              "claim_id": "ref-b900c8",
+              "claim": "Reviewers report that the tutorial lacks sufficient explanations for core mechanics, leaving players without clear guidance on stealth, objectives, or equipment usage.",
               "citation_verdict": "negative",
               "citation_split": {
                 "positive": 0,
-                "negative": 3
+                "negative": 5
               },
               "citations": [
                 {
-                  "recommendationid": "227335119",
+                  "recommendationid": "243698813",
+                  "hours_at_review": 2.0,
+                  "minutes_at_review": 119,
+                  "voted_up": false,
+                  "date": "2026-12-13",
+                  "review_text": "This game is insanely too difficult. The tutorial lacks putting a good 40% of the stealth mechanics into perspective and leaves you high and dry on understanding the enemy and how to get around them in just the first mission. Failed every mission attempt until I went into matchmaking with a friend (we're both new to the game) and it is highly unforgiving. 900 players online makes this game almost completely dead in finding a server to play, and when you do find a host, they are always the top 1% of players without a mic so the communication is left to some small font you can hardly read, with the majority of the time nobody communicating outside of the games options to use quick commands. The pings and interface are far too small and blend in with 1000 of the 10 millions shaders in the game. Other than that, the concept of the game is cool but highly unrewarding as a first time play with 3 missions and absolutely no idea of whats going 80% of the time a newbie like me joins a seasoned player without a mic. Its no wonder this game is almost dead after 5 years. Outlast trials is far more fun and not going to beat you up every time you try learning a new mechanic or objective or command or mission map layout. If I wanted to get thrown around for free I'd rather have fun and laugh at it, this game is just torture until you \"GET GUD\".",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "237471541",
+                  "hours_at_review": 1.0,
+                  "minutes_at_review": 62,
+                  "voted_up": false,
+                  "date": "2026-10-11",
+                  "review_text": "Way too difficult for no reason. Couldn't even get past the first level. Skill issue? Yup, because the game does a poor job of a tutorial. For instance, it asks you to setup a turret but the turret doesn't have ammo. It doesn't tell you how to load the thing so you just die to a wave of about 30 monsters but they only give you like 20 bullets for your gun.... and that's the TUTORIAL.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "231689163",
                   "hours_at_review": 1.1,
+                  "minutes_at_review": 65,
                   "voted_up": false,
-                  "date": "2026-06-06",
-                  "review_text": "This game has horrible controller support, and I can't even turn off the gyroscope. What a joke!",
-                  "truncated": false,
-                  "minutes_at_review": 69
-                },
-                {
-                  "recommendationid": "220636116",
-                  "hours_at_review": 0.7,
-                  "voted_up": false,
-                  "date": "2026-03-14",
-                  "review_text": "The controller compatability is terrible.",
-                  "truncated": false,
-                  "minutes_at_review": 44
-                },
-                {
-                  "recommendationid": "220431285",
-                  "hours_at_review": 0.6,
-                  "voted_up": false,
-                  "date": "2026-03-11",
-                  "review_text": "controller support is ass whoever made it need to be fired, which is sad to say cause it a fun game",
-                  "truncated": false,
-                  "minutes_at_review": 34
+                  "date": "2026-07-30",
+                  "review_text": "ONLINE DRM \nTells you you got no internet if you got a VPN connected \ntutorial is as useless\n\nyou clear the whole mission on enemies well the part that you could play as me and my friends spended like 20 min clearing all the enemies but than none of the therminals could find the keycard as it was \"out of range\" and we spend like 40 min just looking for it to just realise that its not fucking even spawned in to the got dam map.. i mean if you like to look for your car keys, You might enjoy this but i dont so fuck this game",
+                  "truncated": false
                 }
               ]
             },
             {
-              "claim_id": "ref-15b761",
-              "claim": "Reviewers report that the game lacks controller support and features broken or problematic controller mapping.",
+              "claim_id": "ref-bc2a2a",
+              "claim": "Reviewers highlight that controller support is broken or lacks functional mapping options.",
               "citation_verdict": "negative",
               "citation_split": {
                 "positive": 0,
-                "negative": 4
-              },
-              "citations": [
-                {
-                  "recommendationid": "227335119",
-                  "hours_at_review": 1.1,
-                  "voted_up": false,
-                  "date": "2026-06-06",
-                  "review_text": "This game has horrible controller support, and I can't even turn off the gyroscope. What a joke!",
-                  "truncated": false,
-                  "minutes_at_review": 69
-                },
-                {
-                  "recommendationid": "220636116",
-                  "hours_at_review": 0.7,
-                  "voted_up": false,
-                  "date": "2026-03-14",
-                  "review_text": "The controller compatability is terrible.",
-                  "truncated": false,
-                  "minutes_at_review": 44
-                },
-                {
-                  "recommendationid": "220431285",
-                  "hours_at_review": 0.6,
-                  "voted_up": false,
-                  "date": "2026-03-11",
-                  "review_text": "controller support is ass whoever made it need to be fired, which is sad to say cause it a fun game",
-                  "truncated": false,
-                  "minutes_at_review": 34
-                },
-                {
-                  "recommendationid": "219570433",
-                  "hours_at_review": 0.9,
-                  "voted_up": false,
-                  "date": "2026-03-01",
-                  "review_text": "Tutorial frustratingly difficult. Mapping of controller doesn't work",
-                  "truncated": false,
-                  "minutes_at_review": 56
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "theme": "content",
-          "claims": [
-            {
-              "claim_id": "ref-223eec",
-              "claim": "Reviewers note that the game features an intense, dark atmosphere with strong sound design.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 3,
-                "negative": 1
-              },
-              "citations": [
-                {
-                  "recommendationid": "231370444",
-                  "hours_at_review": 1.5,
-                  "voted_up": false,
-                  "date": "2026-07-26",
-                  "review_text": "The game atmosphere is great and all, but that's about it. \nAnything else feels utterly awful and not worth it's money. \nThe gameplay feels like you're playing left 4 dead 2 except on abysmal difficulty and with \"roadblocks\" called as doors that you have to WAIT for minutes to open in a tight dark corridor and not much space to go and you would literally suffer by how LIMITED your ammo is. \nThere is a lot of problems such as path finding and where am I supposed to go to find an objective and there is NO hints whatsover even while using a therminal that's completely useless. \n(it just simply doesn't ping a keycard anywhere else so you would spend at least an hour to find it)\nEven if you do find a requested item you would most likely die to a horde because of roadblocks in this stupid ass game. \nI've seen better difficult games that are at least playable and make you learn from mistakes, but this game? Nah. You can try to play stealthy, but you would still stumble upon many issues with the game that turns it into a rage loop.",
-                  "truncated": false,
-                  "minutes_at_review": 88
-                },
-                {
-                  "recommendationid": "227650148",
-                  "hours_at_review": 0.3,
-                  "voted_up": true,
-                  "date": "2026-06-10",
-                  "review_text": "GTFO is a hardcore cooperative first-person shooter built around stealth, coordination, and high difficulty PvE missions. Players take on the role of prisoners forced into underground complex expeditions where resource scarcity, sound management, and synchronized team execution are essential for survival.\n\nGTFO is experienced almost exclusively as a session-based co-op tactical game. Its structure is organized into “expeditions” that function like handcrafted scenarios rather than open-ended systems or live-service progression loops. The game’s longevity comes from its challenging mission design and the need for consistent team coordination, often with dedicated groups rather than random matchmaking.\n\nIts strengths are intense atmosphere, strong sound design, and deeply demanding cooperative mechanics that reward communication and planning. However, it has a very steep learning curve, minimal accessibility for solo or casual play, and a pacing style that can feel punishing or slow compared to mainstream shooters.\n\nOverall, GTFO is best understood as a high-difficulty cooperative survival shooter. It prioritizes coordination and tension over accessibility, making it a niche but highly distinctive experience for dedicated co-op groups.",
-                  "truncated": false,
-                  "minutes_at_review": 21
-                },
-                {
-                  "recommendationid": "223925462",
-                  "hours_at_review": 0.7,
-                  "voted_up": true,
-                  "date": "2026-04-23",
-                  "review_text": "Game is very brutal. You can’t just run n gun. One mistake, wipe team.\nAtmosphere is top tier: dark, tense, and stressful. Sound design makes it even horror.\n\nDownside: not beginner-friendly and rough without a coordinated squad.\nDon't buy this game if u think its another L4D2 type game. U ain't shotting zombie in this game... u fighting baby HULK that can be waken by smelly breath from 100 meters. \n\nIt's a good game if you have 'GOOD' team and enjoy horror. Sadly game is not for me.\n\n5/10 - I Don't hate it but i don't enjoy it too",
-                  "truncated": false,
-                  "minutes_at_review": 40
-                },
-                {
-                  "recommendationid": "220748248",
-                  "hours_at_review": 1.2,
-                  "voted_up": true,
-                  "date": "2026-03-15",
-                  "review_text": "Incredible coop scifi-action horror game with a stunning sci-fi horror aesthetic and really cool enemies. It is super fun in coop, but i am telling you now, DO NOT PLAY SOLO, it WILL make you feel misrable. Overall, i love this game and i love the overall idea of it with the underground facility with the strong horror atmosphere and the great tension the game has. Solid 8/10 game, just tone down the ai for solo play.",
-                  "truncated": false,
-                  "minutes_at_review": 70
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "sourcing": {
-        "level": "baseline",
-        "triggers": [],
-        "cited_reviews": 10,
-        "cited_recommend": 3,
-        "divergence_p": 0.471,
-        "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
-      }
-    },
-    {
-      "bucket": "early",
-      "label": "2-20h",
-      "hours_range": "2-20 hours",
-      "pool_n": 515,
-      "pct_positive": 79.2,
-      "muted": false,
-      "n_note": null,
-      "summary": "Players struggle with low lighting and unhelpful companion bots during stealth segments.",
-      "themes": [
-        {
-          "theme": "content",
-          "claims": [
-            {
-              "claim_id": "ear-a4ce7d",
-              "claim": "Reviewers find the game difficult to see in, citing low lighting, dark environments, and heavy fog.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 1,
                 "negative": 2
               },
               "citations": [
                 {
-                  "recommendationid": "232399731",
-                  "hours_at_review": 11.9,
-                  "voted_up": true,
-                  "date": "2026-08-09",
-                  "review_text": "Very fun, but very hard on the eyes, especially in the foggy levels.",
-                  "truncated": false,
-                  "minutes_at_review": 717
+                  "recommendationid": "243151176",
+                  "hours_at_review": 0.6,
+                  "minutes_at_review": 36,
+                  "voted_up": false,
+                  "date": "2026-12-05",
+                  "review_text": "No controller remapping (or even a borderline playable default mapping) 5 years after full release, GTFO.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "230791708",
-                  "hours_at_review": 3.4,
+                  "recommendationid": "238058941",
+                  "hours_at_review": 0.2,
+                  "minutes_at_review": 13,
                   "voted_up": false,
-                  "date": "2026-07-18",
-                  "review_text": "The tiny nearly-unreadable map text, plus the near-total darkness makes things very difficult, then some levels have pea-soup fog as well, and even thermal sensor gunsights dont see enemies till they are practically on top of you... This is a hard no for me. If I'm in -any- game where i cannot see, then its thumbs down.",
-                  "truncated": false,
-                  "minutes_at_review": 202
-                },
-                {
-                  "recommendationid": "230614777",
-                  "hours_at_review": 7.0,
-                  "voted_up": false,
-                  "date": "2026-07-16",
-                  "review_text": "games kind of bad. weapons feel extremely weak and gunplay is is pretty bad, it is suppose to be a stealth game, which feels odd since you cannot see a thing in game and the enemys will get alerted to you pretty much no matter what you do. iv tried it multiple times since release and could never bring my self to try more then a couple matches at time so im sure im missing key stuff that you get later on but it just feels like it wants you to be a stealth player but has a bunch of defense areas where you have to waste all your ammo holding a position for a few minutes which would be fun to actually mow through these creatures but the gunplay just doesnt make satisfying. its also kind of a dead game. this is the first time i seen theplayer counter around 1k in years so i figured id try my luck in finding a match and was able to find 1.",
-                  "truncated": false,
-                  "minutes_at_review": 419
+                  "date": "2026-10-18",
+                  "review_text": "controller support is completely broken.",
+                  "truncated": false
                 }
               ]
             }
           ]
         },
         {
-          "theme": "difficulty",
+          "theme": "access",
           "claims": [
             {
-              "claim_id": "ear-562a52",
-              "claim": "Reviewers describe companion bots as unhelpful and lacking critical thinking, particularly during stealth sections.",
+              "claim_id": "ref-eeeeae",
+              "claim": "Reviewers state that matchmaking and online co-op features present severe barriers, including low player counts, connection failures, lobby issues, and difficulties communicating without microphones.",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 0,
+                "negative": 6
+              },
+              "citations": [
+                {
+                  "recommendationid": "243698813",
+                  "hours_at_review": 2.0,
+                  "minutes_at_review": 119,
+                  "voted_up": false,
+                  "date": "2026-12-13",
+                  "review_text": "This game is insanely too difficult. The tutorial lacks putting a good 40% of the stealth mechanics into perspective and leaves you high and dry on understanding the enemy and how to get around them in just the first mission. Failed every mission attempt until I went into matchmaking with a friend (we're both new to the game) and it is highly unforgiving. 900 players online makes this game almost completely dead in finding a server to play, and when you do find a host, they are always the top 1% of players without a mic so the communication is left to some small font you can hardly read, with the majority of the time nobody communicating outside of the games options to use quick commands. The pings and interface are far too small and blend in with 1000 of the 10 millions shaders in the game. Other than that, the concept of the game is cool but highly unrewarding as a first time play with 3 missions and absolutely no idea of whats going 80% of the time a newbie like me joins a seasoned player without a mic. Its no wonder this game is almost dead after 5 years. Outlast trials is far more fun and not going to beat you up every time you try learning a new mechanic or objective or command or mission map layout. If I wanted to get thrown around for free I'd rather have fun and laugh at it, this game is just torture until you \"GET GUD\".",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "239127834",
+                  "hours_at_review": 0.8,
+                  "minutes_at_review": 46,
+                  "voted_up": false,
+                  "date": "2026-11-01",
+                  "review_text": "Tried playing this with 2 friends and while we have no issue with other multiplayer or coop games with regards to hosting...mo matter who tried to host we kept getting disconnected. We gave up after an hour.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "238230335",
+                  "hours_at_review": 1.9,
+                  "minutes_at_review": 113,
+                  "voted_up": false,
+                  "date": "2026-10-21",
+                  "review_text": "cool game, does not work over 200ms at all, like literally does not sync events between the clients, there are mods that kinda do it but doors still get stuck, lobby joins still are borked etc",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "236430857",
+                  "hours_at_review": 0.2,
+                  "minutes_at_review": 13,
+                  "voted_up": false,
+                  "date": "2026-09-28",
+                  "review_text": "Has one of the worst lobby systems I have ever used.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "234684111",
+                  "hours_at_review": 1.5,
+                  "minutes_at_review": 89,
+                  "voted_up": false,
+                  "date": "2026-09-07",
+                  "review_text": "GTFO is definitely not a game for everyone. While it has an interesting hardcore co-op concept and a great atmosphere, I found the actual gameplay experience frustrating and repetitive.\n\nThe biggest problem for me was the repetitive gameplay loop. After a while, missions start feeling like the same cycle of sneaking around, dealing with enemies, searching for objectives, and repeating the process. The weapon selection also feels weak and unsatisfying. Many of the guns lack the punch and variety I'd expect from a game that relies so heavily on combat.\n\nThe sentries are another disappointment. They often feel dumb and unreliable rather than useful tactical tools. The bot AI isn't much better either, with some pretty questionable behavior that can make playing without a full human squad unnecessarily frustrating.\n\nThen there's the connection/co-op experience. I had multiple issues connecting to other players, which is especially problematic because GTFO is designed almost entirely around teamwork. When the multiplayer connection doesn't cooperate, a huge part of the game simply falls apart.\n\nThe missions can also be extremely confusing. The game doesn't always do a great job of communicating what you're supposed to do, where you need to go, or how certain objectives work. While some players may enjoy figuring everything out themselves, I often found it more frustrating than rewarding.\n\nThat said, I can understand why some people love GTFO. Its oppressive atmosphere, difficulty, and emphasis on communication can create some genuinely intense moments. But this is absolutely not a game for everyone. If you enjoy extremely difficult co-op games, slow tactical gameplay, repetition, and figuring things out through trial and error, you'll probably have a much better time. For players looking for varied combat, strong AI, straightforward objectives, and a smoother multiplayer experience, GTFO can be a very frustrating game.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "235191757",
+                  "hours_at_review": 0.9,
+                  "minutes_at_review": 52,
+                  "voted_up": false,
+                  "date": "2026-09-13",
+                  "review_text": "Matchmaking is more of a hell hole than the game, game feels super cheap, the ui is made like a roller coaster ( i want to puke every time i see it ) the guns feel like im shooting nerf bullets and all i see is the same enemy over and over again, one of the worst experiences i've ever had with a game",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "theme": "content",
+          "claims": [
+            {
+              "claim_id": "ref-3dc2a7",
+              "claim": "Reviewers report that the environments are overwhelmingly dark, making it difficult to see or appreciate the game's visuals.",
               "citation_verdict": "mixed",
               "citation_split": {
                 "positive": 1,
@@ -372,34 +354,231 @@
               },
               "citations": [
                 {
-                  "recommendationid": "231726446",
-                  "hours_at_review": 15.4,
+                  "recommendationid": "238511690",
+                  "hours_at_review": 1.9,
+                  "minutes_at_review": 116,
                   "voted_up": false,
-                  "date": "2026-07-31",
-                  "review_text": "Great atmosphere, good sound effects.\r\n\r\nOther than those two aspects, the rest of the game is not fun.\r\nFirst of all, the difficulty spike in this game is abysmal. The early levels are pretty whatever, but definitely doable. Later levels become legitimately near impossible and practically unfun because of the sheer amount of enemies.\r\nThe guns and gadgets you can give your person are majority useless, as a lot of them either do too little damage, have too little ammo, or suffer both issues. There is a meta in this game that you basically must have to run.\r\nEarly levels can be fun because you can mix and match going stealthy and striking sleepers (the common enemy) in the head with your sledgehammer, or rushing a room and either still using your melee or using a gun, blast them to high hell. Later levels are strictly stealth only unless you have to do a holdout. Engaging in combat in the higher levels is such a pain because there are way too many enemies that do a ton of damage, and ammo is SCARCE. Beginner levels suffer from a lack of ammo, so imagine what later levels are.\r\nMess ups at higher difficulties are 99 percent unrecoverable, so you basically have to do everything with near maximum efficiency.\r\nBots are practically useless because, like all bots, they lack critical thinking. Despite being able to direct your bots to go do something for you by using a variety of commands, they don't get the job done like another person would, leading to my next point.\r\nPLAY WITH PEOPLE. Solo sucks, multiplayer is infinitely better. It is the only way to make meaningful progress in this game.\r\nIf you wish, buy this game when it's on sale, try it out and make sure you don't exceed 3 hours (so that way you are still eligible for a refund), because this game does not fit everyone's playstyle.",
-                  "truncated": false,
-                  "minutes_at_review": 925
+                  "date": "2026-10-25",
+                  "review_text": "After spending two hours with GTFO, I have mixed feelings about it. I can see why some people enjoy it, but there are several things that make it difficult for me to recommend.\n\nMy biggest complaint is the *excessive darkness*. I understand it's supposed to create a tense horror atmosphere, but it's so dark that you can barely appreciate the environments. There's a difference between atmospheric lighting and simply not being able to see anything.\n\nOne thing I really like is the *weapons and tools*. They look and feel great, with a gritty industrial design that fits the setting perfectly. The equipment is easily one of the game's strongest features.\n\nUnfortunately, the *lack of meaningful progression* is disappointing. Beyond unlocking access to different levels, there doesn't seem to be much to work toward. I personally enjoy having something to earn or improve as I play.\n\nThe **missions also feel unnecessarily long**, especially with how slow and methodical the gameplay is. On top of that, the comics used for storytelling look pretty basic and don't really add much to the experience.\n\n*Overall*, GTFO has some great ideas and fantastic equipment design, but the excessive darkness, lengthy missions, and lack of progression make it hard for me to stay interested. I respect what the game is trying to accomplish, but after two hours, I'm not particularly motivated to keep playing.\n\nVerdict: Not Recommended — Not necessarily a bad game, just one that doesn't offer enough to keep me invested.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "229928683",
-                  "hours_at_review": 9.1,
+                  "recommendationid": "234899475",
+                  "hours_at_review": 1.2,
+                  "minutes_at_review": 75,
                   "voted_up": true,
-                  "date": "2026-07-08",
-                  "review_text": "Pros: Fun gameplay, fun stealth mechanics, unique world and story, fantastic co-op and a fairly short learning curve if you're familiar with FPS games, great enemy design and weaknesses, challenging, rewarding when accomplished, some dialogue options really humanize the squad in a fun way I haven't seen before; visually disconcerting with zerg-rush horror.\nCons: AI is completely re tard ed, the end-of-game run is arbitrarily hard and terrible to push through with minimal ammo and medical supplies remaining, lack of materials makes stealth 100% required thus restricting gameplay into a meta-state, tons of bugs still persist (I thought this game was in beta when my friend got it for me, if that tells you anything), and the RNG of items you need was programmed by the biggest dork on the planet.\nSuggestions: 1) Get rid of that stupid flashlight. No one will pick that up over glowsticks or a c-foam grenade. It's dead content, bye bye. 2) Make a few enemies spawn in front of you when running to exfil, but more BEHIND you. By the end my average squad HP and ammo is low af, so what we have left should be for a final stand at exfil and not wasted running to it. 3) Oh my god reprogram your AI. They're so, so stupid. The enemy AI is better; that's a problem. \"The fodder should never outsmart the farmer.\" 4) Solo gameplay, even with bots, should be at a lesser difficulty by default but with reduced rewards. Maybe make it so cosmetics can't be acquired unless playing with a team of humans, but with AI it gives mods as rewards. 5) More music to accentuate certain moments or gameplay moments. Music can be immensely immersive yet I can't think of a single piece of music I wanted to hear again throughout my first 9 hours.\nI will absolutely be returning to this game frequently. I still recommend it overall. It's been a lot of fun and I can't wait to learn more about the world and story. The challenge is addictive. Good luck, Prisoner.",
-                  "truncated": false,
-                  "minutes_at_review": 544
+                  "date": "2026-09-10",
+                  "review_text": "Well im not gonna leave a bad review cus ithink this is a pretty decent game forpeople who like this genre.... but it's really not for me... not what i expected at all... no brightness setting so i can hardly see even with the flash light since my room is in a bright side of the house and gameplay is.... honestly boring for me... even when i see all my friends who have this game... they all played for 2 or 3 hours and left it.... amma probably ask for refund cus this is not what i expected... no hype or tension or anything.... i think i rather go play HD2 or hunt showdown or any remnant game maybe even Space marine 2 but this game is no my cup of tea... sry.... even so i won't leave a bad review im sure for some people this is the type of game they want.... just not for me.",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "ref-958235",
+              "claim": "Reviewers describe the gameplay loop and missions as repetitive, slow-paced, and overly long.",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 1,
+                "negative": 5
+              },
+              "citations": [
+                {
+                  "recommendationid": "238511690",
+                  "hours_at_review": 1.9,
+                  "minutes_at_review": 116,
+                  "voted_up": false,
+                  "date": "2026-10-25",
+                  "review_text": "After spending two hours with GTFO, I have mixed feelings about it. I can see why some people enjoy it, but there are several things that make it difficult for me to recommend.\n\nMy biggest complaint is the *excessive darkness*. I understand it's supposed to create a tense horror atmosphere, but it's so dark that you can barely appreciate the environments. There's a difference between atmospheric lighting and simply not being able to see anything.\n\nOne thing I really like is the *weapons and tools*. They look and feel great, with a gritty industrial design that fits the setting perfectly. The equipment is easily one of the game's strongest features.\n\nUnfortunately, the *lack of meaningful progression* is disappointing. Beyond unlocking access to different levels, there doesn't seem to be much to work toward. I personally enjoy having something to earn or improve as I play.\n\nThe **missions also feel unnecessarily long**, especially with how slow and methodical the gameplay is. On top of that, the comics used for storytelling look pretty basic and don't really add much to the experience.\n\n*Overall*, GTFO has some great ideas and fantastic equipment design, but the excessive darkness, lengthy missions, and lack of progression make it hard for me to stay interested. I respect what the game is trying to accomplish, but after two hours, I'm not particularly motivated to keep playing.\n\nVerdict: Not Recommended — Not necessarily a bad game, just one that doesn't offer enough to keep me invested.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "237397438",
+                  "hours_at_review": 1.7,
+                  "minutes_at_review": 101,
+                  "voted_up": false,
+                  "date": "2026-10-10",
+                  "review_text": "designed like a fast paced action shooter forced to play slower then a snail taking a dump.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "237145909",
+                  "hours_at_review": 0.6,
+                  "minutes_at_review": 36,
+                  "voted_up": false,
+                  "date": "2026-10-07",
+                  "review_text": "This is a boring repetitive game",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "234684111",
+                  "hours_at_review": 1.5,
+                  "minutes_at_review": 89,
+                  "voted_up": false,
+                  "date": "2026-09-07",
+                  "review_text": "GTFO is definitely not a game for everyone. While it has an interesting hardcore co-op concept and a great atmosphere, I found the actual gameplay experience frustrating and repetitive.\n\nThe biggest problem for me was the repetitive gameplay loop. After a while, missions start feeling like the same cycle of sneaking around, dealing with enemies, searching for objectives, and repeating the process. The weapon selection also feels weak and unsatisfying. Many of the guns lack the punch and variety I'd expect from a game that relies so heavily on combat.\n\nThe sentries are another disappointment. They often feel dumb and unreliable rather than useful tactical tools. The bot AI isn't much better either, with some pretty questionable behavior that can make playing without a full human squad unnecessarily frustrating.\n\nThen there's the connection/co-op experience. I had multiple issues connecting to other players, which is especially problematic because GTFO is designed almost entirely around teamwork. When the multiplayer connection doesn't cooperate, a huge part of the game simply falls apart.\n\nThe missions can also be extremely confusing. The game doesn't always do a great job of communicating what you're supposed to do, where you need to go, or how certain objectives work. While some players may enjoy figuring everything out themselves, I often found it more frustrating than rewarding.\n\nThat said, I can understand why some people love GTFO. Its oppressive atmosphere, difficulty, and emphasis on communication can create some genuinely intense moments. But this is absolutely not a game for everyone. If you enjoy extremely difficult co-op games, slow tactical gameplay, repetition, and figuring things out through trial and error, you'll probably have a much better time. For players looking for varied combat, strong AI, straightforward objectives, and a smoother multiplayer experience, GTFO can be a very frustrating game.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "230401896",
+                  "hours_at_review": 1.2,
+                  "minutes_at_review": 74,
+                  "voted_up": true,
+                  "date": "2026-07-13",
+                  "review_text": "Got his Game at 71% off and then refunded it.\r\n\r\nPlayed it with a friend, and I gotta say, its just Subjectively boring. \r\n- Gun play is below mediocre \r\n- Enemies are repetitive and uninteresting\r\n- stealth is repetitive and uninteresting\r\n- Progression through levels is just, go find this key, or pick up this item, then move through next door.\r\n- Style is intriguing at first but gets stale fast.\r\n- game is dark but your weapons and flashlight feel like they only work within a small range anyway.\r\n\r\nI can't lie, I was simply bored from start to finish, though I did come in with an open mind. My buddy said he liked it though so I guess these opinions are simple SUBJECTIVE.\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "228897523",
+                  "hours_at_review": 0.6,
+                  "minutes_at_review": 36,
+                  "voted_up": false,
+                  "date": "2026-06-26",
+                  "review_text": "the graphics + interface r cute n all but this game is SOOOOOOOOO boring. you just shoot aliens? and repeat? thats it? oh okay",
+                  "truncated": false
                 }
               ]
             }
           ]
         }
       ],
+      "single_points": [
+        {
+          "point_id": "one-5b3248ff",
+          "text": "One reviewer says there is a lack of meaningful progression beyond unlocking access to different levels.",
+          "theme": "content",
+          "citation": {
+            "recommendationid": "238511690",
+            "hours_at_review": 1.9,
+            "minutes_at_review": 116,
+            "voted_up": false,
+            "date": "2026-10-25",
+            "review_text": "After spending two hours with GTFO, I have mixed feelings about it. I can see why some people enjoy it, but there are several things that make it difficult for me to recommend.\n\nMy biggest complaint is the *excessive darkness*. I understand it's supposed to create a tense horror atmosphere, but it's so dark that you can barely appreciate the environments. There's a difference between atmospheric lighting and simply not being able to see anything.\n\nOne thing I really like is the *weapons and tools*. They look and feel great, with a gritty industrial design that fits the setting perfectly. The equipment is easily one of the game's strongest features.\n\nUnfortunately, the *lack of meaningful progression* is disappointing. Beyond unlocking access to different levels, there doesn't seem to be much to work toward. I personally enjoy having something to earn or improve as I play.\n\nThe **missions also feel unnecessarily long**, especially with how slow and methodical the gameplay is. On top of that, the comics used for storytelling look pretty basic and don't really add much to the experience.\n\n*Overall*, GTFO has some great ideas and fantastic equipment design, but the excessive darkness, lengthy missions, and lack of progression make it hard for me to stay interested. I respect what the game is trying to accomplish, but after two hours, I'm not particularly motivated to keep playing.\n\nVerdict: Not Recommended — Not necessarily a bad game, just one that doesn't offer enough to keep me invested.",
+            "truncated": false
+          }
+        }
+      ],
       "sourcing": {
         "level": "baseline",
         "triggers": [],
-        "cited_reviews": 5,
+        "cited_reviews": 20,
         "cited_recommend": 2,
-        "divergence_p": 0.0642,
+        "divergence_p": 0.0155,
+        "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
+      }
+    },
+    {
+      "bucket": "early",
+      "label": "2-20h",
+      "hours_range": "2-20 hours",
+      "pool_n": 423,
+      "pct_positive": 75.7,
+      "muted": false,
+      "n_note": null,
+      "summary": "Progressing slightly further reveals that small online populations and unhelpful bot companions hinder team coordination.",
+      "themes": [
+        {
+          "theme": "difficulty",
+          "claims": [
+            {
+              "claim_id": "ear-5655d8",
+              "claim": "Reviewers describe the AI teammates as unhelpful, stating that they break stealth, struggle to survive, and perform poorly during combat encounters.",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 1,
+                "negative": 3
+              },
+              "citations": [
+                {
+                  "recommendationid": "243837802",
+                  "hours_at_review": 2.0,
+                  "minutes_at_review": 123,
+                  "voted_up": false,
+                  "date": "2026-12-15",
+                  "review_text": "very hard only possible with a 4 stack. if you use bots they actual are a determent to the team, they shoot you in the back and refuse to stand in capture rings, steal loot, and refuse to stealth in areas that are clearly designed for stealth.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "243710060",
+                  "hours_at_review": 7.8,
+                  "minutes_at_review": 467,
+                  "voted_up": false,
+                  "date": "2026-12-13",
+                  "review_text": "I thought that GTFO was such an enticing and cool game, but it falls flat pretty quickly...\n\nGTFO is a largely unforgiving game that doesn't really allow you the time to breathe. I'm by no means a 'bad player' but rather that the game doesn't really teach you how to survive very well. \nOn top of this, if you decided to play solo, you are given three bots to aid you. Guiding them to perform simple actions is genuinely such a tedious and mostly gruelling task. They also aren't great teammates, often failing to stay alive for long and have the survival instincts of a sloth. \n\nIf you choose to play online, the game's online base pool of a couple of hundred active players means that matchmaking is incredibly futile. Even when you happen to join players, it's likely that there'll be a large difference in skill level and problems communicating. \n\nGTFO is definitely not a beginner friendly game, and offers limited guidance to help newer players.\n\nMyself and my sister attempted several runs on the very first level and failed consistently. Even with added players, the game's difficulty is absurd. To top that, the bots are just completely useless.\nIt definitely feels like a game that is meant for four players and doesn't support any less.\n\nIt's a real shame. GTFO is a super interesting stealth co-op shooter that I, personally, was incredibly excited to try out. My first hour playing was honestly jarring and annoying. I didn't give up and logged another six before calling it. It's just not a fun game when it feels almost impossible to take on.\n\nConsidering the number of positive reviews, I'm sure I'm in the minority of players. But just in case you were planning on taking this on solo, or even considering matchmaking online, I would advise against it.\n\n--------------------------------------------------------------------------------------------------------------------------\n\nI want to preface, due to a lot of negative comments, that this review isn't noting that the game is just…",
+                  "truncated": true
+                },
+                {
+                  "recommendationid": "243662507",
+                  "hours_at_review": 5.2,
+                  "minutes_at_review": 310,
+                  "voted_up": false,
+                  "date": "2026-12-12",
+                  "review_text": "worst teammate ai i have ever seen",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "243612068",
+                  "hours_at_review": 11.7,
+                  "minutes_at_review": 699,
+                  "voted_up": true,
+                  "date": "2026-12-12",
+                  "review_text": "The AI teammates are absolutely useless, but it's a good game if you can get 4 people together.",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "theme": "access",
+          "claims": [
+            {
+              "claim_id": "ear-41cc14",
+              "claim": "Reviewers state that the online player base is small, making matchmaking difficult or futile.",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 1,
+                "negative": 2
+              },
+              "citations": [
+                {
+                  "recommendationid": "243911753",
+                  "hours_at_review": 9.1,
+                  "minutes_at_review": 547,
+                  "voted_up": true,
+                  "date": "2026-12-16",
+                  "review_text": "PLEASE MHU (Hit me up) IF YOU PLAY THIS GAME. I WANNA PLAY IT SO BADLY BUT NOBODY PLAYS THIS DAMN GAME :(",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "243710060",
+                  "hours_at_review": 7.8,
+                  "minutes_at_review": 467,
+                  "voted_up": false,
+                  "date": "2026-12-13",
+                  "review_text": "I thought that GTFO was such an enticing and cool game, but it falls flat pretty quickly...\n\nGTFO is a largely unforgiving game that doesn't really allow you the time to breathe. I'm by no means a 'bad player' but rather that the game doesn't really teach you how to survive very well. \nOn top of this, if you decided to play solo, you are given three bots to aid you. Guiding them to perform simple actions is genuinely such a tedious and mostly gruelling task. They also aren't great teammates, often failing to stay alive for long and have the survival instincts of a sloth. \n\nIf you choose to play online, the game's online base pool of a couple of hundred active players means that matchmaking is incredibly futile. Even when you happen to join players, it's likely that there'll be a large difference in skill level and problems communicating. \n\nGTFO is definitely not a beginner friendly game, and offers limited guidance to help newer players.\n\nMyself and my sister attempted several runs on the very first level and failed consistently. Even with added players, the game's difficulty is absurd. To top that, the bots are just completely useless.\nIt definitely feels like a game that is meant for four players and doesn't support any less.\n\nIt's a real shame. GTFO is a super interesting stealth co-op shooter that I, personally, was incredibly excited to try out. My first hour playing was honestly jarring and annoying. I didn't give up and logged another six before calling it. It's just not a fun game when it feels almost impossible to take on.\n\nConsidering the number of positive reviews, I'm sure I'm in the minority of players. But just in case you were planning on taking this on solo, or even considering matchmaking online, I would advise against it.\n\n--------------------------------------------------------------------------------------------------------------------------\n\nI want to preface, due to a lot of negative comments, that this review isn't noting that the game is just…",
+                  "truncated": true
+                },
+                {
+                  "recommendationid": "243014284",
+                  "hours_at_review": 11.5,
+                  "minutes_at_review": 690,
+                  "voted_up": false,
+                  "date": "2026-12-03",
+                  "review_text": "the matchmaking is a ghost town most of my time in this game is spent trying to find a lobby...",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "single_points": [],
+      "sourcing": {
+        "level": "baseline",
+        "triggers": [],
+        "cited_reviews": 6,
+        "cited_recommend": 2,
+        "divergence_p": 0.034,
         "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
       }
     },
@@ -407,88 +586,192 @@
       "bucket": "mid",
       "label": "20-100h",
       "hours_range": "20-100 hours",
-      "pool_n": 260,
-      "pct_positive": 90.4,
+      "pool_n": 237,
+      "pct_positive": 89.0,
       "muted": false,
       "n_note": null,
-      "summary": "Experienced groups praise strict tactical coordination, though technical disconnections and useless bots frustrate solo attempts.",
+      "summary": "Experienced players face grueling, long missions without checkpoints and must rely on external tools for grouping despite technical bugs.",
       "themes": [
         {
           "theme": "content",
           "claims": [
             {
-              "claim_id": "mid-2d79da",
-              "claim": "Reviewers note that playing with bots is unhelpful or insufferable, and recommend playing with other human players instead.",
+              "claim_id": "mid-b82c0c",
+              "claim": "Reviewers report that individual missions take multiple hours to complete and lack a mid-session save feature, meaning failure or quitting results in losing all progress for that run.",
+              "citation_verdict": "mixed",
+              "citation_split": {
+                "positive": 2,
+                "negative": 2
+              },
+              "citations": [
+                {
+                  "recommendationid": "243429530",
+                  "hours_at_review": 72.7,
+                  "minutes_at_review": 4363,
+                  "voted_up": true,
+                  "date": "2026-12-09",
+                  "review_text": "GREAT game REALLY hard tho but god theres nothing like it. \n\nThe satisfaction the nerves the tension MMMMMMMMMMMM\n\nBiggest issue however is that 1 mission can sometimes take 2-3 hours (you cant save and continue later) and once youre employed you can kiss this game goodbye because theres no way in hell  you and your friends will be synced up to have time for this ever again\n\n8.5/10",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "242993996",
+                  "hours_at_review": 96.8,
+                  "minutes_at_review": 5807,
+                  "voted_up": true,
+                  "date": "2026-12-03",
+                  "review_text": "WARNING: FRIENDS AND EXTREME LEVELS OF LOCKED IN OVER MULTIPLE HOURS REQUIRED FOR A SINGLE MISSION, ALL OR NOTHING\r\n\r\nthat being said \r\n\r\nthe fun comes from doing stupid things and surviving close calls \r\nquite possibly one of the most high stakes co-op games out there since a single mistake can cost hours of work",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "242966868",
+                  "hours_at_review": 81.2,
+                  "minutes_at_review": 4872,
+                  "voted_up": false,
+                  "date": "2026-12-03",
+                  "review_text": "You like spending 3 hours playing one game and then die in the extraction zone, just to gain nothing. Try again.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "236934319",
+                  "hours_at_review": 30.6,
+                  "minutes_at_review": 1833,
+                  "voted_up": false,
+                  "date": "2026-10-05",
+                  "review_text": "I really want this game to be good but solo and duo play is basically impossible for the average person. Even 3 average gamers who work a day job would have a really hard time getting very far in this game. If they scaled the difficulty, especially on the security doors to make the game possible for less than 4 player runs i would have invested heavily into the game but my friends just aren't interested in getting into the game which mean i cant really do anything. The solution of allowing ai teammates doesn't allow for you to play the game with  the proper coordination that is required. Guess it doesn't really matter to the creators since they already got my money. Great concept, would absolutely avoid unless you have 3 solid people to play it with and have a minimum of 1-2 hours to play per session as the missions can get pretty long and there's no way to save progress and pick up your mission where you left off on another day. Overall really cool but unplayable for most people. I would be surprised if more than 60-70% of the player base has actually beaten the game or even gotten further than half way through the game. Maybe its a \"git gooooood\" situation, idk, but this game was certainly a waste of my money and time. Still Trying to find the right people to play it with several years after buying the game. Not saying you might not enjoy it but buyer beware it is not a walk in the park and not a game for someone who wants a new one player game to grind.",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "theme": "difficulty",
+          "claims": [
+            {
+              "claim_id": "mid-f783e1",
+              "claim": "Reviewers note that the game lacks difficulty scaling or adjustable parameters for smaller groups or solo play, and state that the artificial intelligence companions are inadequate.",
               "citation_verdict": "positive",
               "citation_split": {
-                "positive": 3,
+                "positive": 4,
                 "negative": 0
               },
               "citations": [
                 {
-                  "recommendationid": "231717277",
-                  "hours_at_review": 71.3,
+                  "recommendationid": "243354422",
+                  "hours_at_review": 63.5,
+                  "minutes_at_review": 3810,
                   "voted_up": true,
-                  "date": "2026-07-31",
-                  "review_text": "Honestly one of if not my favorite game Iv'e ever played/seen the only problem I've had is playing solo with bots",
-                  "truncated": false,
-                  "minutes_at_review": 4278
+                  "date": "2026-12-08",
+                  "review_text": "Very fun if you have friends to play it with and super rewarding to get good at due to its difficulty, but there's no difficulty downscaling if you have less than four players and the bots are pretty bad at most things\r\nIt's still fun with just one friend and two bots, but don't get this if you're planning to play it solo, with or without bots",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "228831739",
-                  "hours_at_review": 22.6,
+                  "recommendationid": "240771296",
+                  "hours_at_review": 34.7,
+                  "minutes_at_review": 2080,
                   "voted_up": true,
-                  "date": "2026-06-26",
-                  "review_text": "Underrated Hard Horror Co-op Shooter! Make sure to have friends when you play this cus playin with bots is pretty insufferable.",
-                  "truncated": false,
-                  "minutes_at_review": 1358
+                  "date": "2026-11-22",
+                  "review_text": "Awesome game. I like it a lot. It's MADE to be difficult and as someone who enjoys difficult games, this definitely takes the cake as the hardest game I've ever played. Unlike other hard titles like souls-like games, this game has a campaign structure. Scaling from A to sometimes D for each ''Rundown''. Teamwork is ESSENTIAL, you literally CANNOT play this game by yourself. You need friends, and preferably all 4 slots of the team should be filled. This can discourage newer players a lot, since the game doesn't exactly hold your hand on what to do or how to do it. The only thing I'd change for this game is maybe a new mode for singleplayer or a scaling update where the difficulty and enemy spawn rates could be adjusted by the game's code depending on how many players are playing, it would solve a lot of the game's blaring issues about co-op and multiplayer based problems. Pretty good overall though. 9/10.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "227512330",
-                  "hours_at_review": 39.2,
+                  "recommendationid": "240655795",
+                  "hours_at_review": 38.3,
+                  "minutes_at_review": 2299,
                   "voted_up": true,
-                  "date": "2026-06-08",
-                  "review_text": "The game is a solid stealth-horde shooter with some horror elements that I really enjoy. I like tense atmosphere GTFO has and it's perfect for my anxious brain xD\nI highly recommend playing GTFO with friends, because default bots are not very helpful. \n\nWhat has been working for me is installing mods for making bots smarter such as [u] better bots [/u]. Also there are a lot of guides from the comunity that helped me with weapon choice, with mods needed and so on :)",
-                  "truncated": false,
-                  "minutes_at_review": 2350
+                  "date": "2026-11-20",
+                  "review_text": "I only recommend going into this game with at least 1 or more people; the game is almost impossible to entirely solo with bots, and they really suck.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "237645680",
+                  "hours_at_review": 25.9,
+                  "minutes_at_review": 1556,
+                  "voted_up": true,
+                  "date": "2026-10-13",
+                  "review_text": "7 / 10\nGood but a little unbalanced. Needs a difficulty slider for playing with bots.",
+                  "truncated": false
                 }
               ]
             },
             {
-              "claim_id": "mid-f264dc",
-              "claim": "Reviewers note that playing with bots is unhelpful or insufferable, making a group of human friends effectively mandatory for progression.",
+              "claim_id": "mid-97a40a",
+              "claim": "Reviewers describe the game as severely punishing, requiring strict stealth, resource management, and coordination where a single mistake or stray shot can immediately wake enemies and ruin an entire run.",
               "citation_verdict": "positive",
               "citation_split": {
-                "positive": 3,
+                "positive": 4,
                 "negative": 0
               },
               "citations": [
                 {
-                  "recommendationid": "230796352",
-                  "hours_at_review": 29.6,
+                  "recommendationid": "240935891",
+                  "hours_at_review": 42.4,
+                  "minutes_at_review": 2544,
                   "voted_up": true,
-                  "date": "2026-07-19",
-                  "review_text": "i dont have many friends willing to play this so i get stuck with 2 bots most of the time. sometimes they clutch but most of the time they end up dead on My terms",
-                  "truncated": false,
-                  "minutes_at_review": 1776
+                  "date": "2026-11-23",
+                  "review_text": "-> Select an Expdetition\r\n-> Try to play tactical\r\n-> Accidentally triggering a Scout\r\n-> Whole Team screaming in VC\r\n-> Die\r\n-> Repeat\r\n-> Recommend",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "228831739",
-                  "hours_at_review": 22.6,
+                  "recommendationid": "240084217",
+                  "hours_at_review": 40.9,
+                  "minutes_at_review": 2451,
                   "voted_up": true,
-                  "date": "2026-06-26",
-                  "review_text": "Underrated Hard Horror Co-op Shooter! Make sure to have friends when you play this cus playin with bots is pretty insufferable.",
-                  "truncated": false,
-                  "minutes_at_review": 1358
+                  "date": "2026-11-13",
+                  "review_text": "Warning: This game is extremely challenging.\n\nFor anyone looking from the outside in, this game makes no sense. Its an intense extraction shooter that relies heavily on teamwork and is extremely punishing of mistakes. Your guns are your best weapons, yet your guns wake the monsters inside. You need 4 total players to play, any less and you wont survive. There is no easy mode.\n\nBut that is the brilliance of this game and why I love it so. This game feels like fighting alongside the defenders of Helms Deep. No matter which level you choose, the odds are always against you. More than likely, you'll wake up the sleepers, run out of ammo, and probably will die, but why not put in your all? There's no aim assist, no nothing to give you an easy win. If you pull this off, you finish the mission knowing you pulled through by the skin of your teeth. \n\nThis game is hard. You will run out of ammo, get stupid low on health, your teammates will die, and you will genuinely be scared shitless. But (at least for me) when I give it my all, I find this game extremely rewarding. Even when I lose.\n\nWhat a beautiful lesson of preserverence and grit. 10/10.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "227512330",
-                  "hours_at_review": 39.2,
+                  "recommendationid": "238901027",
+                  "hours_at_review": 40.4,
+                  "minutes_at_review": 2422,
                   "voted_up": true,
-                  "date": "2026-06-08",
-                  "review_text": "The game is a solid stealth-horde shooter with some horror elements that I really enjoy. I like tense atmosphere GTFO has and it's perfect for my anxious brain xD\nI highly recommend playing GTFO with friends, because default bots are not very helpful. \n\nWhat has been working for me is installing mods for making bots smarter such as [u] better bots [/u]. Also there are a lot of guides from the comunity that helped me with weapon choice, with mods needed and so on :)",
-                  "truncated": false,
-                  "minutes_at_review": 2350
+                  "date": "2026-10-30",
+                  "review_text": "Only for hardcore players or masochists.\n\nIf you are looking for a casual arcade shooter to relax, stay away. This is not CoD Zombies.\n\nGTFO is brutal, one mistake can wipe your entire run. (Even if it wasn't yours, unless you are playing solo, which can be even more challenging).\nIf you manage to survive... one or two mistakes and you will soon find that you wont live enough to finish the mission.\n\nYou rely a lot on stealth, route planning, resource management and most of all...skill.\n\nYou are not hardcore unless you live hardcore.   ¯_(ツ)_/¯\n\nGood Luck\n",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "237665584",
+                  "hours_at_review": 27.4,
+                  "minutes_at_review": 1642,
+                  "voted_up": true,
+                  "date": "2026-10-14",
+                  "review_text": "GTFO is the most tense co-op shooter I've played. You and three others drop into a horror facility called the Complex with almost no ammo, limited tools, and enemies that wake up if you so much as breathe wrong. Every room feels like a puzzle. Sneak past sleepers, plan who melees which one, set up sentries before a scan, and pray nobody misses a hit.\r\n\r\nWhat's great:\r\n\r\nTeamwork actually matters. You can't solo-hero this. Callouts, pinging, and dividing up resources are the whole game.\r\nThe atmosphere is unreal. Dark, quiet, and terrifying, and the sound design keeps you on edge the whole time.\r\nHuge payoff. Clearing a level after an hour of near-wipes feels better than almost anything in other shooters.\r\nGunplay is punchy, and the tool and booster system lets you shape your role.\r\nWhat to know going in:\r\n\r\nIt's hard, really hard. Expect to fail levels a lot, especially early. That's the point, but it's not for everyone.\r\nPlay with a group, ideally friends on voice chat. Random lobbies can be rough, and the bots only help so much.\r\nThere's barely any hand-holding. The terminal commands and objectives take a while to learn.\r\nVerdict: If you love hardcore co-op, horror, and having a good squad, it's an 8.5/10 and one of a kind. If you want a casual drop-in shooter, skip it.",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "theme": "access",
+          "claims": [
+            {
+              "claim_id": "mid-5aa90b",
+              "claim": "Reviewers state that in-game matchmaking is inactive, requiring players to find teams externally through platforms like Discord.",
+              "citation_verdict": "mixed",
+              "citation_split": {
+                "positive": 1,
+                "negative": 1
+              },
+              "citations": [
+                {
+                  "recommendationid": "240537612",
+                  "hours_at_review": 27.5,
+                  "minutes_at_review": 1652,
+                  "voted_up": true,
+                  "date": "2026-11-18",
+                  "review_text": "GTFO was a great game for 4 player coop. This game takes planning, communication, and a lot of trial an error. Unfortunately, this game has too small of a player base. You can find a few guys on discord but that's about it. You cannot play solo, nor would I recommend duos... you will fail. The AI works but not well. With that being said, in 2026 this game is worth a buy if its $10 or less.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240278435",
+                  "hours_at_review": 39.3,
+                  "minutes_at_review": 2359,
+                  "voted_up": false,
+                  "date": "2026-11-15",
+                  "review_text": "Every time you play is investing hours into a session, and the game is only really enjoyable with at least 1 other player. You can wait for up to an hour to find a proper team through discord and the in game matchmaking is dead.",
+                  "truncated": false
                 }
               ]
             }
@@ -498,8 +781,8 @@
           "theme": "performance",
           "claims": [
             {
-              "claim_id": "mid-c2a5ff",
-              "claim": "Reviewers report that the game suffers from game-breaking technical issues such as players being disconnected during missions, sound cutting out entirely, and invisible world geometry.",
+              "claim_id": "mid-c2bcdb",
+              "claim": "Reviewers encounter technical instability, reporting bugs, graphical issues, and persistent connection or drop problems when playing in co-op.",
               "citation_verdict": "negative",
               "citation_split": {
                 "positive": 0,
@@ -507,115 +790,35 @@
               },
               "citations": [
                 {
-                  "recommendationid": "231624501",
-                  "hours_at_review": 67.6,
+                  "recommendationid": "240475250",
+                  "hours_at_review": 27.9,
+                  "minutes_at_review": 1677,
                   "voted_up": false,
-                  "date": "2026-07-29",
-                  "review_text": "I really wanted to like this game. But as it stands right now it's almost impossible to recommend it.\n\nThere are elements I find really enjoyable and interesting - but there are so many problems, weird creative decisions, and downright ridiculous elements. Some of which can be fixed or lessened by mods bust mostly not.\n\nMost importantly are the game-breaking bugs:\n\n- After playing for hours on a mostly stealth level and dealing with annoying fog, the game breaks and one of our party is kicked back to the menu, has to re-join and it seemingly breaks the entire level by starting the end-game event. Then 10 minutes later another player has exactly the same problem but can't re-join so the whole run is scrapped.\n- Levels in which the sound will just completely stop. For no apparent reason, nothing specific happens to cause it just... stops. For all players. In a game where sound is important that's catastrophic.\n- Countless areas in which the world simply becomes invisible. Walking through a doorway only for everything in front to become transparent for a few seconds/steps - particularly helpful for a stealth game.\n\nThen the obnoxious creative decisions:\n\n- Wading through fog you cannot see through, cannot deal with, and which constantly reinfects so that you're essentially playing the rest of the game on 5HP and squinting into nothing trying to feel your way through the levels. \n- The constant alarm on certain levels (R2C2) goes absolutely against everything else the game represents - constantly respawning enemies every 30s is not fun in the slightest and doesn't work for this game. \n- Lighting. I understand the game is supposed to be dark and it's part of the design, but just quite how dark most of the game is doesn't make for a fun experience. Not to mention the diabolical flashlights & glowsticks.\n- Spitters on the walls, which can only be temporarily subdued and can be positioned in basically invisible locations. Directly on top of terminals etc.\n\nAnd the other iss…",
-                  "truncated": true,
-                  "minutes_at_review": 4055
+                  "date": "2026-11-18",
+                  "review_text": "The game is consistently a buggy mess and graphics problems persist. Difficulty is unclear and unhelpful at every turn and everything seems like a \"discover and figure it out yourself\" situation.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "227812289",
-                  "hours_at_review": 23.3,
+                  "recommendationid": "238129113",
+                  "hours_at_review": 48.8,
+                  "minutes_at_review": 2930,
                   "voted_up": false,
-                  "date": "2026-06-12",
-                  "review_text": "the netcode makes the \"zombies\" invisible, you cannot pickup items , you cannot place turrets.\r\nthe game itself is fine, but the netcode breaks the entire experience.",
-                  "truncated": false,
-                  "minutes_at_review": 1398
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "theme": "difficulty",
-          "claims": [
-            {
-              "claim_id": "mid-17a8e9",
-              "claim": "Reviewers report that stealth, careful resource and ammo management, and tactical planning are required rather than running and gunning.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 3,
-                "negative": 0
-              },
-              "citations": [
-                {
-                  "recommendationid": "231439809",
-                  "hours_at_review": 55.5,
-                  "voted_up": true,
-                  "date": "2026-07-27",
-                  "review_text": "very fun and interesting, needs you to actually think and strategise compared to most other shooters where you can run and gun your way through levels",
-                  "truncated": false,
-                  "minutes_at_review": 3329
-                },
-                {
-                  "recommendationid": "230392855",
-                  "hours_at_review": 29.6,
-                  "voted_up": true,
-                  "date": "2026-07-13",
-                  "review_text": "Addictive gameplay loop that becomes ten times better when played with friends.\r\n\r\nIf you enjoy stealth‑focused tactical gameplay where every decision matters and every mistake can snowball into disaster, this game is exactly what you’re looking for. A tiny slip can cost you dearly, while a smart move can turn into a huge reward. I haven’t found another game that captures this feeling so well, and I’m completely hooked.\r\n\r\nPlaying with friends elevates the experience even further. We ended up creating our own names for the monsters -> Katusha (the big ones that fire missile bursts), Distance (their smaller, weaker cousins), Prayer (the kneeling melee types), Fatguys (the tanky brutes that can down you in two hits), and so on. Over time, we developed silent takedown routines, communication protocols, and improvised tactics to handle each threat without waking the horde.\r\n\r\nA huge part of the game’s depth comes from proper terminal usage. Learning to ping items, list zones, and query resources becomes essential for survival. Efficient terminal work can save entire runs; knowing exactly where medkits, ammo packs, or key objectives are located lets your team plan routes, avoid unnecessary fights, and stay ahead of the chaos. You may even notice you don't need to open certain difficult rooms to progress the mission, sparing meaningful resources.\r\n\r\nAmmo is scarce, panic is expensive, and blasting your way out is rarely an option. Learning to stay calm, coordinate, and execute stealthy strategies with your team feels incredibly rewarding.",
-                  "truncated": false,
-                  "minutes_at_review": 1779
-                },
-                {
-                  "recommendationid": "229920895",
-                  "hours_at_review": 24.3,
-                  "voted_up": true,
-                  "date": "2026-07-08",
-                  "review_text": "Good graphics, interesting gameplay, and solid shooting mechanics. The tactical elements are great, you can't just spray and pray because ammo management is tight.\n\nThat said, the game isn't perfect. It gets repetitive quickly if you try to play from Rundown 1 to Rundown 8. The lack of enemy variety and the fact that you spend 99% of your time in very similar-looking locations doesn't help either.\n\nOverall a good game, but one that can get boring really fast.",
-                  "truncated": false,
-                  "minutes_at_review": 1457
-                }
-              ]
-            },
-            {
-              "claim_id": "mid-53633f",
-              "claim": "Reviewers report that the game requires tight resource management and tactical coordination, as ammo is scarce and loud combat or mistakes lead to heavy penalties or mission failure.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 3,
-                "negative": 0
-              },
-              "citations": [
-                {
-                  "recommendationid": "230392855",
-                  "hours_at_review": 29.6,
-                  "voted_up": true,
-                  "date": "2026-07-13",
-                  "review_text": "Addictive gameplay loop that becomes ten times better when played with friends.\r\n\r\nIf you enjoy stealth‑focused tactical gameplay where every decision matters and every mistake can snowball into disaster, this game is exactly what you’re looking for. A tiny slip can cost you dearly, while a smart move can turn into a huge reward. I haven’t found another game that captures this feeling so well, and I’m completely hooked.\r\n\r\nPlaying with friends elevates the experience even further. We ended up creating our own names for the monsters -> Katusha (the big ones that fire missile bursts), Distance (their smaller, weaker cousins), Prayer (the kneeling melee types), Fatguys (the tanky brutes that can down you in two hits), and so on. Over time, we developed silent takedown routines, communication protocols, and improvised tactics to handle each threat without waking the horde.\r\n\r\nA huge part of the game’s depth comes from proper terminal usage. Learning to ping items, list zones, and query resources becomes essential for survival. Efficient terminal work can save entire runs; knowing exactly where medkits, ammo packs, or key objectives are located lets your team plan routes, avoid unnecessary fights, and stay ahead of the chaos. You may even notice you don't need to open certain difficult rooms to progress the mission, sparing meaningful resources.\r\n\r\nAmmo is scarce, panic is expensive, and blasting your way out is rarely an option. Learning to stay calm, coordinate, and execute stealthy strategies with your team feels incredibly rewarding.",
-                  "truncated": false,
-                  "minutes_at_review": 1779
-                },
-                {
-                  "recommendationid": "229920895",
-                  "hours_at_review": 24.3,
-                  "voted_up": true,
-                  "date": "2026-07-08",
-                  "review_text": "Good graphics, interesting gameplay, and solid shooting mechanics. The tactical elements are great, you can't just spray and pray because ammo management is tight.\n\nThat said, the game isn't perfect. It gets repetitive quickly if you try to play from Rundown 1 to Rundown 8. The lack of enemy variety and the fact that you spend 99% of your time in very similar-looking locations doesn't help either.\n\nOverall a good game, but one that can get boring really fast.",
-                  "truncated": false,
-                  "minutes_at_review": 1457
-                },
-                {
-                  "recommendationid": "227559524",
-                  "hours_at_review": 75.6,
-                  "voted_up": true,
-                  "date": "2026-06-09",
-                  "review_text": "The atmosphere and map in this game brings chills down your spine. The slightest noise or light shine in the wrong direction alerts the sleepers. And one of them knows your presence the whole room will come after you. A game where stealth is everything, Making noise and alerting the sleepers will waste ammo and in turn punish you greatly towards the end of the game. A sense of fear at every corner and if you are in the room with you and your friends you pray that non of them makes a mistake in killing of the sleepers.\r\n\r\nGreat game. Atmosphere and sense of fear is there.",
-                  "truncated": false,
-                  "minutes_at_review": 4537
+                  "date": "2026-10-20",
+                  "review_text": "A 4 queue stack we had would never work, there would be multiple people not seeing eachothers names, or their weapons weren't there, and then if we try to continue we drop continuously. We have all restarted, verified game files, nothing works. For a fully released game this seems like an absolute trash heap so far.",
+                  "truncated": false
                 }
               ]
             }
           ]
         }
       ],
+      "single_points": [],
       "sourcing": {
         "level": "baseline",
         "triggers": [],
-        "cited_reviews": 10,
-        "cited_recommend": 8,
-        "divergence_p": 0.248,
+        "cited_reviews": 16,
+        "cited_recommend": 11,
+        "divergence_p": 0.0248,
         "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
       }
     },
@@ -623,70 +826,50 @@
       "bucket": "veteran",
       "label": "100h+",
       "hours_range": "over 100 hours",
-      "pool_n": 124,
-      "pct_positive": 90.3,
+      "pool_n": 131,
+      "pct_positive": 89.3,
       "muted": false,
       "n_note": null,
-      "summary": "Long-term players highlight lengthy missions without pauses alongside sparse progression, bugs, and missing tutorials.",
+      "summary": "Long-term players continue to navigate lengthy mission structures lacking saves, occasional crashes, and unreliable online features.",
       "themes": [
         {
-          "theme": "content",
+          "theme": "difficulty",
           "claims": [
             {
-              "claim_id": "vet-466609",
-              "claim": "Reviewers note that missions can last several hours without a save and quit feature to pause progress mid-run.",
+              "claim_id": "vet-029c6a",
+              "claim": "Missions can take multiple hours to complete, and there are no mid-game save checkpoints, meaning a failure or softlock requires replaying significant amounts of progress.",
               "citation_verdict": "positive",
               "citation_split": {
                 "positive": 2,
-                "negative": 0
+                "negative": 1
               },
               "citations": [
+                {
+                  "recommendationid": "239403929",
+                  "hours_at_review": 359.4,
+                  "minutes_at_review": 21564,
+                  "voted_up": true,
+                  "date": "2026-11-05",
+                  "review_text": "this game has a weird form of balance either you can go in rundown order and experience high highs and low lows the low lows being a slog of trying the same mission day after day or you can try to do the game by difficulty and enjoy the game slightly more but have major problem missions back to back, this game is amazing hands down, excellent design across the board except certain level design. some levels are way too long for what they actually are r8e2 being the big problem child it is way too long for what it is its just a perfect execution check thats way too long for what it is. overall the characters, and the story is amazing despite being splintered across the entire game. this game really needed somebody to say no to stuff like r8e2 yes i admit the games difficulty is a core part of its identity but theres a difference between difficult missions and being made to play perfect for 3ish hours \r\n7/10 game really needed someone on the dev team to say no to ideas more",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "234334819",
+                  "hours_at_review": 111.1,
+                  "minutes_at_review": 6665,
+                  "voted_up": false,
+                  "date": "2026-09-02",
+                  "review_text": "Devs need to fix bugs or add real checkpoints. You cant have one check point for it to bug a mission out at the end and you have to replay 1 hour of progress.",
+                  "truncated": false
+                },
                 {
                   "recommendationid": "233052951",
                   "hours_at_review": 209.6,
+                  "minutes_at_review": 12573,
                   "voted_up": true,
                   "date": "2026-08-17",
                   "review_text": "Hundreds of hours of fun with friends. The game has some unconventional mechanics in certain missions, go in with an open mind! Just make sure everyone on the team is mature enough to handle the high stakes.\r\n\r\nThe biggest flaw with this game is that some missions are over 4 hours long, with no way to save and return to it later. You're gonna have to schedule game night!",
-                  "truncated": false,
-                  "minutes_at_review": 12573
-                },
-                {
-                  "recommendationid": "224633203",
-                  "hours_at_review": 134.0,
-                  "voted_up": true,
-                  "date": "2026-05-02",
-                  "review_text": "This game is not for everyone. It's got long ass missions, basically NO way of save and quitting to finish later, and a very difficult skill curve depending on missions. However there is no better feeling than completing an expedition solo with 3 bots after your entire team essentially ceases to exist due to the sheer amount of suffering this game has caused them. \n\nThis game is also one of only two games to have caused my eyes to randomly and spontaneously flash a horde of enemies coming my way. That is not a joke.",
-                  "truncated": false,
-                  "minutes_at_review": 8039
-                }
-              ]
-            },
-            {
-              "claim_id": "vet-7ef86b",
-              "claim": "Reviewers mention that the title lacks a progression or rewards system, offering only cosmetics and achievements upon completion.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 2,
-                "negative": 0
-              },
-              "citations": [
-                {
-                  "recommendationid": "226911419",
-                  "hours_at_review": 106.8,
-                  "voted_up": true,
-                  "date": "2026-06-01",
-                  "review_text": "Great game, the difficulty is perfect. It forces teamwork, extremely punishing as described.\n\nIt NEEDS DESPERATLY a rewards/progression system. Weapon and tool modifications/unlocks, more cosmetic customization. Add those and it would be perfect. \n\nWithout any sort of progression it lacks motive, the missions take a long dedicated hardcore team of 4 for hours and the only reward you have is the taste of winning and a random cosmetic that looks pretty much the same as anything else.\n\nHope DOW improves this",
-                  "truncated": false,
-                  "minutes_at_review": 6408
-                },
-                {
-                  "recommendationid": "228930208",
-                  "hours_at_review": 426.3,
-                  "voted_up": true,
-                  "date": "2026-06-27",
-                  "review_text": "And here comes the moment: today we have beaten the game. main, secondary, overload of all levels. I don't even know what to say because by describing it as a journey through hell, getting lost in rundown labyrinths with abominations and having to die again and again and again and again ad-fcking-nauseum is just not doing it justice. it's grit, experience, observation, trial and error, failing better each time so you finally succeed and here we are with a 0.2% rare achievement of this triumphant dopamine spike of telling the game to shove it up its arse by winning--how I want to do the same in life. I like the atmosphere, the enemy types, multiverse references, brutalist architecture, etc. the bots suck but you can fix a lot of the problem with mods. you need at least one very patient friend or acquaintance to play with. it's tactical, stealthy hell, and the horror for me lies in hoping my wifi doesn't go out (it did) at a crucial moment (it did). someone needs to make a \"I beat GTFO and all I got was this lousy T-shirt\" print, because all you get is just cosmetics in the game and cool colors to your armor....so, give me a tee.",
-                  "truncated": false,
-                  "minutes_at_review": 25580
+                  "truncated": false
                 }
               ]
             }
@@ -696,84 +879,94 @@
           "theme": "performance",
           "claims": [
             {
-              "claim_id": "vet-0f0bdf",
-              "claim": "Reviewers report encountering various technical issues and bugs, including objective items that cannot be interacted with, terminal bugs, and random crashes.",
+              "claim_id": "vet-87a244",
+              "claim": "The game suffers from technical issues including occasional softlocking bugs, objective items failing to interact, and random crashes.",
               "citation_verdict": "positive",
               "citation_split": {
-                "positive": 2,
+                "positive": 3,
                 "negative": 0
               },
               "citations": [
                 {
+                  "recommendationid": "243912607",
+                  "hours_at_review": 170.3,
+                  "minutes_at_review": 10216,
+                  "voted_up": true,
+                  "date": "2026-12-16",
+                  "review_text": "Pros:\r\n- Satisfying gunplay\r\n- Gibbing\r\n- Pick up & Play, only permanent unlockables are cosmetics\r\n- Very immersive, thrilling and lots of novelties\r\n- 86 levels plus optionals\r\n- Has unofficial mods for more levels, bug fixes, weapons, QOL, practice and much more.\r\n\r\nCons:\r\n- Bots go down in stupendous ways. Recommend bringing only one bot at most.\r\n- It's very time consuming at the beginning. Around 45 - 75 minutes per level.\r\n- Some bugs, very rare, softlock you.\r\n- Some levels [spoiler] have continuous alarms, aka error alarms and thus [/spoiler] are very fun, probably the most fun levels in the game. However, they have an inherent flaw which is [spoiler] adapting on the spot is extremely punishing due to time eating up resources like health and ammo. [/spoiler]. I recommend reading (not watching) a guide for those levels.\r\n\r\nNeutral:\r\n- Has tactics\r\n- No skill trees, perks, abilities etc.\r\n- Repeating level structures (good for navigation, bad for novel experiences)\r\n- Very difficult, even for players who are experienced in similar PvE environments. Warning, it does not scale with less players/bots in the lobby.\r\n\r\n-------------------------------------------------------------------------------------------------------\r\nContent: 5/5 (enough for hundreds of hours)\r\nReplayability: 4/5 (high difficulty, mods but no change in playstyle, no random levels)\r\nImmersion: 5/5\r\n\r\n",
+                  "truncated": false
+                },
+                {
                   "recommendationid": "232579044",
                   "hours_at_review": 227.4,
+                  "minutes_at_review": 13646,
                   "voted_up": true,
                   "date": "2026-08-11",
                   "review_text": "There are still a few bugs that remain like glitchy objective item(s) that you can't interact, unable to get ammo, medpack, open doors, random crashes, and others. There are no exclusive in-game setting features like NVIDIA DLSS and Multi-Frame Generation which is kind a suck so that you may able to attain more FPS. Still, this is a decent FPS extraction shooter made in Unity Engine. The graphics? Pretty good I would say. Story? Kind a meh. Continuous support from the developers? Kind of a let down but still, we are hoping that they will fix the remaining bugs. Overall, this game is gorgeously optimized and fun to play especially with random players.\r\n\r\nI rate this 7.5 out 10.",
-                  "truncated": false,
-                  "minutes_at_review": 13646
-                },
-                {
-                  "recommendationid": "228314914",
-                  "hours_at_review": 1605.8,
-                  "voted_up": true,
-                  "date": "2026-06-19",
-                  "review_text": "Honest Review ig\nNegatives first: (Edit; also the server is nearly dead cuz everyone's beaten the game and moved on)\na) Buggy\nb) sometimes unplayable stuff happens (Liquid bug, Terminal bug, Interact bug)\nc) Steep learning curve (Lots of stuff to know if you want to actually play optimally\nd) Public lobbies (through discord server) are sometimes unplayable or unbearable >.< (better with friends)\ne) some that can only be found after 100s of hours or through reading the wiki).\n \nPositives: \na) Fun with friends, call ur friends blyats for playing like a pub\nb) kinda cool when synchronize\nc) good fps shooter (Scratches the itch of FPS)\n\nAdvice\nHave a group of friends to play with. or find a group that you can party with often. \nTry to adapt and be more open minded. Many ways you can clear content, not just one (some people wanna clear the level the same way everytime). \nShooting well is mostly good enough to clear most levels.\n\"QoL mods\" are not needed for the base game, if u r good enough.\nWatch a hanimoon guide if stuck. (or Prof Scaler <- the actual normal guide)\nThank h00man for Desync.",
-                  "truncated": false,
-                  "minutes_at_review": 96349
+                  "truncated": false
                 }
               ]
             }
           ]
         },
         {
-          "theme": "difficulty",
+          "theme": "content",
           "claims": [
             {
-              "claim_id": "vet-9ab457",
-              "claim": "Reviewers describe the game as lacking in-game tutorials or explanations for core systems, requiring players to rely on trial and error.",
+              "claim_id": "vet-0c3c1a",
+              "claim": "Matchmaking does not work reliably, and the built-in bot companions are described as poorly performing for solo play.",
               "citation_verdict": "positive",
               "citation_split": {
                 "positive": 2,
-                "negative": 0
+                "negative": 1
               },
               "citations": [
                 {
-                  "recommendationid": "231456881",
-                  "hours_at_review": 301.1,
+                  "recommendationid": "243912607",
+                  "hours_at_review": 170.3,
+                  "minutes_at_review": 10216,
                   "voted_up": true,
-                  "date": "2026-07-27",
-                  "review_text": "It's hard? Yes. It can be unforgiving? Yes. Does it feel rewarding? Hell yeah.\nThis game isn't for everybody. A lot of stuff isn't explained outright in game and requires some trial and error, but it's no \"check the wiki\" game.\n\nThe game tends to start off rather slow. Just get a bit familiar in a few hours and dare to take risks, and the stealth sections will stop being tedious. Yes, it's a game that gets better as you learn it, but at least it won't take you 10+ hours to get to the fun part.",
-                  "truncated": false,
-                  "minutes_at_review": 18063
+                  "date": "2026-12-16",
+                  "review_text": "Pros:\r\n- Satisfying gunplay\r\n- Gibbing\r\n- Pick up & Play, only permanent unlockables are cosmetics\r\n- Very immersive, thrilling and lots of novelties\r\n- 86 levels plus optionals\r\n- Has unofficial mods for more levels, bug fixes, weapons, QOL, practice and much more.\r\n\r\nCons:\r\n- Bots go down in stupendous ways. Recommend bringing only one bot at most.\r\n- It's very time consuming at the beginning. Around 45 - 75 minutes per level.\r\n- Some bugs, very rare, softlock you.\r\n- Some levels [spoiler] have continuous alarms, aka error alarms and thus [/spoiler] are very fun, probably the most fun levels in the game. However, they have an inherent flaw which is [spoiler] adapting on the spot is extremely punishing due to time eating up resources like health and ammo. [/spoiler]. I recommend reading (not watching) a guide for those levels.\r\n\r\nNeutral:\r\n- Has tactics\r\n- No skill trees, perks, abilities etc.\r\n- Repeating level structures (good for navigation, bad for novel experiences)\r\n- Very difficult, even for players who are experienced in similar PvE environments. Warning, it does not scale with less players/bots in the lobby.\r\n\r\n-------------------------------------------------------------------------------------------------------\r\nContent: 5/5 (enough for hundreds of hours)\r\nReplayability: 4/5 (high difficulty, mods but no change in playstyle, no random levels)\r\nImmersion: 5/5\r\n\r\n",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "229900282",
-                  "hours_at_review": 1415.9,
+                  "recommendationid": "239776139",
+                  "hours_at_review": 273.3,
+                  "minutes_at_review": 16398,
                   "voted_up": true,
-                  "date": "2026-07-08",
-                  "review_text": "Finally a co-op FPS game that is actually difficult. I love every aspect of it. Stealth never gets boring, especially once you start to master all the mechanics. And the run and gun moments during alarms make your heart pump. Teamwork is a must, so bring your friends. Otherwise, the official discord server has some awesome people too.\r\n\r\nThe only real issue with the game is that it doesn't explain much. This could potentially be frustrating for new players as it requires some trial and error before getting the hang of things. Therefore don't hesitate to ask for help. It would be a shame not to play this game because of that.\r\n\r\nAs for content, this game has plenty of missions, including optional objectives for maximum bragging rights.  Expect needing about 300 hours dedicated to completing all 83 missions. Personally I also like to go the extra mile and play missions truely solo. Because a game can never be hard enough :)",
-                  "truncated": false,
-                  "minutes_at_review": 84954
+                  "date": "2026-11-09",
+                  "review_text": "Got the game when R7 was released and there were no other rundowns added back yet. it was and intense experience and dare i say the peak of the game’s life cycle. initially i wanted to refund it because i didn’t like it and it wasn’t my typical genre of games lucky for me i couldn’t because my playtime was passed 2 hours so i said let me get my money’s worth and beat the game. the early rundowns don’t compare to it. R7C3 was my most favorite level because of how tense it got playing no ammo and the much needed coordinated attacks. i love all of R7 because they all offer fun in different ways do t get me started on E1. its a shame they abandoned it at R8 to go work on DOW because they really could’ve given us more these passed few years. lots of fun memories joining up with people in the discord. the matchmaking never worked. truly a unique experience. would recommend you play with friends because i don’t think the discord is active. but you can also use mods. great game 10/10",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "237335430",
+                  "hours_at_review": 213.2,
+                  "minutes_at_review": 12790,
+                  "voted_up": false,
+                  "date": "2026-10-10",
+                  "review_text": "This game was such a disappointment. I loved the concept of the game about a strategic coop horror shooter, and I know this game was originally designed to be played with other people, but man is this game miserable to play if you're just trying to get into it with some of the new mechanics introduced. \n\nThe first and main issue: Error alarms. A CHASE SEQUENCE IS NOT THE TIME TO BACKTRACK!!! Completely throw out one of the main mechanics of the game \"Stealth\" and just makes it a run and gun not knowing what you might run into. If you don't know the layout of the maps or something like a key door or terminal commands is required at the end of the level during an error alarm, you gotta backtrack with so much b_u_l_l_s_h_i_t in the way. Its gotten so bad I had to utilize the wiki's maps just to know where I'm going during these sequences. I do not like my gameplay to be trial and error, not knowing what I might run into halfway through a level. Some levels literally even starts with an error alarm as well, so you are literally running into a level blind, not knowing where your objective is.\n\nThe second issue: Bots are horrible.\nIf you don't have three other friends to play with, DO NOT play this game. This game is a miserable experience solo with bots since especially in the deeper d or e tier levels, and even some c or b tier extra levels, they start introducing such bullshit mechanics were the team needs to loot, shoot, run and type in commands in terminals, which if you're the only one, you have to do all of that ON YOUR OWN. The first five rundowns don't even have checkpoints so if you die, you restart completely. Also side note, killing one of the boss type enemies, \"Tanks\" is near impossible with bots since they will always stick to you, causing a huddled group of aggro, and you must shoot the boss in the back so it is literally impossible to get behind it.\n\nThe third issue: Cocoon zones. Enemies respawn in the rooms you've already cleared. This is such a hassle …",
+                  "truncated": true
                 }
               ]
             }
           ]
         }
       ],
+      "single_points": [],
       "sourcing": {
         "level": "baseline",
         "triggers": [],
-        "cited_reviews": 8,
-        "cited_recommend": 8,
-        "divergence_p": 1.0,
+        "cited_reviews": 7,
+        "cited_recommend": 5,
+        "divergence_p": 0.167,
         "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
       }
     }
   ],
   "footer": {
-    "pool_n": 1000,
-    "steam_total_reviews": 36629,
+    "pool_n": 900,
+    "steam_total_reviews": 37013,
     "cohort_count": 4,
     "basis": "pre-quota pool swept at ingestion (a sample of Steam, not a census)"
   }
