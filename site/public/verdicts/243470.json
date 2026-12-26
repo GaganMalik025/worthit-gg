@@ -1,7 +1,8 @@
 {
   "appid": "243470",
   "game_name": "Watch_Dogs™",
-  "generated_at": "2026-08-24T09:21:56Z",
+  "generated_at": "2026-12-20T15:37:26Z",
+  "claims_verified": true,
   "art": {
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/243470/header.jpg?t=1739177057",
     "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/243470/capsule_231x87.jpg?t=1739177057",
@@ -12,50 +13,49 @@
     "synthesis": "gemini-3.5-flash-lite"
   },
   "cost": {
-    "model_calls": 5,
+    "model_calls": 8,
     "basis": "gemini requests charged to this appid on this quota day, on the machine that generated it. equals this run's cost on a fresh CI runner; a same-day regeneration on a dev machine accumulates. pipeline diagnostic - never rendered."
   },
   "verdict": {
-    "word": "Wait",
-    "tagline": "Big open world ambition hindered by persistent launcher and performance hurdles.",
+    "word": "Buy",
+    "tagline": "A sprawling Chicago sandbox bogged down by launch hurdles and stiff driving.",
     "for_you_if": [
-      "you want a sprawling open world to explore",
-      "you can overlook repetitive side activities",
-      "you are willing to master heavy driving mechanics"
+      "you want to explore an immersive open world",
+      "you enjoy diving into sprawling urban sandboxes"
     ],
     "not_for_you_if": [
       "you will not install a third-party launcher",
-      "you cannot tolerate startup crashes or login blocks",
-      "you need smooth and responsive PC controls"
+      "you need stable performance past the startup screen",
+      "you expect online multiplayer features to function"
     ]
   },
   "split_bar": [
     {
       "bucket": "refund_window",
       "label": "<2h refund window",
-      "pool_n": 114,
-      "pct_positive": 34.2,
+      "pool_n": 65,
+      "pct_positive": 44.6,
       "muted": false
     },
     {
       "bucket": "early",
       "label": "2-20h",
-      "pool_n": 607,
-      "pct_positive": 85.5,
+      "pool_n": 564,
+      "pct_positive": 90.8,
       "muted": false
     },
     {
       "bucket": "mid",
       "label": "20-100h",
-      "pool_n": 461,
-      "pct_positive": 92.2,
+      "pool_n": 545,
+      "pct_positive": 93.6,
       "muted": false
     },
     {
       "bucket": "veteran",
       "label": "100h+",
-      "pool_n": 24,
-      "pct_positive": 95.8,
+      "pool_n": 26,
+      "pct_positive": 96.2,
       "muted": true
     }
   ],
@@ -65,38 +65,53 @@
       "type": "segmentation",
       "direction": null,
       "shape": "monotonic_increase",
-      "sentence": "Player sentiment improves significantly as playtime increases past the initial hours.",
+      "sentence": "Reviews shift from heavily negative during the initial startup phase to overwhelmingly positive over time.",
       "evidence": {
         "sequence": [
           {
             "cohort": "refund_window",
             "label": "under 2 hours",
-            "pct_positive": 34.2,
-            "pool_n": 114
+            "pct_positive": 44.6,
+            "pool_n": 65
           },
           {
             "cohort": "early",
             "label": "2-20 hours",
-            "pct_positive": 85.5,
-            "pool_n": 607
+            "pct_positive": 90.8,
+            "pool_n": 564
           },
           {
             "cohort": "mid",
             "label": "20-100 hours",
-            "pct_positive": 92.2,
-            "pool_n": 461
+            "pct_positive": 93.6,
+            "pool_n": 545
           }
         ],
         "shape": "monotonic_increase",
         "low_cohort": "refund_window",
         "low_cohort_label": "under 2 hours",
-        "low_pct_positive": 34.2,
-        "low_pool_n": 114,
+        "low_pct_positive": 44.6,
+        "low_pool_n": 65,
         "high_cohort": "mid",
         "high_cohort_label": "20-100 hours",
-        "high_pct_positive": 92.2,
-        "high_pool_n": 461,
-        "gap_pts": 58.0
+        "high_pct_positive": 93.6,
+        "high_pool_n": 545,
+        "gap_pts": 49.0
+      }
+    },
+    {
+      "flag_id": "recency_shift",
+      "type": "recency",
+      "direction": "improved",
+      "shape": null,
+      "sentence": "Recent reviews trend higher than historical averages over the lifetime of the game.",
+      "evidence": {
+        "recent_pool_pct_positive": 89.7,
+        "recent_pool_n": 1200,
+        "recent_window_days": 365,
+        "steam_lifetime_pct_positive": 76.3,
+        "steam_total_reviews": 21971,
+        "delta_pts": 13.4
       }
     }
   ],
@@ -105,105 +120,103 @@
       "bucket": "refund_window",
       "label": "<2h refund window",
       "hours_range": "under 2 hours",
-      "pool_n": 114,
-      "pct_positive": 34.2,
+      "pool_n": 65,
+      "pct_positive": 44.6,
       "muted": false,
       "n_note": null,
-      "summary": "Early players experience severe launch failures, login blocks due to external software, and stiff controls.",
+      "summary": "Players encounter immediate technical roadblocks, unskippable scenes, and launcher demands upon starting.",
       "themes": [
         {
-          "theme": "access",
+          "theme": "difficulty",
           "claims": [
             {
-              "claim_id": "ref-ee7380",
-              "claim": "The game requires logging into the Ubisoft Connect launcher, which blocks gameplay and prevents login or account creation.",
+              "claim_id": "ref-202a43",
+              "claim": "Reviewers report that cutscenes are unskippable.",
               "citation_verdict": "negative",
               "citation_split": {
                 "positive": 0,
-                "negative": 4
+                "negative": 2
               },
               "citations": [
                 {
-                  "recommendationid": "233324356",
+                  "recommendationid": "243846957",
+                  "hours_at_review": 0.8,
+                  "minutes_at_review": 51,
+                  "voted_up": false,
+                  "date": "2026-12-15",
+                  "review_text": "unskippable cutscenes. goes limp with black screen on alt+tab (linux). can't adjust camera distance and everything is WAY up close on a 21:9.  also, game didn't really age well. tragic.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "235531953",
                   "hours_at_review": 0.2,
-                  "minutes_at_review": 10,
+                  "minutes_at_review": 12,
                   "voted_up": false,
-                  "date": "2026-08-21",
-                  "review_text": "cant even log in on ubisoft connect",
-                  "truncated": false
-                },
-                {
-                  "recommendationid": "230187804",
-                  "hours_at_review": 0.3,
-                  "minutes_at_review": 16,
-                  "voted_up": false,
-                  "date": "2026-07-11",
-                  "review_text": "ubisoft launcher bs can't finish captcha on certain browsers",
-                  "truncated": false
-                },
-                {
-                  "recommendationid": "230098576",
-                  "hours_at_review": 0.1,
-                  "minutes_at_review": 8,
-                  "voted_up": false,
-                  "date": "2026-07-10",
-                  "review_text": "Ubisoft Connect is absolutely worthless and stops me from playing anything.",
-                  "truncated": false
-                },
-                {
-                  "recommendationid": "228856561",
-                  "hours_at_review": 0.5,
-                  "minutes_at_review": 29,
-                  "voted_up": false,
-                  "date": "2026-06-26",
-                  "review_text": "Useless Game, Wont even let me create an account on UBisoft Connect, it wont even let me log in when I created one, in other words, Ubisoft Connect is trash, dont buy anygames from them, it'll force you to create a Ubisoft Connect Account then refuse to let you create an account this is just so bad, no wonder their company is failing",
+                  "date": "2026-09-18",
+                  "review_text": "Played for 12 minutes before going for a refund.\r\nAbout 5 of those minutes were being forced to watch cut scenes with no skip button.\r\nIn game the graphics were glitching around and the sound was mismatched.\r\nUtter garbage.",
                   "truncated": false
                 }
               ]
             },
             {
-              "claim_id": "ref-dec07a",
-              "claim": "Reviewers experience license processing errors through Ubisoft Connect that prevent the game from launching.",
+              "claim_id": "ref-183598",
+              "claim": "Reviewers describe encountering controller input issues that require third-party software or workarounds to function.",
               "citation_verdict": "negative",
               "citation_split": {
                 "positive": 0,
-                "negative": 4
+                "negative": 2
               },
               "citations": [
                 {
-                  "recommendationid": "230894169",
-                  "hours_at_review": 0.9,
-                  "minutes_at_review": 57,
+                  "recommendationid": "236430966",
+                  "hours_at_review": 1.0,
+                  "minutes_at_review": 62,
                   "voted_up": false,
-                  "date": "2026-07-20",
-                  "review_text": "Game is great, did play it originally on PS3. Wanted to replay on PC, bought it from summersale, installed and it did not start due to a weird license glitch. Created a ticket to Ubisoft and their only response was that they know the issue, but guessing as its a 10+year old game, Ubisoft will not spend time on fixing anything.\n\nSo game good, Ubisoft bad",
+                  "date": "2026-09-28",
+                  "review_text": "this is the 2nd time a Ubisoft game is unplayable on controller. \nfor some reason when i loaded the game up it forces itself into window mode, then my controller didn't work at all so i had to install 3rd party software to make the game recognize my controller, and then when my controller seemed to be working the game forces Aiden into the aim stance unable to put the gun away or walk normally.\ni couldn't find a fix so unfortunately i couldn't even make it past the very first mission.\nthis is the 2nd Ubisoft game that's had this issue but The Crew 2 at least recognized my controller before bugging instead of having me find 3rd party software and taking time to install things before bugging out.\n\nbut otherwise from what i remember from (10+ years ago) this game is pretty good.",
                   "truncated": false
                 },
                 {
-                  "recommendationid": "229946912",
-                  "hours_at_review": 0.1,
-                  "minutes_at_review": 8,
+                  "recommendationid": "233685574",
+                  "hours_at_review": 1.1,
+                  "minutes_at_review": 68,
                   "voted_up": false,
-                  "date": "2026-07-08",
-                  "review_text": "Game is still licensing processing for few days now and I ran out of paitence. Game is great but Ubisoft has to feck up even a masterpiece.",
+                  "date": "2026-08-25",
+                  "review_text": "tl;dr: being forced to login to my ubishit account, waiting 5 minutes for startup of the game, ps5 controller complications, and the game just deciding to do whatever the hell it wants, I have no desire to continue giving this game my storage or time\r\n\r\n\r\nI was only able to open the game after 40 MINUTES OF TRYING TO LOGIN TO MY ACCOUNT. After logging in, I tried connecting my ps5 controller, which didn't work, so I used Steam's \"enable steam input\" feature, which worked really well actually. Then, the Watch Dogs logo/picture thing appeared and decides to stay like that for another 5 minutes until FINALLY, I could start the story. I enjoyed the few minutes I played (as I only played until you get to the hideout for the first time). I logged off and tried to play again a day or 2 after. Not only do I have to RE-LOGIN TO MY ACCOUNT (EVEN AFTER PRESSING THE \"remember me\" BUTTON), BUT NOW THE GAME JUST DECIDES TO DO WHATEVER THE HELL IT WANTS????? WHAT???????????? I just can't anymore. Not only does Ubishit force me to create/login to a mainly story game (as far as I know), but also wastes my time for no apparent reason. Rest assured you wont get my money anymore dipshit.",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "theme": "access",
+          "claims": [
+            {
+              "claim_id": "ref-5fdf0e",
+              "claim": "Reviewers state that the game requires an external Ubisoft launcher and account login to play.",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 0,
+                "negative": 2
+              },
+              "citations": [
+                {
+                  "recommendationid": "242331830",
+                  "hours_at_review": 0.7,
+                  "minutes_at_review": 40,
+                  "voted_up": false,
+                  "date": "2026-11-28",
+                  "review_text": "You need Ubisoft's dumb platform to run this. Ironic given the nature of the game's content. Don't bother playing this on Steam. ...Unless you really just want to play it and don't care about external dependencies for a single player game.",
                   "truncated": false
                 },
                 {
-                  "recommendationid": "229945374",
-                  "hours_at_review": 0.8,
-                  "minutes_at_review": 46,
+                  "recommendationid": "234160016",
+                  "hours_at_review": 0.2,
+                  "minutes_at_review": 10,
                   "voted_up": false,
-                  "date": "2026-07-08",
-                  "review_text": "License processing error. Typical ubislop.\nThey fixed the issue, but i keep the downvote for the issue. Shouldn't happen or take this long to fix.",
-                  "truncated": false
-                },
-                {
-                  "recommendationid": "229867610",
-                  "hours_at_review": 0.3,
-                  "minutes_at_review": 17,
-                  "voted_up": false,
-                  "date": "2026-07-07",
-                  "review_text": "This is a real shame because I love Ubisofts games, and adore the Watch_Dogs franchise, but... I had to request a refund for this because it doesn't launch at all. after 42 hours Ubisoft still can't confirm my license and I'm done being patient. I give up.",
+                  "date": "2026-08-31",
+                  "review_text": "Ubisoft used to be one of the absolute best gaming companies, giving us iconic series like Far Cry, Prince of Persia, Assassin's Creed, and the original Watch Dogs, which was a genuinely refreshing take on the open-world genre. However, they are now ruining their own legacy with terrible anti-consumer practices, and my issue isn't even with Watch Dogs itself, but with Ubisoft as a publisher. They force you to download their broken third-party launcher just to play a game you bought on Steam, and when I tried logging into my account, it repeatedly rejected my correct login codes before suspending my account entirely. It was so frustrating that I immediately requested a refund, but later I gave them another chance with Ghost Recon: Wildlands after seeing positive Steam reviews without realizing it was also a Ubisoft title. The second the Ubisoft app popped up I was furious, but I tried logging in anyway, only to find out my account was permanently suspended just from those previous login attempts. I immediately requested another refund on Steam, and while the developers make great games, Ubisoft has turned into one of the greediest pieces of s*** ever whose forced, broken launcher ruins what should be fantastic experiences.",
                   "truncated": false
                 }
               ]
@@ -214,91 +227,59 @@
           "theme": "performance",
           "claims": [
             {
-              "claim_id": "ref-ff89dc",
-              "claim": "The game crashes on startup or gets stuck at the splash screen.",
+              "claim_id": "ref-329c01",
+              "claim": "Reviewers experience launch failures where the game fails to start or freezes on the splash screen.",
               "citation_verdict": "negative",
               "citation_split": {
                 "positive": 0,
-                "negative": 4
-              },
-              "citations": [
-                {
-                  "recommendationid": "230641696",
-                  "hours_at_review": 0.8,
-                  "minutes_at_review": 49,
-                  "voted_up": false,
-                  "date": "2026-07-16",
-                  "review_text": "Ran once. Then any time i try to open it, immediate crash. Tried everything to fix it. Nothing works. Pirated copy works just fine surprisingly.",
-                  "truncated": false
-                },
-                {
-                  "recommendationid": "229681455",
-                  "hours_at_review": 0.5,
-                  "minutes_at_review": 32,
-                  "voted_up": false,
-                  "date": "2026-07-05",
-                  "review_text": "Doesn't open properly and locks at splash screen. Only sollution online is to download sketchy files from random youtubers hoping for the best. Ubisoft are directly responsible for not ensuring the game doesn't open without flaws, and Ubisoft are directly responsible for all the people downloading virus-ridden files to fix an issue they created. Until this issue is fixed, the game is in an unplayable state.\nA proper fix is available at https://www.nexusmods.com/watchdogs/mods/393 but it's still very dissapointing from Ubisoft.",
-                  "truncated": false
-                },
-                {
-                  "recommendationid": "229065528",
-                  "hours_at_review": 0.7,
-                  "minutes_at_review": 44,
-                  "voted_up": false,
-                  "date": "2026-06-28",
-                  "review_text": "damn game is broken it crash's at start up and i hasted 44 minits on trying to start it. so no this game sucks ass and is to old to run",
-                  "truncated": false
-                },
-                {
-                  "recommendationid": "228936600",
-                  "hours_at_review": 0.3,
-                  "minutes_at_review": 20,
-                  "voted_up": false,
-                  "date": "2026-06-27",
-                  "review_text": "does not load beyond the splash screen",
-                  "truncated": false
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "theme": "difficulty",
-          "claims": [
-            {
-              "claim_id": "ref-500a2a",
-              "claim": "The controls feel janky and bad to play with.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 1,
                 "negative": 2
               },
               "citations": [
                 {
-                  "recommendationid": "233001356",
-                  "hours_at_review": 0.8,
-                  "minutes_at_review": 45,
-                  "voted_up": true,
-                  "date": "2026-08-16",
-                  "review_text": "I completed this game on console now I wanna complete this game on PC.\n\nNice story overrall and the map is amazing as well. \n\nMy only complain with this game is the controls, its just too janky.",
+                  "recommendationid": "237150177",
+                  "hours_at_review": 0.2,
+                  "minutes_at_review": 14,
+                  "voted_up": false,
+                  "date": "2026-10-07",
+                  "review_text": "There comes a point where you have to wonder if Ubisoft simply hates money.\n\nI’ve been trying to launch the damn game for 15 minutes, but—wouldn't you know it—it freezes on the splash screen right after opening the Uplay Launcher.\n\nIs it genuinely that hard to just let me play the game? Do the shareholders really wet their pants that much when shown the Uplay numbers? I don't even mind Uplay—I literally use it already—but I've never had a problem like this before.",
                   "truncated": false
                 },
                 {
-                  "recommendationid": "230247916",
-                  "hours_at_review": 1.7,
-                  "minutes_at_review": 103,
+                  "recommendationid": "234108433",
+                  "hours_at_review": 0.4,
+                  "minutes_at_review": 26,
                   "voted_up": false,
-                  "date": "2026-07-11",
-                  "review_text": "The controls are pretty bad, I couldn't get used to them.",
+                  "date": "2026-08-30",
+                  "review_text": "Game won't launch sadly. It'll say its running, but it never starts.",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "ref-3b5914",
+              "claim": "Reviewers describe experiencing technical issues such as crashing when changing graphics settings and failing to launch past the initial screen or splash screen.",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 0,
+                "negative": 2
+              },
+              "citations": [
+                {
+                  "recommendationid": "242732966",
+                  "hours_at_review": 0.3,
+                  "minutes_at_review": 17,
+                  "voted_up": false,
+                  "date": "2026-11-30",
+                  "review_text": "I CANT PLAY FOR SHIT: I try to adjust the settings and the Ghost of Yves Guillemot haunts me by \" Not today boyo\" the game crashes when changing graphics settings...",
                   "truncated": false
                 },
                 {
-                  "recommendationid": "229379523",
-                  "hours_at_review": 0.8,
-                  "minutes_at_review": 48,
+                  "recommendationid": "237150177",
+                  "hours_at_review": 0.2,
+                  "minutes_at_review": 14,
                   "voted_up": false,
-                  "date": "2026-07-02",
-                  "review_text": "story isn't very immersive and game felt clunky to play. also ubisoft are scruffs",
+                  "date": "2026-10-07",
+                  "review_text": "There comes a point where you have to wonder if Ubisoft simply hates money.\n\nI’ve been trying to launch the damn game for 15 minutes, but—wouldn't you know it—it freezes on the splash screen right after opening the Uplay Launcher.\n\nIs it genuinely that hard to just let me play the game? Do the shareholders really wet their pants that much when shown the Uplay numbers? I don't even mind Uplay—I literally use it already—but I've never had a problem like this before.",
                   "truncated": false
                 }
               ]
@@ -306,12 +287,28 @@
           ]
         }
       ],
+      "single_points": [
+        {
+          "point_id": "one-ab64fb63",
+          "text": "One reviewer says the cutscenes have no skip button and the sound was mismatched.",
+          "theme": "content",
+          "citation": {
+            "recommendationid": "235531953",
+            "hours_at_review": 0.2,
+            "minutes_at_review": 12,
+            "voted_up": false,
+            "date": "2026-09-18",
+            "review_text": "Played for 12 minutes before going for a refund.\r\nAbout 5 of those minutes were being forced to watch cut scenes with no skip button.\r\nIn game the graphics were glitching around and the sound was mismatched.\r\nUtter garbage.",
+            "truncated": false
+          }
+        }
+      ],
       "sourcing": {
         "level": "baseline",
         "triggers": [],
-        "cited_reviews": 15,
-        "cited_recommend": 1,
-        "divergence_p": 0.0165,
+        "cited_reviews": 9,
+        "cited_recommend": 0,
+        "divergence_p": 0.00492,
         "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
       }
     },
@@ -319,18 +316,99 @@
       "bucket": "early",
       "label": "2-20h",
       "hours_range": "2-20 hours",
-      "pool_n": 607,
-      "pct_positive": 85.5,
+      "pool_n": 564,
+      "pct_positive": 90.8,
       "muted": false,
       "n_note": null,
-      "summary": "As playtime increases, players encounter a diverse map alongside launcher saving issues and forced mouse acceleration.",
+      "summary": "Players run into stiff vehicle handling and occasional bugs despite settling into the open world.",
       "themes": [
         {
-          "theme": "content",
+          "theme": "access",
           "claims": [
             {
-              "claim_id": "ear-60de01",
-              "claim": "The game features a map divided into diverse areas like downtown and the countryside.",
+              "claim_id": "ear-2763e2",
+              "claim": "Reviewers report that the required Ubisoft launcher is frustrating and causes issues with playing the game.",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 1,
+                "negative": 2
+              },
+              "citations": [
+                {
+                  "recommendationid": "243067402",
+                  "hours_at_review": 14.6,
+                  "minutes_at_review": 873,
+                  "voted_up": false,
+                  "date": "2026-12-04",
+                  "review_text": "The game has 3 major problems: the missions design, hacking and the amount of game-breaking bugs the game has. \n\nThe main missions are not very fun and are very repetitive. They lack of creativity is very easily seen at multiple parts in this game. It feels like a cheap GTA copy to put it simply. And the hacking overall (the biggest selling point for this game) gets old and repetitive very quickly.\n\nOn top of this, I encountered multiple mission-breaking bugs. Lets take one example: Somewhere at the middle of the campaign there is a part where the player must hack the door, but the NPC needed for this mission falls from the map to abyss and dies far away from the player through the floor. This then leads to mission fail. This happens because the map is not loading correctly. This is a known bug and after 12 years it is STILL NOT FIXED. There is workarounds to get through this mission, but this is just ridiculous and insult to the PAYING customers.\n\nAnd DO NOT get me started with Uplay launcher...",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "242978779",
+                  "hours_at_review": 7.2,
+                  "minutes_at_review": 429,
+                  "voted_up": false,
+                  "date": "2026-12-03",
+                  "review_text": "Even after a decade later the game is still buggy. You do what the mission wants and even after completing the objective the game will still keep saying you haven't completed the objective. Other times the hacking promt won't pop up forcing you to restart the mission and if that doesn't work force you to repair the in game files. I've had to do that 3 times in the past 7 hours and I don't even play with mods. Oh and lets not forget that it's tied to Ubislops garbage launcher even though I bought it on steam because of course it is. This game is awsome on console but on PC I just can't recommend for the amount of issues and inconvinces that are in it.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "239975736",
+                  "hours_at_review": 2.0,
+                  "minutes_at_review": 121,
+                  "voted_up": true,
+                  "date": "2026-11-11",
+                  "review_text": "Great game, absolutely dogshit developer, terrible launcher",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "theme": "difficulty",
+          "claims": [
+            {
+              "claim_id": "ear-10ebed",
+              "claim": "Reviewers describe the car driving mechanics and vehicle handling as stiff, bad, or difficult.",
+              "citation_verdict": "positive",
+              "citation_split": {
+                "positive": 2,
+                "negative": 1
+              },
+              "citations": [
+                {
+                  "recommendationid": "242713612",
+                  "hours_at_review": 9.3,
+                  "minutes_at_review": 559,
+                  "voted_up": false,
+                  "date": "2026-11-30",
+                  "review_text": "[b]Not Recommended (4.5/10)[/b]\n\nI put nearly 8 hours into this—cleared all of Act 1, played 3–4 missions into Act 2, unlocked 3 ctOS towers, and tried a side mission—before getting completely bored and dropping it. \n\n[b]The Bad:[/b]\n[list]\n[*][b]Terrible Driving Mechanics:[/b] The car physics feel stiff, weird, and frustrating. Driving from point A to point B quickly becomes a chore instead of something fun.\n[*][b]Dated Graphics:[/b] The visuals look rough and flat, especially compared to other open-world games from that exact same time period.\n[*][b]Clunky Gunfights & Bland Missions:[/b] Combat feels stiff and unrewarding, and the mission design gets repetitive fast with nothing really crazy or memorable happening.\n[/list]\n\n[b]The Okay:[/b]\n[list]\n[*][b]Hacking & Story:[/b] Hacking traffic lights, cameras, and blockers is a neat gimmick for a little while, and the revenge story is decent enough to pass the time, though neither is strong enough to carry the weak core gameplay.\n[/list]\n\n[b]Verdict:[/b]\nGood concept on paper, rough execution. Unless you are a massive fan of the hacking theme, there are much better open-world games worth your time.\n\n\ni played this game on ultra graphics setiings and this graphics feel rough and flat",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "241805949",
+                  "hours_at_review": 17.1,
+                  "minutes_at_review": 1023,
+                  "voted_up": true,
+                  "date": "2026-11-25",
+                  "review_text": "\"Lost in the shadow\"\n\nI remembered Watch_Dogs as failed GTA 5 competitor, or at least that's what I was told it was back then.\nAfter all those years, I finally played and completed it, only to discover it's an actually a decent game (despite the fact it's from ubislop (personal hate)).\n\nLet's start from cons:\nAbsolutely terrible car controls. You get used to it, but it doesn't make it \"unique\" or whatever, it's just bad  and unpolished. Same goes for a camera control. Freaking aim assist on a mouse? What? Even tho I disabled it the game still tried to land me a hand in aiming, which was a terrible experience in a shooting-based game. That's mostly it for a groundbreaking troubles I had with it.\n\nPros:\nAtmosphere. Even tho the world itself doesn't feel alive like in the latest open-world games, which is I'm not surprised by, the game came in 2014, the world is still fantastic. They nailed it with Chicago. It just felt what Liberty City in GTA 4 was supposed to be. They haven't *overdarkened* it to match story's not so rainbows and sunshines theme. Sometimes it's sunny and vibrant, the other times it's rainy and moody. Excellent job by the developers.\nThe story is okay, nothing exceptional. Revenge-based narrative I kinda got tired of but it's okay.\n\nThis game deserves a remake imo.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "238973817",
+                  "hours_at_review": 12.2,
+                  "minutes_at_review": 729,
+                  "voted_up": true,
+                  "date": "2026-10-31",
+                  "review_text": "Story is ok i guess, driving is kinda bad except for the bikes and drifting feels nice, shooting is tremendous, horrible and trash. The hacking mechanics are fun tho. Overall like a 6.7/10",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "ear-07d97e",
+              "claim": "Reviewers state that the forced aim assist on mouse and keyboard interferes with aiming during combat.",
               "citation_verdict": "mixed",
               "citation_split": {
                 "positive": 1,
@@ -338,55 +416,21 @@
               },
               "citations": [
                 {
-                  "recommendationid": "232124468",
-                  "hours_at_review": 17.9,
-                  "minutes_at_review": 1073,
-                  "voted_up": false,
-                  "date": "2026-08-05",
-                  "review_text": "Ubisoft presenting cool concept with mixed execution!\r\n\r\nThe Story is a missed opportunity as it takes the generic revenge story and follows it heavily even thought Ctos and the underground gangs were so much more interesting than Aiden's own agenda. Even the idea of Aiden being a vigilante is just shoehorned in as its never really discussed until the end of the game which is only mention in small detail. The Characters were nothing special to talk about and while the conflict with Aiden and his morality was a neat idea, it was not conveyed all that well.\r\n\r\nThe Setting and Level Design are nothing to write home about as they pretty much follow the Ubisoft formula that we all either love or hate (I really don't like it). The only area that had any interest was Pawnee as it felt distinct from the other locations in the open world, however the rest of the open world just feels copied and pasted from others in the genre and by the studio.\r\n\r\nVisually, its starting to show its age. Performance was interesting as while there was only one crash through my entire playthrough, the visual bugs such as lighting and the physics of NPC's and Aiden's coat really made the experience less immersive. While the game tries to go for a dark and grimey aesthetic, there really isn't that much of an art direction as many locations and designs are just bland and quite forgettable.\r\n\r\nSound and Audio are probably the most frustrating parts of the game as the entire experience sounded like it was on 5% volume and I tried fixing this but to no avail. From what I could barely hear, the soundtrack was decent and the audio design was typical. \r\n\r\nIn terms of Gameplay, I like some of the ideas that are on display, however the whole experience was just mediocre. I think the hacking that the game offers was a really cool idea and aids in many senarios, but the other stuff such as combat, driving, enemies, missions, etc are all repetitive and don't really offer any variation to what other open worl…",
-                  "truncated": true
-                },
-                {
-                  "recommendationid": "231286211",
-                  "hours_at_review": 15.0,
-                  "minutes_at_review": 899,
+                  "recommendationid": "239309237",
+                  "hours_at_review": 16.4,
+                  "minutes_at_review": 984,
                   "voted_up": true,
-                  "date": "2026-07-25",
-                  "review_text": "I finished the game yesterday and my friend asked me how it was, here's what I wrote back...\n\nI appreciate many things about it, really.\n\nFor the first of it's kind, both in the industry and from ubisoft themselves, it's impressive how refined the hacking aspect feels. It feels natural enough—even if I ended up changing the controls to match watch dogs 2—to feel less like an aspect and more proper part of the game; if that makes sense.\n\nThe map is very good and surprisingly diverse for what is only supposed to be chicago. You have pawnee which is a more countryside region with a little, personal town next to \"the loop\" which is straight up downtown. Each area of the map, especially downtown, feels crafted to be useable in just about every scenario. You can walk around and it feels build for it, or drive through slowly and you'll get a nice view, maybe choose that path during a chase and you have the option to hack something to loose your persuers; it just feels well thought out.\n\nThe story is absolutely amazing. It feels realistic enough to stay believable but isn't so bound to reality that you feel restricted by it. It's really personal and you feel less like a player playing a character and more like you're actually Aiden (the person you play as). He's so well thought out that the line between you as the player and him as a ficional character merge really well. I personally haven't dealt with a lot of what he goes through in the story but I understood him perfectly, which I think is just thanks to the fire writing.\n\nThe ending is great and it actually lets you choose who you want Aiden to be going forward. I'm not gonna spoiler but you clearly choose if you let Aiden finish this chapter of his life and continue as a seperate event or continue doing the same thing that you started as since it's fundamentally the same thing but clearly seperated by intent.\n\nOther characters are also understandable and their behaviour feels \"justified\"/natural which is always hard to…",
-                  "truncated": true
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "theme": "access",
-          "claims": [
-            {
-              "claim_id": "ear-ae7f29",
-              "claim": "Players experience issues with the Ubisoft launcher, such as lost saves and achievements failing to register.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "232816270",
-                  "hours_at_review": 18.0,
-                  "minutes_at_review": 1081,
-                  "voted_up": false,
-                  "date": "2026-08-14",
-                  "review_text": "would leave a good review but i didnt get any achievements the entire game because of some ubisoft launcher shenanigans and when i finally fixed it and logged back in it wiped my save completely\r\n♥♥♥♥ ubisoft",
+                  "date": "2026-11-03",
+                  "review_text": "if you play on anything besides a keyboard and mouse, get this game, its peak.\r\nIf you do not, purchase at your own risk, the aim-assist feature sucks SO much, sometimes it literally forces you to shoot the leg of an enemy while you're actively trying to shoot the head, absolute nightmare",
                   "truncated": false
                 },
                 {
-                  "recommendationid": "232156318",
-                  "hours_at_review": 9.5,
-                  "minutes_at_review": 572,
+                  "recommendationid": "238695242",
+                  "hours_at_review": 14.3,
+                  "minutes_at_review": 860,
                   "voted_up": false,
-                  "date": "2026-08-06",
-                  "review_text": "The ubisoft connect feature is completely annoying, the driving system is mid-bad, the guns are just ok since you can't buy attachments. It also has some bugs that make you imposible to start missions unless you go back to previous savings. Overall the game is okay, but these little things kept bugging me on until i couln't play it no more",
+                  "date": "2026-10-27",
+                  "review_text": "forced aim assist is just annoying, everytime i was starting to enjoy the game the aim assist would forcefully always stop moving like an npc walking against a wall making aiming hell.",
                   "truncated": false
                 }
               ]
@@ -394,11 +438,11 @@
           ]
         },
         {
-          "theme": "difficulty",
+          "theme": "performance",
           "claims": [
             {
-              "claim_id": "ear-607653",
-              "claim": "Forced mouse acceleration and deadzone effects negatively impact the PC control experience.",
+              "claim_id": "ear-5c0bf0",
+              "claim": "Reviewers experience persistent bugs and mission-breaking glitches that can require restarting or verifying game files.",
               "citation_verdict": "negative",
               "citation_split": {
                 "positive": 0,
@@ -406,21 +450,21 @@
               },
               "citations": [
                 {
-                  "recommendationid": "231846938",
-                  "hours_at_review": 2.4,
-                  "minutes_at_review": 146,
+                  "recommendationid": "243067402",
+                  "hours_at_review": 14.6,
+                  "minutes_at_review": 873,
                   "voted_up": false,
-                  "date": "2026-08-01",
-                  "review_text": "Game was great, but I never got to finish, and don't have the energy to fix the game to do so.\n\nSo far the there is a mouse acceleration from this game that wasn't even there before and the game takes like 10 minutes to even launch.",
+                  "date": "2026-12-04",
+                  "review_text": "The game has 3 major problems: the missions design, hacking and the amount of game-breaking bugs the game has. \n\nThe main missions are not very fun and are very repetitive. They lack of creativity is very easily seen at multiple parts in this game. It feels like a cheap GTA copy to put it simply. And the hacking overall (the biggest selling point for this game) gets old and repetitive very quickly.\n\nOn top of this, I encountered multiple mission-breaking bugs. Lets take one example: Somewhere at the middle of the campaign there is a part where the player must hack the door, but the NPC needed for this mission falls from the map to abyss and dies far away from the player through the floor. This then leads to mission fail. This happens because the map is not loading correctly. This is a known bug and after 12 years it is STILL NOT FIXED. There is workarounds to get through this mission, but this is just ridiculous and insult to the PAYING customers.\n\nAnd DO NOT get me started with Uplay launcher...",
                   "truncated": false
                 },
                 {
-                  "recommendationid": "231744590",
-                  "hours_at_review": 2.5,
-                  "minutes_at_review": 150,
+                  "recommendationid": "242978779",
+                  "hours_at_review": 7.2,
+                  "minutes_at_review": 429,
                   "voted_up": false,
-                  "date": "2026-07-31",
-                  "review_text": "It's a good game but theres a weird mouse acceleration and deadzone effect that stops me from wanting to play the game\r\n\r\nNo I'm not gonna play this with a controller",
+                  "date": "2026-12-03",
+                  "review_text": "Even after a decade later the game is still buggy. You do what the mission wants and even after completing the objective the game will still keep saying you haven't completed the objective. Other times the hacking promt won't pop up forcing you to restart the mission and if that doesn't work force you to repair the in game files. I've had to do that 3 times in the past 7 hours and I don't even play with mods. Oh and lets not forget that it's tied to Ubislops garbage launcher even though I bought it on steam because of course it is. This game is awsome on console but on PC I just can't recommend for the amount of issues and inconvinces that are in it.",
                   "truncated": false
                 }
               ]
@@ -428,12 +472,13 @@
           ]
         }
       ],
+      "single_points": [],
       "sourcing": {
         "level": "baseline",
         "triggers": [],
-        "cited_reviews": 6,
-        "cited_recommend": 1,
-        "divergence_p": 0.000338,
+        "cited_reviews": 8,
+        "cited_recommend": 4,
+        "divergence_p": 0.0037,
         "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
       }
     },
@@ -441,69 +486,112 @@
       "bucket": "mid",
       "label": "20-100h",
       "hours_range": "20-100 hours",
-      "pool_n": 461,
-      "pct_positive": 92.2,
+      "pool_n": 545,
+      "pct_positive": 93.6,
       "muted": false,
       "n_note": null,
-      "summary": "Long-term players navigate a large world with heavy driving and repetitive tasks, while dealing with ongoing bugs and launcher requirements.",
+      "summary": "Long-term players praise the atmospheric city and mod support while noting repetitive side tasks and dead multiplayer servers.",
       "themes": [
         {
-          "theme": "performance",
+          "theme": "difficulty",
           "claims": [
             {
-              "claim_id": "mid-c3df95",
-              "claim": "Reviewers note that the game features a bug during the Bedbag mission titled Not a job for tyrone.",
+              "claim_id": "mid-004828",
+              "claim": "Reviewers describe the driving physics as feeling lightweight, rough, or difficult to handle.",
               "citation_verdict": "positive",
               "citation_split": {
-                "positive": 2,
-                "negative": 0
+                "positive": 9,
+                "negative": 1
               },
               "citations": [
                 {
-                  "recommendationid": "232434957",
-                  "hours_at_review": 34.3,
-                  "minutes_at_review": 2060,
+                  "recommendationid": "244232931",
+                  "hours_at_review": 66.4,
+                  "minutes_at_review": 3984,
                   "voted_up": true,
-                  "date": "2026-08-09",
-                  "review_text": "recomended, but there still a bug on bedbug mission - Not a job for tyrone",
+                  "date": "2026-12-20",
+                  "review_text": "I really enjoyed Watch Dogs. The hacking mechanics, open world, missions and story make this a great experience. Exploring the city and using different hacking abilities is one of the best parts of the game. Both the main story and DLC are good, but I especially enjoyed the DLC missions. They offer really enjoyable gameplay, and I found the missions consistently entertaining. The main story is also good overall, although Act 2 feels slower and less interesting compared to the other acts. The driving could be better because vehicles feel too lightweight, and the police system could have been improved. The outfit selection is also limited, with many outfits looking similar apart from colour changes. Still, a very enjoyable game, and the DLC makes the experience even better.",
                   "truncated": false
                 },
                 {
-                  "recommendationid": "231732594",
-                  "hours_at_review": 32.0,
-                  "minutes_at_review": 1920,
+                  "recommendationid": "244047207",
+                  "hours_at_review": 41.1,
+                  "minutes_at_review": 2469,
                   "voted_up": true,
-                  "date": "2026-07-31",
-                  "review_text": "Very Very Good game. some missions are downright glitches and not well thought out but concludes very well. A nice setup for Cyberpunk 2077",
-                  "truncated": false
-                }
-              ]
-            },
-            {
-              "claim_id": "mid-b8894f",
-              "claim": "Reviewers report that some missions can get stuck or broken due to bugs.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 2,
-                "negative": 0
-              },
-              "citations": [
-                {
-                  "recommendationid": "232434957",
-                  "hours_at_review": 34.3,
-                  "minutes_at_review": 2060,
-                  "voted_up": true,
-                  "date": "2026-08-09",
-                  "review_text": "recomended, but there still a bug on bedbug mission - Not a job for tyrone",
+                  "date": "2026-12-18",
+                  "review_text": "While this was a typical early 2010s over promise and severely under deliver AAA special, it is still a good game overall. It's quite scary how 2014's fictional Chicago is now rapidly becoming reality in the 2020s, except we cant control much of it just yet. The story is good, the characters are okay to good at best, and the city of Chicago is fun to get lost in. Being able to hack your environment to use it to your advantage is one of the best parts of the game, especially hacking the bridges during police chases. The multiplayer hacking and trailing modes are fun and are a welcome addition. \n\nIn terms of the bad, the driving and gunplay are pretty rough to say the least, and the game does show its age in those areas. Player movement can be a bit clunky as well with M&K. The game can be pretty cranky at times. It has a stroke when I try to tab out or move it to a different monitor. Another slightly annoying component is the patent pending 2010s Ubisoft side content cookie sheet. Its mostly copy and paste side missions that get boring relatively quickly, especially the fixer contracts. They don't take long individually but once you realize the game wants you to complete 40 of them for an achievement, they get old really fast.\n\nIts worth picking up if you want to experience a typical 2010s Ubisoft game, but with hacking.",
                   "truncated": false
                 },
                 {
-                  "recommendationid": "232897918",
-                  "hours_at_review": 76.5,
-                  "minutes_at_review": 4592,
+                  "recommendationid": "243459939",
+                  "hours_at_review": 31.5,
+                  "minutes_at_review": 1891,
                   "voted_up": true,
-                  "date": "2026-08-15",
-                  "review_text": "Watch Dogs actually aged pretty well. It has an interesting enough story with a flawed protagonist who you want to succeed despite his hypocritical ways. The stealth gameplay is fun. The world is well made and has an immersive atmosphere. You could drive around listening to the radio and have a good afternoon. There's some flaws, some buggy missions, some frustrating overlooked level designs, and going for 100% completion or just filling out the map is too much and too tedious. The DLC is more of the same and just as lame as the random side objectives. But, overall, the game has a good story and is a nice experience that I'm glad I played. I recommend Watch Dogs but not to completionists.",
+                  "date": "2026-12-10",
+                  "review_text": "[h3]TL;DR[/h3]\n[quote][b]Worth every cent under 5€ if you stick to the story and atmosphere.[/b] The E3 2012 visual downgrade hurt, Aiden Pearce has the personality of a damp cardboard box, and the car physics are rough. Still, if you skip the [b]bloated 100% completion grind[/b], you get a great neo-noir story, a living Chicago, and a killer soundtrack for pocket change. [b]Full review below.[/b][/quote]\n\n[hr][/hr]\n\nVisually speaking, [b]the game looks nothing like its famous E3 2012 reveal trailer[/b], making it a big disappointment on the graphics front. With noticeably simpler lighting, fewer particle effects, and flatter textures than promised, its age definitely shows today. On top of that, [b]the main character, Aiden Pearce is plain to say the least.[/b] He would make a grey hoodie seem cheerful, especially given the disconnect between his brooding vigilante persona and the massive collateral damage he casually causes across Chicago.\n\nThat said, for the first entry in the Watch Dogs franchise, it is genuinely good. Even in late 2026, [b]it regularly goes on sale for less than 5€, and at that price, every single cent spent is worth it.[/b]\n\n[h3]What Watch Dogs Gets Right[/h3]\n[list]\n[*][b]A Living, Atmospheric World:[/b] The gritty, rain-soaked neo-noir Chicago feels genuinely alive. Profiling random pedestrians to read their personal secrets, bank balances, and text messages adds great flavor to the city, backed by a really great soundtrack that nails the vigilante-thriller vibe.\n[*][b]Solid Story & Core Gameplay:[/b] The main storyline is engaging from start to finish. While the \"one-button\" hacking is simple on paper, chaining camera hacks, distracting guards, and triggering environmental traps in combat makes for fun tactical stealth alongside punchy gunplay.\n[*][b]Tense Online Hacking Invasions:[/b] The seamless multiplayer invasion mode where another player quietly slips into your session as a NPC to steal data while you scan the crowd trying to spot th…",
+                  "truncated": true
+                },
+                {
+                  "recommendationid": "243335641",
+                  "hours_at_review": 51.9,
+                  "minutes_at_review": 3112,
+                  "voted_up": true,
+                  "date": "2026-12-08",
+                  "review_text": "Honestly, after 50+ hrs in Watch_Dogs, I can easily say this game is super immersive and totally worth playing. The open world feels alive and super interactive, and the storyline stays solid and consistent from start to finish.\n\nThe hacking mechanics are easily the best part of the gameplay. Being able to hack NPCs' phones, hijack CCTVs, and trigger explosives is pure fun, especially since the NPCs actually react realistically to the chaos happening around them. Also, Aiden Pearce is an absolute legend. Triggering a city-wide blackout and faking a surrender with my hands up just to escape the cops never gets old. Even just walking around the city with his hands in his pockets is such a vibe... it’s weirdly relaxing and makes him look effortlessly cool.\n\nAs for the rest of the combat and driving, gunplay feels kinda mid tbh, so I mostly stick to grenades and grenade launchers whenever things get messy. Driving is decent too; every car has different handling (some are heavy, medium, or slippery) and you can't customize them, which is totally fine since racing isn't the main focus anyway.\n\nMy only real gripe is the Criminal Convoy missions. Having to chase down and take out targets in moving vehicles forces you to rely heavily on firearms, which isn't really my playstyle since I'm not a big fan of gunfights.\n\nOverall, if you want a gritty, interactive open-world game where hacking is your main weapon, def give this a shot. 10/10 would cause another blackout again.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "243310910",
+                  "hours_at_review": 48.0,
+                  "minutes_at_review": 2877,
+                  "voted_up": false,
+                  "date": "2026-12-08",
+                  "review_text": "I just can't get into this game. It has a lot of potential but with the repetitive missions, rough driving, and even rougher gunplay. It's like a sweater that looks good and comfy, but when you put it on you just keep getting scratched. They also filled in a lot of side content that doesn't really add to the game and just feels disjointed.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "243058661",
+                  "hours_at_review": 99.6,
+                  "minutes_at_review": 5977,
+                  "voted_up": true,
+                  "date": "2026-12-04",
+                  "review_text": "Awesome Game many activities to do the drving is little complex but the overall hacking mixed in the gun fight is coolest thing Ubisoft ever created",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "241874037",
+                  "hours_at_review": 26.9,
+                  "minutes_at_review": 1611,
+                  "voted_up": true,
+                  "date": "2026-11-26",
+                  "review_text": "It's a janky game, with weak shooting mechanics, unpleasant driving, plenty of bugs. It relies on mods to fix its stuff, and you can't look up to disable the fucking chopper.\n\nBut... there are few things that still make this game relevant: [b][i]the soundtrack[/i][/b], the story, the characters, the slow-mo, the one-click hacking (very 2026), and the fact that... sometimes you still lose.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "241503569",
+                  "hours_at_review": 23.2,
+                  "minutes_at_review": 1391,
+                  "voted_up": true,
+                  "date": "2026-11-24",
+                  "review_text": "📝 Hacking your way through Chicago and taking down enemies with cameras, traps, and stealth makes the gameplay really fun and satisfying.\n\n➕ Pros\nThe hacking mechanics are creative and give you multiple ways to approach missions. The dark atmosphere of Chicago feels immersive, and stealth combined with gunplay works well once you get used to it. Side activities and ctOS puzzles also keep the open world engaging.\n\n❌ Cons\nFast travel relies too heavily on train stations, and driving back and forth from one end of the map to the other between missions can get repetitive and boring. Driving physics can also be annoying at times.\n\n⭐ Final Verdict: 7/10",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240279200",
+                  "hours_at_review": 22.6,
+                  "minutes_at_review": 1359,
+                  "voted_up": true,
+                  "date": "2026-11-15",
+                  "review_text": "Nota 7/10.\r\nHistoria: Interessante, mas estranha. Vi que na beta os familiares de Aiden nao seriam apenas familiares e sim sua esposa, filho e filha, mas resolveram mudar de repente. Sobrou uns fragmentos da beta ainda. As missoes acabam se repetindo um pouco perto dos atos finais mas graças a Deus são poucas.\r\nGameplay: O parkour é top, a dirigibilidade é uma bosta por conta da fisica merda. O tiroteio é fraco, muito arcade.\r\nMissoes secundarias: Repetitivas pra caralho igual todo jogo da Ubsoft, voce so vai querer fazer 1 das 100.\r\n\r\nO sistema de hacking é meio tanto faz, embora seja o foco do jogo. Eu so usava o Blackout mesmo que é foda e o unico que faz diferença. O hacking ser feito todo num botão é meio paia as vezes 👍 acho que vale a pena comprar pra quem gosta de triple AAA. Agora se voce ja jogou muita coisa da Ubisoft vai ser mais do mesmo porque essa formula ta no Far Cry, que tambem ta no Assassins Creed e assim por diante",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240175955",
+                  "hours_at_review": 27.7,
+                  "minutes_at_review": 1662,
+                  "voted_up": true,
+                  "date": "2026-11-14",
+                  "review_text": "Driving kinda ass but otherwise great game.",
                   "truncated": false
                 }
               ]
@@ -514,149 +602,140 @@
           "theme": "content",
           "claims": [
             {
-              "claim_id": "mid-4df331",
-              "claim": "Reviewers report that the game includes side content and activities that feel very repetitive.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 2,
-                "negative": 1
-              },
-              "citations": [
-                {
-                  "recommendationid": "232353027",
-                  "hours_at_review": 30.2,
-                  "minutes_at_review": 1811,
-                  "voted_up": false,
-                  "date": "2026-08-08",
-                  "review_text": "Overall a really great game. Imagine if GTA actually took its story and world seriously plus added fun hacking.\r\n\r\nPros:\r\n- Hacking abilities\r\n- Skill tree is optional but adds a lot.\r\n- Every playstyle works.\r\n- Stealth options are really good\r\n- Reputation system adds some fun nuance\r\n- Great plot twists.\r\n\r\nCons:\r\n- Escaping the police can be a pain\r\n- Cars don't aways handle well (but motorcycles handle amazing)\r\n- Side content is very repetitive.\r\n- *Ubisoft 3rd party software required.\r\n\r\nIf the game is so good why am I downvoting? On principle, I downvote any game that requires 3rd party software or launchers to work. Steam games should only require steam. Any Ubisoft programs that are not the game itself should be optional.\r\n",
-                  "truncated": false
-                },
-                {
-                  "recommendationid": "231739370",
-                  "hours_at_review": 58.6,
-                  "minutes_at_review": 3519,
-                  "voted_up": true,
-                  "date": "2026-07-31",
-                  "review_text": "The original Watch Dogs is still the best game in the franchise when it comes to story and atmosphere. While it lacks some of the gameplay refinements introduced in the sequel, it delivers a much darker and more grounded experience that actually takes itself seriously \r\n\r\nAiden Pearce is easily the strongest protagonist in the WD series. He's far from a perfect person, but his motivations are understandable, and his journey of revenge feels personal from start to finish. The supporting cast isn't particularly memorable, but they fit the tone of the game well, and the villain has a much stronger presence than in the later entries I would say (ehh)\r\n\r\nGameplay can feel a bit dated by today's standards. Driving is heavier, parkour is limited, and hacking isn't nearly as advanced or creative as it is in Watch Dogs 2. However, the core mechanics still hold up surprisingly well for older standards\r\n\r\nChicago is one of the game's biggest strengths. Its gloomy weather, rainy streets, and realistic atmosphere perfectly complement the darker narrative. Unlike the vibrant and colorful San Francisco in the sequel, Chicago feels dangerous and believable, making exploration immersive even if the world isn't as interactive\r\n\r\nThe game isn't without flaws obviously. Some missions become repetitive, the side content is very generic and SOOOOO repetitive (especially if you're a completionist or just an achievement hunter), the gunplay is fairly standard but you can't shoot out of cars..? Well okay. The biggest let down was the game not living up to E3 standards back when the game was revelead\r\n\r\nOne thing to point out is the game being sold without an ONLINE license on Steam. This forces you to either buy the Ubisoft version and then transfer it to steam OR contact ubisoft through customer support to ask for an activation key (lord knows the patience you must have to do this). Another ubislop special wohooo\r\n\r\nOverall, Watch Dogs remains the strongest entry in the franchise for playe…",
-                  "truncated": true
-                },
-                {
-                  "recommendationid": "233554992",
-                  "hours_at_review": 59.3,
-                  "minutes_at_review": 3556,
-                  "voted_up": true,
-                  "date": "2026-08-23",
-                  "review_text": "After years of having played this game back in the day on the Xbox 360, I finally decided to go back and 100% Watch Dogs, including the DLC.\r\n\r\nI have to say, this game is just as awesome as I remember it being. It definitely still has some of the jank and rough edges people mentioned back in the day, but a lot of that has been fixed up over the years, and the game has aged surprisingly well.\r\n\r\nThe story is amazing, and the Bad Blood DLC story is great as well. My only real gripe after all these years is how repetitive some of the base game side missions can be. I was hoping they might have improved that with the DLC, but unfortunately, that repetition is still there.\r\n\r\nOverall, though, I absolutely recommend this game. If you played it back in the day or never got around to trying it, Watch Dogs is definitely worth playing. An amazing game that still holds up all these years later.\r\n\r\nSide note: I’m also super happy that I was able to find people to do the online achievements with. As someone who absolutely hates online achievements, I was happy to see that the community for the base game is still somewhat active. Good luck finding someone for the DLC achievements, though. Luckily, I found someone on the forums who was in the exact same boat as me, so we were able to knock them out together.\r\n",
-                  "truncated": false
-                }
-              ]
-            },
-            {
-              "claim_id": "mid-e07c56",
-              "claim": "Reviewers state that the open world map of Chicago is large, but the city environment feels bland and lacks vibrant life.",
-              "citation_verdict": "positive",
+              "claim_id": "mid-5babf1",
+              "claim": "Side content and activities are reported as repetitive, copy-and-paste, or feeling like a tedious grind.",
+              "citation_verdict": "mixed",
               "citation_split": {
                 "positive": 3,
-                "negative": 0
+                "negative": 3
               },
               "citations": [
                 {
-                  "recommendationid": "232958697",
-                  "hours_at_review": 45.6,
-                  "minutes_at_review": 2734,
+                  "recommendationid": "244047207",
+                  "hours_at_review": 41.1,
+                  "minutes_at_review": 2469,
                   "voted_up": true,
-                  "date": "2026-08-16",
-                  "review_text": "Just now completed the story and what an amazing game!!\nPlayed this purely because i wanted to try it for years after seeing so many youtube vids of it. DID NOT DISAPPOINT!! Driving takes a while to click, but once it does, it feels amazing, especially on the sports bike, it feels like being Batman with the cape flowing and all,\nChicago is big and fun to drive around, though the city hotspots feel unnecessary and a bit annoying. Hacking mechanics were fresh, but the gadget wheel navigation is janky, often times i found myself circling through it trying to grab the right item while enemies close in. I wasn't gaming around the time of the infamous E3 downgrade controversy, so I don't carry the same hate some people have for this game. Story was decent, ending was good and overall a really solid game.",
+                  "date": "2026-12-18",
+                  "review_text": "While this was a typical early 2010s over promise and severely under deliver AAA special, it is still a good game overall. It's quite scary how 2014's fictional Chicago is now rapidly becoming reality in the 2020s, except we cant control much of it just yet. The story is good, the characters are okay to good at best, and the city of Chicago is fun to get lost in. Being able to hack your environment to use it to your advantage is one of the best parts of the game, especially hacking the bridges during police chases. The multiplayer hacking and trailing modes are fun and are a welcome addition. \n\nIn terms of the bad, the driving and gunplay are pretty rough to say the least, and the game does show its age in those areas. Player movement can be a bit clunky as well with M&K. The game can be pretty cranky at times. It has a stroke when I try to tab out or move it to a different monitor. Another slightly annoying component is the patent pending 2010s Ubisoft side content cookie sheet. Its mostly copy and paste side missions that get boring relatively quickly, especially the fixer contracts. They don't take long individually but once you realize the game wants you to complete 40 of them for an achievement, they get old really fast.\n\nIts worth picking up if you want to experience a typical 2010s Ubisoft game, but with hacking.",
                   "truncated": false
                 },
                 {
-                  "recommendationid": "231992534",
-                  "hours_at_review": 27.9,
-                  "minutes_at_review": 1671,
-                  "voted_up": true,
-                  "date": "2026-08-03",
-                  "review_text": "Just finished the main story. \n\nIt’s a fun ride overall, even if the narrative leaves a bit to be desired and falls flat sometimes. The story is pretty serious but [spoiler] the ending is kinda sad. [/spoiler]\n\nThe map is massive, but the open world feels pretty bland. It works fine as a backdrop for missions, but Chicago lacks the vibrant life that makes you actually want to explore it.\n\nThat said, the hacking mechanics are great. \nCombining stealth with manipulating cameras and traffic lights is genuinely satisfying and saves the gameplay loop.\n\nAlso, the Ubisoft launcher is an absolute nightmare to deal with and constantly ruins the experience before you even launch the game. Online doesn't even work on the steam version by default: you have to fix it yourself by buying the game on Ubisoft connect and then refunding it.",
-                  "truncated": false
-                },
-                {
-                  "recommendationid": "231739370",
-                  "hours_at_review": 58.6,
-                  "minutes_at_review": 3519,
-                  "voted_up": true,
-                  "date": "2026-07-31",
-                  "review_text": "The original Watch Dogs is still the best game in the franchise when it comes to story and atmosphere. While it lacks some of the gameplay refinements introduced in the sequel, it delivers a much darker and more grounded experience that actually takes itself seriously \r\n\r\nAiden Pearce is easily the strongest protagonist in the WD series. He's far from a perfect person, but his motivations are understandable, and his journey of revenge feels personal from start to finish. The supporting cast isn't particularly memorable, but they fit the tone of the game well, and the villain has a much stronger presence than in the later entries I would say (ehh)\r\n\r\nGameplay can feel a bit dated by today's standards. Driving is heavier, parkour is limited, and hacking isn't nearly as advanced or creative as it is in Watch Dogs 2. However, the core mechanics still hold up surprisingly well for older standards\r\n\r\nChicago is one of the game's biggest strengths. Its gloomy weather, rainy streets, and realistic atmosphere perfectly complement the darker narrative. Unlike the vibrant and colorful San Francisco in the sequel, Chicago feels dangerous and believable, making exploration immersive even if the world isn't as interactive\r\n\r\nThe game isn't without flaws obviously. Some missions become repetitive, the side content is very generic and SOOOOO repetitive (especially if you're a completionist or just an achievement hunter), the gunplay is fairly standard but you can't shoot out of cars..? Well okay. The biggest let down was the game not living up to E3 standards back when the game was revelead\r\n\r\nOne thing to point out is the game being sold without an ONLINE license on Steam. This forces you to either buy the Ubisoft version and then transfer it to steam OR contact ubisoft through customer support to ask for an activation key (lord knows the patience you must have to do this). Another ubislop special wohooo\r\n\r\nOverall, Watch Dogs remains the strongest entry in the franchise for playe…",
-                  "truncated": true
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "theme": "difficulty",
-          "claims": [
-            {
-              "claim_id": "mid-20ae2f",
-              "claim": "Reviewers describe the driving mechanics as heavy and difficult to get used to initially.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 2,
-                "negative": 1
-              },
-              "citations": [
-                {
-                  "recommendationid": "232958697",
-                  "hours_at_review": 45.6,
-                  "minutes_at_review": 2734,
-                  "voted_up": true,
-                  "date": "2026-08-16",
-                  "review_text": "Just now completed the story and what an amazing game!!\nPlayed this purely because i wanted to try it for years after seeing so many youtube vids of it. DID NOT DISAPPOINT!! Driving takes a while to click, but once it does, it feels amazing, especially on the sports bike, it feels like being Batman with the cape flowing and all,\nChicago is big and fun to drive around, though the city hotspots feel unnecessary and a bit annoying. Hacking mechanics were fresh, but the gadget wheel navigation is janky, often times i found myself circling through it trying to grab the right item while enemies close in. I wasn't gaming around the time of the infamous E3 downgrade controversy, so I don't carry the same hate some people have for this game. Story was decent, ending was good and overall a really solid game.",
-                  "truncated": false
-                },
-                {
-                  "recommendationid": "231739370",
-                  "hours_at_review": 58.6,
-                  "minutes_at_review": 3519,
-                  "voted_up": true,
-                  "date": "2026-07-31",
-                  "review_text": "The original Watch Dogs is still the best game in the franchise when it comes to story and atmosphere. While it lacks some of the gameplay refinements introduced in the sequel, it delivers a much darker and more grounded experience that actually takes itself seriously \r\n\r\nAiden Pearce is easily the strongest protagonist in the WD series. He's far from a perfect person, but his motivations are understandable, and his journey of revenge feels personal from start to finish. The supporting cast isn't particularly memorable, but they fit the tone of the game well, and the villain has a much stronger presence than in the later entries I would say (ehh)\r\n\r\nGameplay can feel a bit dated by today's standards. Driving is heavier, parkour is limited, and hacking isn't nearly as advanced or creative as it is in Watch Dogs 2. However, the core mechanics still hold up surprisingly well for older standards\r\n\r\nChicago is one of the game's biggest strengths. Its gloomy weather, rainy streets, and realistic atmosphere perfectly complement the darker narrative. Unlike the vibrant and colorful San Francisco in the sequel, Chicago feels dangerous and believable, making exploration immersive even if the world isn't as interactive\r\n\r\nThe game isn't without flaws obviously. Some missions become repetitive, the side content is very generic and SOOOOO repetitive (especially if you're a completionist or just an achievement hunter), the gunplay is fairly standard but you can't shoot out of cars..? Well okay. The biggest let down was the game not living up to E3 standards back when the game was revelead\r\n\r\nOne thing to point out is the game being sold without an ONLINE license on Steam. This forces you to either buy the Ubisoft version and then transfer it to steam OR contact ubisoft through customer support to ask for an activation key (lord knows the patience you must have to do this). Another ubislop special wohooo\r\n\r\nOverall, Watch Dogs remains the strongest entry in the franchise for playe…",
-                  "truncated": true
-                },
-                {
-                  "recommendationid": "232353027",
-                  "hours_at_review": 30.2,
-                  "minutes_at_review": 1811,
+                  "recommendationid": "243960171",
+                  "hours_at_review": 41.4,
+                  "minutes_at_review": 2481,
                   "voted_up": false,
-                  "date": "2026-08-08",
-                  "review_text": "Overall a really great game. Imagine if GTA actually took its story and world seriously plus added fun hacking.\r\n\r\nPros:\r\n- Hacking abilities\r\n- Skill tree is optional but adds a lot.\r\n- Every playstyle works.\r\n- Stealth options are really good\r\n- Reputation system adds some fun nuance\r\n- Great plot twists.\r\n\r\nCons:\r\n- Escaping the police can be a pain\r\n- Cars don't aways handle well (but motorcycles handle amazing)\r\n- Side content is very repetitive.\r\n- *Ubisoft 3rd party software required.\r\n\r\nIf the game is so good why am I downvoting? On principle, I downvote any game that requires 3rd party software or launchers to work. Steam games should only require steam. Any Ubisoft programs that are not the game itself should be optional.\r\n",
+                  "date": "2026-12-16",
+                  "review_text": "Watchdogs has a lot of potential but it falls short on nearly every level. The story is extremely generic and boring, the music is awful, both the background music and the songs in game, there are a hundred pointless and soul crushing side quests, and the open world feels extremely dead. The game looks good, the driving feels pretty good, and I enjoyed the stealth and puzzle elements, but by the end of the game I cant really say I cared about any of the characters. Good characters could have saved the boring over all plot, but everyone is very one dimensional, and nobody really gets enough screen time for you to care about them. \r\n\r\nId say skip this one unless you're extremely desperate for this kind of game",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "243492225",
+                  "hours_at_review": 59.1,
+                  "minutes_at_review": 3549,
+                  "voted_up": false,
+                  "date": "2026-12-10",
+                  "review_text": "Ubisoft successfully converted tepid tap water into a video game and created the blandest, most generic time waster you can imagine.\r\n\r\n-towers, pointless collectibles, enemy outposts, you cant make this shi up, they've been recreating FC3 for decades now\r\n\r\n-keeping up with the theme, story is as generic as it gets (\"muh revenge\")\r\n\r\n-minigames and side activities suck dihh in general, but the drinking game is so garbage and respects your time so little that it alone should be enough to skip this graham cracker of a game\r\n\r\n-not being able to shoot while driving is a pants on head regarded decision, genuinely what the fuck were they thinking. Keep in mind that there are DOZENS of instances in both main and side content where you need to take down a target in a car.\r\n\r\n-on foot movement is atrocious, very stiff and parkouring results in either your character refusing to climb up very reachable heights because that's what the game decided or super awkward magnetized vaults over obstacles you weren't even close to\r\n\r\n-controls are plodding and menu navigation is very stiff, obviously made for a controller\r\n\r\n-buggy in general, but also has a gamebreaking bug in a main story mission (lol)\r\n\r\n-main character is a rizzless reddit-tier janny that the game expects me to think is cool and badass (lol)\r\n\r\n-Uplay rewards that unlock ingame items are straight up gone because Ubisoft is perhaps the most inept company in the industry\r\n\r\n-no weapon or vehicle customization whatsoever",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "243310910",
+                  "hours_at_review": 48.0,
+                  "minutes_at_review": 2877,
+                  "voted_up": false,
+                  "date": "2026-12-08",
+                  "review_text": "I just can't get into this game. It has a lot of potential but with the repetitive missions, rough driving, and even rougher gunplay. It's like a sweater that looks good and comfy, but when you put it on you just keep getting scratched. They also filled in a lot of side content that doesn't really add to the game and just feels disjointed.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240478938",
+                  "hours_at_review": 30.7,
+                  "minutes_at_review": 1842,
+                  "voted_up": true,
+                  "date": "2026-11-18",
+                  "review_text": "- Essentially an Assassin’s Creed game but with hacking instead of assassinating, the AC DNA is definitely there\n- I don’t know a single hacker/cybersecurity guy that’s THAT good at parkour and “taking down” people\n- Gameplay is fun but a lot of it is really repetitive, it gets boring after a while.\n- Driving physics are surprisingly decent, for a game that has no business being that way\n- The story is such a banger, it’s like playing a Netflix series or something\n- idc about online\n\n7/10 good game",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240279200",
+                  "hours_at_review": 22.6,
+                  "minutes_at_review": 1359,
+                  "voted_up": true,
+                  "date": "2026-11-15",
+                  "review_text": "Nota 7/10.\r\nHistoria: Interessante, mas estranha. Vi que na beta os familiares de Aiden nao seriam apenas familiares e sim sua esposa, filho e filha, mas resolveram mudar de repente. Sobrou uns fragmentos da beta ainda. As missoes acabam se repetindo um pouco perto dos atos finais mas graças a Deus são poucas.\r\nGameplay: O parkour é top, a dirigibilidade é uma bosta por conta da fisica merda. O tiroteio é fraco, muito arcade.\r\nMissoes secundarias: Repetitivas pra caralho igual todo jogo da Ubsoft, voce so vai querer fazer 1 das 100.\r\n\r\nO sistema de hacking é meio tanto faz, embora seja o foco do jogo. Eu so usava o Blackout mesmo que é foda e o unico que faz diferença. O hacking ser feito todo num botão é meio paia as vezes 👍 acho que vale a pena comprar pra quem gosta de triple AAA. Agora se voce ja jogou muita coisa da Ubisoft vai ser mais do mesmo porque essa formula ta no Far Cry, que tambem ta no Assassins Creed e assim por diante",
                   "truncated": false
                 }
               ]
             },
             {
-              "claim_id": "mid-e5db3d",
-              "claim": "Reviewers note that navigating the gadget selection wheel can feel janky during tense combat situations.",
+              "claim_id": "mid-56ea1d",
+              "claim": "The open world of Chicago and its atmosphere, weather effects, and pedestrian profiling are highlighted as immersive and well-crafted.",
               "citation_verdict": "positive",
               "citation_split": {
-                "positive": 2,
+                "positive": 7,
                 "negative": 0
               },
               "citations": [
                 {
-                  "recommendationid": "232958697",
-                  "hours_at_review": 45.6,
-                  "minutes_at_review": 2734,
+                  "recommendationid": "244047207",
+                  "hours_at_review": 41.1,
+                  "minutes_at_review": 2469,
                   "voted_up": true,
-                  "date": "2026-08-16",
-                  "review_text": "Just now completed the story and what an amazing game!!\nPlayed this purely because i wanted to try it for years after seeing so many youtube vids of it. DID NOT DISAPPOINT!! Driving takes a while to click, but once it does, it feels amazing, especially on the sports bike, it feels like being Batman with the cape flowing and all,\nChicago is big and fun to drive around, though the city hotspots feel unnecessary and a bit annoying. Hacking mechanics were fresh, but the gadget wheel navigation is janky, often times i found myself circling through it trying to grab the right item while enemies close in. I wasn't gaming around the time of the infamous E3 downgrade controversy, so I don't carry the same hate some people have for this game. Story was decent, ending was good and overall a really solid game.",
+                  "date": "2026-12-18",
+                  "review_text": "While this was a typical early 2010s over promise and severely under deliver AAA special, it is still a good game overall. It's quite scary how 2014's fictional Chicago is now rapidly becoming reality in the 2020s, except we cant control much of it just yet. The story is good, the characters are okay to good at best, and the city of Chicago is fun to get lost in. Being able to hack your environment to use it to your advantage is one of the best parts of the game, especially hacking the bridges during police chases. The multiplayer hacking and trailing modes are fun and are a welcome addition. \n\nIn terms of the bad, the driving and gunplay are pretty rough to say the least, and the game does show its age in those areas. Player movement can be a bit clunky as well with M&K. The game can be pretty cranky at times. It has a stroke when I try to tab out or move it to a different monitor. Another slightly annoying component is the patent pending 2010s Ubisoft side content cookie sheet. Its mostly copy and paste side missions that get boring relatively quickly, especially the fixer contracts. They don't take long individually but once you realize the game wants you to complete 40 of them for an achievement, they get old really fast.\n\nIts worth picking up if you want to experience a typical 2010s Ubisoft game, but with hacking.",
                   "truncated": false
                 },
                 {
-                  "recommendationid": "232628920",
-                  "hours_at_review": 50.2,
-                  "minutes_at_review": 3015,
+                  "recommendationid": "243459939",
+                  "hours_at_review": 31.5,
+                  "minutes_at_review": 1891,
                   "voted_up": true,
-                  "date": "2026-08-12",
-                  "review_text": "honestly one of the best open-world action/adventure with a dip of hackers and state-of-the-art hacking mechanics. combines third-person shooting, stealth, driving and environmental puzzle-solving perfectly. doing side missions genuinely feels not tedious, each actually have their own stories. would kill to try the next instalment. 10/10",
+                  "date": "2026-12-10",
+                  "review_text": "[h3]TL;DR[/h3]\n[quote][b]Worth every cent under 5€ if you stick to the story and atmosphere.[/b] The E3 2012 visual downgrade hurt, Aiden Pearce has the personality of a damp cardboard box, and the car physics are rough. Still, if you skip the [b]bloated 100% completion grind[/b], you get a great neo-noir story, a living Chicago, and a killer soundtrack for pocket change. [b]Full review below.[/b][/quote]\n\n[hr][/hr]\n\nVisually speaking, [b]the game looks nothing like its famous E3 2012 reveal trailer[/b], making it a big disappointment on the graphics front. With noticeably simpler lighting, fewer particle effects, and flatter textures than promised, its age definitely shows today. On top of that, [b]the main character, Aiden Pearce is plain to say the least.[/b] He would make a grey hoodie seem cheerful, especially given the disconnect between his brooding vigilante persona and the massive collateral damage he casually causes across Chicago.\n\nThat said, for the first entry in the Watch Dogs franchise, it is genuinely good. Even in late 2026, [b]it regularly goes on sale for less than 5€, and at that price, every single cent spent is worth it.[/b]\n\n[h3]What Watch Dogs Gets Right[/h3]\n[list]\n[*][b]A Living, Atmospheric World:[/b] The gritty, rain-soaked neo-noir Chicago feels genuinely alive. Profiling random pedestrians to read their personal secrets, bank balances, and text messages adds great flavor to the city, backed by a really great soundtrack that nails the vigilante-thriller vibe.\n[*][b]Solid Story & Core Gameplay:[/b] The main storyline is engaging from start to finish. While the \"one-button\" hacking is simple on paper, chaining camera hacks, distracting guards, and triggering environmental traps in combat makes for fun tactical stealth alongside punchy gunplay.\n[*][b]Tense Online Hacking Invasions:[/b] The seamless multiplayer invasion mode where another player quietly slips into your session as a NPC to steal data while you scan the crowd trying to spot th…",
+                  "truncated": true
+                },
+                {
+                  "recommendationid": "243387320",
+                  "hours_at_review": 21.9,
+                  "minutes_at_review": 1312,
+                  "voted_up": true,
+                  "date": "2026-12-09",
+                  "review_text": "The best one among the 3. I absolutely love this game. The city feels alive and the visuals are just amazing. Maybe im just a sucker for 2010s graphics, but Chicago looked absolutely stunning. Story was decent to get you hooked. Aiden Pierce and his character development was one of the best I've seen.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "243335641",
+                  "hours_at_review": 51.9,
+                  "minutes_at_review": 3112,
+                  "voted_up": true,
+                  "date": "2026-12-08",
+                  "review_text": "Honestly, after 50+ hrs in Watch_Dogs, I can easily say this game is super immersive and totally worth playing. The open world feels alive and super interactive, and the storyline stays solid and consistent from start to finish.\n\nThe hacking mechanics are easily the best part of the gameplay. Being able to hack NPCs' phones, hijack CCTVs, and trigger explosives is pure fun, especially since the NPCs actually react realistically to the chaos happening around them. Also, Aiden Pearce is an absolute legend. Triggering a city-wide blackout and faking a surrender with my hands up just to escape the cops never gets old. Even just walking around the city with his hands in his pockets is such a vibe... it’s weirdly relaxing and makes him look effortlessly cool.\n\nAs for the rest of the combat and driving, gunplay feels kinda mid tbh, so I mostly stick to grenades and grenade launchers whenever things get messy. Driving is decent too; every car has different handling (some are heavy, medium, or slippery) and you can't customize them, which is totally fine since racing isn't the main focus anyway.\n\nMy only real gripe is the Criminal Convoy missions. Having to chase down and take out targets in moving vehicles forces you to rely heavily on firearms, which isn't really my playstyle since I'm not a big fan of gunfights.\n\nOverall, if you want a gritty, interactive open-world game where hacking is your main weapon, def give this a shot. 10/10 would cause another blackout again.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "243251763",
+                  "hours_at_review": 34.6,
+                  "minutes_at_review": 2076,
+                  "voted_up": true,
+                  "date": "2026-12-07",
+                  "review_text": "Wow. What an absolute gem of a game. I think this one's slept on.\nFirst off, some of the comparisons to GTA are immediately obvious. Watch Dogs is an entirely open world game featuring a pretty solid sized recreation of Chicago and I think they did great with it. For the size of the map and different areas, I think it showcases more scenic mountain areas and a tightly designed downtown city. The graphics hold up incredibly well for its age. The storyline is a classic revenge story, but done very well.\nBeyond that, you can steal any vehicle, rob a multitude of different stores, get chased by and have shootouts with police. The hacking mechanics add an additional layer that I genuinely believe Cyberpunk had to take some inspiration from. You have the ability to hack your surroundings; open gates, burst water lines, control cameras, distract or disrupt enemies. The environmental destruction, explosions, and slow-mo take downs are simply fantastic.\nI particularly enjoy noticing little details like nmap commands and open ports being displayed during mission loading screens. It's small, but its a neat touch that adds to the atmosphere of the world. I also really enjoy the honorable nod to hacker classics and embracing a few tropes.\nOne of the characters is definitely heavily inspired by Lisbeth Salander from Girl with the Dragon Tattoo.\n\nA few gripes and slight criticism, but nothing really takes too much away from the overall experience.\nI wish there was a bit more character customization. You can't change hair, eyes, skin or really anything about the protagonist, except their wardrobe which leads to the next issue. The wardrobe is weird. What I mean by that is the clothing feels out of place with the overall theme. You'd think a game centered around hacking would offer the classic hoodie or Matrix leather trenchcoats, but a lot of the outfits are either Yankees with the brim or straight military garb, which is actually kind of funny when you consider the setting (Chiraq…",
+                  "truncated": true
+                },
+                {
+                  "recommendationid": "240955440",
+                  "hours_at_review": 21.9,
+                  "minutes_at_review": 1314,
+                  "voted_up": true,
+                  "date": "2026-11-23",
+                  "review_text": "probably one of Ubisoft's most immersive and atmospheric game, from Chicago itself, the ambient music, all the way to the NPCs. Aiden is such an interesting character, the story is so good, just wished it was longer. but nonetheless, highly recommend this game for those who want to experience peak Ubisoft's storytelling, this game is definitely up there with the likes of Assassin's Creed II and Far Cry 3.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240438916",
+                  "hours_at_review": 71.4,
+                  "minutes_at_review": 4283,
+                  "voted_up": true,
+                  "date": "2026-11-17",
+                  "review_text": "Underrated masterpiece. More than just a game.\r\n\r\nHonestly, I think Watch Dogs 1 deserves so much more love than it gets. I don't understand why this game received so much criticism back in the day. Maybe it wasn't what everyone expected, but there's something special about it that keeps pulling me back.\r\n\r\nThe dark, rainy atmosphere of Chicago, the incredible soundtrack, the hacking mechanics, and the overall storyline create an experience that feels unique even today. Aiden Pearce isn't your typical cheerful protagonist. He's cold, mysterious, broken, and driven by revenge. His story might not be perfect, but it has a certain emotional weight that makes you invested in his journey.\r\n\r\nWhat I personally love most is simply walking around the city, listening to the music, hacking into people's lives, and watching how alive the world feels. The little details make a big difference.\r\n\r\nIs it a perfect game? Absolutely not. But does it deserve the hate it received? Not even close.\r\n\r\nSometimes a game doesn't need to be perfect to be memorable. Watch Dogs 1 is one of those games for me.\r\n\r\nStill one of Ubisoft's most underrated gems. Chicago will always have a special place in my gaming memories.\r\n\r\n👍 Recommended.",
                   "truncated": false
                 }
               ]
@@ -667,46 +746,73 @@
           "theme": "access",
           "claims": [
             {
-              "claim_id": "mid-537c50",
-              "claim": "Reviewers report that the Steam version requires dealing with a third-party launcher, Ubisoft Connect.",
-              "citation_verdict": "negative",
+              "claim_id": "mid-617f1a",
+              "claim": "Reviewers report that online multiplayer features and associated achievements are inaccessible because the servers are no longer supported.",
+              "citation_verdict": "positive",
               "citation_split": {
-                "positive": 1,
-                "negative": 2
+                "positive": 5,
+                "negative": 1
               },
               "citations": [
                 {
-                  "recommendationid": "232955274",
-                  "hours_at_review": 65.6,
-                  "minutes_at_review": 3936,
-                  "voted_up": false,
-                  "date": "2026-08-16",
-                  "review_text": "Pretty Good Game... but there are a lot of issues like the fact that I had to use another email account because ubisoft connect does not like my current steam email, and the fact that I have to make an account in the first place. Ubisoft Connect is just not needed imo. \n\nAlso, for an old game, there are loads of funny glitches which I encountered like citizens just become statues for some reason. There are also some missions that were just lacking, especially on the Iraq Fight, that was just bad. Also, I think there's a problem with the online features, they're not working.\n\nThe Good: Graphics are nice. I LOVE the Mechanics, especially the hacking. And the game really forces you to be sneaky as you die really easily. World building is nice like CTOS, hotspots, crime prevention, soundtrack and etc. The soundtrack is fitting to the game, especially that part in UNINVITED. The GUI is very suited for the game something we lost in modern day games. Although I wish I got a reward for filling the reputation bar either on the left or right side. \n\nGame is a bit underwhelming for some reason, but if you can get a DEAL with this game, it's an experience. Its like they planned a lot to implement in the game but it still feels small. The shops is the funniest part as I never used them throughout my playthrough and for some reason they only offer 1 thing. LOL.\n\nTLDR: Game's Fun, Get it when on Sale!",
-                  "truncated": false
-                },
-                {
-                  "recommendationid": "232353027",
-                  "hours_at_review": 30.2,
-                  "minutes_at_review": 1811,
-                  "voted_up": false,
-                  "date": "2026-08-08",
-                  "review_text": "Overall a really great game. Imagine if GTA actually took its story and world seriously plus added fun hacking.\r\n\r\nPros:\r\n- Hacking abilities\r\n- Skill tree is optional but adds a lot.\r\n- Every playstyle works.\r\n- Stealth options are really good\r\n- Reputation system adds some fun nuance\r\n- Great plot twists.\r\n\r\nCons:\r\n- Escaping the police can be a pain\r\n- Cars don't aways handle well (but motorcycles handle amazing)\r\n- Side content is very repetitive.\r\n- *Ubisoft 3rd party software required.\r\n\r\nIf the game is so good why am I downvoting? On principle, I downvote any game that requires 3rd party software or launchers to work. Steam games should only require steam. Any Ubisoft programs that are not the game itself should be optional.\r\n",
-                  "truncated": false
-                },
-                {
-                  "recommendationid": "231992534",
-                  "hours_at_review": 27.9,
-                  "minutes_at_review": 1671,
+                  "recommendationid": "244023180",
+                  "hours_at_review": 40.6,
+                  "minutes_at_review": 2437,
                   "voted_up": true,
-                  "date": "2026-08-03",
-                  "review_text": "Just finished the main story. \n\nIt’s a fun ride overall, even if the narrative leaves a bit to be desired and falls flat sometimes. The story is pretty serious but [spoiler] the ending is kinda sad. [/spoiler]\n\nThe map is massive, but the open world feels pretty bland. It works fine as a backdrop for missions, but Chicago lacks the vibrant life that makes you actually want to explore it.\n\nThat said, the hacking mechanics are great. \nCombining stealth with manipulating cameras and traffic lights is genuinely satisfying and saves the gameplay loop.\n\nAlso, the Ubisoft launcher is an absolute nightmare to deal with and constantly ruins the experience before you even launch the game. Online doesn't even work on the steam version by default: you have to fix it yourself by buying the game on Ubisoft connect and then refunding it.",
+                  "date": "2026-12-17",
+                  "review_text": "I'm using this channel as a proxy to ask that Ubisoft reinstate or reroute support for online services linked to the game and its associated DLC, as developer responses have waived off the publisher decisions resulting in this game hoding unplayable singleplayer and multiplayer functionality. The developers could easily integrate support for the steam workshop for the challenges, for example. This isa reuiremnt for unlockable achievements, an itis the responsibility of the publisher to meet the expectation for my and other revewers purchases. I own all of the DLC at a discounted bundle price, and I don't think the lack of access is legally permissable. I don't think the responsibility falls on VALVE or Steam for how I have been misled; Ubisoft hosts the servers for multiplayer, locking access to in-game content to their services. They have been misrepresenting the bounds of what support is available for this problem by avoiding the topic of multiplayer inaccessibility entirely, blaming the issue on progression criteria whichhas already been met. Steam and VALVE are blameless for the actions of Ubisoft. I would like you to ask that they meet the expecttions of players like me who bought the game for content beyond the offlne story.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "243458756",
+                  "hours_at_review": 70.9,
+                  "minutes_at_review": 4252,
+                  "voted_up": true,
+                  "date": "2026-12-10",
+                  "review_text": "Would definitely recommend this game for anybody. The game is absolutely worth its base price and especially the discounted price\n\nI loved playing it, the mechanics are something that I have not seen in any other games, the story telling is awesome, personally love the graphics and the style. I only wish that the accessories were separated from each other, so that I could have a mask from one outfit, and the cap from another\n\nBE AWARE, you cannot 100% complete this game since about 13 achievements are online related, which.. those servers aren't supported no more. So for the full game completion people out there, don't get it",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "242447055",
+                  "hours_at_review": 34.5,
+                  "minutes_at_review": 2070,
+                  "voted_up": true,
+                  "date": "2026-11-28",
+                  "review_text": "I really loved Watch Dogs and enjoyed the main story and side content equally—especially the races, contracts, and side missions. I haven't jumped into Watch Dogs 2 or the later entries yet, which I've heard refine the gameplay mechanics, so taking this first game on its own terms, there really isn't much to complain about.\r\n\r\nEarly on, I was having so much fun that I planned on going for 100% completion. However, checking the achievement list made me pull back—since it's an older game with practically no one online anymore, the multiplayer achievements feel impossible to knock out. On top of that, once I finished the main campaign, my motivation to grind out the leftover side content dropped off; unlike Sleeping Dogs, which pulled me in all the way to 100%, Watch Dogs mainly kept me hooked until the credits rolled. Even so, it’s a great game, and I’ll likely do another playthrough just to grab the rest of the obtainable achievements. Definitely worth trying for its darker story tone, satisfying hacking mechanics, and packed open world.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240734115",
+                  "hours_at_review": 67.2,
+                  "minutes_at_review": 4029,
+                  "voted_up": true,
+                  "date": "2026-11-21",
+                  "review_text": "good game, fun and engaging. Having to use another launcher, not so fun, also cant complete all achievements because of online mode being non existent. Dlc's are mid, if you want more watchdogs but not really anything new, then go for it. Still, base game is great and would recommend.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240702075",
+                  "hours_at_review": 59.7,
+                  "minutes_at_review": 3582,
+                  "voted_up": true,
+                  "date": "2026-11-21",
+                  "review_text": "After 60 hours of playing, I can confidently say that this game is a really good game, in my opinion. Story is really good, gameplay is pretty good, overall for me a 10/10 game. I understand this may not be for everybody, but you could give it a go, see how you like it. I personally think it is one of the best games I have played, so I recommend this game. However, after doing all solo achievements, I had to get a 100% save file for the multiplayer achievements since this game in multiplayer is a literal ghost town, so if you are a completionist, do all the solo achievements then get a 100% save file on Nexus since it is literally impossible without some friends to do the multiplayer achievements. I have no friends who played this game, let alone own it, so I had to resort to the save file. Good luck with your playthrough, and I hope you do enjoy this game.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "242167899",
+                  "hours_at_review": 34.2,
+                  "minutes_at_review": 2055,
+                  "voted_up": false,
+                  "date": "2026-11-27",
+                  "review_text": "THIS SUCK, BUY THE GAME AND CANNOT ACCESS THE ONLINE FEATURE. THIS STRAIGHT BS",
                   "truncated": false
                 }
               ]
             },
             {
-              "claim_id": "mid-776b8e",
-              "claim": "Reviewers state that online features do not work properly by default on the Steam version.",
+              "claim_id": "mid-9aba91",
+              "claim": "The required Ubisoft launcher is described as slow, laggy, or causing startup and connectivity issues.",
               "citation_verdict": "positive",
               "citation_split": {
                 "positive": 2,
@@ -714,43 +820,105 @@
               },
               "citations": [
                 {
-                  "recommendationid": "232955274",
-                  "hours_at_review": 65.6,
-                  "minutes_at_review": 3936,
+                  "recommendationid": "242896987",
+                  "hours_at_review": 34.1,
+                  "minutes_at_review": 2046,
                   "voted_up": false,
-                  "date": "2026-08-16",
-                  "review_text": "Pretty Good Game... but there are a lot of issues like the fact that I had to use another email account because ubisoft connect does not like my current steam email, and the fact that I have to make an account in the first place. Ubisoft Connect is just not needed imo. \n\nAlso, for an old game, there are loads of funny glitches which I encountered like citizens just become statues for some reason. There are also some missions that were just lacking, especially on the Iraq Fight, that was just bad. Also, I think there's a problem with the online features, they're not working.\n\nThe Good: Graphics are nice. I LOVE the Mechanics, especially the hacking. And the game really forces you to be sneaky as you die really easily. World building is nice like CTOS, hotspots, crime prevention, soundtrack and etc. The soundtrack is fitting to the game, especially that part in UNINVITED. The GUI is very suited for the game something we lost in modern day games. Although I wish I got a reward for filling the reputation bar either on the left or right side. \n\nGame is a bit underwhelming for some reason, but if you can get a DEAL with this game, it's an experience. Its like they planned a lot to implement in the game but it still feels small. The shops is the funniest part as I never used them throughout my playthrough and for some reason they only offer 1 thing. LOL.\n\nTLDR: Game's Fun, Get it when on Sale!",
+                  "date": "2026-12-02",
+                  "review_text": "Ok I'm at the middle of the story, I think. I really love it. Game is sooooo good I didn't even try to get any achievement besides story related ones. HOWEVER. I truly NOT recommend you to buy this game. Why? Game is fun, Game is Amazing, and Interesting. BUT it needs Ubisoft play and I FUCKING HATE IT. I know I've made a lot of bad decisions but forcing me to use Uplay is by far the worst punishment I ever experienced. It is SLOW asf, It won't let you play if WIFI isn't working EVEN IF YOU ARE NOT GOING TO PLAY ONLINE. As far as I know, the only solution for this problem is either not playing it or download it in a console. Not even piracy can go away from that ass ugly launcher. I hope they can let us get rid of it soon, I'll still play anyways, I really like this game. But this will be my last ubisoft game ever. I'm not doing this again. Game 9/10 Uplay -100/10 worse than epstein.",
                   "truncated": false
                 },
                 {
-                  "recommendationid": "231992534",
-                  "hours_at_review": 27.9,
-                  "minutes_at_review": 1671,
+                  "recommendationid": "240594146",
+                  "hours_at_review": 78.0,
+                  "minutes_at_review": 4683,
                   "voted_up": true,
-                  "date": "2026-08-03",
-                  "review_text": "Just finished the main story. \n\nIt’s a fun ride overall, even if the narrative leaves a bit to be desired and falls flat sometimes. The story is pretty serious but [spoiler] the ending is kinda sad. [/spoiler]\n\nThe map is massive, but the open world feels pretty bland. It works fine as a backdrop for missions, but Chicago lacks the vibrant life that makes you actually want to explore it.\n\nThat said, the hacking mechanics are great. \nCombining stealth with manipulating cameras and traffic lights is genuinely satisfying and saves the gameplay loop.\n\nAlso, the Ubisoft launcher is an absolute nightmare to deal with and constantly ruins the experience before you even launch the game. Online doesn't even work on the steam version by default: you have to fix it yourself by buying the game on Ubisoft connect and then refunding it.",
+                  "date": "2026-11-19",
+                  "review_text": "One of the better games I've played,\nGood overall,\nubisoft launcher lags start-up;\nother than that a really awesome game",
                   "truncated": false
                 },
                 {
-                  "recommendationid": "233566407",
-                  "hours_at_review": 51.6,
-                  "minutes_at_review": 3099,
+                  "recommendationid": "240145454",
+                  "hours_at_review": 22.7,
+                  "minutes_at_review": 1361,
                   "voted_up": true,
-                  "date": "2026-08-24",
-                  "review_text": "Watchdogs itself is a pretty great game. Ubisoft's move after Rockstar's legendary gta iv. Although very similar to the gta series, it veers off to a more hacky/interactive world and bases around that. If you liked the gritty story of IV you'll definetly like this story. The setting of the game is also very similar. However if you are more of a fan of the sunny gta V you'd probably like the sequel of this game better. Although theres quite the similaritys, this game so to say wasn't necessarily the most polished. The first E3 demo of this game promised many hacking features which unfortunately didn't make it to the final release, of which most were added to the sequel. The graphics also, being a 2014 game, weren't the best compared to it's rivals. Now when it comes to the steam version of this game there is unfortunately some flaws. Having completed all the acheivments on the ps3 and ps5 versions of the game, it was a breeze. However on steam for some reason ubisoft thinks its a pirated copy thus doesn't allow the online features of the game. This is quite annoying as this problem shouldve been fixed immediately but hasnt. Luckily i already had a copy from ubisoft so i downloaded that, played the prologue, then uninstalled that version and reinstalled the steam version and that seemed to fix the online missions. However any player having to do those extra steps is pretty annoying. Now getting to the actual acheivments, some of them are actually quite fun while others are just straight tedious. I mean 40 fixer contracts is insane, i wish it was half the amount. Or the 100 city hotspots. But that's not even the worse ones! There is the tailed acheivment where 5 players need to tail you which is 100% luck based unless you have another friend to tail you. There is the social lubricant trophy which surprisingly was quite easy on mouse/keyboard, than controller on my last playthrough on playstation. But on controller it took me a lot of trys to get it right. and the most …",
-                  "truncated": true
+                  "date": "2026-11-14",
+                  "review_text": "The definition of generic Ubisoft Open World Game.\r\n\r\nThere's some fun to be had for a few bucks, but it is painfully generic (Dialogue, graphics, gameplay) aside from the ideas it stole from \"Person of Interest\" the TV show.\r\n\r\nPort is also pretty mediocre, I don't think it even has proper borderless fullscreen and it takes forever to start up for some reason, and the only way I could get multiplayer to work was grab a copy on uplay since the steam version doesn't include an online license for some reason.\r\n\r\nSo why the recommend? Because it's ultimately 'fine'. The slow mo for driving and shooting is neat, hacking grenades on enemy belts to make them explode is funny but there's not many more things to highlight.\r\n\r\nDon't be afraid to jump to Watch Dogs 2 instead, which has a more firm identity and sense of fun while expanding on nearly everything.",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "theme": "performance",
+          "claims": [
+            {
+              "claim_id": "mid-c52417",
+              "claim": "Reviewers note that the game requires third-party mods, such as Living City and The Fall of Windy City II, to fix issues and enhance the overall graphics and experience.",
+              "citation_verdict": "positive",
+              "citation_split": {
+                "positive": 6,
+                "negative": 0
+              },
+              "citations": [
+                {
+                  "recommendationid": "243739576",
+                  "hours_at_review": 38.5,
+                  "minutes_at_review": 2307,
+                  "voted_up": true,
+                  "date": "2026-12-13",
+                  "review_text": "The game is very good. I recommend installing Living City and The fall of Windy City II mods to enchance certain parts of the game and graphics.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "243619931",
+                  "hours_at_review": 20.1,
+                  "minutes_at_review": 1206,
+                  "voted_up": true,
+                  "date": "2026-12-12",
+                  "review_text": "Real fun vigilante/hacker fun game. IMHO, this need to be played with these mods; Living City  c/w The Fall of Windy City II, Texture Collection & Gun Flashlight. Such a joy.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "243125481",
+                  "hours_at_review": 63.0,
+                  "minutes_at_review": 3783,
+                  "voted_up": true,
+                  "date": "2026-12-05",
+                  "review_text": "Once modded, the game turned into a cinematic masterpiece for me that i spend well over 60h and possibily longer at the time of making this review, and it possibly became my most favorite game of all time. I modded the game for the first few hours I started the game, because a friend of mine was an expert on the game. For every one watching this review, I personally recommend modding the shit out of this game to whatever you like, since the possibilites are really vast for how you want the game to be. it's really easy to do it too\n\nSummary: Buy it, Perfect it to your own eyes, And play.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240598318",
+                  "hours_at_review": 31.1,
+                  "minutes_at_review": 1863,
+                  "voted_up": true,
+                  "date": "2026-11-19",
+                  "review_text": "well with some mods like the FOWC2 and the living city it will be a great experience",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240561112",
+                  "hours_at_review": 34.3,
+                  "minutes_at_review": 2059,
+                  "voted_up": true,
+                  "date": "2026-11-19",
+                  "review_text": "Still holds up, all these years later. I recommend playing with the Living City mod for a better experience",
+                  "truncated": false
                 }
               ]
             }
           ]
         }
       ],
+      "single_points": [],
       "sourcing": {
         "level": "baseline",
         "triggers": [],
-        "cited_reviews": 11,
-        "cited_recommend": 9,
-        "divergence_p": 0.21,
+        "cited_reviews": 31,
+        "cited_recommend": 26,
+        "divergence_p": 0.0453,
         "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
       }
     },
@@ -758,18 +926,19 @@
       "bucket": "veteran",
       "label": "100h+",
       "hours_range": "over 100 hours",
-      "pool_n": 24,
-      "pct_positive": 95.8,
+      "pool_n": 26,
+      "pct_positive": 96.2,
       "muted": true,
-      "n_note": "n=16 - too few reviews to call",
+      "n_note": "n=17 - too few reviews to call",
       "summary": null,
       "themes": [],
+      "single_points": [],
       "sourcing": null
     }
   ],
   "footer": {
-    "pool_n": 1206,
-    "steam_total_reviews": 20866,
+    "pool_n": 1200,
+    "steam_total_reviews": 21971,
     "cohort_count": 3,
     "basis": "pre-quota pool swept at ingestion (a sample of Steam, not a census)"
   }

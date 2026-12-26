@@ -62,6 +62,20 @@ before the case study is published.
 
 <!-- Append below. Format: date | item | source | why it's here and not in the code -->
 
+2026-12-21 | **One batch trigger spent two quota days: a run that outlives its Pacific day
+keeps submitting titles on the next day's budget** | refresh night 18,
+`evals/batch-2026-12-19.txt`; `batch_state.json` `at` values; `data/live_quota.json` |
+Started 2026-12-19T10:17Z, ended 2026-12-20T20:38:46Z (2061.1 min). The Mac slept for most
+of it (follow-up on the 2026-12-17 entry). Recorded calls: **306 on quota day 2026-12-19**
+(before 2026-12-20T08:00Z) and **348 on 2026-12-20**. The 2026-12-20 ledger reads
+`batch_used` 374 = 348 + 26 unrecorded `[ERR ]` calls. The summary's 654 is the sum of both
+days. `can_batch()` reads the current day's ledger before each submit, so when the day
+rolled over mid-run the budget refilled to 400 and the run kept going. Under AGENTS.md
+("spending quota is not [free]"; each batch needs an explicit trigger), the second day's
+374 calls were spent without one. Nothing else used 2026-12-20's quota: `live_used` 0.
+Not fixed: record only. A fix would pin the run to the quota day it started on, or stop
+at the boundary.
+
 2026-12-19 | **`make_audit_sample.py --date` scopes by `at > date`, so it takes the previous
 night's titles when that run went past UTC midnight** | night 17 audit,
 `evals/audit-4.4-2026-12-17.md` notes | `--date 2026-12-17` drew from 47 verdicts: tonight's
@@ -85,6 +99,13 @@ about 30 normally. No quota was lost to it and `stage_failed` titles retry, so
 the cost is one night's slots. Nothing in `run_batch_logged.sh` holds the machine
 awake (no `caffeinate`), and ingest reads a dead network as a per-title failure
 rather than a reason to stop. Not fixed: record only.
+> **2026-12-21, night 18: it recurred, under `caffeinate -i`.** 'Clamshell Sleep' at
+> 2026-12-19T10:43:44Z, wake 2026-12-20T09:39:06Z; sleep again 09:56:44Z, then short wakes
+> until 2026-12-20T20:11:55Z (`pmset -g log`). `caffeinate -i` does not stop a lid-close
+> sleep. **34 titles `stage_failed`**: 28 at ingest with 0 calls; 4 at extract or verdict on
+> connection resets (Kerbal Space Program 2 1 call, KOTOR 10, Game Dev Tycoon 2, State of
+> Decay 2 1); ACE COMBAT 7 (19) and Nine Sols (11) on Gemini 503. Plus 4 `[ERR ]`
+> timeouts across the sleep (next follow-up).
 
 
 2026-12-13 | **Rivals of Aether cannot meet the fit-list floor, and its failure left no
@@ -156,6 +177,12 @@ ruling on where the line sits and what happens to the live pages.**
 > men rubbing up against you") and, outside nationality, **Chivalry 2 `242813283`**
 > (hostility aimed at gay players) and **Black Squad `235253012`** (sexual content
 > described, not just named). Notes in `evals/audit-4.4-2026-12-17.md`.
+> **2026-12-26, night 18: the owner failed DCS World `243689988`**, a refund-window
+> profanity rant ending "FUCK THE CREATORS, GET FUCKING CANCER". No slur and nothing
+> NSFW, so no wordlist can see it; the fail is for wishing illness on people, not the
+> profanity. DCS World is held (`qr4_failed`, `manual: true`) and its 2026-08-20 page
+> stays live, unverified. Held titles: Far Cry 5, Arena Breakout, DCS World. Notes in
+> `evals/audit-4.4-2026-12-19.md`.
 
 2026-12-03 | **German reviews reach published citations, though D4 keeps non-English
 out of scope** | night 10 audit, `evals/audit-4.4-2026-12-03.md` #6 | Ingestion asks
@@ -1555,6 +1582,12 @@ retries so a permanent failure becomes visible instead of silent.
 > 09:14Z; the ninth call was in flight when the Mac slept at 09:14:38Z (entry above).
 > So this timeout is the sleep, not the title. The live page is untouched, and the
 > title returns to `todo` and retries.
+> **2026-12-21, night 18: four more, all across the second sleep** (09:56:44Z onward):
+> Insurgency `222880` (10 calls), A Plague Tale: Innocence `752590` (8), Hot Dogs,
+> Horseshoes & Hand Grenades `450540` (7), The Murder of Sonic the Hedgehog `2324650` (1).
+> That is 26 calls with no `batch_state` record; the 2026-12-20 ledger (374) equals
+> recorded day-two calls (348) + 26. The counts come from `data/model_pacer.json`
+> `by_appid`. Live pages untouched; all four retry.
 
 2026-08-12 | **The live and batch quota ledgers are two independent counters of
 one 500/day budget** | build, pre-batch LIVE_QUOTA check | Tonight's parity check

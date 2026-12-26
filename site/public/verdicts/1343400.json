@@ -1,7 +1,8 @@
 {
   "appid": "1343400",
   "game_name": "RuneScape ®",
-  "generated_at": "2026-08-24T09:20:51Z",
+  "generated_at": "2026-12-20T15:36:23Z",
+  "claims_verified": true,
   "art": {
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1343400/164e54273831e76f820378b4c6e0c21e0a4834e2/header.jpg?t=1771947591",
     "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1343400/582ac7ed39d516c72cfdf87d79b7db1b059683ac/capsule_231x87.jpg?t=1771947591",
@@ -12,49 +13,51 @@
     "synthesis": "gemini-3.5-flash-lite"
   },
   "cost": {
-    "model_calls": 3,
+    "model_calls": 16,
     "basis": "gemini requests charged to this appid on this quota day, on the machine that generated it. equals this run's cost on a fresh CI runner; a same-day regeneration on a dev machine accumulates. pipeline diagnostic - never rendered."
   },
   "verdict": {
     "word": "Wait",
-    "tagline": "Classic grinding and steep subscription walls meet jarring technical inconsistencies.",
+    "tagline": "Classic grinds locked behind clumsy launchers and subscription walls.",
     "for_you_if": [
-      "you enjoy deep progression loops in classic MMORPG worlds",
-      "you do not mind relying on external guides for quests"
+      "you enjoy deep and long term skill grinds",
+      "you already rely on external community wikis",
+      "you do not mind paying a monthly subscription"
     ],
     "not_for_you_if": [
-      "you require standard WASD movement controls",
-      "you want access to content without a paid subscription",
-      "you are put off by mixed visual asset styles"
+      "you struggle with launch crashes or black screens",
+      "you need rebindable controls right away",
+      "you want to avoid mandatory separate launchers",
+      "you are unwilling to pay a monthly membership"
     ]
   },
   "split_bar": [
     {
       "bucket": "refund_window",
       "label": "<2h refund window",
-      "pool_n": 109,
-      "pct_positive": 33.9,
+      "pool_n": 104,
+      "pct_positive": 33.7,
       "muted": false
     },
     {
       "bucket": "early",
       "label": "2-20h",
-      "pool_n": 206,
-      "pct_positive": 76.2,
+      "pool_n": 238,
+      "pct_positive": 73.9,
       "muted": false
     },
     {
       "bucket": "mid",
       "label": "20-100h",
-      "pool_n": 187,
-      "pct_positive": 77.5,
+      "pool_n": 196,
+      "pct_positive": 77.0,
       "muted": false
     },
     {
       "bucket": "veteran",
       "label": "100h+",
-      "pool_n": 299,
-      "pct_positive": 73.6,
+      "pool_n": 361,
+      "pct_positive": 75.9,
       "muted": false
     }
   ],
@@ -63,50 +66,45 @@
       "flag_id": "cohort_divergence",
       "type": "segmentation",
       "direction": null,
-      "shape": "rise_then_fall",
-      "sentence": "Positive sentiment shifts significantly across different play time tiers.",
+      "shape": "monotonic_increase",
+      "sentence": "Positive sentiment increases significantly between early play sessions and later hours.",
       "evidence": {
         "sequence": [
           {
             "cohort": "refund_window",
             "label": "under 2 hours",
-            "pct_positive": 33.9,
-            "pool_n": 109
+            "pct_positive": 33.7,
+            "pool_n": 104
           },
           {
             "cohort": "early",
             "label": "2-20 hours",
-            "pct_positive": 76.2,
-            "pool_n": 206
+            "pct_positive": 73.9,
+            "pool_n": 238
           },
           {
             "cohort": "mid",
             "label": "20-100 hours",
-            "pct_positive": 77.5,
-            "pool_n": 187
+            "pct_positive": 77.0,
+            "pool_n": 196
           },
           {
             "cohort": "veteran",
             "label": "over 100 hours",
-            "pct_positive": 73.6,
-            "pool_n": 299
+            "pct_positive": 75.9,
+            "pool_n": 361
           }
         ],
-        "shape": "rise_then_fall",
+        "shape": "monotonic_increase",
         "low_cohort": "refund_window",
         "low_cohort_label": "under 2 hours",
-        "low_pct_positive": 33.9,
-        "low_pool_n": 109,
+        "low_pct_positive": 33.7,
+        "low_pool_n": 104,
         "high_cohort": "mid",
         "high_cohort_label": "20-100 hours",
-        "high_pct_positive": 77.5,
-        "high_pool_n": 187,
-        "gap_pts": 43.6,
-        "peak_cohort": "mid",
-        "peak_pct_positive": 77.5,
-        "post_peak_low_cohort": "veteran",
-        "post_peak_low_pct_positive": 73.6,
-        "drop_after_peak_pts": 3.9
+        "high_pct_positive": 77.0,
+        "high_pool_n": 196,
+        "gap_pts": 43.3
       }
     },
     {
@@ -114,14 +112,14 @@
       "type": "recency",
       "direction": "declined",
       "shape": null,
-      "sentence": "Recent scores fall below historical lifetime averages.",
+      "sentence": "Recent reviews show a slight drop in positive sentiment compared to the lifetime average.",
       "evidence": {
-        "recent_pool_pct_positive": 69.8,
-        "recent_pool_n": 801,
+        "recent_pool_pct_positive": 70.7,
+        "recent_pool_n": 899,
         "recent_window_days": 365,
-        "steam_lifetime_pct_positive": 81.5,
-        "steam_total_reviews": 21779,
-        "delta_pts": -11.7
+        "steam_lifetime_pct_positive": 81.3,
+        "steam_total_reviews": 22290,
+        "delta_pts": -10.6
       }
     }
   ],
@@ -130,18 +128,56 @@
       "bucket": "refund_window",
       "label": "<2h refund window",
       "hours_range": "under 2 hours",
-      "pool_n": 109,
-      "pct_positive": 33.9,
+      "pool_n": 104,
+      "pct_positive": 33.7,
       "muted": false,
       "n_note": null,
-      "summary": "New players face restrictive movement controls, account linking hurdles, and subscription costs.",
+      "summary": "Players experience launch failures, unbindable controls, and account linking barriers right at the start.",
       "themes": [
         {
-          "theme": "difficulty",
+          "theme": "performance",
           "claims": [
             {
-              "claim_id": "ref-2794d2",
-              "claim": "The game does not support WASD keys for movement.",
+              "claim_id": "ref-fa312a",
+              "claim": "Reviewers report that the game fails to launch, resulting in a black screen or requiring closure through the task manager.",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 0,
+                "negative": 3
+              },
+              "citations": [
+                {
+                  "recommendationid": "231032051",
+                  "hours_at_review": 0.4,
+                  "minutes_at_review": 22,
+                  "voted_up": false,
+                  "date": "2026-07-22",
+                  "review_text": "this game broke ned fix , after download it when open just Black screen it not start .",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "226886660",
+                  "hours_at_review": 0.1,
+                  "minutes_at_review": 9,
+                  "voted_up": false,
+                  "date": "2026-05-31",
+                  "review_text": "game wont launch no matter what i do, black screen on launch. cleared cache, reinstalled, no dice. played it on a worse pc before so i know thats not the issue",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "227327259",
+                  "hours_at_review": 0.1,
+                  "minutes_at_review": 6,
+                  "voted_up": false,
+                  "date": "2026-06-06",
+                  "review_text": "Downloaded, refuses to launch the game at all? I have to go to task manager and force end task.",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "ref-918f09",
+              "claim": "Reviewers report that the game fails to launch or displays only a black screen on startup.",
               "citation_verdict": "negative",
               "citation_split": {
                 "positive": 0,
@@ -149,21 +185,64 @@
               },
               "citations": [
                 {
-                  "recommendationid": "221085123",
-                  "hours_at_review": 0.8,
-                  "minutes_at_review": null,
+                  "recommendationid": "231032051",
+                  "hours_at_review": 0.4,
+                  "minutes_at_review": 22,
                   "voted_up": false,
-                  "date": "2026-03-19",
-                  "review_text": "Can't even use WASD to move around. Is this still 2001?",
+                  "date": "2026-07-22",
+                  "review_text": "this game broke ned fix , after download it when open just Black screen it not start .",
                   "truncated": false
                 },
                 {
-                  "recommendationid": "218363757",
-                  "hours_at_review": 0.5,
-                  "minutes_at_review": null,
+                  "recommendationid": "226886660",
+                  "hours_at_review": 0.1,
+                  "minutes_at_review": 9,
                   "voted_up": false,
-                  "date": "2026-02-15",
-                  "review_text": "Myb its reallly good game with deep this and that.....But no wASD,,,,,,Uninstall straight away.",
+                  "date": "2026-05-31",
+                  "review_text": "game wont launch no matter what i do, black screen on launch. cleared cache, reinstalled, no dice. played it on a worse pc before so i know thats not the issue",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "theme": "difficulty",
+          "claims": [
+            {
+              "claim_id": "ref-adc4ca",
+              "claim": "Reviewers describe the controls as clunky and awkward, noting that important keys cannot be rebound.",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 0,
+                "negative": 3
+              },
+              "citations": [
+                {
+                  "recommendationid": "233947205",
+                  "hours_at_review": 0.8,
+                  "minutes_at_review": 49,
+                  "voted_up": false,
+                  "date": "2026-08-29",
+                  "review_text": "The controls are bad and you can't rebind the important keys.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "233286324",
+                  "hours_at_review": 0.8,
+                  "minutes_at_review": 45,
+                  "voted_up": false,
+                  "date": "2026-08-20",
+                  "review_text": "clunky, awkward, weird controls, and frankly just not that fun.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "227162092",
+                  "hours_at_review": 0.2,
+                  "minutes_at_review": 11,
+                  "voted_up": false,
+                  "date": "2026-06-04",
+                  "review_text": "I have never played a game that aged as poorly as this one. Large input delay, clunky controls, and overall uninteresting game play.",
                   "truncated": false
                 }
               ]
@@ -174,73 +253,77 @@
           "theme": "access",
           "claims": [
             {
-              "claim_id": "ref-c7bb8b",
-              "claim": "Account linking between Steam and the game is described as difficult to figure out with no option to unlink.",
-              "citation_verdict": "mixed",
+              "claim_id": "ref-47ea9c",
+              "claim": "Reviewers experience login and account linking barriers, such as difficulties migrating old accounts or requiring a separate launcher.",
+              "citation_verdict": "negative",
               "citation_split": {
                 "positive": 1,
-                "negative": 1
+                "negative": 2
               },
               "citations": [
                 {
+                  "recommendationid": "234340460",
+                  "hours_at_review": 0.3,
+                  "minutes_at_review": 21,
+                  "voted_up": false,
+                  "date": "2026-09-02",
+                  "review_text": "At this time, the game is incredibly difficult to migrate my old runescape account. Beyond frustrating, I wanted to get back to playing this classic game but linking my old Jagex account made this an extremely terrible experience. Do better.",
+                  "truncated": false
+                },
+                {
                   "recommendationid": "230487381",
                   "hours_at_review": 0.9,
-                  "minutes_at_review": null,
+                  "minutes_at_review": 57,
                   "voted_up": true,
                   "date": "2026-07-14",
                   "review_text": "Isn't new player friendly enough. Annoying to get started with accounts and characters unless you use there Jagex Launcher.",
                   "truncated": false
                 },
                 {
-                  "recommendationid": "220120770",
-                  "hours_at_review": 0.9,
-                  "minutes_at_review": null,
+                  "recommendationid": "227694655",
+                  "hours_at_review": 0.2,
+                  "minutes_at_review": 13,
                   "voted_up": false,
-                  "date": "2026-03-07",
-                  "review_text": "The start was ok. But there was no option to unlink my steam account..  Unable to change the guild. All instructions are different from actual interface. The account linking is a nightmare. good luck figuring that out for new starters.. \nDeleted.",
+                  "date": "2026-06-11",
+                  "review_text": "RuneScape looks fun and i played Dragonwilds but Runescape is so hard to get into..after creating an account and setting up a password strong enough to make them happy then i thought i might get to play but no!!  i now have to sign in to steam even though i clicked the game from STEAM! wtf ?! so i dont know my steam info which is why i stay logged in and dont have to worry about it. So i uninstalled and will never be able to play apparently. Its  trash game that wants your data and anything else it can get. Im a money spender on games i like but this company clearly makes too many steps to just start a game even so i will blow money on a game that deserves it.",
                   "truncated": false
                 }
               ]
-            }
-          ]
-        },
-        {
-          "theme": "monetization",
-          "claims": [
+            },
             {
-              "claim_id": "ref-7d8bdc",
-              "claim": "Subscription and membership prices have increased.",
+              "claim_id": "ref-a4084d",
+              "claim": "Reviewers highlight difficulties and friction when attempting to link, migrate, or set up older accounts through Steam and the Jagex launcher.",
               "citation_verdict": "negative",
               "citation_split": {
-                "positive": 0,
-                "negative": 3
+                "positive": 1,
+                "negative": 2
               },
               "citations": [
                 {
-                  "recommendationid": "222172827",
-                  "hours_at_review": 0.1,
-                  "minutes_at_review": null,
-                  "voted_up": false,
-                  "date": "2026-03-31",
-                  "review_text": "Don't like rs3 too much mtx, osrs is far better. And the price increase sucks as well.",
-                  "truncated": false
-                },
-                {
-                  "recommendationid": "221632435",
-                  "hours_at_review": 0.1,
-                  "minutes_at_review": null,
-                  "voted_up": false,
-                  "date": "2026-03-25",
-                  "review_text": "Unsubbed after the recent price hike, and given how they've treated players that were grandfathered in at better rates I can't imagine coming back to a game that shouldn't cost more than 5 a month.\n\nThanks for the brief nostalgia hit, see yall never",
-                  "truncated": false
-                },
-                {
-                  "recommendationid": "218423730",
+                  "recommendationid": "234340460",
                   "hours_at_review": 0.3,
-                  "minutes_at_review": null,
+                  "minutes_at_review": 21,
                   "voted_up": false,
-                  "date": "2026-02-15",
-                  "review_text": "tl;dr any other game is better value for money than this glorified idle clicker\n\n\ni am reviewing  both rs3 and osrs in this review and have more than 20k hours of play time\n\nwhen this game was £2.50 a month, it was great compared to others £7.99 value but now its gone up to £10.99 and realise the content you have gotten since then is pitiful many fans started to question jagex about using more accounts per membership, so they add mtx to the game and started tournaments to osrs with large cash prizes while jagex sends its player base of an image of membership increases (we are talking £30 here) for things every other game offers for free, like customer support\n\nspeaking of customer support, rs3 has a cybering problem, not like other mmos where its off to the side, i am talking right at the start of the game with...... interesting names, this has been brought up to jagex numerus times, there is even a youtube video explaining it and jagex still ignores this (this is right after you finish the tutorial, you go to the main world and almost instantly asked to suck some ones ♥♥♥♥), the banning system is nothing more than a joke as players can just make multiple alt accounts (through the same jagex account) and be treated like a new player\n\nthe servers are terrible and often ddosed and just laggy, updates are very slow even when it comes to major bugs and even when new content comes out its dead with in less than a week but hey, we get a dev blog that probably had more work put into it than the update",
+                  "date": "2026-09-02",
+                  "review_text": "At this time, the game is incredibly difficult to migrate my old runescape account. Beyond frustrating, I wanted to get back to playing this classic game but linking my old Jagex account made this an extremely terrible experience. Do better.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "230487381",
+                  "hours_at_review": 0.9,
+                  "minutes_at_review": 57,
+                  "voted_up": true,
+                  "date": "2026-07-14",
+                  "review_text": "Isn't new player friendly enough. Annoying to get started with accounts and characters unless you use there Jagex Launcher.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "227694655",
+                  "hours_at_review": 0.2,
+                  "minutes_at_review": 13,
+                  "voted_up": false,
+                  "date": "2026-06-11",
+                  "review_text": "RuneScape looks fun and i played Dragonwilds but Runescape is so hard to get into..after creating an account and setting up a password strong enough to make them happy then i thought i might get to play but no!!  i now have to sign in to steam even though i clicked the game from STEAM! wtf ?! so i dont know my steam info which is why i stay logged in and dont have to worry about it. So i uninstalled and will never be able to play apparently. Its  trash game that wants your data and anything else it can get. Im a money spender on games i like but this company clearly makes too many steps to just start a game even so i will blow money on a game that deserves it.",
                   "truncated": false
                 }
               ]
@@ -248,12 +331,28 @@
           ]
         }
       ],
+      "single_points": [
+        {
+          "point_id": "one-078c74f4",
+          "text": "One reviewer says the controls are bad and you can't rebind the important keys.",
+          "theme": "difficulty",
+          "citation": {
+            "recommendationid": "233947205",
+            "hours_at_review": 0.8,
+            "minutes_at_review": 49,
+            "voted_up": false,
+            "date": "2026-08-29",
+            "review_text": "The controls are bad and you can't rebind the important keys.",
+            "truncated": false
+          }
+        }
+      ],
       "sourcing": {
         "level": "baseline",
         "triggers": [],
-        "cited_reviews": 7,
+        "cited_reviews": 9,
         "cited_recommend": 1,
-        "divergence_p": 0.253,
+        "divergence_p": 0.138,
         "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
       }
     },
@@ -261,74 +360,40 @@
       "bucket": "early",
       "label": "2-20h",
       "hours_range": "2-20 hours",
-      "pool_n": 206,
-      "pct_positive": 76.2,
+      "pool_n": 238,
+      "pct_positive": 73.9,
       "muted": false,
       "n_note": null,
-      "summary": "Inventory updates ease gathering while world transitions and subscription walls cause friction.",
+      "summary": "Reviewers encounter confusing character setup and find much of the content locked behind paid subscriptions.",
       "themes": [
         {
-          "theme": "difficulty",
+          "theme": "access",
           "claims": [
             {
-              "claim_id": "ear-745c71",
-              "claim": "Reviewers note that the game features quality of life updates where gathering tools and items do not take up inventory space.",
-              "citation_verdict": "positive",
+              "claim_id": "ear-3794f3",
+              "claim": "Reviewers note that creating a new character or navigating character links through Steam is difficult and confusing.",
+              "citation_verdict": "negative",
               "citation_split": {
-                "positive": 2,
-                "negative": 0
+                "positive": 0,
+                "negative": 2
               },
               "citations": [
                 {
-                  "recommendationid": "233162493",
-                  "hours_at_review": 5.9,
-                  "minutes_at_review": null,
-                  "voted_up": true,
-                  "date": "2026-08-19",
-                  "review_text": "to the people who don't like RuneScape 3 please try it the main reason i like it is it make me a loot goblin to gathering resources of all types i hated that in the original made it difficult to gather resources with the limited space rune 3 doesn't have that problem",
-                  "truncated": false
-                },
-                {
-                  "recommendationid": "232483897",
-                  "hours_at_review": 8.3,
-                  "minutes_at_review": null,
-                  "voted_up": true,
-                  "date": "2026-08-10",
-                  "review_text": "Better than the original. Lots of quality of life updates. New teleport system. Tools don't take up space in your inventory (like a pickaxe or tinderbox).",
-                  "truncated": false
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "theme": "performance",
-          "claims": [
-            {
-              "claim_id": "ear-2978f9",
-              "claim": "Reviewers experience long loading screens when switching between game worlds through Steam.",
-              "citation_verdict": "mixed",
-              "citation_split": {
-                "positive": 1,
-                "negative": 1
-              },
-              "citations": [
-                {
-                  "recommendationid": "231705692",
-                  "hours_at_review": 12.7,
-                  "minutes_at_review": null,
-                  "voted_up": true,
-                  "date": "2026-07-31",
-                  "review_text": "Listen, if you want to play RuneScape, weather that's OSRS or RS3. Don't do it through steam. This is the one and only game I can say that for.\n\nThat aside. I've spent more hours on my main from 2007 than any of my steam titles. Something close to 2000 hrs.\nThis game is fantastic, both versions have merit. But I'll always come back to the character I started my gaming journey with all those years ago.",
-                  "truncated": false
-                },
-                {
-                  "recommendationid": "225547460",
-                  "hours_at_review": 2.9,
-                  "minutes_at_review": null,
+                  "recommendationid": "242564332",
+                  "hours_at_review": 14.3,
+                  "minutes_at_review": 856,
                   "voted_up": false,
-                  "date": "2026-05-15",
-                  "review_text": "I have played this game many years ago on my laptop now that I have steam I have been having problems with it getting to a different world because the loading screen take 20mins I’ve never had this problem before luckily it’s a free game",
+                  "date": "2026-11-29",
+                  "review_text": "how do I make a new character???\n",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "237318964",
+                  "hours_at_review": 2.8,
+                  "minutes_at_review": 166,
+                  "voted_up": false,
+                  "date": "2026-10-09",
+                  "review_text": "All I wanted to do was create a new character after returning. Linking/Unlinking to steam is a wild goose chase. Maybe they will figure it out with Reignited.",
                   "truncated": false
                 }
               ]
@@ -339,62 +404,8 @@
           "theme": "monetization",
           "claims": [
             {
-              "claim_id": "ear-cdd276",
-              "claim": "Reviewers report that game content, skills, and activities are restricted unless players purchase a membership subscription.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "228208188",
-                  "hours_at_review": 10.8,
-                  "minutes_at_review": null,
-                  "voted_up": false,
-                  "date": "2026-06-17",
-                  "review_text": "over 90% of this games playable content is locked behind a pay wall. A majority of each classes abilities are locked behind a pay wall. Don't bother investing time into necromancer, crafting and upgrading necromancer gear is locked behind a pay wall. corporate greed is inescapable and this game is a waste of time. This game is \"pay to enjoy\"",
-                  "truncated": false
-                },
-                {
-                  "recommendationid": "225195498",
-                  "hours_at_review": 9.6,
-                  "minutes_at_review": null,
-                  "voted_up": false,
-                  "date": "2026-05-10",
-                  "review_text": "They got too greedy with the monetization. I liked this game up until the last year when they got rid of the free and earnable daily lottery spins (100's of hour on the official RS launcher). They said it was to avoid giving certain players an unfair advantage that took away from the achievements of those who grinded.... And then they added experience you can straight up buy for cash directly. Also the vast majority of content (>90%) is behind the membership paywall. \n\nThere's no point in playing anymore if you aren't paying, because leveling up your skills becomes even more of a grind with only the free options. I won't lie, I would pay for it when they had the lottery spins because each day I had my challenges to motivate what I would do and I enjoyed it. Now without that, I just don't have the reason to consistently get on which means I'm also not making any progress since at the high levels you need consistent commitment to get anywhere. Also, I don't want to reward scummy practices.\n\nRIP to a game I loved since my childhood. Don't waste your time getting into it. So many better things to do.",
-                  "truncated": false
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "sourcing": {
-        "level": "baseline",
-        "triggers": [],
-        "cited_reviews": 6,
-        "cited_recommend": 3,
-        "divergence_p": 0.151,
-        "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
-      }
-    },
-    {
-      "bucket": "mid",
-      "label": "20-100h",
-      "hours_range": "20-100 hours",
-      "pool_n": 187,
-      "pct_positive": 77.5,
-      "muted": false,
-      "n_note": null,
-      "summary": "Free content boundaries restrict exploration and obscure progression requires external guides.",
-      "themes": [
-        {
-          "theme": "content",
-          "claims": [
-            {
-              "claim_id": "mid-cb02db",
-              "claim": "Reviewers describe the free-to-play version as heavily restricted, noting that large portions of the map, skills, gear crafting, and quests are locked behind the membership subscription.",
+              "claim_id": "ear-5bd3b4",
+              "claim": "Reviewers state that much of the game's content is locked behind a paid subscription wall.",
               "citation_verdict": "negative",
               "citation_split": {
                 "positive": 1,
@@ -402,48 +413,103 @@
               },
               "citations": [
                 {
-                  "recommendationid": "232706488",
-                  "hours_at_review": 23.6,
-                  "minutes_at_review": null,
-                  "voted_up": false,
-                  "date": "2026-08-13",
-                  "review_text": "here is a perspective from someone who didnt play as a kid and wanted to try the game. This game is cool, leveling feels rewarding to me and there is a decent amount of stuff to do BUT i have no idea how people have the nerve to say that this game can be reasonably played without the subscription. Most of the games content, in the form of new entire chunks of the map are behind this subscription. Meaning you can explore a sliver of what the games has to offer as a free to play player. There are even skills and gear you cant craft unless you are a member. Additionally even if you are in a area that isnt locked to you, there are even quests there locked behind paywall. Despite being a ancient game from 99 they have the nerve to ask for $15 a month for the subscription. This is the greed they talk about in the bible. If this game had come out today exactly how it is now, this game would be crucified. Everything feels dated which is fine but $15 is way too high. i wouldnt even consider it until it was in the $5-$7 range, this game is not world of warcraft and the fact that they believe that they bring the same amount of content as WoW to justify the membership cost sickens me.",
-                  "truncated": false
-                },
-                {
-                  "recommendationid": "228879547",
-                  "hours_at_review": 27.7,
-                  "minutes_at_review": null,
-                  "voted_up": false,
-                  "date": "2026-06-26",
-                  "review_text": "Not Recommended\n\n\"I genuinely love the gameplay, the progression, and the world—the developers made a great game here. However, I cannot recommend it as a free-to-play title. It feels like hitting a massive brick wall when you realize just how much content is blocked by the membership subscription. If it were advertised strictly as a subscription MMO with a generous free trial, that would be one thing, but hiding the vast majority of the game behind a paywall under the guise of being 'free' leaves a bad taste.\"",
-                  "truncated": false
-                },
-                {
-                  "recommendationid": "231431740",
-                  "hours_at_review": 34.0,
-                  "minutes_at_review": null,
-                  "voted_up": false,
-                  "date": "2026-07-27",
-                  "review_text": "\"Free to play\" with everything blocked behind paywall...",
-                  "truncated": false
-                },
-                {
-                  "recommendationid": "228678903",
-                  "hours_at_review": 54.8,
-                  "minutes_at_review": null,
+                  "recommendationid": "242944928",
+                  "hours_at_review": 15.9,
+                  "minutes_at_review": 954,
                   "voted_up": true,
-                  "date": "2026-06-23",
-                  "review_text": "its good for less then half the content. up to lvl 65 of crafting or skills is the limit. and even half the content in between that. after that is members only. monthly subscription. so if you aren't going to worry about the members stuff, better to play old school runescape. There is a large amount of content thought so you will def have centuries of grinding if you like that thing.",
+                  "date": "2026-12-02",
+                  "review_text": "[b]Worth trying at least once, with a few caveats.[/b]\nRuneScape 3 is genuinely a fun game, even if it gets super grindy and sometimes feels like \"Busybody: The Game.\" Jumping in this late definitely sucks, between the massive wall of info cluttering the screen and decades of content, I honestly feel like an old man trying to figure out what's going on. That feeling of even if you are there you already missed out lingers.\nIn a world of Project: Gorgon and similar other MMOs, coming into RS3 as a new player is uniquely tough. The community isn't rude or toxic at all, but it feels like being an untrained new hire at a really supportive job where every single coworker is a seasoned veteran about to retire. Everyone is nice, yet you quickly realize just how hopelessly behind you are.\nI’m leaving a positive review because I really think everyone should experience it at least once, and oh my the quests are really fun and unique. That said, actually sticking with it is a tough sell: almost [b] all the best content is locked behind membership, and the subscription prices are exorbitant with zero regional pricing.[/b] Jump in, mess around with the free stuff, and see if it hooks you before opening your wallet, but do know: [u]people play the old school one, this here is niche so you`ll either pay to play or have to grinding for days to be f2p[/u] and it will not be worth at all!",
                   "truncated": false
                 },
                 {
-                  "recommendationid": "225021146",
-                  "hours_at_review": 31.3,
-                  "minutes_at_review": null,
+                  "recommendationid": "240559298",
+                  "hours_at_review": 3.9,
+                  "minutes_at_review": 235,
                   "voted_up": false,
-                  "date": "2026-05-08",
-                  "review_text": "\"RuneScape can be played free, but also offers optional membership that unlocks even more thrilling content.\"\n\nYeah, so about that. 95% of the game is locked behind membership. When you lock most of the game, free2play is just a demo. You want whole game then you need to pay us, monthly. Hell, if I want to pay monthly for a game I would go play WoW, not this.\n\nAnd did I mention how much they want for their subscription? I think we are just a joke to them.\n\nI will explain. It is about price of a game. What it gives and how it looks. Something like Runescape should have sub of like 5$? I think at least that would suffice but their greed. Well I know there are some hardcore RS players that live and sleep in this game but I am not one of them. I look at game, what fun I can have in it, how it looks and it's whole cost. If I don't like what I see as a whole, negative. Other than that there is game game looks better and it's mix of RS and Ultima and you know what? It's free2play and it's open world and with small sub that is optional. Sure, have shop with items, a bit overprice maybe but look at it that they need to pay for servers. RS have not only overprice Sub. They added a shop with coins for real money.\n\nI don't know why people prefer this game when they have so much better ones. That game I mention it's called \"Shroud of the Avatar: Forsaken Virtues\". Way much more deserves love and players. Go there, on Steam and check it. Fully open not hidden behind a lie of F2P and lock up 95% of content.",
+                  "date": "2026-11-19",
+                  "review_text": "fun for about the first 5-10 hours then you realize literally everything cool is paywalled by a subscription",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "238998036",
+                  "hours_at_review": 3.4,
+                  "minutes_at_review": 204,
+                  "voted_up": false,
+                  "date": "2026-10-31",
+                  "review_text": "Forced memberships... Can't progress without a membership. \r\nStupid concept, way to ruin the game....",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "237824943",
+                  "hours_at_review": 7.8,
+                  "minutes_at_review": 471,
+                  "voted_up": false,
+                  "date": "2026-10-16",
+                  "review_text": "Well if you want a subscription based game then here you go because you cant do much without it. The community had to go and whine about reignited so now the rest of us have to suffer and will never get a new updated graphics RuneScape that's not riddled with MTX. \n\nI was actually interested in RuneScape Ignited, sad to see the whales of this game make such a big deal about it\n\nHope the game dies it's what they deserve.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "237323930",
+                  "hours_at_review": 7.2,
+                  "minutes_at_review": 434,
+                  "voted_up": false,
+                  "date": "2026-10-09",
+                  "review_text": "Pushing for you to become a member SO hard. Really off-putting. No thank you",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "single_points": [],
+      "sourcing": {
+        "level": "baseline",
+        "triggers": [],
+        "cited_reviews": 7,
+        "cited_recommend": 1,
+        "divergence_p": 0.00172,
+        "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
+      }
+    },
+    {
+      "bucket": "mid",
+      "label": "20-100h",
+      "hours_range": "20-100 hours",
+      "pool_n": 196,
+      "pct_positive": 77.0,
+      "muted": false,
+      "n_note": null,
+      "summary": "Players note that progressing requires expensive monthly memberships, external wikis for poorly directed quests, and long repetitive grinds.",
+      "themes": [
+        {
+          "theme": "monetization",
+          "claims": [
+            {
+              "claim_id": "mid-139fa1",
+              "claim": "Reviewers state that a monthly membership is required to access the full game, and complain about the high subscription cost relative to other MMORPGs.",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 0,
+                "negative": 2
+              },
+              "citations": [
+                {
+                  "recommendationid": "243990376",
+                  "hours_at_review": 29.6,
+                  "minutes_at_review": 1779,
+                  "voted_up": false,
+                  "date": "2026-12-17",
+                  "review_text": "As someone who owns both Melvor games, it's honestly saddening to see how clunky and predatory RuneScape still is, not to mention pathetic and pitiful. The amount of content that remains locked behind a membership that costs far more than it should makes it practically unplayable and certainly not worth playing, especially if you want to just progress on an Ironman character by yourself or with just your friends. I genuinely feel sorry for the people who pay for membership when Jagex has shown that they care more about their bottom line than making the game actually enjoyable to play (look no further than the shitty controls, typos and horrible directions for quests that have existed for at least a decade, and minimal graphics that somehow still manage to throttle your system). There is truly nothing fun about the game when you're literally constantly reminded about all of the things you're locked out of as a F2P player. A simple recommendation for the soul-sucking devs out there: add a setting to hide literally everything with your annoying ass membership icon slapped on it. At least that would make it still feel like a game, rather than merely a nostalgia-baiting money-extraction device.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "237936244",
+                  "hours_at_review": 24.1,
+                  "minutes_at_review": 1445,
+                  "voted_up": false,
+                  "date": "2026-10-17",
+                  "review_text": "I have around 20 hours on my main account but just wanted to leave this review on steam for others to see. The game is really good.  A great dopamine farm type of game. Seeing the level up messagew and hearing the chime does something to you. It's very theraputic to just go chop down some trees for a little while. Progress really feels earned.\n\nThe main problem is the player slots and price. It costs about the same as WoW but WoW gives you 8 character slots for $21.50 aud a month. Runescape is $21 aud and you only get 1 CHARACTER PER ACCOUNT!!! If you want a main and an Ironman that costs 2 SUBSCRIPTIONS!!! Please give us at least 2 character slots so we can enjoy the game with and without Ironman restrictions. You can't go from normal to iron man if you change your mind so you need to restart your entire account if you want to change.\n\nThe ame used to be cheaper then the other MMOs like FF14 and WoW but it isn't anymore. Major selling point just removed. You still get OSRS and RS3 for one sub which is nice but you also get classic and retail WoW for one sub so I would consider this industry standard.\n\nGood game bogged down by a lacking subscription service. Also the game is microtransactioned to hell but you can ignore it (I have and haven't been pestered or annoyed by it. Just if it's something that you care about there are alot of micro transactions you could choose to buy)",
                   "truncated": false
                 }
               ]
@@ -454,8 +520,8 @@
           "theme": "difficulty",
           "claims": [
             {
-              "claim_id": "mid-75a22a",
-              "claim": "Reviewers report that the game requires consulting external guides like the RuneScape Wiki because in-game explanations and quest progression are cryptic or lacking.",
+              "claim_id": "mid-bb23ac",
+              "claim": "Reviewers note that quests contain poor directions, typos, and confusing design that often requires using external online guides and the RuneScape Wiki to complete.",
               "citation_verdict": "positive",
               "citation_split": {
                 "positive": 2,
@@ -463,43 +529,145 @@
               },
               "citations": [
                 {
-                  "recommendationid": "231012975",
-                  "hours_at_review": 91.5,
-                  "minutes_at_review": null,
-                  "voted_up": true,
-                  "date": "2026-07-21",
-                  "review_text": "If you love sandbox RPGs with massive depth, this is an absolute gem.\n\nThe Free-to-Play portion gives you a ridiculous amount of content for zero dollars. What I love most is the freedom: combat is only as much of a focus as you choose it to be—you can easily spend hours focusing entirely on crafting, mining, and working the market instead.\n\nIt took me around 100+ hours of gameplay to reach the final F2P quest, so you definitely get your time's worth. The game systems can be confusing at first, so keep the RuneScape Wiki open whenever you get stuck!\n\n10/10 sandbox freedom.",
-                  "truncated": false
-                },
-                {
-                  "recommendationid": "227698120",
-                  "hours_at_review": 28.4,
-                  "minutes_at_review": null,
+                  "recommendationid": "243990376",
+                  "hours_at_review": 29.6,
+                  "minutes_at_review": 1779,
                   "voted_up": false,
-                  "date": "2026-06-11",
-                  "review_text": "I know there are a lot of people who enjoy Runescape but after 28 hours of playing I honestly cannot see it.\nIts extremely grindy and tedious, Quests are boring and the game suffers from poor quest structure and ingame aid Also you don't have a way to filter members only quests out if you are a free to play adding more frustration to it.\nI had to constantly look up things on the wiki simply because of a lack of clear explanations, also even the most basic materials are an absurd grind. \nI tried out Magic and quickly came to the realization that unless you find a staff with magic infuused with an element you will have to grind to the point where you get frankly sick of it. \nAt low level Air is something you can get with relative ease but the moment you try to get Water essence you are out of luck because you need a Water talisman to get it. So you figure its something you should be able to craft once you have the level right? Wrong, the water talisman is a drop either by a enemy you will not have the level to beat at that point or you need to purchase it at the runecrafter guild which you can only access at runecrafting 50 and then you also need the special currency which is yet another grind.\nAll this does is frustrate and discourage people doing mage because warrior is way easier to grind and make gear for.\nRanger has similar problems but not as severe as the mage.\nThere are more things but its honestly pointless to mention its a miserable experience and I could not find any fun out of it.\nThis is of course just my take but I would not recommend this if you have only limited time to play each week and want to spend the few hours you have with something fun, because you will in all likelyhood not find it here.",
+                  "date": "2026-12-17",
+                  "review_text": "As someone who owns both Melvor games, it's honestly saddening to see how clunky and predatory RuneScape still is, not to mention pathetic and pitiful. The amount of content that remains locked behind a membership that costs far more than it should makes it practically unplayable and certainly not worth playing, especially if you want to just progress on an Ironman character by yourself or with just your friends. I genuinely feel sorry for the people who pay for membership when Jagex has shown that they care more about their bottom line than making the game actually enjoyable to play (look no further than the shitty controls, typos and horrible directions for quests that have existed for at least a decade, and minimal graphics that somehow still manage to throttle your system). There is truly nothing fun about the game when you're literally constantly reminded about all of the things you're locked out of as a F2P player. A simple recommendation for the soul-sucking devs out there: add a setting to hide literally everything with your annoying ass membership icon slapped on it. At least that would make it still feel like a game, rather than merely a nostalgia-baiting money-extraction device.",
                   "truncated": false
                 },
                 {
-                  "recommendationid": "223599862",
-                  "hours_at_review": 25.6,
-                  "minutes_at_review": null,
+                  "recommendationid": "243352124",
+                  "hours_at_review": 28.2,
+                  "minutes_at_review": 1692,
                   "voted_up": true,
-                  "date": "2026-04-19",
-                  "review_text": "Only issues is that finding the items to complete quests is very cryptic and difficult for a new player...",
+                  "date": "2026-12-08",
+                  "review_text": "I have basically never player before, and starting in december 2026, the adventure guide is great! \n\nI just had some troubles, i think its buggs hopefully fixed, because i apparently sometime in the past had done the tutorial island, and basically quit right after. I think at least, but some issue, had to do some archeology, what was annoying i had to find help online in a browser.\n\nNow its running, a cool game so far",
                   "truncated": false
+                },
+                {
+                  "recommendationid": "238725550",
+                  "hours_at_review": 35.5,
+                  "minutes_at_review": 2132,
+                  "voted_up": true,
+                  "date": "2026-10-28",
+                  "review_text": "RuneScape 3 is a rare kind of game that rewards patience, curiosity, and the willingness to come back after months away.\n\nI’ve played on and off for years, and that’s one of its biggest strengths. You can drop it for a long stretch and pick it right back up without feeling completely lost. There’s always something waiting: a skill cape, a quest that unlocks three more, a seasonal event that ties skilling into earning the latest cosmetics, or just another rare drop to chase. The world is massive—surface map, underground areas, portals to other places—and it never really stops expanding in interesting ways.\n\nThe grind is real, but it’s the kind of grind that feels purposeful. You can go hard on bosses, rare pets, or collection goals, or you can keep things more relaxed with semi-passive skilling and chatting with people along the way. The community is generally chill, and the RuneScape Wiki is basically required reading if you want to understand the odds on rare drops or figure out what a random item or quest actually wants from you. The game doesn’t hold your hand much (even as the “modern” version of RuneScape), so you’ll get stuck sometimes. That’s part of the charm for a lot of people, but it can be rough for brand-new players.\n\nIf you’ve played Old School RuneScape, this is the same core game with better graphics, a cleaner UI, and extra skills. I’m not knocking OSRS—it’s great in its own way—but RS3 is the version I prefer. There’s plenty of challenge if you want it: Wilderness content, revenants, bosses, structured minigames like Clan Wars or Castle Wars, and more. There’s also an overwhelming amount of content overall, which is probably why the game has lasted as long as it has.\n\nA few notes: I’m still not the biggest fan of how the Grand Exchange works, though you can learn it and make solid money if you put the time in. The game is very click-heavy. And membership recently went up to $15 a month. For a title with this much longevity and content, it feels rea…",
+                  "truncated": true
+                }
+              ]
+            },
+            {
+              "claim_id": "mid-c21301",
+              "claim": "Reviewers describe the game as lacking in early guidance, noting that players must rely on external browser wikis or online help to figure out systems and quests.",
+              "citation_verdict": "positive",
+              "citation_split": {
+                "positive": 2,
+                "negative": 0
+              },
+              "citations": [
+                {
+                  "recommendationid": "243352124",
+                  "hours_at_review": 28.2,
+                  "minutes_at_review": 1692,
+                  "voted_up": true,
+                  "date": "2026-12-08",
+                  "review_text": "I have basically never player before, and starting in december 2026, the adventure guide is great! \n\nI just had some troubles, i think its buggs hopefully fixed, because i apparently sometime in the past had done the tutorial island, and basically quit right after. I think at least, but some issue, had to do some archeology, what was annoying i had to find help online in a browser.\n\nNow its running, a cool game so far",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "238725550",
+                  "hours_at_review": 35.5,
+                  "minutes_at_review": 2132,
+                  "voted_up": true,
+                  "date": "2026-10-28",
+                  "review_text": "RuneScape 3 is a rare kind of game that rewards patience, curiosity, and the willingness to come back after months away.\n\nI’ve played on and off for years, and that’s one of its biggest strengths. You can drop it for a long stretch and pick it right back up without feeling completely lost. There’s always something waiting: a skill cape, a quest that unlocks three more, a seasonal event that ties skilling into earning the latest cosmetics, or just another rare drop to chase. The world is massive—surface map, underground areas, portals to other places—and it never really stops expanding in interesting ways.\n\nThe grind is real, but it’s the kind of grind that feels purposeful. You can go hard on bosses, rare pets, or collection goals, or you can keep things more relaxed with semi-passive skilling and chatting with people along the way. The community is generally chill, and the RuneScape Wiki is basically required reading if you want to understand the odds on rare drops or figure out what a random item or quest actually wants from you. The game doesn’t hold your hand much (even as the “modern” version of RuneScape), so you’ll get stuck sometimes. That’s part of the charm for a lot of people, but it can be rough for brand-new players.\n\nIf you’ve played Old School RuneScape, this is the same core game with better graphics, a cleaner UI, and extra skills. I’m not knocking OSRS—it’s great in its own way—but RS3 is the version I prefer. There’s plenty of challenge if you want it: Wilderness content, revenants, bosses, structured minigames like Clan Wars or Castle Wars, and more. There’s also an overwhelming amount of content overall, which is probably why the game has lasted as long as it has.\n\nA few notes: I’m still not the biggest fan of how the Grand Exchange works, though you can learn it and make solid money if you put the time in. The game is very click-heavy. And membership recently went up to $15 a month. For a title with this much longevity and content, it feels rea…",
+                  "truncated": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "theme": "content",
+          "claims": [
+            {
+              "claim_id": "mid-e7b653",
+              "claim": "Reviewers describe the gameplay as heavily focused on long, repetitive grinds involving skills like mining, woodcutting, and fishing.",
+              "citation_verdict": "positive",
+              "citation_split": {
+                "positive": 3,
+                "negative": 0
+              },
+              "citations": [
+                {
+                  "recommendationid": "243387054",
+                  "hours_at_review": 26.4,
+                  "minutes_at_review": 1584,
+                  "voted_up": true,
+                  "date": "2026-12-09",
+                  "review_text": "I’ve been playing this game off and on for the last 19 years. Recently came back from a yearly hiatus and I’ve gotten sucked back into the magic this game provides. I will note that this game is a grind, but an adventure nonetheless that as you progress through, at your given pace, you start to understand and enjoy its charm. Still one of the best games I ever sunk my life into. I would recommend atleast giving the game a try, it’s f2p to a certain point with lots of quests and skills to enjoy but is far better with membership.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "243201405",
+                  "hours_at_review": 28.9,
+                  "minutes_at_review": 1734,
+                  "voted_up": true,
+                  "date": "2026-12-06",
+                  "review_text": "**RuneScape: The Ultimate Employment Simulator**\n\nCongratulations! You are now employed.\n\nYour responsibilities include:\n\n- Mining rocks for 8 hours.\n- Cutting trees for 8 hours.\n- Fishing for 8 hours.\n- Cooking food for 8 hours.\n- Fighting monsters for 8 hours.\n- Repeating the same activity until your soul leaves your body.\n\nThere is no annual leave.\nThere is no retirement plan.\nThere is no HR department.\n\nYour salary is imaginary gold coins.\n\n**Work-Life Balance:** 0/10\n**Overtime:** Mandatory\n**Job Satisfaction:** 10/10\n**Addiction:** 10/10\n\nFinally, a game that understands the working class.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "238725550",
+                  "hours_at_review": 35.5,
+                  "minutes_at_review": 2132,
+                  "voted_up": true,
+                  "date": "2026-10-28",
+                  "review_text": "RuneScape 3 is a rare kind of game that rewards patience, curiosity, and the willingness to come back after months away.\n\nI’ve played on and off for years, and that’s one of its biggest strengths. You can drop it for a long stretch and pick it right back up without feeling completely lost. There’s always something waiting: a skill cape, a quest that unlocks three more, a seasonal event that ties skilling into earning the latest cosmetics, or just another rare drop to chase. The world is massive—surface map, underground areas, portals to other places—and it never really stops expanding in interesting ways.\n\nThe grind is real, but it’s the kind of grind that feels purposeful. You can go hard on bosses, rare pets, or collection goals, or you can keep things more relaxed with semi-passive skilling and chatting with people along the way. The community is generally chill, and the RuneScape Wiki is basically required reading if you want to understand the odds on rare drops or figure out what a random item or quest actually wants from you. The game doesn’t hold your hand much (even as the “modern” version of RuneScape), so you’ll get stuck sometimes. That’s part of the charm for a lot of people, but it can be rough for brand-new players.\n\nIf you’ve played Old School RuneScape, this is the same core game with better graphics, a cleaner UI, and extra skills. I’m not knocking OSRS—it’s great in its own way—but RS3 is the version I prefer. There’s plenty of challenge if you want it: Wilderness content, revenants, bosses, structured minigames like Clan Wars or Castle Wars, and more. There’s also an overwhelming amount of content overall, which is probably why the game has lasted as long as it has.\n\nA few notes: I’m still not the biggest fan of how the Grand Exchange works, though you can learn it and make solid money if you put the time in. The game is very click-heavy. And membership recently went up to $15 a month. For a title with this much longevity and content, it feels rea…",
+                  "truncated": true
                 }
               ]
             }
           ]
         }
       ],
+      "single_points": [
+        {
+          "point_id": "one-d5af23bc",
+          "text": "One reviewer says the game has shitty controls, typos, and horrible directions for quests that have existed for at least a decade.",
+          "theme": "content",
+          "citation": {
+            "recommendationid": "243990376",
+            "hours_at_review": 29.6,
+            "minutes_at_review": 1779,
+            "voted_up": false,
+            "date": "2026-12-17",
+            "review_text": "As someone who owns both Melvor games, it's honestly saddening to see how clunky and predatory RuneScape still is, not to mention pathetic and pitiful. The amount of content that remains locked behind a membership that costs far more than it should makes it practically unplayable and certainly not worth playing, especially if you want to just progress on an Ironman character by yourself or with just your friends. I genuinely feel sorry for the people who pay for membership when Jagex has shown that they care more about their bottom line than making the game actually enjoyable to play (look no further than the shitty controls, typos and horrible directions for quests that have existed for at least a decade, and minimal graphics that somehow still manage to throttle your system). There is truly nothing fun about the game when you're literally constantly reminded about all of the things you're locked out of as a F2P player. A simple recommendation for the soul-sucking devs out there: add a setting to hide literally everything with your annoying ass membership icon slapped on it. At least that would make it still feel like a game, rather than merely a nostalgia-baiting money-extraction device.",
+            "truncated": false
+          }
+        },
+        {
+          "point_id": "one-b5e85108",
+          "text": "One reviewer says the game doesn't hold your hand much so you'll get stuck sometimes.",
+          "theme": "difficulty",
+          "citation": {
+            "recommendationid": "238725550",
+            "hours_at_review": 35.5,
+            "minutes_at_review": 2132,
+            "voted_up": true,
+            "date": "2026-10-28",
+            "review_text": "RuneScape 3 is a rare kind of game that rewards patience, curiosity, and the willingness to come back after months away.\n\nI’ve played on and off for years, and that’s one of its biggest strengths. You can drop it for a long stretch and pick it right back up without feeling completely lost. There’s always something waiting: a skill cape, a quest that unlocks three more, a seasonal event that ties skilling into earning the latest cosmetics, or just another rare drop to chase. The world is massive—surface map, underground areas, portals to other places—and it never really stops expanding in interesting ways.\n\nThe grind is real, but it’s the kind of grind that feels purposeful. You can go hard on bosses, rare pets, or collection goals, or you can keep things more relaxed with semi-passive skilling and chatting with people along the way. The community is generally chill, and the RuneScape Wiki is basically required reading if you want to understand the odds on rare drops or figure out what a random item or quest actually wants from you. The game doesn’t hold your hand much (even as the “modern” version of RuneScape), so you’ll get stuck sometimes. That’s part of the charm for a lot of people, but it can be rough for brand-new players.\n\nIf you’ve played Old School RuneScape, this is the same core game with better graphics, a cleaner UI, and extra skills. I’m not knocking OSRS—it’s great in its own way—but RS3 is the version I prefer. There’s plenty of challenge if you want it: Wilderness content, revenants, bosses, structured minigames like Clan Wars or Castle Wars, and more. There’s also an overwhelming amount of content overall, which is probably why the game has lasted as long as it has.\n\nA few notes: I’m still not the biggest fan of how the Grand Exchange works, though you can learn it and make solid money if you put the time in. The game is very click-heavy. And membership recently went up to $15 a month. For a title with this much longevity and content, it feels rea…",
+            "truncated": true
+          }
+        }
+      ],
       "sourcing": {
         "level": "baseline",
         "triggers": [],
-        "cited_reviews": 8,
-        "cited_recommend": 3,
-        "divergence_p": 0.0174,
+        "cited_reviews": 6,
+        "cited_recommend": 4,
+        "divergence_p": 0.418,
         "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
       }
     },
@@ -507,62 +675,34 @@
       "bucket": "veteran",
       "label": "100h+",
       "hours_range": "over 100 hours",
-      "pool_n": 299,
-      "pct_positive": 73.6,
+      "pool_n": 361,
+      "pct_positive": 75.9,
       "muted": false,
       "n_note": null,
-      "summary": "Long-term players encounter mismatched graphical assets across the environment.",
-      "themes": [
+      "summary": null,
+      "themes": [],
+      "single_points": [
         {
-          "theme": "performance",
-          "claims": [
-            {
-              "claim_id": "vet-396d03",
-              "claim": "Reviewers experience technical issues where graphics mix old and new models together across the environment.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "228691778",
-                  "hours_at_review": 749.3,
-                  "minutes_at_review": null,
-                  "voted_up": false,
-                  "date": "2026-06-24",
-                  "review_text": "Update: The amount of lag that these 100-200 pop servers have is also extremely annoying. Abilities arent responding 2/3 of the time, good luck prayer flicking. Youd think the norwegian server would be stable when played from norway with such a population. Bosses lacking sound ques for their ability in a game where you have to look at 3-4 things at the same time. Everything being tick based might also be some of the most frustrating thing to deal with ever. Inputs are constantly swallowed into nothingness, constantly having to deal with it everywhere is infuriation when you are inputting multiple actions inside a tick, and then having to redo the exact same action again. Im just so frustrated because I want to like the game, i really do. but its just death of a thousand cuts atm. \nOriginal:\nPlaying for a month now, game crashes 2-5 times a day, horrible quest progression(Constantly locked from continuing quests wiki and ingame says i should be able to do, because my \"phase\" is wrong), massive amount of bugs, and graphics are all over the place with old and new models and environment graphics intertwined. Astounding lack in quality of life and settings. \nIm kind of left wondering what they have been doing the last 25 years.\n  Maybe this will change, im just... shocked at how bad the experience is compared to OSRS. I really wish it was better. Im gonna keep trying to play through it, but its been a frustrating amount of time spent banging my head against the wall trying to make my way through this game.  Praying plugins might save some of it... and why the heck does my presets not change my action bars... what in the world is going on Jagex...",
-                  "truncated": false
-                },
-                {
-                  "recommendationid": "228344565",
-                  "hours_at_review": 5174.7,
-                  "minutes_at_review": null,
-                  "voted_up": false,
-                  "date": "2026-06-19",
-                  "review_text": "avoid this game at all costs. devs dont care anymore and just about every clan in the game is run by adults who act like children and snowflakes or people who just enjoy lying and making things up just to get you kicked from a clan. devs sit there and say they are listening to the community but yet turn around and remove things that the community was overly against removing. the removal of wilderness flash events, the removal the travelling merchant without fixing the minigames the merchant helped to complete, the removal of the daily login rewards for doing your dailies, etc etc all of it the community was against and yet the devs removed them anyways. the devs are lying out their a$$3$ and it shows. and the raising of membership prices without the rise in quality updates is a big issues too. there is also the scamming of premier members out of their items they paid to have for a whole year. as well as the fact they games updates are constantly released with bugs. i would say avoid this game at all costs dont bother playing it. once my membership runs out this month im done with this game.",
-                  "truncated": false
-                }
-              ]
-            }
-          ]
+          "point_id": "one-1ef7a4a8",
+          "text": "One reviewer says free-to-play access functions like a free trial rather than a full game, locking players out of endgame content, high-level gear, and restricting several skills like agility and slayer at level 5.",
+          "theme": "monetization",
+          "citation": {
+            "recommendationid": "240418493",
+            "hours_at_review": 227.6,
+            "minutes_at_review": 13653,
+            "voted_up": false,
+            "date": "2026-11-17",
+            "review_text": "Short answer is. I would say yes and may change my answer in the future, but currently I do not recommend this if you are not going to be a member as you're locked out of most of the content. Think of F2P as a free trial rather than having a full game that takes a bit longer to get to if you don't pay for membership.\r\n\r\nHear me out now free players,\r\nIf you want to play endgame content. You can't. You can only wear up to a certain grade of armor and weapons before it locks you from equipping them unless you're a member. If you get temporary membership and it runs out it locks you out of using the member equips. Let me break down a list of things you can't do if you're not a member.\r\n\r\n- Can't craft or use past the halfway mark of armor and weapons.\r\n- Can't eat past a certain food quality for health regen.\r\n- Anything gained in membership is not allowed to use except the skilling you've gained.\r\n- Agility is locked for leveling past 5. You know, the thing that allows you to run longer for stamina.\r\n- Slayer level is locked for leveling past 5. You can't kill or do damage enough to kill certain higher end monsters without a specific level.\r\n- Here's a \"few\" things you are locked from leveling past 5 in f2p. Agility, Slayer, Construction, Archaeology, Herblore, Thieving, Hunter, Divination, Necromancy (this one I can understand), Farming (that's fine), Summoning and Invention (which is also fine).\r\n- If you hit mid to endgame content before membership is up consider your game on halt or slow crawl.\r\n\r\nLet me hit on some positives here.\r\nIf you have membership the game is wonderful. You can play tailored to how you want. If you feel like doing blacksmithing then go for it. If you want to quest today then do it. If you want to fight some monsters go for it. The game is tailored so you can play however you feel like playing.\r\n\r\nIt is a mmorpg and the community is mostly positive and helpful. The game is pretty big overall and there's a lot to accomplish and it's not a su…",
+            "truncated": true
+          }
         }
       ],
-      "sourcing": {
-        "level": "escalated",
-        "triggers": [
-          "thin"
-        ],
-        "cited_reviews": 2,
-        "cited_recommend": 0,
-        "divergence_p": 0.0697,
-        "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
-      }
+      "sourcing": null
     }
   ],
   "footer": {
-    "pool_n": 801,
-    "steam_total_reviews": 21779,
+    "pool_n": 899,
+    "steam_total_reviews": 22290,
     "cohort_count": 4,
     "basis": "pre-quota pool swept at ingestion (a sample of Steam, not a census)"
   }

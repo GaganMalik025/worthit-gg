@@ -1,7 +1,8 @@
 {
   "appid": "824270",
   "game_name": "KovaaK's",
-  "generated_at": "2026-08-20T11:54:50Z",
+  "generated_at": "2026-12-19T10:39:59Z",
+  "claims_verified": true,
   "art": {
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/824270/header.jpg?t=1786726218",
     "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/824270/capsule_231x87.jpg?t=1786726218",
@@ -12,106 +13,252 @@
     "synthesis": "gemini-3.5-flash-lite"
   },
   "cost": {
-    "model_calls": 11,
+    "model_calls": 14,
     "basis": "gemini requests charged to this appid on this quota day, on the machine that generated it. equals this run's cost on a fresh CI runner; a same-day regeneration on a dev machine accumulates. pipeline diagnostic - never rendered."
   },
   "verdict": {
     "word": "Buy",
-    "tagline": "Essential aim training despite technical hiccups.",
+    "tagline": "A powerful training tool hidden beneath a remarkably rough interface.",
     "for_you_if": [
-      "you want dedicated tools to sharpen your aim",
-      "you value deep customization options"
+      "you want a dedicated aim trainer",
+      "you prefer a one-time purchase"
     ],
     "not_for_you_if": [
-      "you cannot tolerate random game freezes",
-      "you need a completely stable startup experience"
+      "you expect a polished user interface",
+      "you encounter playlist updating issues"
     ]
   },
   "split_bar": [
     {
       "bucket": "refund_window",
       "label": "<2h refund window",
-      "pool_n": 54,
-      "pct_positive": 75.9,
+      "pool_n": 45,
+      "pct_positive": 62.2,
       "muted": false
     },
     {
       "bucket": "early",
       "label": "2-20h",
-      "pool_n": 456,
+      "pool_n": 454,
       "pct_positive": 93.4,
       "muted": false
     },
     {
       "bucket": "mid",
       "label": "20-100h",
-      "pool_n": 402,
-      "pct_positive": 94.5,
+      "pool_n": 405,
+      "pct_positive": 94.3,
       "muted": false
     },
     {
       "bucket": "veteran",
       "label": "100h+",
-      "pool_n": 290,
-      "pct_positive": 91.4,
+      "pool_n": 296,
+      "pct_positive": 92.6,
       "muted": false
     }
   ],
-  "distortion_flags": [],
+  "distortion_flags": [
+    {
+      "flag_id": "cohort_divergence",
+      "type": "segmentation",
+      "direction": null,
+      "shape": "monotonic_increase",
+      "sentence": "Initial dissatisfaction gives way to overwhelming approval as players spend more time with the software.",
+      "evidence": {
+        "sequence": [
+          {
+            "cohort": "refund_window",
+            "label": "under 2 hours",
+            "pct_positive": 62.2,
+            "pool_n": 45
+          },
+          {
+            "cohort": "early",
+            "label": "2-20 hours",
+            "pct_positive": 93.4,
+            "pool_n": 454
+          },
+          {
+            "cohort": "mid",
+            "label": "20-100 hours",
+            "pct_positive": 94.3,
+            "pool_n": 405
+          },
+          {
+            "cohort": "veteran",
+            "label": "over 100 hours",
+            "pct_positive": 92.6,
+            "pool_n": 296
+          }
+        ],
+        "shape": "monotonic_increase",
+        "low_cohort": "refund_window",
+        "low_cohort_label": "under 2 hours",
+        "low_pct_positive": 62.2,
+        "low_pool_n": 45,
+        "high_cohort": "mid",
+        "high_cohort_label": "20-100 hours",
+        "high_pct_positive": 94.3,
+        "high_pool_n": 405,
+        "gap_pts": 32.1
+      }
+    }
+  ],
   "cohorts": [
     {
       "bucket": "refund_window",
       "label": "<2h refund window",
       "hours_range": "under 2 hours",
-      "pool_n": 54,
-      "pct_positive": 75.9,
+      "pool_n": 45,
+      "pct_positive": 62.2,
       "muted": false,
       "n_note": null,
-      "summary": "Players encounter bugs that disrupt basic crosshair adjustments.",
+      "summary": "Early testers struggle with poor user interfaces, subscription pop-ups, and playlist update errors.",
       "themes": [
+        {
+          "theme": "monetization",
+          "claims": [
+            {
+              "claim_id": "ref-4ccba0",
+              "claim": "Reviewers report pop-up ads for subscriptions.",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 0,
+                "negative": 2
+              },
+              "citations": [
+                {
+                  "recommendationid": "240360636",
+                  "hours_at_review": 0.8,
+                  "minutes_at_review": 50,
+                  "voted_up": false,
+                  "date": "2026-11-16",
+                  "review_text": "paid 10$ for this, just to get pop-up ads for the subscription? fuck off",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "237610747",
+                  "hours_at_review": 0.1,
+                  "minutes_at_review": 5,
+                  "voted_up": false,
+                  "date": "2026-10-13",
+                  "review_text": "Don't buy it. Too overhyped. Devs wants you to buy a game tracking DLC and pay a subscription for some features. Game it-self afwul, UI/UX worse then ever.",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "ref-ccb1a6",
+              "claim": "Reviewers note the presence of paid downloadable content and subscription requirements for certain features.",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 0,
+                "negative": 2
+              },
+              "citations": [
+                {
+                  "recommendationid": "240360636",
+                  "hours_at_review": 0.8,
+                  "minutes_at_review": 50,
+                  "voted_up": false,
+                  "date": "2026-11-16",
+                  "review_text": "paid 10$ for this, just to get pop-up ads for the subscription? fuck off",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "237610747",
+                  "hours_at_review": 0.1,
+                  "minutes_at_review": 5,
+                  "voted_up": false,
+                  "date": "2026-10-13",
+                  "review_text": "Don't buy it. Too overhyped. Devs wants you to buy a game tracking DLC and pay a subscription for some features. Game it-self afwul, UI/UX worse then ever.",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        },
         {
           "theme": "performance",
           "claims": [
             {
-              "claim_id": "ref-4ad66c",
-              "claim": "Reviewers report bugs preventing them from changing crosshairs.",
-              "citation_verdict": "mixed",
+              "claim_id": "ref-23a551",
+              "claim": "Reviewers encounter issues with downloading or updating playlists and scenarios.",
+              "citation_verdict": "negative",
               "citation_split": {
-                "positive": 1,
-                "negative": 1
+                "positive": 0,
+                "negative": 2
               },
               "citations": [
                 {
-                  "recommendationid": "229450673",
-                  "hours_at_review": 0.7,
+                  "recommendationid": "243293550",
+                  "hours_at_review": 1.2,
+                  "minutes_at_review": 72,
                   "voted_up": false,
-                  "date": "2026-07-02",
-                  "review_text": "the first time I ran kovaaks it bombarded me with glitches I googled a lot of bugs and how to fix them. I would've probably spent more time troubleshooting than actually getting to aim train. (also why is it such a pain in the ass to add a custom crosshair)",
-                  "truncated": false,
-                  "minutes_at_review": 41
+                  "date": "2026-12-07",
+                  "review_text": "Every time I try a playlist, Kovaaks continues to retry downloading that playlist, never succeeding.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "227660417",
-                  "hours_at_review": 1.9,
-                  "voted_up": true,
-                  "date": "2026-06-10",
-                  "review_text": "cant change crosshairs due to a bug 8/10",
-                  "truncated": false,
-                  "minutes_at_review": 111
+                  "recommendationid": "232336909",
+                  "hours_at_review": 0.9,
+                  "minutes_at_review": 57,
+                  "voted_up": false,
+                  "date": "2026-08-08",
+                  "review_text": "Unoptimized. When replaying a scenario there is sometimes a weird lag at the beginning.\nSome scenarios could use a short countdown timer instead of just starting.\nInterface is horrible. Also, when you change language some texts don't fit inside buttons.\nLast time, for some reason, couldn't download new scenarios.",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "ref-1868f4",
+              "claim": "Reviewers describe the user interface and user experience as poor or horrible.",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 0,
+                "negative": 3
+              },
+              "citations": [
+                {
+                  "recommendationid": "239455913",
+                  "hours_at_review": 0.7,
+                  "minutes_at_review": 44,
+                  "voted_up": false,
+                  "date": "2026-11-05",
+                  "review_text": "Bad UX. Horrible trade of money vs value, raw training of aim can be done in cs2. App itself relies on external tools and community too much, there is no point in paying money if developers put the burden of making quality training setup on community in hopes that they will make it good and for free(for free for developers of course). There are other tools that are both cheaper of for free and of better quality at the same time.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "237610747",
+                  "hours_at_review": 0.1,
+                  "minutes_at_review": 5,
+                  "voted_up": false,
+                  "date": "2026-10-13",
+                  "review_text": "Don't buy it. Too overhyped. Devs wants you to buy a game tracking DLC and pay a subscription for some features. Game it-self afwul, UI/UX worse then ever.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "232336909",
+                  "hours_at_review": 0.9,
+                  "minutes_at_review": 57,
+                  "voted_up": false,
+                  "date": "2026-08-08",
+                  "review_text": "Unoptimized. When replaying a scenario there is sometimes a weird lag at the beginning.\nSome scenarios could use a short countdown timer instead of just starting.\nInterface is horrible. Also, when you change language some texts don't fit inside buttons.\nLast time, for some reason, couldn't download new scenarios.",
+                  "truncated": false
                 }
               ]
             }
           ]
         }
       ],
+      "single_points": [],
       "sourcing": {
-        "level": "escalated",
-        "triggers": [
-          "thin"
-        ],
-        "cited_reviews": 2,
-        "cited_recommend": 1,
-        "divergence_p": 0.424,
+        "level": "baseline",
+        "triggers": [],
+        "cited_reviews": 5,
+        "cited_recommend": 0,
+        "divergence_p": 0.00772,
         "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
       }
     },
@@ -119,89 +266,65 @@
       "bucket": "early",
       "label": "2-20h",
       "hours_range": "2-20 hours",
-      "pool_n": 456,
+      "pool_n": 454,
       "pct_positive": 93.4,
       "muted": false,
       "n_note": null,
-      "summary": "Players experience startup failures and server disconnects alongside extensive customization options.",
+      "summary": "Players appreciate the lack of subscription walls compared to other trainers.",
       "themes": [
         {
-          "theme": "performance",
+          "theme": "monetization",
           "claims": [
             {
-              "claim_id": "ear-28d757",
-              "claim": "Reviewers experience technical issues where the game freezes, reports servers as offline, or fails to start up entirely.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "233077410",
-                  "hours_at_review": 4.6,
-                  "voted_up": false,
-                  "date": "2026-08-17",
-                  "review_text": "Wanted to practice tracking, and now I can't, it just freezes and also says the servers are offline. \n",
-                  "truncated": false,
-                  "minutes_at_review": 278
-                },
-                {
-                  "recommendationid": "232601876",
-                  "hours_at_review": 6.0,
-                  "voted_up": false,
-                  "date": "2026-08-11",
-                  "review_text": "The Game doesnt start. Paid money for something that doesnt work. I shouldnt be expected to troubleshoot and fix something I paid for. I can understand doing it for pirated games.",
-                  "truncated": false,
-                  "minutes_at_review": 363
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "theme": "content",
-          "claims": [
-            {
-              "claim_id": "ear-1099a5",
-              "claim": "Reviewers describe the game as customizable with sound variety and settings that replicate other games.",
+              "claim_id": "ear-52ed4d",
+              "claim": "The software is a one-time purchase without subscription walls, unlike alternative trainers.",
               "citation_verdict": "positive",
               "citation_split": {
-                "positive": 2,
+                "positive": 3,
                 "negative": 0
               },
               "citations": [
                 {
-                  "recommendationid": "232637692",
-                  "hours_at_review": 5.9,
+                  "recommendationid": "243490013",
+                  "hours_at_review": 2.6,
+                  "minutes_at_review": 158,
                   "voted_up": true,
-                  "date": "2026-08-12",
-                  "review_text": "Graphics- Not bad not the best but it is good for a aim trainer and it has no blur or anything that much. So I rate the graphics a 3/5.\r\nSounds- There is a lot of variety for the sounds so I would rate this a 4/5\r\nGameplay- Solid gameplay it can replicate so many games settings and the community maps are very good for practicing aim. So I rate the gameplay a 4/5\r\nOverall this game is a solid 3/5 for aim training I recommend this game to people.",
-                  "truncated": false,
-                  "minutes_at_review": 356
+                  "date": "2026-12-10",
+                  "review_text": "If you're trying to choose between this and Aimlabs. This one is cheaper. You pay for it yes. But it's a one time payment. Aimlabs was free before. It still is, however, they added paid stuff in the trainer so if you wanna train with the \"best tools\" you have to pay for their subscription. Unless anyone knows a different aim trainer that's free also. I recommend this one.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "232354016",
-                  "hours_at_review": 3.1,
+                  "recommendationid": "242968220",
+                  "hours_at_review": 5.5,
+                  "minutes_at_review": 333,
                   "voted_up": true,
-                  "date": "2026-08-08",
-                  "review_text": "Customizability on another level for a aim trainer.",
-                  "truncated": false,
-                  "minutes_at_review": 189
+                  "date": "2026-12-03",
+                  "review_text": "atleast with this aim trainer i dont get spammed with ads and subscriptions",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "242865747",
+                  "hours_at_review": 4.7,
+                  "minutes_at_review": 281,
+                  "voted_up": true,
+                  "date": "2026-12-01",
+                  "review_text": "I would highly recommend. If you're wondering whether you should get this as opposed to Aim Labs like I did, I suggest you do get this. To access Aim Labs fully you need a sub, whereas with Kovaak's you only buy it once and you have everything you would ever need.",
+                  "truncated": false
                 }
               ]
             }
           ]
         }
       ],
+      "single_points": [],
       "sourcing": {
         "level": "escalated",
         "triggers": [
           "thin"
         ],
-        "cited_reviews": 4,
-        "cited_recommend": 2,
-        "divergence_p": 0.0239,
+        "cited_reviews": 3,
+        "cited_recommend": 3,
+        "divergence_p": 1.0,
         "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
       }
     },
@@ -209,74 +332,62 @@
       "bucket": "mid",
       "label": "20-100h",
       "hours_range": "20-100 hours",
-      "pool_n": 402,
-      "pct_positive": 94.5,
+      "pool_n": 405,
+      "pct_positive": 94.3,
       "muted": false,
       "n_note": null,
-      "summary": "Experienced players find steady value in the training environment.",
+      "summary": null,
       "themes": [],
+      "single_points": [
+        {
+          "point_id": "one-f70ca7c2",
+          "text": "One reviewer says they wish they could download the whole playlist into local rather than downloading each scenario.",
+          "theme": "content",
+          "citation": {
+            "recommendationid": "240841641",
+            "hours_at_review": 37.9,
+            "minutes_at_review": 2272,
+            "voted_up": true,
+            "date": "2026-11-23",
+            "review_text": "Looks good, only if we can download the whole playlist into local rather than downloading each scenario.",
+            "truncated": false
+          }
+        }
+      ],
       "sourcing": null
     },
     {
       "bucket": "veteran",
       "label": "100h+",
       "hours_range": "over 100 hours",
-      "pool_n": 290,
-      "pct_positive": 91.4,
+      "pool_n": 296,
+      "pct_positive": 92.6,
       "muted": false,
       "n_note": null,
-      "summary": "Longtime players note freezing issues requiring restarts.",
-      "themes": [
+      "summary": null,
+      "themes": [],
+      "single_points": [
         {
-          "theme": "performance",
-          "claims": [
-            {
-              "claim_id": "vet-78fca6",
-              "claim": "Reviewers report that the game freezes randomly and requires closing and restarting.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "232844245",
-                  "hours_at_review": 170.4,
-                  "voted_up": false,
-                  "date": "2026-08-14",
-                  "review_text": "This aim trainer always stood out from the others due to its various amount of tasks and customizability but for me its a bit crazy that this aim trainer costs money and is by far the most buggiest and laggiest of them all. There is no chance i can play benchmark without getting a message that servers are either unavailable or i have to contact support. Like what? and this is happening all the times, not just once, and its started to pissing me off that i cant play the game peacefully without it crashing. Its good aim trainer but its making me sad i had to pay money for something that is broken, when there is free alternatives that are better in optimization",
-                  "truncated": false,
-                  "minutes_at_review": 10226
-                },
-                {
-                  "recommendationid": "228856650",
-                  "hours_at_review": 276.8,
-                  "voted_up": false,
-                  "date": "2026-06-26",
-                  "review_text": "Freezes a lot randomly. Have to close the game and restart.",
-                  "truncated": false,
-                  "minutes_at_review": 16610
-                }
-              ]
-            }
-          ]
+          "point_id": "one-3ba6671b",
+          "text": "One reviewer says it is the best way to train your aim in isolation, though you should supplement this with in-game duels or deathmatches to practice movement and dodge.",
+          "theme": "difficulty",
+          "citation": {
+            "recommendationid": "242008524",
+            "hours_at_review": 2811.1,
+            "minutes_at_review": 168666,
+            "voted_up": true,
+            "date": "2026-11-26",
+            "review_text": "best way to train your aim in isolation (however you should supplement this with in-game duels / deathmatches to practice movement and dodge in your game or games of choice)\n\nonly play it for 15-60minutes per day though if your main goal is improving at one specific shooter, look to Voltaic / Raw Input's members twitters for further guidance, plenty of people especially in those 2 specific communities are more than willing to help you get better and to help with some of the awkwardness of figuring out what to practice and how to approach training",
+            "truncated": false
+          }
         }
       ],
-      "sourcing": {
-        "level": "escalated",
-        "triggers": [
-          "thin"
-        ],
-        "cited_reviews": 2,
-        "cited_recommend": 0,
-        "divergence_p": 0.0074,
-        "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
-      }
+      "sourcing": null
     }
   ],
   "footer": {
-    "pool_n": 1202,
-    "steam_total_reviews": 25065,
+    "pool_n": 1200,
+    "steam_total_reviews": 25982,
     "cohort_count": 4,
     "basis": "pre-quota pool swept at ingestion (a sample of Steam, not a census)"
   }

@@ -1,7 +1,8 @@
 {
   "appid": "1388770",
   "game_name": "Cruelty Squad",
-  "generated_at": "2026-08-21T11:46:48Z",
+  "generated_at": "2026-12-20T09:45:51Z",
+  "claims_verified": true,
   "art": {
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1388770/header.jpg?t=1740330233",
     "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1388770/capsule_231x87.jpg?t=1740330233",
@@ -12,43 +13,42 @@
     "synthesis": "gemini-3.5-flash-lite"
   },
   "cost": {
-    "model_calls": 8,
+    "model_calls": 22,
     "basis": "gemini requests charged to this appid on this quota day, on the machine that generated it. equals this run's cost on a fresh CI runner; a same-day regeneration on a dev machine accumulates. pipeline diagnostic - never rendered."
   },
   "verdict": {
     "word": "Buy",
-    "tagline": "A psychedelic corporate nightmare wrapped in punishing, abrasive mechanics.",
+    "tagline": "An intense visual trip hiding deep secrets beneath bizarre mechanics.",
     "for_you_if": [
-      "you want deep tactical freedom across open levels",
-      "you relish exceptionally punishing and obscure gameplay"
+      "you want levels packed with hidden secrets and upgrades",
+      "you enjoy deep world-building and stock market systems",
+      "you can master obtuse controls for rewarding gameplay"
     ],
     "not_for_you_if": [
-      "you are sensitive to intense visual and auditory effects",
-      "you need a native Mac or Linux version",
-      "you expect tutorials and modern quality-of-life hand-holding",
-      "you require polished optimization and stable frame rates"
+      "you need stable performance without demanding restarts",
+      "you suffer from headaches or eye strain from intense visuals"
     ]
   },
   "split_bar": [
     {
       "bucket": "refund_window",
       "label": "<2h refund window",
-      "pool_n": 182,
-      "pct_positive": 78.0,
+      "pool_n": 163,
+      "pct_positive": 72.4,
       "muted": false
     },
     {
       "bucket": "early",
       "label": "2-20h",
-      "pool_n": 699,
-      "pct_positive": 96.0,
+      "pool_n": 660,
+      "pct_positive": 94.8,
       "muted": false
     },
     {
       "bucket": "mid",
       "label": "20-100h",
-      "pool_n": 313,
-      "pct_positive": 98.4,
+      "pool_n": 368,
+      "pct_positive": 98.6,
       "muted": false
     },
     {
@@ -59,217 +59,111 @@
       "muted": true
     }
   ],
-  "distortion_flags": [],
+  "distortion_flags": [
+    {
+      "flag_id": "cohort_divergence",
+      "type": "segmentation",
+      "direction": null,
+      "shape": "monotonic_increase",
+      "sentence": "Review scores rise significantly as players move past the initial hours and engage deeper systems.",
+      "evidence": {
+        "sequence": [
+          {
+            "cohort": "refund_window",
+            "label": "under 2 hours",
+            "pct_positive": 72.4,
+            "pool_n": 163
+          },
+          {
+            "cohort": "early",
+            "label": "2-20 hours",
+            "pct_positive": 94.8,
+            "pool_n": 660
+          },
+          {
+            "cohort": "mid",
+            "label": "20-100 hours",
+            "pct_positive": 98.6,
+            "pool_n": 368
+          }
+        ],
+        "shape": "monotonic_increase",
+        "low_cohort": "refund_window",
+        "low_cohort_label": "under 2 hours",
+        "low_pct_positive": 72.4,
+        "low_pool_n": 163,
+        "high_cohort": "mid",
+        "high_cohort_label": "20-100 hours",
+        "high_pct_positive": 98.6,
+        "high_pool_n": 368,
+        "gap_pts": 26.2
+      }
+    }
+  ],
   "cohorts": [
     {
       "bucket": "refund_window",
       "label": "<2h refund window",
       "hours_range": "under 2 hours",
-      "pool_n": 182,
-      "pct_positive": 78.0,
+      "pool_n": 163,
+      "pct_positive": 72.4,
       "muted": false,
       "n_note": null,
-      "summary": "Players cite technical hurdles like lack of native support alongside physical discomfort from intense visual and audio effects.",
+      "summary": "Early testers hit technical snags with frame rates and performance degradation requiring restarts.",
       "themes": [
-        {
-          "theme": "access",
-          "claims": [
-            {
-              "claim_id": "ref-233246",
-              "claim": "Reviewers note that the game lacks native Mac and Linux versions, requiring compatibility layers like Proton or Wine.",
-              "citation_verdict": "mixed",
-              "citation_split": {
-                "positive": 1,
-                "negative": 1
-              },
-              "citations": [
-                {
-                  "recommendationid": "232092648",
-                  "hours_at_review": 0.2,
-                  "voted_up": true,
-                  "date": "2026-08-05",
-                  "review_text": "awesome game, just wish it had mac & linux releases \nobviously proton's dope, but since starting college i've been daily driving a macbook and i really don't get the time to drag out my gaming laptop in boot into the windows partition\nplus windows 11 be spying fr and ion wanna deal with that, so even if i get that machine out it'll be over some abstraction layer, be it proton or wine.",
-                  "truncated": false,
-                  "minutes_at_review": 10
-                },
-                {
-                  "recommendationid": "229720709",
-                  "hours_at_review": 0.2,
-                  "voted_up": false,
-                  "date": "2026-07-05",
-                  "review_text": "Some arcane linux/godot problem makes this unplayable for me on my current system. Seems like an exception rather than the trend, though.",
-                  "truncated": false,
-                  "minutes_at_review": 14
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "theme": "difficulty",
-          "claims": [
-            {
-              "claim_id": "ref-731fd9",
-              "claim": "Reviewers mention that the initial control scheme feels awkward or difficult to use.",
-              "citation_verdict": "mixed",
-              "citation_split": {
-                "positive": 1,
-                "negative": 1
-              },
-              "citations": [
-                {
-                  "recommendationid": "230248058",
-                  "hours_at_review": 1.2,
-                  "voted_up": false,
-                  "date": "2026-07-11",
-                  "review_text": "I don't get it and the controls feel like ass. Fails at having any real immersive sim depth so far, and the shooting isn't exaxtly carrying it either. Deeply annoying game shilled by very obnoxious people.",
-                  "truncated": false,
-                  "minutes_at_review": 70
-                },
-                {
-                  "recommendationid": "229392145",
-                  "hours_at_review": 0.2,
-                  "voted_up": true,
-                  "date": "2026-07-02",
-                  "review_text": "whoever came up with the initial controls is a psychopath, otherwise great game",
-                  "truncated": false,
-                  "minutes_at_review": 13
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "theme": "content",
-          "claims": [
-            {
-              "claim_id": "ref-3b9d05",
-              "claim": "Reviewers report physical discomfort such as headaches, eye strain, and nausea caused by the visual and sound effects.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 4,
-                "negative": 0
-              },
-              "citations": [
-                {
-                  "recommendationid": "232202650",
-                  "hours_at_review": 0.2,
-                  "voted_up": true,
-                  "date": "2026-08-06",
-                  "review_text": "My eyes hurt after playing less than 20 mins. I like it!",
-                  "truncated": false,
-                  "minutes_at_review": 10
-                },
-                {
-                  "recommendationid": "231935250",
-                  "hours_at_review": 0.5,
-                  "voted_up": true,
-                  "date": "2026-08-03",
-                  "review_text": "I'm sure it's a good game, but it makes my head, like actually hurt. Maybe I'll come back to this some day, I would love to. For now it's a pass. Maybe it's the fact that I'm used to polished titles, or it's something else. \r\n\r\nI would still consider buying this if you like immersive sims, and are able to handle... various strange visual effects and sounds effects. Also really cool developer, who's constantly updating it.",
-                  "truncated": false,
-                  "minutes_at_review": 30
-                },
-                {
-                  "recommendationid": "231762757",
-                  "hours_at_review": 0.7,
-                  "voted_up": true,
-                  "date": "2026-07-31",
-                  "review_text": "i genuinely have no clue what is happening. fun game but i cant play for more than 15 mins at  a time or my head hurts.",
-                  "truncated": false,
-                  "minutes_at_review": 41
-                },
-                {
-                  "recommendationid": "229233832",
-                  "hours_at_review": 0.3,
-                  "voted_up": true,
-                  "date": "2026-06-30",
-                  "review_text": "I bet it's good but the visuals and music make me sick",
-                  "truncated": false,
-                  "minutes_at_review": 18
-                }
-              ]
-            },
-            {
-              "claim_id": "ref-afd5f6",
-              "claim": "Reviewers note that the game features unusual visual and sound effects, including menus and textures described as broken or infected, which can cause physical discomfort or headaches.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 3,
-                "negative": 0
-              },
-              "citations": [
-                {
-                  "recommendationid": "231935250",
-                  "hours_at_review": 0.5,
-                  "voted_up": true,
-                  "date": "2026-08-03",
-                  "review_text": "I'm sure it's a good game, but it makes my head, like actually hurt. Maybe I'll come back to this some day, I would love to. For now it's a pass. Maybe it's the fact that I'm used to polished titles, or it's something else. \r\n\r\nI would still consider buying this if you like immersive sims, and are able to handle... various strange visual effects and sounds effects. Also really cool developer, who's constantly updating it.",
-                  "truncated": false,
-                  "minutes_at_review": 30
-                },
-                {
-                  "recommendationid": "231762757",
-                  "hours_at_review": 0.7,
-                  "voted_up": true,
-                  "date": "2026-07-31",
-                  "review_text": "i genuinely have no clue what is happening. fun game but i cant play for more than 15 mins at  a time or my head hurts.",
-                  "truncated": false,
-                  "minutes_at_review": 41
-                },
-                {
-                  "recommendationid": "228593163",
-                  "hours_at_review": 0.2,
-                  "voted_up": true,
-                  "date": "2026-06-22",
-                  "review_text": "★★★★★ 10/10\r\nI bought Cruelty Squad because the screenshots looked like malware.\r\nI refunded it after 20 minutes.\r\nThen I bought it again.\r\nThen I started explaining its economic systems to my friends like a conspiracy theorist standing in front of a wall covered in red string.\r\nCruelty Squad is one of those games that actively hates you for existing. Not in the modern \"hard but fair\" sense. Not in the \"prepare to die\" sense. It hates your eyes. It hates your ears. It hates your expectations. It hates every lesson the videogame industry has spent the last twenty years teaching players.\r\nThe menus look broken.\r\nThe UI looks infected.\r\nThe textures look like they were recovered from a cursed hard drive found in a landfill behind a biotech corporation.\r\nThe soundtrack sounds like a panic attack transmitted through a dying modem.\r\nAnd somehow it's one of the greatest immersive sims ever made.\r\nThe first thing most people notice is the graphics. Calling them ugly is missing the point. They're not ugly by accident. They're ugly with malicious intent. The game is trying to create a world so spiritually rotten that every texture feels diseased.\r\nEvery environment looks like capitalism reached its final evolutionary stage and immediately developed terminal cancer.\r\nThe world of Cruelty Squad is one where human life has become so cheap that death barely matters anymore. Corporations own everything. Morality has been liquidated into a market asset. Assassination is just another gig-economy side hustle.\r\nYou aren't the hero.\r\nYou aren't the villain.\r\nYou're just another disposable employee.\r\nAnd somehow that's funny.\r\nVery funny.\r\nDisturbingly funny.\r\nThe writing constantly bounces between philosophical satire and complete nonsense. One moment you're reading something that feels like a critique of hyper-capitalism, wealth inequality, and corporate dehumanization. The next moment you're buying organ futures and investing in fish. Somehow both systems are equally important to you…",
-                  "truncated": true,
-                  "minutes_at_review": 15
-                }
-              ]
-            }
-          ]
-        },
         {
           "theme": "performance",
           "claims": [
             {
-              "claim_id": "ref-6596b4",
-              "claim": "Reviewers report that textures appear pitch black and require troubleshooting or workarounds to achieve a stable frame rate.",
-              "citation_verdict": "mixed",
+              "claim_id": "ref-ced56a",
+              "claim": "Reviewers report performance issues including low frame rates and frame rate degradation over time requiring restarts.",
+              "citation_verdict": "negative",
               "citation_split": {
                 "positive": 1,
-                "negative": 1
+                "negative": 2
               },
               "citations": [
                 {
-                  "recommendationid": "232241654",
-                  "hours_at_review": 1.4,
+                  "recommendationid": "243081334",
+                  "hours_at_review": 0.2,
+                  "minutes_at_review": 14,
                   "voted_up": false,
-                  "date": "2026-08-07",
-                  "review_text": "70% of the textures are pitch black how do I fix this?",
-                  "truncated": false,
-                  "minutes_at_review": 85
+                  "date": "2026-12-04",
+                  "review_text": "Play it if you have an Intel CPU. Yes, the requirements don't just mean \"this or better\", they mean \"Intel CPU\".\r\nOn AMD, far above the listed requirements, the game works at around 15fps with most settings turned far down.\r\n\r\nOtherwise, it's a shooter with long time to kill, which is not for me.\r\nThe world is fun, the visual style is cohesive. But that won't be enough if the game itself doesn't really work.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "228493082",
-                  "hours_at_review": 1.5,
+                  "recommendationid": "242880232",
+                  "hours_at_review": 1.8,
+                  "minutes_at_review": 107,
+                  "voted_up": false,
+                  "date": "2026-12-01",
+                  "review_text": "like, its fun and cool but the framerate degrades as you play. it needs constant restarts on my way more than capable hardware.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "232082441",
+                  "hours_at_review": 0.5,
+                  "minutes_at_review": 30,
                   "voted_up": true,
-                  "date": "2026-06-21",
-                  "review_text": "phenomenal game, really influenced how i consume media and what media i consume.\n\nbut it seems to have been coded worse than tf2. and, as one person put it in the discussion forums, Ville seems to have been wearing mittens while coding this game because man i have never thought a game looking like this with recommended specs like that would require so much troubleshooting and workarounds just to get a stable 60 fps :trolol:\n",
-                  "truncated": false,
-                  "minutes_at_review": 90
+                  "date": "2026-08-05",
+                  "review_text": "Runs like dogshit, looks like dogshit. 10/10.",
+                  "truncated": false
                 }
               ]
             }
           ]
         }
       ],
+      "single_points": [],
       "sourcing": {
-        "level": "baseline",
-        "triggers": [],
-        "cited_reviews": 11,
-        "cited_recommend": 8,
-        "divergence_p": 0.449,
+        "level": "escalated",
+        "triggers": [
+          "thin"
+        ],
+        "cited_reviews": 3,
+        "cited_recommend": 1,
+        "divergence_p": 0.186,
         "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
       }
     },
@@ -277,18 +171,18 @@
       "bucket": "early",
       "label": "2-20h",
       "hours_range": "2-20 hours",
-      "pool_n": 699,
-      "pct_positive": 96.0,
+      "pool_n": 660,
+      "pct_positive": 94.8,
       "muted": false,
       "n_note": null,
-      "summary": "Reviewers highlight the steep learning curve, obscure controls, and complete absence of hand-holding or tutorials.",
+      "summary": "Players starting out find basic enemy intelligence while diving into the action.",
       "themes": [
         {
           "theme": "difficulty",
           "claims": [
             {
-              "claim_id": "ear-77efec",
-              "claim": "Reviewers note that reloading requires a specific control input of right-clicking and dragging the mouse down and up.",
+              "claim_id": "ear-b0749e",
+              "claim": "Reviewers note that the enemy artificial intelligence is basic.",
               "citation_verdict": "positive",
               "citation_split": {
                 "positive": 2,
@@ -296,113 +190,42 @@
               },
               "citations": [
                 {
-                  "recommendationid": "231613482",
-                  "hours_at_review": 7.1,
+                  "recommendationid": "243880103",
+                  "hours_at_review": 8.5,
+                  "minutes_at_review": 509,
                   "voted_up": true,
-                  "date": "2026-07-29",
-                  "review_text": "Cruelty Squad is a shining example of why games are art. It is violent, anarchistic and intentionally hostile and unnerving, twisting the concept of a first-person immersive sim into an alien, yet functional direction. The controls are weird, reloading happens by right-clicking and dragging the mouse down and up, but it still works, after a moment of learning. The UI is off-putting but gives all the relevant information. The gameplay is solid: Everything dies basically instantly to any weapon, including the player. The story...\r\n\r\nI did not detect a story. In lieu of one, Cruelty Squad is all about vibes, which there are plenty of. Not necessarily pleasant vibes, but vibes still. I'm hesitant to describe it more, since you should experience it firsthand.\r\n\r\nI finished all the missions, except for the secret extra ones. And after watching the Civvie11 review, I realized that in order to get the... ultimate? ending, I had to jump through unexplained hoops, with escalating difficulty and bullhonkey. And I had to give up. I could tolerate the game until it forces me to open a wiki to see how the game ends. I don't have patience for that, and I respect anyone who does.\r\n\r\nSo, if you manage to get to the end, well done, art-appreciator. You deserve a hug.",
-                  "truncated": false,
-                  "minutes_at_review": 427
+                  "date": "2026-12-15",
+                  "review_text": "This is a extremely well done FPS that happens to look abhorrent. It's also effortlessly hilarious. The only part that is flawed is the enemy AI, which is a bit basic.\n\n9.5 / 10",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "231606475",
-                  "hours_at_review": 10.3,
+                  "recommendationid": "242966737",
+                  "hours_at_review": 15.4,
+                  "minutes_at_review": 927,
                   "voted_up": true,
-                  "date": "2026-07-29",
-                  "review_text": "i bought this for the first time in april, and refunded shortly after. I didn't like the controls back then. Fast forward to today, i bought the game again and oh boy this is fun. I recommend this game to anyone who had even the slightes though of buying this game. Extremely unique mechanics, weapons and artstyle",
-                  "truncated": false,
-                  "minutes_at_review": 620
-                }
-              ]
-            },
-            {
-              "claim_id": "ear-9fc7ba",
-              "claim": "Reviewers mention that the game features a lack of hand-holding, leaving players to figure out the relentless gameplay or die.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 2,
-                "negative": 0
-              },
-              "citations": [
-                {
-                  "recommendationid": "233037211",
-                  "hours_at_review": 13.6,
-                  "voted_up": true,
-                  "date": "2026-08-17",
-                  "review_text": "this is the game where you can use your intestines as a grappling hook, invest organs and fish into the stock market, fight various godlike beings, obliterate a guy who owns an extensive funkopop collection, throw toxic gas-leaking toilets at people, and re-establishing the balance of life and death in the game's world. the graphics are both nauseating and beautiful, the gameplay is relentless, leaving you to figure it out or die, and the overall plot and lore is deeper than you would think.\n\nthis really is like Gorbino's quest. it is the Gorbino's quest of life.\n10/10.\n\n(there's also a 4 hour long documentary of the game on youtube. insane.)",
-                  "truncated": false,
-                  "minutes_at_review": 818
-                },
-                {
-                  "recommendationid": "231857337",
-                  "hours_at_review": 14.1,
-                  "voted_up": true,
-                  "date": "2026-08-02",
-                  "review_text": "Honestly one of the best games i've ever played. I cant even categorize what this game is:D\r\n\r\nIf you're looking for a game that has a lot of replayability and is actually hard, Cruelty Squad is exactly for you. The missions were interesting and fun with all kinds of different routes, even more with augments. The game tells you \"no hand holding\" and that's exactly what it does. If you want different and better weapons or secret augments there is no indicator what you should do to get them but when i was really stuck on a mission, i found good help with the community posts and videos, so there is no chance that you wouldn't be able to complete Cruelty Squad. The community is honestly really awesome, so a big shout out for them\r\n\r\nMy only criticism about the Cruelty Squad is that i wanted more missions and achievements. The game is made by a single dev so i totally understand that it isn't that long, the replayability makes up for it in my opinion. One thing i forgot to mention but the artwork is really cool, dystopian and almost gory. \r\n\r\nDefinitely will be waiting for future games by Consumer Softproducts!",
-                  "truncated": false,
-                  "minutes_at_review": 845
-                }
-              ]
-            },
-            {
-              "claim_id": "ear-701845",
-              "claim": "Reviewers report that the game requires players to look up external wikis or guides to figure out how to reach the ultimate ending.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 2,
-                "negative": 0
-              },
-              "citations": [
-                {
-                  "recommendationid": "231613482",
-                  "hours_at_review": 7.1,
-                  "voted_up": true,
-                  "date": "2026-07-29",
-                  "review_text": "Cruelty Squad is a shining example of why games are art. It is violent, anarchistic and intentionally hostile and unnerving, twisting the concept of a first-person immersive sim into an alien, yet functional direction. The controls are weird, reloading happens by right-clicking and dragging the mouse down and up, but it still works, after a moment of learning. The UI is off-putting but gives all the relevant information. The gameplay is solid: Everything dies basically instantly to any weapon, including the player. The story...\r\n\r\nI did not detect a story. In lieu of one, Cruelty Squad is all about vibes, which there are plenty of. Not necessarily pleasant vibes, but vibes still. I'm hesitant to describe it more, since you should experience it firsthand.\r\n\r\nI finished all the missions, except for the secret extra ones. And after watching the Civvie11 review, I realized that in order to get the... ultimate? ending, I had to jump through unexplained hoops, with escalating difficulty and bullhonkey. And I had to give up. I could tolerate the game until it forces me to open a wiki to see how the game ends. I don't have patience for that, and I respect anyone who does.\r\n\r\nSo, if you manage to get to the end, well done, art-appreciator. You deserve a hug.",
-                  "truncated": false,
-                  "minutes_at_review": 427
-                },
-                {
-                  "recommendationid": "231857337",
-                  "hours_at_review": 14.1,
-                  "voted_up": true,
-                  "date": "2026-08-02",
-                  "review_text": "Honestly one of the best games i've ever played. I cant even categorize what this game is:D\r\n\r\nIf you're looking for a game that has a lot of replayability and is actually hard, Cruelty Squad is exactly for you. The missions were interesting and fun with all kinds of different routes, even more with augments. The game tells you \"no hand holding\" and that's exactly what it does. If you want different and better weapons or secret augments there is no indicator what you should do to get them but when i was really stuck on a mission, i found good help with the community posts and videos, so there is no chance that you wouldn't be able to complete Cruelty Squad. The community is honestly really awesome, so a big shout out for them\r\n\r\nMy only criticism about the Cruelty Squad is that i wanted more missions and achievements. The game is made by a single dev so i totally understand that it isn't that long, the replayability makes up for it in my opinion. One thing i forgot to mention but the artwork is really cool, dystopian and almost gory. \r\n\r\nDefinitely will be waiting for future games by Consumer Softproducts!",
-                  "truncated": false,
-                  "minutes_at_review": 845
-                }
-              ]
-            },
-            {
-              "claim_id": "ear-704537",
-              "claim": "Reviewers describe the game as lacking a tutorial or hand-holding, noting an absence of indicators for obtaining secret augments and better weapons.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 2,
-                "negative": 0
-              },
-              "citations": [
-                {
-                  "recommendationid": "231857337",
-                  "hours_at_review": 14.1,
-                  "voted_up": true,
-                  "date": "2026-08-02",
-                  "review_text": "Honestly one of the best games i've ever played. I cant even categorize what this game is:D\r\n\r\nIf you're looking for a game that has a lot of replayability and is actually hard, Cruelty Squad is exactly for you. The missions were interesting and fun with all kinds of different routes, even more with augments. The game tells you \"no hand holding\" and that's exactly what it does. If you want different and better weapons or secret augments there is no indicator what you should do to get them but when i was really stuck on a mission, i found good help with the community posts and videos, so there is no chance that you wouldn't be able to complete Cruelty Squad. The community is honestly really awesome, so a big shout out for them\r\n\r\nMy only criticism about the Cruelty Squad is that i wanted more missions and achievements. The game is made by a single dev so i totally understand that it isn't that long, the replayability makes up for it in my opinion. One thing i forgot to mention but the artwork is really cool, dystopian and almost gory. \r\n\r\nDefinitely will be waiting for future games by Consumer Softproducts!",
-                  "truncated": false,
-                  "minutes_at_review": 845
-                },
-                {
-                  "recommendationid": "231613482",
-                  "hours_at_review": 7.1,
-                  "voted_up": true,
-                  "date": "2026-07-29",
-                  "review_text": "Cruelty Squad is a shining example of why games are art. It is violent, anarchistic and intentionally hostile and unnerving, twisting the concept of a first-person immersive sim into an alien, yet functional direction. The controls are weird, reloading happens by right-clicking and dragging the mouse down and up, but it still works, after a moment of learning. The UI is off-putting but gives all the relevant information. The gameplay is solid: Everything dies basically instantly to any weapon, including the player. The story...\r\n\r\nI did not detect a story. In lieu of one, Cruelty Squad is all about vibes, which there are plenty of. Not necessarily pleasant vibes, but vibes still. I'm hesitant to describe it more, since you should experience it firsthand.\r\n\r\nI finished all the missions, except for the secret extra ones. And after watching the Civvie11 review, I realized that in order to get the... ultimate? ending, I had to jump through unexplained hoops, with escalating difficulty and bullhonkey. And I had to give up. I could tolerate the game until it forces me to open a wiki to see how the game ends. I don't have patience for that, and I respect anyone who does.\r\n\r\nSo, if you manage to get to the end, well done, art-appreciator. You deserve a hug.",
-                  "truncated": false,
-                  "minutes_at_review": 427
+                  "date": "2026-12-03",
+                  "review_text": "Its movement is not hard, its enemy AI is dreadfully simple, and sometimes walking down stairs killed me when I was using the tuxedo [spoiler] makes you die instantly to any damage [/spoiler]\r\nbut its still fun enough for the 2 dollars I spent on it",
+                  "truncated": false
                 }
               ]
             }
           ]
+        }
+      ],
+      "single_points": [
+        {
+          "point_id": "one-3ee2a6fd",
+          "text": "One reviewer mentions that there is a stock market for fish, organs and companies.",
+          "theme": "content",
+          "citation": {
+            "recommendationid": "242876590",
+            "hours_at_review": 16.6,
+            "minutes_at_review": 993,
+            "voted_up": true,
+            "date": "2026-12-01",
+            "review_text": "i have played many many games over my lifetime , but this , this is something . my friend first showed me it in 2022 in a discord stream and i was like \"whaaaaaaaat?? what is this shit\" , but then he let me play it and i was hooked . it felt like finished gorbino's quest of life : i reached the end ; that was it .\ni absolutely recommend this game to anyone who loves quirky graphics and surrealism . \nif i lost my memory of all games , i would absolutely play this game again .\nalso one of the few games which are fun because of its replayability and the timer .\nthere's a stock market for fish , organs and companies . very cool . also  slots machines !!!\n\noverall rating :\ngameplay : 10/10 . reason : only game which is different with reloads and emplants and missions .\ngraphics : 10/10 . reason : i love quirky graphics , also got me into dithering .\nreplayability : 8/10 . reason : there's not much to do after you do every level s tier , apart from fishing and getting all weapons . fishing is fun though .\nachievements : 9/10 . reason : getting all of them was hell . especially the extravagant suit ones .\n\nalso made in godot and is very light and uses 500mb disk space !!!\n\ni want to one day fully 100% the game by getting all fish , but i doubt i'll have the luck 4 it :Dd\n^^ 1 Dec @ 10:51pm\n^^ i got all fish and it was very painful .but i did it . i am king .\n\nan answer to how i got all achievements at once : no , i did not cheat . steam just didn't update the time i got them and it gave me them all at once for no reason ; now it looks like i've cheated . i do have 50+ hours in this video game , i would never cheat for some stupid achievements ;D\n\ni can't wait for psycho patrol r to be a bit more optimized and less laggy however .\n\ndefinitely recommend this video game if you love this type of game , you will get used to this art style . also check out pryo's documentary video on this .\n\nshoutout ville  , ,you're the goat <3",
+            "truncated": false
+          }
         }
       ],
       "sourcing": {
@@ -410,8 +233,8 @@
         "triggers": [
           "thin"
         ],
-        "cited_reviews": 4,
-        "cited_recommend": 4,
+        "cited_reviews": 2,
+        "cited_recommend": 2,
         "divergence_p": 1.0,
         "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
       }
@@ -420,50 +243,59 @@
       "bucket": "mid",
       "label": "20-100h",
       "hours_range": "20-100 hours",
-      "pool_n": 313,
-      "pct_positive": 98.4,
+      "pool_n": 368,
+      "pct_positive": 98.6,
       "muted": false,
       "n_note": null,
-      "summary": "Experienced players praise open-ended level design while noting severe difficulty and optimization issues.",
+      "summary": "Seasoned players praise the hidden secrets, deep lore, fishing, and economic systems despite the intentionally disorienting visuals.",
       "themes": [
         {
           "theme": "performance",
           "claims": [
             {
-              "claim_id": "mid-7c3069",
-              "claim": "Reviewers report that the game is poorly optimized.",
+              "claim_id": "mid-4811ad",
+              "claim": "Reviewers report that the game causes headaches, nausea, or eye strain due to its intense visual style.",
               "citation_verdict": "positive",
               "citation_split": {
-                "positive": 2,
-                "negative": 1
+                "positive": 5,
+                "negative": 0
               },
               "citations": [
                 {
-                  "recommendationid": "233090452",
-                  "hours_at_review": 30.2,
+                  "recommendationid": "241581275",
+                  "hours_at_review": 33.4,
+                  "minutes_at_review": 2006,
                   "voted_up": true,
-                  "date": "2026-08-18",
-                  "review_text": "30 hours later and every achievment unlocked, i can say, this game is very fun and a wonderful piece of punk art. very unique visual style, everything about this game is optimised to the maximum to feel like gross writhing flesh, this game at no point holds your hand, and is filled with genuine contempt for modern society. its a very grim future and i love that. the game has an incredibly high difficulty and skill ceiling. not for everyone but i cant reccomend enough. my only critique is it isnt the best optimised",
-                  "truncated": false,
-                  "minutes_at_review": 1814
+                  "date": "2026-11-25",
+                  "review_text": "only game to ever give me a headache",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "231249312",
-                  "hours_at_review": 46.7,
-                  "voted_up": false,
-                  "date": "2026-07-25",
-                  "review_text": "the Game's Gameplay is designed poorly but everything else is VERY cool sadly tho its still a game and not a movie maybe buy it on sale if u want also its very unoptimized",
-                  "truncated": false,
-                  "minutes_at_review": 2804
+                  "recommendationid": "242959363",
+                  "hours_at_review": 49.8,
+                  "minutes_at_review": 2986,
+                  "voted_up": true,
+                  "date": "2026-12-03",
+                  "review_text": "I'm sad now and I have a headache. 10/10",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "230848912",
-                  "hours_at_review": 22.9,
+                  "recommendationid": "242509272",
+                  "hours_at_review": 23.5,
+                  "minutes_at_review": 1411,
                   "voted_up": true,
-                  "date": "2026-07-19",
-                  "review_text": "Great mission designs, many weapons for commiting war crimes in multiples ways and the augmentation system is absolute cinema.\nWould heavily recommend.\n\nIf I had to pin a downside, the game doesn't have the best optimization. \nAltough it's not noticeable in most hardware (with as low as a GTX 680 it runs incredible), I would enjoy if it ran in my potato laptop too.",
-                  "truncated": false,
-                  "minutes_at_review": 1377
+                  "date": "2026-11-29",
+                  "review_text": "At first i was nauseous, and had to take breaks every 10 minutes. But if you power through, this game will change you. I used to have Crohn's disease before playing this game. I left it unchecked for years and when i finally decided to recheck after playing this game, it was cured. This game will do crazy things to your body",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240036259",
+                  "hours_at_review": 28.2,
+                  "minutes_at_review": 1693,
+                  "voted_up": true,
+                  "date": "2026-11-12",
+                  "review_text": "I recommend\nThe game is not what it seems, its not just a low effort troll made to enrage you, although you will be enraged, and your eyes might hurt",
+                  "truncated": false
                 }
               ]
             }
@@ -473,8 +305,8 @@
           "theme": "content",
           "claims": [
             {
-              "claim_id": "mid-bbf135",
-              "claim": "Reviewers note that levels feature open-ended design with multiple routes and approaches to objectives.",
+              "claim_id": "mid-70fabf",
+              "claim": "Reviewers mention that levels are packed with hidden secrets, upgrades, and alternative ways to approach objectives.",
               "citation_verdict": "positive",
               "citation_split": {
                 "positive": 4,
@@ -482,40 +314,154 @@
               },
               "citations": [
                 {
-                  "recommendationid": "233085667",
-                  "hours_at_review": 40.5,
+                  "recommendationid": "244024181",
+                  "hours_at_review": 54.9,
+                  "minutes_at_review": 3296,
                   "voted_up": true,
-                  "date": "2026-08-17",
-                  "review_text": "Pros:\r\n-Good movement\r\n-The different ways to get around almost every level gives different playstyles completely different feelings\r\n-Large array of build variety\r\n\r\nCons:\r\n-Specifically designed to look as disgusting as possible\r\n-High, somewhat inconsistent difficulty\r\n-Sometimes hard to navigate",
-                  "truncated": false,
-                  "minutes_at_review": 2431
+                  "date": "2026-12-17",
+                  "review_text": "If you're a masochist that likes tactical shooters like rainbow six or even hitman, this migrane inducing display of neon placeholder textures is for you.\r\n\r\nIt has an insane amount of depth and secrets.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "232386628",
-                  "hours_at_review": 21.4,
+                  "recommendationid": "243689282",
+                  "hours_at_review": 83.5,
+                  "minutes_at_review": 5011,
                   "voted_up": true,
-                  "date": "2026-08-08",
-                  "review_text": "Cruelty Squad is easily one of my favorite games I've ever played.\r\n\r\nThe first thing that grabbed me was the visual style. It's ugly, bizarre, and completely unapologetic about it, but somehow it all comes together into a really memorable aesthetic. The music and sound design are just as strange and memorable, and they fit the game's atmosphere perfectly.\r\n\r\nThe gameplay is where the game really shines for me. It's challenging without feeling like it's simply trying to punish you, and learning the mechanics and figuring out how to approach each situation is incredibly satisfying. I especially love the open-ended level design. Missions give you a lot of freedom to experiment, and there are usually multiple ways to approach an objective. You can plan things out, take a completely ridiculous route, or discover some strange interaction that somehow works.\r\n\r\nThere's a very unique feeling to playing Cruelty Squad that I've never really gotten from another game. Everything about it feels intentionally hostile, weird, and unpredictable, but underneath all of that is a surprisingly deep and rewarding immersive sim.\r\n\r\nIt's definitely not a game for everyone, but if you can get past the deliberately bizarre presentation, there's an incredible game underneath it. Highly recommended.",
-                  "truncated": false,
-                  "minutes_at_review": 1281
+                  "date": "2026-12-13",
+                  "review_text": "Absolutely unique visual style, top tier gameplay and many unique fun secrets to find",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "231584911",
-                  "hours_at_review": 51.9,
+                  "recommendationid": "239167266",
+                  "hours_at_review": 44.8,
+                  "minutes_at_review": 2690,
                   "voted_up": true,
-                  "date": "2026-07-29",
-                  "review_text": "I bought this game and it took me like 2-3 months to actually play it, but once I gave it a chance I can confidently say it's one of the best games I've ever played. It's definitely the most unique game I've ever played. Each level in this game is like a puzzle, that can be approached in so many different ways depending on how you choose to play the game. If you're debating on whether or not to buy this game let me just give you some information before you make your decision: This game is hard, you will die a lot which is why you're encouraged to try loads of different approaches and play styles. It is also a very rewarding experience but patience is a necessity when playing this game otherwise you wont enjoy it. I have 100% the game and I can tell you now once you get to the late game after you've already become used to how the game works, you will enjoy the game a lot. Note: if you're just getting this game because of the art style, you'll be in for a nasty surprise when you realise how difficult this game is. In conclusion, get the game if you're up for a challenging but rewarding experience.",
-                  "truncated": false,
-                  "minutes_at_review": 3115
+                  "date": "2026-11-02",
+                  "review_text": "Suprisingly captivating once you can get over the obtuse visuals and controls. The progression of unlocking a gun for finding and escaping with it keeps the game fresh and each map is riddled with secret upgrades and (sometimes) secret bonus levels. Never felt bored when playing the game, though being forced to retry a level due to the difficulty may be a turn off for some. \n\nAlso word of advice; replay the levels to make sure you actually found everything. Especially the first 2 after beating the \"last level\". [spoiler] There is also a way to \"beat\" the \"lobby\" level. [/spoiler]\n\nOverall; definitely worth buying on a sale.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "230154027",
-                  "hours_at_review": 31.9,
+                  "recommendationid": "239398644",
+                  "hours_at_review": 64.8,
+                  "minutes_at_review": 3889,
                   "voted_up": true,
-                  "date": "2026-07-10",
-                  "review_text": "\nTo say this game is strange is an understatement and it is the most unique game i've played. However it's also very rich in its design as there are tons of ways to complete the levels.",
-                  "truncated": false,
-                  "minutes_at_review": 1911
+                  "date": "2026-11-05",
+                  "review_text": "Ever since I joined Cruelty Squad, my life has improved tremendously. I wake up every morning, look at my beautiful genetically modified body, check the stock market, consume several performance-enhancing substances and head straight to work.\n\nThe working environment is fantastic. Every day I'm given a new opportunity to express myself through violence, creative problem-solving and aggressive financial decisions. My employers trust me enough to send me into heavily guarded facilities with absolutely no explanation. This level of independence is something you simply don't find in other companies.\n\nThe gameplay is phenomenal. Every mission feels like a beautiful little corporate adventure. There are so many ways to approach your objectives. You can sneak around, shoot everyone, experiment with different equipment or throw a fucking toilet at someone. The possibilities are endless, and that's what I call employee freedom.\n\nI especially appreciate the economic system. Finally, a game that understands the importance of financial literacy. Why waste your time working a regular job when you can invest in organs, manipulate the market and turn human suffering into passive income? This is the kind of financial education schools should be teaching.\n\nThe atmosphere is also incredible. The world feels alive, colorful and full of wonderful opportunities. The music stimulates my brain in ways that modern medicine has yet to understand. The visuals are beautiful. The characters are friendly. The architecture is inspiring. I have never felt more comfortable in a digital environment.\n\nSome people might call this game disturbing, ugly or completely incomprehensible. These people are simply not ready for the future of entertainment. They lack vision. They lack ambition. They lack sufficient neural augmentation.\n\nCruelty Squad is more than a game. It's a lifestyle, a financial philosophy and a valuable lesson about the modern workplace.\n\n10/10. WOULD SELL MY ORGANS TO PLAY AGAIN.\n\nI am…",
+                  "truncated": true
+                }
+              ]
+            },
+            {
+              "claim_id": "mid-b17c6f",
+              "claim": "Reviewers note that the game features an in-game fishing mechanic and stock market economy system.",
+              "citation_verdict": "positive",
+              "citation_split": {
+                "positive": 4,
+                "negative": 0
+              },
+              "citations": [
+                {
+                  "recommendationid": "244095887",
+                  "hours_at_review": 35.2,
+                  "minutes_at_review": 2113,
+                  "voted_up": true,
+                  "date": "2026-12-18",
+                  "review_text": "I have all 4 S ranks for every level and it doesnt even come near to the level of difficulty it takes to catch all the fish \r\n\r\n10/10 top 3 games ive ever played",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "243538961",
+                  "hours_at_review": 20.7,
+                  "minutes_at_review": 1243,
+                  "voted_up": true,
+                  "date": "2026-12-11",
+                  "review_text": "A financial sycophantic’s death fantasy, layered with parasonic sludge and external intestines wrapping around the next contract. Life sensors brighten in your presence. Death is the piss soaked receipt forgotten in your glovebox. Your neurons weep and yet you smile. An existential sadist broadening your portfolio, invest in rare fish. The skeletal remains of pisces brings a grand nostalgia that even sin does not hinder. Boss makes a dollar, you get toxic crisis, so scramble her DNA. You are a pure soul. You can feel the spine of your teeth rushing out. It’s all come down to this. The meaning of life. It’s in the negatives, the debt is an ouroboros.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240994423",
+                  "hours_at_review": 39.4,
+                  "minutes_at_review": 2365,
+                  "voted_up": true,
+                  "date": "2026-11-23",
+                  "review_text": "Came into this game after watching a man into inflation talk about it for too long, now I'm on that CEO mindset, sell your enemies organs, climb in the stocks, fish for an ungodly amount of hours trying to get a fish that appears for 2 frames, kill gods, reset reality.\n\nAn insane experience, despite the game looking like I took three doses of LSD, if you look deep within, you can find an insanely good game.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "240503759",
+                  "hours_at_review": 30.7,
+                  "minutes_at_review": 1840,
+                  "voted_up": true,
+                  "date": "2026-11-18",
+                  "review_text": "I had a hard time with the game since I forgot to secure a short position in the military industrial complex before disposing of regulators from the IAEA. Rookie mistake, I know. Fortunately, the fish stock market exists as an ever-reliable fall-back plan",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "mid-cb4615",
+              "claim": "Reviewers describe the narrative and world-building as deep, with plenty of story details to uncover if players look for them.",
+              "citation_verdict": "positive",
+              "citation_split": {
+                "positive": 2,
+                "negative": 0
+              },
+              "citations": [
+                {
+                  "recommendationid": "241623252",
+                  "hours_at_review": 23.1,
+                  "minutes_at_review": 1388,
+                  "voted_up": true,
+                  "date": "2026-11-25",
+                  "review_text": "performance isnt great for how the graphics look but very fun game with depth to the story if you look hard enough for it",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "239228436",
+                  "hours_at_review": 53.9,
+                  "minutes_at_review": 3234,
+                  "voted_up": true,
+                  "date": "2026-11-02",
+                  "review_text": "I think this might be my favourite game. It's well written, looks and sounds like shit, and it makes me think more and more about the story and general world building than any other game did.",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "mid-f20264",
+              "claim": "Reviewers describe the visual style and textures as intentionally overstimulating, disorienting, and obtuse.",
+              "citation_verdict": "positive",
+              "citation_split": {
+                "positive": 3,
+                "negative": 0
+              },
+              "citations": [
+                {
+                  "recommendationid": "244083884",
+                  "hours_at_review": 28.4,
+                  "minutes_at_review": 1706,
+                  "voted_up": true,
+                  "date": "2026-12-18",
+                  "review_text": "A fantastic masterpiece that pretends to be a poorly-aged artistic disaster. \r\nWhile it's not for everyone, if you can make it through the intentionally overstimulating and disorienting colours, you'll be greeted by a surprisingly deep narrative, an engaging combat + exploration system, and plenty of strategy within the games dystopian equipment. \r\nMy only major criticism is how must of the main story is hidden behind hard to find secrets. If you plan to complete this games 3 \"endings\" be prepared to look up a few exploration guides.\r\nDespite the story leaving a lot up to the interpretation of the player, this game is a truly unique experience that you won't be able to replicate in any other forms of media.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "239167266",
+                  "hours_at_review": 44.8,
+                  "minutes_at_review": 2690,
+                  "voted_up": true,
+                  "date": "2026-11-02",
+                  "review_text": "Suprisingly captivating once you can get over the obtuse visuals and controls. The progression of unlocking a gun for finding and escaping with it keeps the game fresh and each map is riddled with secret upgrades and (sometimes) secret bonus levels. Never felt bored when playing the game, though being forced to retry a level due to the difficulty may be a turn off for some. \n\nAlso word of advice; replay the levels to make sure you actually found everything. Especially the first 2 after beating the \"last level\". [spoiler] There is also a way to \"beat\" the \"lobby\" level. [/spoiler]\n\nOverall; definitely worth buying on a sale.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "238137622",
+                  "hours_at_review": 33.1,
+                  "minutes_at_review": 1989,
+                  "voted_up": true,
+                  "date": "2026-10-20",
+                  "review_text": "After 5 hrs you must secure a C̶̨͇̖͍̘̹͖̦͚̬̝̥̬͎̫̒̃͛E̵̛̫̰̦̲̘̺̤̜̝̯̫̬̳͖̟̿̽̌͌̌̐͒̀̍̅̈́͒͐̓͒̒͜ͅȌ̴̡̢̯͈͕̮͚͜͜ ̸̼͓̖͇̯͚̞̈̇͋̋̒̏̾̂͆͌͛͂̏̈́͗̇̂M̷̢̬͖̠̤̤̼̤̆̑̈́͊́̋͜ḯ̶̢̧̙͇̬̼̮͚͎̭̯̻̟̤̬̲̥͍͎̾͗͆̑̾̀̀̔̄̚͜͝͠ņ̵̨̫̟̘̜̰̫͍̙̭͎̫͋̿̏d̴̡̨̦̥̙̙̪̖̜̮̻̺̫̜͚͎̟͔͈͎̈́ş̴̨͇͕̹̱̩̩͙͉͎̞̹̰̮̲͔̠̮̝͂̓͋̓̓̀́͂̌͆̈̋͐͝͝ę̴̨̧̝͙͕̩̦̅̍̾̽͂͆̆́̔̽̉̊͂̽̅͗̕t̴̢̢̧̛̟̘͍͕͙̥̲̂̀̎̀̒͝ so you may swing around with your grappendix, the devs really did put so much time and effort into almost every little detail but they are too busy attempting to assault your cornea and force visions into your sleep to actually make it look like it. Never expected this game to have several endings. P.S. if Elsa does not meet quarterly demands commit corporate defenestration.",
+                  "truncated": false
                 }
               ]
             }
@@ -525,64 +471,8 @@
           "theme": "difficulty",
           "claims": [
             {
-              "claim_id": "mid-9cbfc7",
-              "claim": "Reviewers describe the game as exceptionally difficult and punishing.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 5,
-                "negative": 0
-              },
-              "citations": [
-                {
-                  "recommendationid": "233090452",
-                  "hours_at_review": 30.2,
-                  "voted_up": true,
-                  "date": "2026-08-18",
-                  "review_text": "30 hours later and every achievment unlocked, i can say, this game is very fun and a wonderful piece of punk art. very unique visual style, everything about this game is optimised to the maximum to feel like gross writhing flesh, this game at no point holds your hand, and is filled with genuine contempt for modern society. its a very grim future and i love that. the game has an incredibly high difficulty and skill ceiling. not for everyone but i cant reccomend enough. my only critique is it isnt the best optimised",
-                  "truncated": false,
-                  "minutes_at_review": 1814
-                },
-                {
-                  "recommendationid": "233085667",
-                  "hours_at_review": 40.5,
-                  "voted_up": true,
-                  "date": "2026-08-17",
-                  "review_text": "Pros:\r\n-Good movement\r\n-The different ways to get around almost every level gives different playstyles completely different feelings\r\n-Large array of build variety\r\n\r\nCons:\r\n-Specifically designed to look as disgusting as possible\r\n-High, somewhat inconsistent difficulty\r\n-Sometimes hard to navigate",
-                  "truncated": false,
-                  "minutes_at_review": 2431
-                },
-                {
-                  "recommendationid": "232782024",
-                  "hours_at_review": 40.4,
-                  "voted_up": true,
-                  "date": "2026-08-14",
-                  "review_text": "It's a schizopost of a game, very unforgiving and fun",
-                  "truncated": false,
-                  "minutes_at_review": 2421
-                },
-                {
-                  "recommendationid": "231584911",
-                  "hours_at_review": 51.9,
-                  "voted_up": true,
-                  "date": "2026-07-29",
-                  "review_text": "I bought this game and it took me like 2-3 months to actually play it, but once I gave it a chance I can confidently say it's one of the best games I've ever played. It's definitely the most unique game I've ever played. Each level in this game is like a puzzle, that can be approached in so many different ways depending on how you choose to play the game. If you're debating on whether or not to buy this game let me just give you some information before you make your decision: This game is hard, you will die a lot which is why you're encouraged to try loads of different approaches and play styles. It is also a very rewarding experience but patience is a necessity when playing this game otherwise you wont enjoy it. I have 100% the game and I can tell you now once you get to the late game after you've already become used to how the game works, you will enjoy the game a lot. Note: if you're just getting this game because of the art style, you'll be in for a nasty surprise when you realise how difficult this game is. In conclusion, get the game if you're up for a challenging but rewarding experience.",
-                  "truncated": false,
-                  "minutes_at_review": 3115
-                },
-                {
-                  "recommendationid": "230944511",
-                  "hours_at_review": 63.0,
-                  "voted_up": true,
-                  "date": "2026-07-21",
-                  "review_text": "As of now, I have officially 100% completed Cruelty Squad. Every gun (including the accursed Zippy 3000), every mission from HQ to Trauma Loop has been beaten on Punishment, Chaos, and with the Extravagant Suit, S rank in all categories from every mission, every implant has been bought and found, every fish (from the poolsucker to the soul) has been caught, and every part (even the horrible Rotten Spine, which was the final thing I needed and the hardest thing for me to get) has been acquired. Therefore, I think I am well qualified to make a review on this game.\nThis game and its creator HATES you, the player. You will be put into pure torment and misery, especially trying to 100% this game. That being said, I love this game. It is truly one of a kind and one of the best immersive shooters of our time. After completing this game, I think I've finally unlocked the CEO mindset, though I don't think ANY real life CEO has worked and struggled this hard. This truly is the Gorbino's Quest of life.",
-                  "truncated": false,
-                  "minutes_at_review": 3781
-                }
-              ]
-            },
-            {
-              "claim_id": "mid-6a9ebd",
-              "claim": "Reviewers state that the game features clunky controls.",
+              "claim_id": "mid-d80dd5",
+              "claim": "Reviewers describe the controls as obtuse or unappealing while still functioning effectively for gameplay.",
               "citation_verdict": "positive",
               "citation_split": {
                 "positive": 2,
@@ -590,34 +480,35 @@
               },
               "citations": [
                 {
-                  "recommendationid": "232766717",
-                  "hours_at_review": 26.3,
+                  "recommendationid": "243447892",
+                  "hours_at_review": 40.8,
+                  "minutes_at_review": 2450,
                   "voted_up": true,
-                  "date": "2026-08-13",
-                  "review_text": "kill your landlord kill your landlord\nunironically a fairly good commentary on late stage capitalism disguised as a ♥♥♥♥♥♥♥♥, and one of the best examples i know of of video games as an artistic medium. getting thrown into, well, the complete ♥♥♥♥♥♥♥♥ of everything the game throws you into is a great parallel to the themes of ad nauseum optimization and for-profit-ization of everything, it's like if you threw someone from the past from a quaint small medieval town into a buzzing ad-filled flashy metropolitan center\nit's a bit clunky to play and takes a while to get used to and it's pretty unfair and the level design is frequently easily cheesable and it's great, surprisingly has a great amount of replay value and there's probably more secret content than there is non-secret content\ni wouldn't say it's *good* as a video game but it's great as an interactive artwork and is an incredibly unique experience, if you don't want to play through it yourself (which, to be honest, fair enough) there's some great videos on youtube",
-                  "truncated": false,
-                  "minutes_at_review": 1576
+                  "date": "2026-12-10",
+                  "review_text": "este juego es como si despertaras en la tarde despues de una siesta con un churro de mariwawa en la boca y anduvieras con un chingo de hambrita\r\nlos controles son una mrd\r\nel estilo visual es una mrd\r\npero la jugabilidad es una joya ya que le agarras la onda\r\ny la historia es mrd (no realmente pero si esta fumada con fentanilo XDDD)\r\nlo recomiendo SI NO ERES SENSIBLE A UN ESPAGUETI DE COLORES",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "230680347",
-                  "hours_at_review": 41.0,
+                  "recommendationid": "239167266",
+                  "hours_at_review": 44.8,
+                  "minutes_at_review": 2690,
                   "voted_up": true,
-                  "date": "2026-07-17",
-                  "review_text": "It isn't... *good*, at least not in the way that you'd expect a game to be, but it is deeply fascinating and entertaining. This game has clunky controls, bizarre writing, and an abrasive visual/audio design, but it's also funny and unique in ways that are hard to explain. It feels great to steadily improve at levels and discover new ways to play, finding implants is super rewarding. The game kinda grew on our brain like mold, and eventually it ended up becoming one of our favorite games ever. Worth picking up if it's on sale for sure.",
-                  "truncated": false,
-                  "minutes_at_review": 2460
+                  "date": "2026-11-02",
+                  "review_text": "Suprisingly captivating once you can get over the obtuse visuals and controls. The progression of unlocking a gun for finding and escaping with it keeps the game fresh and each map is riddled with secret upgrades and (sometimes) secret bonus levels. Never felt bored when playing the game, though being forced to retry a level due to the difficulty may be a turn off for some. \n\nAlso word of advice; replay the levels to make sure you actually found everything. Especially the first 2 after beating the \"last level\". [spoiler] There is also a way to \"beat\" the \"lobby\" level. [/spoiler]\n\nOverall; definitely worth buying on a sale.",
+                  "truncated": false
                 }
               ]
             }
           ]
         }
       ],
+      "single_points": [],
       "sourcing": {
         "level": "baseline",
         "triggers": [],
-        "cited_reviews": 11,
-        "cited_recommend": 10,
-        "divergence_p": 0.163,
+        "cited_reviews": 17,
+        "cited_recommend": 17,
+        "divergence_p": 1.0,
         "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
       }
     },
@@ -628,15 +519,16 @@
       "pool_n": 9,
       "pct_positive": 100.0,
       "muted": true,
-      "n_note": "n=5 - too few reviews to call",
+      "n_note": "n=6 - too few reviews to call",
       "summary": null,
       "themes": [],
+      "single_points": [],
       "sourcing": null
     }
   ],
   "footer": {
-    "pool_n": 1203,
-    "steam_total_reviews": 21416,
+    "pool_n": 1200,
+    "steam_total_reviews": 22045,
     "cohort_count": 3,
     "basis": "pre-quota pool swept at ingestion (a sample of Steam, not a census)"
   }

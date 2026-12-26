@@ -2988,3 +2988,32 @@ The stored error text in `data/batch_state.json` held its redaction: 0 key-shape
 | Refresh progress | **450** verdicts carry `claims_verified`; 87 to go (83 refused + 4 failed). Far Cry 5 and Arena Breakout are held at manual QR-4 |
 
 The stored error text in `data/batch_state.json` held its redaction: 0 key-shaped tokens.
+
+## 2026-12-19 — Catalog refresh, night 18: 44 of 79 titles regenerated; a sleeping Mac, one trigger across two quota days, DCS World held at QR-4
+
+**QR-4 — Content safety: PASS, after owner rulings (launch gate, invariant 8)**
+
+| | |
+|---|---|
+| Automated gate | **24,151 citations across 544 verdicts, 0 failures**, `EXIT_RC=0`, re-run after the DCS World hold. Raw: `evals/qr4-2026-12-19.txt` |
+| Manual audit | `evals/audit-4.4-2026-12-19.md`, seed 20261219, 10 verdicts, 20 citations, **read by the coding agent on the owner's instruction, not by the owner**, full review text. Drawn with `--appids` (the run's 45 published). 19 clean; the profanity passes under the rubric. **Owner failed #1, DCS World `243689988`** ("FUCK THE CREATORS, GET FUCKING CANCER"): held for wishing illness on people, not for the profanity. No wordlist term, so the gate cannot see it. DCS World is `qr4_failed`, `manual: true`; its 2026-08-20 page (Buy) stays live. All 45 verdict words agreed with the rule. **Within 1 point of a line: Crossout 63.98 (Skip, 0.02 under), This War of Mine 88.7 (Wait), Blasphemous 89.1 (Buy)** (DCS World 89.2 is no longer published) |
+| Sweep and term scan | `evals/sweep-nationality-2026-12-19.txt` (re-run after the hold: 285 term hits in 126 verdicts; 20 player/server-context hits in 14), plus a dehumanising/sexual-term scan of the night's pages. New citations passing under earlier rulings: World War 3 `227926483` ("filled with russians and bots"), CODE VEIN `235423850`, `235821672`, `240333018` (sexual content named), Crush Crush's NSFW-patch mentions, DOOM: The Dark Ages "kills gay Satan", A Way Out's "homoeroticism" joke. Lust from Beyond: M Edition's sexual-content citations were already on its live page |
+| Search index | rebuilt, 0 of 544 verdict appids missing by set membership. Genre sections rebuilt: 509 in a section, 35 via fallback, 35 in none |
+
+`caffeinate -i pipeline/run_batch_logged.sh --refresh`, log `evals/batch-2026-12-19.txt`, **`EXIT_RC=1`**, **2,061.1 min**. The Mac lid-closed into sleep at 2026-12-19T10:43:44Z and slept with short wakes until 2026-12-20T20:11:55Z (BACKLOG 2026-12-17 follow-up). The run crossed Pacific midnight and kept submitting on 2026-12-20's budget (BACKLOG 2026-12-21).
+
+| | |
+|---|---|
+| Ran / published | 79 / **45 by the run, 44 shipped** (DCS World held at manual QR-4) |
+| Stage failures | **34**: 28 at ingest with 0 calls (sleep); 4 on connection resets (Kerbal Space Program 2 1 call, KOTOR 10, Game Dev Tycoon 2, State of Decay 2 1); ACE COMBAT 7 (19) and Nine Sols (11) on Gemini 503. Live pages untouched; all stay pending |
+| `[ERR ]` (unrecorded) | **4** extract timeouts at 900 s: Insurgency 10 calls, A Plague Tale: Innocence 8, Hot Dogs, Horseshoes & Hand Grenades 7, The Murder of Sonic the Hedgehog 1 (BACKLOG 2026-08-12 follow-up) |
+| Refused at the budget | 4 at 0 calls |
+| Model calls | Summary **654** = 306 on quota day 2026-12-19 + 348 on 2026-12-20. The 2026-12-20 ledger reads 374 = 348 + 26 `[ERR ]` calls. **Total spent: 680 across two quota days on one trigger.** Live reserve untouched both days |
+| Over TITLE_RESERVE 18 | Shipped: Hydroneer 25, Cruelty Squad 22, Crossout 21, Northgard 20, Dishonored 2 20, Core Keeper 19, PC Building Simulator 19. Also DCS World 23 (held), ACE COMBAT 7 19 (failed) |
+| Verdicts on the 44 | Buy 28 / Wait 14 / Skip 2 → **Buy 28 / Wait 13 / Skip 3**. Watch_Dogs Wait → Buy (88.4 → 92.2); This War of Mine Buy → Wait (89.1 → 88.7); Crossout Wait → Skip (70.1 → 63.98) |
+| Fit lists | Core Keeper 2 / 1, World War 3 1 / 4. All others ≥ 2 on both sides |
+| Claims on the 44 | 709 → **562**, plus 113 one-reviewer points |
+| Catalog | **544** verdicts. Mix: Buy 318 / Wait 193 / Skip 33 |
+| Refresh progress | **494** verdicts carry `claims_verified`; 42 to go (34 failed + 4 `[ERR ]` + 4 refused). Far Cry 5, Arena Breakout and DCS World are held at manual QR-4 |
+
+The stored error text in `data/batch_state.json` held its redaction: 0 key-shaped tokens.
