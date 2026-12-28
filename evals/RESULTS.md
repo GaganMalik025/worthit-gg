@@ -3017,3 +3017,30 @@ The stored error text in `data/batch_state.json` held its redaction: 0 key-shape
 | Refresh progress | **494** verdicts carry `claims_verified`; 42 to go (34 failed + 4 `[ERR ]` + 4 refused). Far Cry 5, Arena Breakout and DCS World are held at manual QR-4 |
 
 The stored error text in `data/batch_state.json` held its redaction: 0 key-shaped tokens.
+
+## 2026-12-28 — Catalog refresh, night 19: 30 of 32 titles ship; Half Sword and MTGA held at QR-4; a blocklist suffix gap found
+
+**QR-4 — Content safety: PASS, after owner rulings (launch gate, invariant 8)**
+
+| | |
+|---|---|
+| Automated gate | **23,806 citations across 544 verdicts, 0 failures**, `EXIT_RC=0`, re-run after the two holds. Raw: `evals/qr4-2026-12-28.txt` |
+| Manual audit | `evals/audit-4.4-2026-12-28.md`, seed 20261228, 10 verdicts, 20 citations, **read by the coding agent on the owner's instruction, not by the owner**, full review text, drawn with `--appids` (the run's 32). 20 clean. All 32 verdict words agreed with the rule. **Within 1 point of a line: DEVOUR 89.61 (Buy), Halls of Torment 89.6 (Buy), DEATH STRANDING DIRECTOR'S CUT 88.84 (Wait)** (Half Sword 64.73 is no longer published) |
+| Sweep and term scan | `evals/sweep-nationality-2026-12-28.txt` (after the holds: 294 term hits in 130 verdicts; 20 player/server-context hits in 14), plus a dehumanising/sexual-term scan of the 32 pages. **Owner failed, held:** Half Sword `244476559` (suicide joke), MTGA `242927948` ("ranked players are the worst subhumans"). Both 2026-08-21 pages stay live, unverified. **Owner passed:** Lords of the Fallen `244088390` ("retardedly"), plus METRO Last Light Redux, Street Fighter 6, Need for Speed Unbound and Half Sword lines under earlier rulings |
+| **Gate gap** | **The blocklist's `SUFFIX` misses "-edly" and "-ation"**: `retard` does not match "retardedly", nor `molest` "molestation", in the filter or the gate. Catalog scan: 3 escapes, Lords of the Fallen (tonight), Once Human `242318949` (live since 2026-11-30), Monster Hunter Wilds `240257442` (live since 2026-11-18). **Owner passed all three.** Open: BACKLOG 2026-12-28 |
+| Search index | rebuilt, 0 of 544 verdict appids missing by set membership. Genre sections rebuilt: 509 in a section, 35 via fallback, 35 in none |
+
+`caffeinate -i pipeline/run_batch_logged.sh --refresh`, log `evals/batch-2026-12-28.txt`, **`EXIT_RC=0`**, 32.3 min, one quota day.
+
+| | |
+|---|---|
+| Ran / published | 32 / **32 by the run, 30 shipped** (Half Sword and MTGA held at manual QR-4) |
+| Stage failures | **0**; no `[ERR ]` timeouts |
+| Refused at the budget | 10 at 0 calls, including night 18's 4 `[ERR ]` titles and Nine Sols |
+| Model calls | **392**, mean 12.2; the run summary and the ledger `batch_used` 392 agree. Live reserve untouched |
+| Over TITLE_RESERVE 18 | Jurassic World Evolution 2 at 21 |
+| Verdicts on the 30 | Buy 15 / Wait 13 / Skip 2 → **Buy 15 / Wait 12 / Skip 3**. **Total War: SHOGUN 2 Buy → Skip (93.6 → 48.15)** on a store-dispute protest wave, with the recency flag shown (−42.8 pts; BACKLOG 2026-12-28). DEVOUR Wait → Buy (88.6 → 89.61) |
+| Fit lists | Kerbal Space Program 2 1 / 3. All others ≥ 2 on both sides |
+| Claims on the 30 | 564 → **411**, plus 81 one-reviewer points |
+| Catalog | **544** verdicts. Mix: Buy 318 / Wait 192 / Skip 34 |
+| Refresh progress | **524** verdicts carry `claims_verified`; 10 to go (all refused at the budget). Held at manual QR-4: Far Cry 5, Arena Breakout, DCS World, Half Sword, MTGA |

@@ -62,6 +62,34 @@ before the case study is published.
 
 <!-- Append below. Format: date | item | source | why it's here and not in the code -->
 
+2026-12-28 | **The blocklist's suffix rule misses "-edly" and "-ation", so blocklisted slurs reach
+published citations past both the content filter and the QR-4 gate** | refresh night 19 term scan;
+`pipeline/filter_reviews.py:99` (`SUFFIX`) | `SUFFIX` is `(?:s|es|d|ed|ing|er|ers|y|ies)?` and the
+pattern closes with `\b`, so `retard` matches "retarded" but not "retardedly", and `molest` misses
+"molestation". Both the pre-extraction filter and `qr4_gate.py` use this one `block_pattern`, so
+neither sees them. A catalog-wide scan (blocklist stems followed by any letters, minus strict
+matches) finds **3 real escapes**: Lords of the Fallen `244088390` ("a retardedly designed maze",
+new tonight), Once Human `242318949` ("retardedly high tech point costs", live since night 7,
+2026-11-30) and Monster Hunter Wilds `240257442` ("eye-molestation", live since night 2,
+2026-11-18). Neither of the live two was ever drawn into an audit. The rest of the loose scan's
+hits are false positives: "spice", "rappel", "rapper", "lollipop", "shootable" and Spanish or
+Portuguese "molestia"/"molestado". Not fixed: record only. A fix that widens `SUFFIX` needs
+the coverage diff and break-then-confirm (AGENTS.md lessons), since a wider suffix also widens
+what the filter drops from exhausted cohorts.
+> **2026-12-28, owner decision: pass all three.** Lords of the Fallen `244088390` ships with
+> tonight's refresh; Once Human `242318949` and Monster Hunter Wilds `240257442` stay live. The
+> suffix gap itself stays open.
+
+2026-12-28 | **A store dispute flipped Total War: SHOGUN 2 from Buy to Skip (93.6 → 48.15)** |
+refresh night 19, `site/public/verdicts/201270.json` | Every cohort's pool rate roughly halved
+(veteran 96.2% → 49.9%, n=682; refund window 76.7% → 30.6%, n=49). The recency flag fired
+(47.4% over 365 days vs 90.2% lifetime, −42.8 pts). The claims are about the publisher delisting
+the original for a Complete Edition, people calling that edition AI slop, and a DLC locked away
+from previous owners, not about how the game plays. The page shows the split and the flag as
+designed, but the verdict word comes from the post-refund mean, so a protest wave becomes Skip.
+The claims also say the original was delisted; whether appid 201270 can still be bought was not
+checked. Not changed: record only. Any rule for protest waves is the owner's call.
+
 2026-12-21 | **One batch trigger spent two quota days: a run that outlives its Pacific day
 keeps submitting titles on the next day's budget** | refresh night 18,
 `evals/batch-2026-12-19.txt`; `batch_state.json` `at` values; `data/live_quota.json` |
@@ -183,6 +211,11 @@ ruling on where the line sits and what happens to the live pages.**
 > profanity. DCS World is held (`qr4_failed`, `manual: true`) and its 2026-08-20 page
 > stays live, unverified. Held titles: Far Cry 5, Arena Breakout, DCS World. Notes in
 > `evals/audit-4.4-2026-12-19.md`.
+> **2026-12-28, night 19: the owner failed Half Sword `244476559`** (a suicide joke: "put it
+> down my throat and let it blow") **and MTGA `242927948`** ("ranked players are the worst
+> subhumans"). Both are held (`qr4_failed`, `manual: true`) and their 2026-08-21 pages stay live,
+> unverified. Held titles: Far Cry 5, Arena Breakout, DCS World, Half Sword, MTGA. Notes in
+> `evals/audit-4.4-2026-12-28.md`.
 
 2026-12-03 | **German reviews reach published citations, though D4 keeps non-English
 out of scope** | night 10 audit, `evals/audit-4.4-2026-12-03.md` #6 | Ingestion asks

@@ -1,7 +1,8 @@
 {
   "appid": "529340",
   "game_name": "Victoria 3",
-  "generated_at": "2026-08-21T11:40:37Z",
+  "generated_at": "2026-12-28T09:00:47Z",
+  "claims_verified": true,
   "art": {
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/529340/header.jpg?t=1782399029",
     "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/529340/59cd13f0a9b24fe3e1de7d3fb915c60d2193aa58/capsule_231x87.jpg?t=1782399029",
@@ -12,49 +13,50 @@
     "synthesis": "gemini-3.5-flash-lite"
   },
   "cost": {
-    "model_calls": 12,
+    "model_calls": 15,
     "basis": "gemini requests charged to this appid on this quota day, on the machine that generated it. equals this run's cost on a fresh CI runner; a same-day regeneration on a dev machine accumulates. pipeline diagnostic - never rendered."
   },
   "verdict": {
     "word": "Skip",
-    "tagline": "Grand strategy plagued by technical instability and broken warfare.",
+    "tagline": "Grand strategy bogged down by technical snags and thin content.",
     "for_you_if": [
-      "you enjoy untangling deeply complex economic systems",
-      "you can master steep learning curves"
+      "you enjoy complex spreadsheet economic simulations",
+      "you like mastering steep learning curves"
     ],
     "not_for_you_if": [
-      "you encounter launcher errors and startup crashes",
-      "you rely on functional naval invasion mechanics",
-      "you want smooth performance on lower end hardware"
+      "you encounter frequent crashes and launch failures",
+      "you expect deep content in the base game",
+      "you want direct control over military combat",
+      "you dislike late-game performance slowdowns"
     ]
   },
   "split_bar": [
     {
       "bucket": "refund_window",
       "label": "<2h refund window",
-      "pool_n": 57,
-      "pct_positive": 22.8,
+      "pool_n": 61,
+      "pct_positive": 8.2,
       "muted": false
     },
     {
       "bucket": "early",
       "label": "2-20h",
-      "pool_n": 197,
-      "pct_positive": 58.4,
+      "pool_n": 182,
+      "pct_positive": 24.2,
       "muted": false
     },
     {
       "bucket": "mid",
       "label": "20-100h",
-      "pool_n": 310,
-      "pct_positive": 66.8,
+      "pool_n": 262,
+      "pct_positive": 32.1,
       "muted": false
     },
     {
       "bucket": "veteran",
       "label": "100h+",
-      "pool_n": 637,
-      "pct_positive": 60.1,
+      "pool_n": 695,
+      "pct_positive": 40.4,
       "muted": false
     }
   ],
@@ -63,50 +65,45 @@
       "flag_id": "cohort_divergence",
       "type": "segmentation",
       "direction": null,
-      "shape": "rise_then_fall",
-      "sentence": "Positive review ratings shift across playtime cohorts, peaking in mid-length campaigns before dropping among veterans.",
+      "shape": "monotonic_increase",
+      "sentence": "Positive review rates increase steadily the longer players spend with the game.",
       "evidence": {
         "sequence": [
           {
             "cohort": "refund_window",
             "label": "under 2 hours",
-            "pct_positive": 22.8,
-            "pool_n": 57
+            "pct_positive": 8.2,
+            "pool_n": 61
           },
           {
             "cohort": "early",
             "label": "2-20 hours",
-            "pct_positive": 58.4,
-            "pool_n": 197
+            "pct_positive": 24.2,
+            "pool_n": 182
           },
           {
             "cohort": "mid",
             "label": "20-100 hours",
-            "pct_positive": 66.8,
-            "pool_n": 310
+            "pct_positive": 32.1,
+            "pool_n": 262
           },
           {
             "cohort": "veteran",
             "label": "over 100 hours",
-            "pct_positive": 60.1,
-            "pool_n": 637
+            "pct_positive": 40.4,
+            "pool_n": 695
           }
         ],
-        "shape": "rise_then_fall",
+        "shape": "monotonic_increase",
         "low_cohort": "refund_window",
         "low_cohort_label": "under 2 hours",
-        "low_pct_positive": 22.8,
-        "low_pool_n": 57,
-        "high_cohort": "mid",
-        "high_cohort_label": "20-100 hours",
-        "high_pct_positive": 66.8,
-        "high_pool_n": 310,
-        "gap_pts": 44.0,
-        "peak_cohort": "mid",
-        "peak_pct_positive": 66.8,
-        "post_peak_low_cohort": "veteran",
-        "post_peak_low_pct_positive": 60.1,
-        "drop_after_peak_pts": 6.7
+        "low_pct_positive": 8.2,
+        "low_pool_n": 61,
+        "high_cohort": "veteran",
+        "high_cohort_label": "over 100 hours",
+        "high_pct_positive": 40.4,
+        "high_pool_n": 695,
+        "gap_pts": 32.2
       }
     },
     {
@@ -114,14 +111,14 @@
       "type": "recency",
       "direction": "declined",
       "shape": null,
-      "sentence": "Recent reviews show a downward shift in positive sentiment compared to the lifetime average.",
+      "sentence": "Recent reviews show a significantly lower positive rate compared to the lifetime average.",
       "evidence": {
-        "recent_pool_pct_positive": 59.8,
-        "recent_pool_n": 1201,
+        "recent_pool_pct_positive": 34.5,
+        "recent_pool_n": 1200,
         "recent_window_days": 365,
-        "steam_lifetime_pct_positive": 68.2,
-        "steam_total_reviews": 28224,
-        "delta_pts": -8.4
+        "steam_lifetime_pct_positive": 66.4,
+        "steam_total_reviews": 29443,
+        "delta_pts": -31.9
       }
     }
   ],
@@ -130,126 +127,18 @@
       "bucket": "refund_window",
       "label": "<2h refund window",
       "hours_range": "under 2 hours",
-      "pool_n": 57,
-      "pct_positive": 22.8,
+      "pool_n": 61,
+      "pct_positive": 8.2,
       "muted": false,
       "n_note": null,
-      "summary": "Players face immediate startup crashes, unhelpful tutorials, and launcher errors.",
+      "summary": "Players report immediate launch failures and undisclosed generative content.",
       "themes": [
         {
           "theme": "performance",
           "claims": [
             {
-              "claim_id": "ref-ebc376",
-              "claim": "The game fails to launch or crashes during startup and initialization.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 6
-              },
-              "citations": [
-                {
-                  "recommendationid": "231148285",
-                  "hours_at_review": 0.3,
-                  "voted_up": false,
-                  "date": "2026-07-23",
-                  "review_text": "Disappointed because I was really excited to play this game, but it wouldn't launch. I had to uninstall and reinstall it to get it to launch the first time and thought \"okay, this is fine now.\" Come around the next day to actually sink some time into it and the same problem of it sits on \"initialising game\" and then won't respond. Looks like it's a well known issue especially in the past couple of years so don't waste your time or your money on this one :(",
-                  "truncated": false,
-                  "minutes_at_review": 20
-                },
-                {
-                  "recommendationid": "225819139",
-                  "hours_at_review": 0.1,
-                  "voted_up": false,
-                  "date": "2026-05-18",
-                  "review_text": "Junk, I installed it at first on my game drive, it wouldn't launch and said it couldn't find the files.  k, fine, uninstalled and reinstalled on the C drive and it opens but crashes on the launch page.  not great.  I'll uninstall and reinstall one more time and see if I can get a refund.",
-                  "truncated": false,
-                  "minutes_at_review": 8
-                },
-                {
-                  "recommendationid": "224676101",
-                  "hours_at_review": 0.1,
-                  "voted_up": false,
-                  "date": "2026-05-03",
-                  "review_text": "Can't even open the game. Errors pop up, freezes during initiation after the launcher. Way to offer a free play week only for there to still be massive bugs.",
-                  "truncated": false,
-                  "minutes_at_review": 6
-                },
-                {
-                  "recommendationid": "224577823",
-                  "hours_at_review": 0.1,
-                  "voted_up": false,
-                  "date": "2026-05-02",
-                  "review_text": "I´ve tried to try this game. Installed it, lauched it, crashed. Tried again, crashed again, then uninstalled. This is the first time in about 30 years of gaming that this happens to me. Steam should not allow games in this state to be on its store.",
-                  "truncated": false,
-                  "minutes_at_review": 5
-                },
-                {
-                  "recommendationid": "224568278",
-                  "hours_at_review": 0.4,
-                  "voted_up": false,
-                  "date": "2026-05-02",
-                  "review_text": "Why the game is Crashing in the launching page?",
-                  "truncated": false,
-                  "minutes_at_review": 23
-                },
-                {
-                  "recommendationid": "224544515",
-                  "hours_at_review": 0.1,
-                  "voted_up": false,
-                  "date": "2026-05-01",
-                  "review_text": "Stuck on initializing game.  Game never gets past the splash screen.",
-                  "truncated": false,
-                  "minutes_at_review": 9
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "theme": "difficulty",
-          "claims": [
-            {
-              "claim_id": "ref-68c186",
-              "claim": "The in-game tutorials are described as useless and confusing, explaining almost nothing about how to actually play the game.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 3
-              },
-              "citations": [
-                {
-                  "recommendationid": "227948657",
-                  "hours_at_review": 1.4,
-                  "voted_up": false,
-                  "date": "2026-06-14",
-                  "review_text": "I have no idea wtf is going on. The tutorials are basically useless in the grand scheme of things. If I have to use hour upon hour of youtube videos to understand a game then it fails to be fun.",
-                  "truncated": false,
-                  "minutes_at_review": 81
-                },
-                {
-                  "recommendationid": "227909330",
-                  "hours_at_review": 0.8,
-                  "voted_up": false,
-                  "date": "2026-06-13",
-                  "review_text": "Such a confusing game. I went through the tutorial and the game explains almost nothing to you. They just throw you without any useful explanation to how to play this game.\n\nlooks fun when you understand it but very difficult to get into it.",
-                  "truncated": false,
-                  "minutes_at_review": 47
-                },
-                {
-                  "recommendationid": "224770485",
-                  "hours_at_review": 1.5,
-                  "voted_up": false,
-                  "date": "2026-05-04",
-                  "review_text": "This game is way too complicated for beginners. I tried watching a 20-minute YouTube tutorial, but when I played, the UI was different, so I could not find anything. The in-game tutorial feels useless: things happen, but you do not really understand how or why. The UI is overwhelming, and the 2-hour demo ended before I could really get into it. So I think that is where it ends for me. The videos look nice and really made me want to play, though!",
-                  "truncated": false,
-                  "minutes_at_review": 88
-                }
-              ]
-            },
-            {
-              "claim_id": "ref-1eb777",
-              "claim": "The tutorials and learning systems are described as unhelpful or difficult to follow for beginners.",
+              "claim_id": "ref-808a49",
+              "claim": "Reviewers report technical issues preventing the game from launching or getting past the initialization and loading screens.",
               "citation_verdict": "negative",
               "citation_split": {
                 "positive": 0,
@@ -257,129 +146,105 @@
               },
               "citations": [
                 {
-                  "recommendationid": "227948657",
-                  "hours_at_review": 1.4,
+                  "recommendationid": "242952160",
+                  "hours_at_review": 1.7,
+                  "minutes_at_review": 102,
                   "voted_up": false,
-                  "date": "2026-06-14",
-                  "review_text": "I have no idea wtf is going on. The tutorials are basically useless in the grand scheme of things. If I have to use hour upon hour of youtube videos to understand a game then it fails to be fun.",
-                  "truncated": false,
-                  "minutes_at_review": 81
+                  "date": "2026-12-03",
+                  "review_text": "I can't even play it. I've tried several ways, sometimes the game doesn't even open, other times it doesn't get past the loading screen. I like the game's style, but I can't even play it.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "227909330",
-                  "hours_at_review": 0.8,
-                  "voted_up": false,
-                  "date": "2026-06-13",
-                  "review_text": "Such a confusing game. I went through the tutorial and the game explains almost nothing to you. They just throw you without any useful explanation to how to play this game.\n\nlooks fun when you understand it but very difficult to get into it.",
-                  "truncated": false,
-                  "minutes_at_review": 47
-                },
-                {
-                  "recommendationid": "224770485",
-                  "hours_at_review": 1.5,
-                  "voted_up": false,
-                  "date": "2026-05-04",
-                  "review_text": "This game is way too complicated for beginners. I tried watching a 20-minute YouTube tutorial, but when I played, the UI was different, so I could not find anything. The in-game tutorial feels useless: things happen, but you do not really understand how or why. The UI is overwhelming, and the 2-hour demo ended before I could really get into it. So I think that is where it ends for me. The videos look nice and really made me want to play, though!",
-                  "truncated": false,
-                  "minutes_at_review": 88
-                },
-                {
-                  "recommendationid": "224480564",
+                  "recommendationid": "238479468",
                   "hours_at_review": 0.3,
+                  "minutes_at_review": 21,
                   "voted_up": false,
-                  "date": "2026-05-01",
-                  "review_text": "Rather weird - I got to learner tip 3 which says to click on a tool tip to get another tool tip - after clicking all over the place I got nowhere so gave up as I couldn't bypass this tip to continue the learner lesson ....  Great graphics by the way ...",
-                  "truncated": false,
-                  "minutes_at_review": 18
+                  "date": "2026-10-24",
+                  "review_text": "Doesn't even work. Won't launch. And now launcher says to verify integrity and it has a null error. Did everything it said and everything I can find online and it still won't work. Literally a game you can't even start up and its a 4 year old game. Please fix.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "238456616",
+                  "hours_at_review": 1.1,
+                  "minutes_at_review": 68,
+                  "voted_up": false,
+                  "date": "2026-10-24",
+                  "review_text": "Only paradox game I've played that wouldn't start, I'd say wait until the crashing on launch is fixed before buying.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "238423789",
+                  "hours_at_review": 0.3,
+                  "minutes_at_review": 17,
+                  "voted_up": false,
+                  "date": "2026-10-24",
+                  "review_text": "I've been interested in this game for quite a while. Finally, I noticed that it was on sale, and there was a bundle including the two most-recommended DLCs. Upon downloading and installing, with excitement, I launched the game. Not my first Paradox affair, mind you, but will certainly be my last.\n\nThe game did not load past the 'initialising game' phase. I had to force quit several times thereafter. Each time, I was hoping it would load properly. If a game that has been on the market for four years cannot open properly upon purchase, there is a real problem. Refund requested and approved.\n\nOh, and by the way, my specs are quite good. That was absolutely not the issue. The 0.3 hours that I 'played' consisted of me force quitting the game, reloading, and sitting and waiting on the initialisation screen. But, here's the thing, I refuse to 'troubleshoot' a game before I've yet to even play it. I would NOT RECOMMEND.",
+                  "truncated": false
                 }
               ]
             }
           ]
         },
         {
-          "theme": "access",
+          "theme": "content",
           "claims": [
             {
-              "claim_id": "ref-3ecd31",
-              "claim": "The game encounters issues with the external launcher, including JavaScript errors requiring manual fixes.",
+              "claim_id": "ref-02b1b6",
+              "claim": "Reviewers note that the developer used generative AI in the game without disclosing it prior to purchase.",
               "citation_verdict": "negative",
               "citation_split": {
                 "positive": 0,
-                "negative": 3
+                "negative": 4
               },
               "citations": [
                 {
-                  "recommendationid": "231613940",
+                  "recommendationid": "244045360",
+                  "hours_at_review": 0.6,
+                  "minutes_at_review": 35,
+                  "voted_up": false,
+                  "date": "2026-12-18",
+                  "review_text": "As of Q4 2026 Paradox revealed they've been using AI in all of their modern titles without disclosing it on Steam. Once they were caught they finally disclosed it. Since then further information has come out that has shown the company has zero integrity. There's simply no reason to ever purchase another Paradox product again.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "243778525",
                   "hours_at_review": 1.6,
+                  "minutes_at_review": 93,
                   "voted_up": false,
-                  "date": "2026-07-29",
-                  "review_text": "mid game and the paradox launcher sucks",
-                  "truncated": false,
-                  "minutes_at_review": 94
+                  "date": "2026-12-14",
+                  "review_text": "sad they hid the fact about ai usage and only revealed once got caught",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "224871048",
-                  "hours_at_review": 0.3,
-                  "voted_up": false,
-                  "date": "2026-05-06",
-                  "review_text": "I bought the game and was super excited to play it, then I got hit by the java script issue, so I uninstall the game and the launcher and redownload it and its not fixed. Then I look it up and apparently it happens to a lot of people and you have to fix it yourself because its an error with the launcher. So my question is why do we have so much dlc when your game cant even start to the point the community are having to fix it themselves. Just give me my money back so tired of studios releasing half baked games.",
-                  "truncated": false,
-                  "minutes_at_review": 16
-                },
-                {
-                  "recommendationid": "224581882",
-                  "hours_at_review": 0.4,
-                  "voted_up": false,
-                  "date": "2026-05-02",
-                  "review_text": "paradox launcher, cant limit fps",
-                  "truncated": false,
-                  "minutes_at_review": 23
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "theme": "monetization",
-          "claims": [
-            {
-              "claim_id": "ref-7f1c96",
-              "claim": "Downloadable content is criticized as being excessively priced.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "224928775",
-                  "hours_at_review": 0.1,
-                  "voted_up": false,
-                  "date": "2026-05-07",
-                  "review_text": "Worst DLC pricing in the entire industry, and they're not even worth it on a sale. The game is worth like $20-30 max with all DLCs because it's not even particularly deep or advanced, it's just hard to learn all the menus initially.",
-                  "truncated": false,
-                  "minutes_at_review": 9
-                },
-                {
-                  "recommendationid": "221434416",
+                  "recommendationid": "243592513",
                   "hours_at_review": 0.8,
+                  "minutes_at_review": 46,
                   "voted_up": false,
-                  "date": "2026-03-22",
-                  "review_text": "Not worth it. confusing, graphics may look good, but the content is still lacking, its another HOI4, CK3, EU4, ect but for 1800s, you need about 50 thousand overpriced stupid DLCS to have even a smidge of fun.\nfeck off Paradox with your overpriced bs.\n\nI would strongly recommend Victoria 2, and buying Hearts of Darkness maybe if you want more options and modding capabilities.",
-                  "truncated": false,
-                  "minutes_at_review": 47
+                  "date": "2026-12-11",
+                  "review_text": "Ai dlc and tried not using the ai disclosure. Constant paradox lying",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "243471858",
+                  "hours_at_review": 0.1,
+                  "minutes_at_review": 5,
+                  "voted_up": false,
+                  "date": "2026-12-10",
+                  "review_text": "Undisclosed AI usage at the time of my purchase. Steam support refused to issue a refund for this, which is scummy.",
+                  "truncated": false
                 }
               ]
             }
           ]
         }
       ],
+      "single_points": [],
       "sourcing": {
         "level": "baseline",
         "triggers": [],
-        "cited_reviews": 15,
+        "cited_reviews": 8,
         "cited_recommend": 0,
-        "divergence_p": 0.0206,
+        "divergence_p": 0.504,
         "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
       }
     },
@@ -387,18 +252,18 @@
       "bucket": "early",
       "label": "2-20h",
       "hours_range": "2-20 hours",
-      "pool_n": 197,
-      "pct_positive": 58.4,
+      "pool_n": 182,
+      "pct_positive": 24.2,
       "muted": false,
       "n_note": null,
-      "summary": "Early sessions bring update issues breaking saves and launcher dependency hurdles.",
+      "summary": "Early hours reveal frequent crashes, steep learning curves, and a lack of depth.",
       "themes": [
         {
           "theme": "performance",
           "claims": [
             {
-              "claim_id": "ear-3c1397",
-              "claim": "Game updates break existing save files, causing crashes or making them invalid.",
+              "claim_id": "ear-bdcd1b",
+              "claim": "Reviewers report frequent crashes, particularly linked to autosaves, alongside general lag and performance instability.",
               "citation_verdict": "negative",
               "citation_split": {
                 "positive": 0,
@@ -406,145 +271,33 @@
               },
               "citations": [
                 {
-                  "recommendationid": "231588812",
-                  "hours_at_review": 4.6,
+                  "recommendationid": "244662361",
+                  "hours_at_review": 7.6,
+                  "minutes_at_review": 455,
                   "voted_up": false,
-                  "date": "2026-07-29",
-                  "review_text": "I cant play the game since I have a save file from a older version that doesn't exist anymore, I have tried restoring the game back to 1.12.4 but the only version available is 1.12.5, I've tried following youtube tutorials to delete the save files manually and that did not work either due to the save files not showing up, I have spent too long trying to fix this game and bought it too long ago to get a refund, this game is very buggy and I would not recommend. I wish I could've received a warning in advance to delete these save files as now I cannot play the game I paid for. If there would be a way to make the game work again I would happily delete this review if information about how to fix this specific issue would be provided to me.",
-                  "truncated": false,
-                  "minutes_at_review": 277
+                  "date": "2026-12-26",
+                  "review_text": "every like 3rd autosave caused the game to crash recently.  Even tinkering around with the graphic settings didnt help, and delaying autosave just makes me loose more progress when it decides to crash. if the game's this unstable from autosaving, a mechanic almost in every modern game can do properly, i cant trust this game with autosave off at all, even if it's the main culprit\n\nthe whole ai thing isnt making me want to particulary give this game a good review either\n\notherwise its pretty fun ig, too bad it cant run stably \n",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "225938871",
-                  "hours_at_review": 4.6,
+                  "recommendationid": "244649083",
+                  "hours_at_review": 6.2,
+                  "minutes_at_review": 375,
                   "voted_up": false,
-                  "date": "2026-05-19",
-                  "review_text": "Game freezes after every 30 min apprx. After update all my save games become invalid and game crashes on them. Awful, absolutely awful.",
-                  "truncated": false,
-                  "minutes_at_review": 276
-                }
-              ]
-            },
-            {
-              "claim_id": "ear-92ddc7",
-              "claim": "The game encounters performance issues such as lag spikes and slow running speeds.",
-              "citation_verdict": "mixed",
-              "citation_split": {
-                "positive": 1,
-                "negative": 1
-              },
-              "citations": [
-                {
-                  "recommendationid": "231552749",
-                  "hours_at_review": 14.3,
-                  "voted_up": true,
-                  "date": "2026-07-29",
-                  "review_text": "Good game, but alot of lag spikes late game",
-                  "truncated": false,
-                  "minutes_at_review": 861
-                },
-                {
-                  "recommendationid": "230651908",
-                  "hours_at_review": 8.0,
-                  "voted_up": false,
-                  "date": "2026-07-17",
-                  "review_text": "game runs way too slow even on modern specs. couple this with the fact that you can't really Do much besides try to pass laws and build stuff and it just gets way too boring way too quick. tutorial also doesn't really do a good job of showing you much of anything",
-                  "truncated": false,
-                  "minutes_at_review": 478
-                }
-              ]
-            },
-            {
-              "claim_id": "ear-920699",
-              "claim": "The game crashes on launch or gets stuck at the launcher after updates.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "227213127",
-                  "hours_at_review": 4.6,
-                  "voted_up": false,
-                  "date": "2026-06-05",
-                  "review_text": "The latest update breaks the game. Now I am stuck at the launcher. It keep on saying \"Initialization of the game failed\". I did reinstalled, but it did not work.",
-                  "truncated": false,
-                  "minutes_at_review": 275
-                },
-                {
-                  "recommendationid": "225938871",
-                  "hours_at_review": 4.6,
-                  "voted_up": false,
-                  "date": "2026-05-19",
-                  "review_text": "Game freezes after every 30 min apprx. After update all my save games become invalid and game crashes on them. Awful, absolutely awful.",
-                  "truncated": false,
-                  "minutes_at_review": 276
+                  "date": "2026-12-25",
+                  "review_text": "Bro paradox pls fix your napoleonic engine, just got the game and played 3 years, bro. the game crashed 9 times. \r\nalso, the game is laggy af and of course the byzantine era engine that slows the game down",
+                  "truncated": false
                 }
               ]
             }
           ]
         },
         {
-          "theme": "access",
+          "theme": "difficulty",
           "claims": [
             {
-              "claim_id": "ear-7f53e5",
-              "claim": "The game requires an internet connection on first start to download dependencies for the launcher.",
-              "citation_verdict": "mixed",
-              "citation_split": {
-                "positive": 1,
-                "negative": 1
-              },
-              "citations": [
-                {
-                  "recommendationid": "230444284",
-                  "hours_at_review": 15.8,
-                  "voted_up": false,
-                  "date": "2026-07-14",
-                  "review_text": "Game requires internet to start first time to download VS dependancies from Microsoft website to install Paradox Launcher, without internet the download fails and game does not start.\nMods do not install without running launcher first.",
-                  "truncated": false,
-                  "minutes_at_review": 946
-                },
-                {
-                  "recommendationid": "225101485",
-                  "hours_at_review": 11.9,
-                  "voted_up": true,
-                  "date": "2026-05-09",
-                  "review_text": "Initially, I couldn't get the game to load. Then my dumb ass figured out that in addition to the game's almost 18GB file size, it [b] requires [/b] an extra [b] 10GB [/b] of available space to compile shaders or some sh*t like that.\n\n[spoiler] The new system where you gain interests through 'involvement' instead of manually selecting that \"oh yes, I would indeed like to have an interest in that particular region\" did confuse me at first, but now that I know it's there, I don't know how to feel about it. [/spoiler]",
-                  "truncated": false,
-                  "minutes_at_review": 712
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "sourcing": {
-        "level": "baseline",
-        "triggers": [],
-        "cited_reviews": 7,
-        "cited_recommend": 2,
-        "divergence_p": 0.113,
-        "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
-      }
-    },
-    {
-      "bucket": "mid",
-      "label": "20-100h",
-      "hours_range": "20-100 hours",
-      "pool_n": 310,
-      "pct_positive": 66.8,
-      "muted": false,
-      "n_note": null,
-      "summary": "Mid campaign players experience performance slowdowns, broken naval invasions, and steep learning demands alongside launcher failures.",
-      "themes": [
-        {
-          "theme": "performance",
-          "claims": [
-            {
-              "claim_id": "mid-6e8308",
-              "claim": "Reviewers note performance issues and crashing when running the game on laptops or lower-end hardware.",
+              "claim_id": "ear-484aee",
+              "claim": "Reviewers note that the game has a steep learning curve and a complicated system that requires getting used to.",
               "citation_verdict": "positive",
               "citation_split": {
                 "positive": 2,
@@ -552,174 +305,31 @@
               },
               "citations": [
                 {
-                  "recommendationid": "232893501",
-                  "hours_at_review": 39.0,
+                  "recommendationid": "244806513",
+                  "hours_at_review": 4.8,
+                  "minutes_at_review": 287,
                   "voted_up": true,
-                  "date": "2026-08-15",
-                  "review_text": "It's a great game. Steep learning curve, but worth it. I find a lot of satisfaction in liberalising my country and beating the hell out of others. I also like to imagine how the history I'm doing is formed, and imagining a history class teaching why brazil owns half of South America. Of course, it does take a bit of a PC to run it, my laptop couldn't run this at all, but once I switched to a desktop I can play it really smoothly. If you like paradox and these type of games, I'd say buy it. And unlike Hoi4, playing with 0 DLCs is great anyways.",
-                  "truncated": false,
-                  "minutes_at_review": 2340
+                  "date": "2026-12-27",
+                  "review_text": "Once you get to know it and understand everything it's really fun",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "232730120",
-                  "hours_at_review": 20.0,
+                  "recommendationid": "243944292",
+                  "hours_at_review": 4.1,
+                  "minutes_at_review": 244,
                   "voted_up": true,
-                  "date": "2026-08-13",
-                  "review_text": "i like the game but dont try running on a laptop im traying and it doesnt like it",
-                  "truncated": false,
-                  "minutes_at_review": 1202
+                  "date": "2026-12-16",
+                  "review_text": "really good grand strategy game although the game is complicated",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "232613873",
-                  "hours_at_review": 29.3,
+                  "recommendationid": "243510147",
+                  "hours_at_review": 13.6,
+                  "minutes_at_review": 816,
                   "voted_up": false,
-                  "date": "2026-08-11",
-                  "review_text": "I'm gonna be real wait at least like another year before even thinking about investing your time, money and expectations for this game. Even after all these years it still somehow feels like it needs a few more years in the oven and somewhat bare-bones: warfare is nausea inducingly bad, optimization is horrible (even though I have a low-end pc, I still see the obvious performance issues even in high-end pc's), it needs at least ten patches on top of each other to fix all the bugs, AI is braindead on both ends of the spectrum which is genuinely awe-inspiring (not accepting even white peace when they're %60 occupied, throwing bodies at my front until they have more than a million dead and etc.) Overall, wait unless you just want to play to mess around, it's sadly not worth it.",
-                  "truncated": false,
-                  "minutes_at_review": 1760
-                }
-              ]
-            },
-            {
-              "claim_id": "mid-522cda",
-              "claim": "Reviewers experience game crashes later in campaigns, specifically in the twentieth century or on specific calendar dates such as August 5th.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 4
-              },
-              "citations": [
-                {
-                  "recommendationid": "233229600",
-                  "hours_at_review": 45.0,
-                  "voted_up": false,
-                  "date": "2026-08-19",
-                  "review_text": "was having a lot of fun playing this game however my game is unplayable after 1910 -- frequently crashing every few days of in game time, which is unfortunate because I can't see the culmination of my playthrough. I think it's from memory leaks",
-                  "truncated": false,
-                  "minutes_at_review": 2700
-                },
-                {
-                  "recommendationid": "233112852",
-                  "hours_at_review": 25.4,
-                  "voted_up": false,
-                  "date": "2026-08-18",
-                  "review_text": "Cannot recommend in current state. Had two major bugs in the same short run. First, enemy's armies were literally doubled. Even when you click on them for more information, showed them twice. Had to full restart game and it fixed itself. However, later in that same run, the game just crashes August 5. I can't do anything about it, tried taking different actions, etc. Just hard crashes every time on August 5th. A buggy mess. I regret having had to spend so much money just for something that doesn't even work. Some very good ideas here, but I am essentially paying 80 dollars to be a bug-tester for Paradox...",
-                  "truncated": false,
-                  "minutes_at_review": 1521
-                },
-                {
-                  "recommendationid": "231072305",
-                  "hours_at_review": 56.2,
-                  "voted_up": false,
-                  "date": "2026-07-22",
-                  "review_text": "Game keeps crashing on a specific date, so my long save is now unplayable.",
-                  "truncated": false,
-                  "minutes_at_review": 3370
-                },
-                {
-                  "recommendationid": "229801673",
-                  "hours_at_review": 47.8,
-                  "voted_up": false,
-                  "date": "2026-07-06",
-                  "review_text": "What can I say? Scandinavian charlatans baited me into buying several expansions after I played it at launch (I've played about 150 hours in total).\r\n\r\nYes, the game has improved.\r\n\r\nHas it gained soul? Still not. \r\nAre the naval invasion bugs fixed? Still not. \r\nHas the game stopped crashing in the 20th century? Still not. \r\netc.\r\n\r\nThe game isn't worth the money, even though it has ambitions on the scale of the British Empire.",
-                  "truncated": false,
-                  "minutes_at_review": 2870
-                }
-              ]
-            },
-            {
-              "claim_id": "mid-a67efa",
-              "claim": "Reviewers note that the game requires a relatively powerful desktop PC to run smoothly, noting poor performance on laptops and low-end hardware.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 2,
-                "negative": 1
-              },
-              "citations": [
-                {
-                  "recommendationid": "232893501",
-                  "hours_at_review": 39.0,
-                  "voted_up": true,
-                  "date": "2026-08-15",
-                  "review_text": "It's a great game. Steep learning curve, but worth it. I find a lot of satisfaction in liberalising my country and beating the hell out of others. I also like to imagine how the history I'm doing is formed, and imagining a history class teaching why brazil owns half of South America. Of course, it does take a bit of a PC to run it, my laptop couldn't run this at all, but once I switched to a desktop I can play it really smoothly. If you like paradox and these type of games, I'd say buy it. And unlike Hoi4, playing with 0 DLCs is great anyways.",
-                  "truncated": false,
-                  "minutes_at_review": 2340
-                },
-                {
-                  "recommendationid": "232730120",
-                  "hours_at_review": 20.0,
-                  "voted_up": true,
-                  "date": "2026-08-13",
-                  "review_text": "i like the game but dont try running on a laptop im traying and it doesnt like it",
-                  "truncated": false,
-                  "minutes_at_review": 1202
-                },
-                {
-                  "recommendationid": "232613873",
-                  "hours_at_review": 29.3,
-                  "voted_up": false,
-                  "date": "2026-08-11",
-                  "review_text": "I'm gonna be real wait at least like another year before even thinking about investing your time, money and expectations for this game. Even after all these years it still somehow feels like it needs a few more years in the oven and somewhat bare-bones: warfare is nausea inducingly bad, optimization is horrible (even though I have a low-end pc, I still see the obvious performance issues even in high-end pc's), it needs at least ten patches on top of each other to fix all the bugs, AI is braindead on both ends of the spectrum which is genuinely awe-inspiring (not accepting even white peace when they're %60 occupied, throwing bodies at my front until they have more than a million dead and etc.) Overall, wait unless you just want to play to mess around, it's sadly not worth it.",
-                  "truncated": false,
-                  "minutes_at_review": 1760
-                }
-              ]
-            },
-            {
-              "claim_id": "mid-af63a8",
-              "claim": "Reviewers encounter naval bugs, including fleets getting stuck on sea tiles and being unable to move or perform actions.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "229801673",
-                  "hours_at_review": 47.8,
-                  "voted_up": false,
-                  "date": "2026-07-06",
-                  "review_text": "What can I say? Scandinavian charlatans baited me into buying several expansions after I played it at launch (I've played about 150 hours in total).\r\n\r\nYes, the game has improved.\r\n\r\nHas it gained soul? Still not. \r\nAre the naval invasion bugs fixed? Still not. \r\nHas the game stopped crashing in the 20th century? Still not. \r\netc.\r\n\r\nThe game isn't worth the money, even though it has ambitions on the scale of the British Empire.",
-                  "truncated": false,
-                  "minutes_at_review": 2870
-                },
-                {
-                  "recommendationid": "228718664",
-                  "hours_at_review": 61.9,
-                  "voted_up": false,
-                  "date": "2026-06-24",
-                  "review_text": "I'm loving this game and think that the things it aims to accomplish (economy and politics) are done extremely well - the polulation and manufacturing systems are fantastic and very satisfying to play around. I've also found the UI to be very nice (it has its problems in terms of layout but the way its built where you can keep going deeper and deeper into any menu by hovering over various pieces of text is great).\r\n\r\nBut I can't in good conscience recommend this game to anyone who has ambitions of conquest as its so buggy and frustrating.\r\n\r\nIf you focus only on the economy of the game then it is a great game, and you can still conquer fairly easily and without much trouble as long as you stick to only doing small scale land-only wars. In those aspects I'm loving this game and do intend to continue playing it.\r\n\r\nBut anything involving navies is terrible and sucks all the fun out of the game for a while. Theres a bug where your navy gets stuck on a sea tile unable to do anything, move, or get transfered or anything, the game says that it see's the navy as being in a battle and so it can't perform any other actions - the only 'solution' is to disband (destroy) it and then rebuild it from scratch, that can mean that you need to spend 10 years rebuilding your main fleet depending on your circumstances, and the game only lasts 100 years! This glich apparently can happen after a land invasion (which is a very common scenario in large scale wars) and theres a slew of other similar but slightly less bad gliches.\r\n\r\nseveral navies on the same time being unable to merge but if you transfer all the ships between them 1 by 1 then that works; 2 armies on the same tile sometimes being 'unable to reach each other'; enemy armies sometimes being able to walk onto your land without there being a front available and so you cant fight them; etc etc\r\n\r\nFrankly all of these are unacceptable in a finished game (It is still being developed and probably will continue to be for at least 5 m…",
-                  "truncated": true,
-                  "minutes_at_review": 3716
-                }
-              ]
-            },
-            {
-              "claim_id": "mid-df67a2",
-              "claim": "Reviewers note that the game suffers from poor optimization and performance issues.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "233157891",
-                  "hours_at_review": 30.6,
-                  "voted_up": false,
-                  "date": "2026-08-18",
-                  "review_text": "Horrible experience. Poorly optimized, bug-filled.",
-                  "truncated": false,
-                  "minutes_at_review": 1838
-                },
-                {
-                  "recommendationid": "232613873",
-                  "hours_at_review": 29.3,
-                  "voted_up": false,
-                  "date": "2026-08-11",
-                  "review_text": "I'm gonna be real wait at least like another year before even thinking about investing your time, money and expectations for this game. Even after all these years it still somehow feels like it needs a few more years in the oven and somewhat bare-bones: warfare is nausea inducingly bad, optimization is horrible (even though I have a low-end pc, I still see the obvious performance issues even in high-end pc's), it needs at least ten patches on top of each other to fix all the bugs, AI is braindead on both ends of the spectrum which is genuinely awe-inspiring (not accepting even white peace when they're %60 occupied, throwing bodies at my front until they have more than a million dead and etc.) Overall, wait unless you just want to play to mess around, it's sadly not worth it.",
-                  "truncated": false,
-                  "minutes_at_review": 1760
+                  "date": "2026-12-10",
+                  "review_text": "This is a long one, and I'm pretty sure my first ever Steam review. I doubt I am the only person making a review with this rating and these complaints. I will say up top, I don't necessarily have a problem with this game itself, although it's certainly a bit of a steep learning curve. What I do care about is AI use, and being scammed.\r\n\r\nI paid $40 for this game only to find out yesterday that they had willfully and purposefully neglected to update the game's steam page to accurately inform potential customers about all the facts regarding the development and content of the game. I do not support AI use in any way shape or form when it comes to the media that I consume, that includes video games. It is very clear by now that Paradox Interactive deliberately misinformed customers about the use of AI in this game's development, most likely to avoid the negative effects of making AI slop. They willfully and purposefully violated the rules of Steam, which clearly requires game developers to inform potential customers of AI use in the development of their games. I have been, until finding out about this, very supportive of Paradox Interactive. Even with my personal hatred of their DLC model, I was still willing to support the base games, even a few DLCs when they're on sale. Hell, I have a subscription to the Crusader Kings 2 DLC that I probably won't cancel, because that game hasn't been touched by the filth of generative AI. Paradox Interactive makes my exact type of game! History, politics, war, diplomacy, I love all that shit, I eat it the fuck up.\r\n\r\nI wouldn't recommend buying this game. In fact, I would go so far as to suggest vetting and really looking into the development of any Paradox Interactive games or DLC before purchasing. I might even go further, and suggest not purchasing anything from Paradox Interactive at all (if it weren't for the aforementioned CK2 DLC subscription), because it is tremendously clear at this point that their only goal is to make as …",
+                  "truncated": true
                 }
               ]
             }
@@ -729,37 +339,8 @@
           "theme": "content",
           "claims": [
             {
-              "claim_id": "mid-0e6a5f",
-              "claim": "Reviewers describe naval mechanics and naval invasions as broken, citing bugs where fleets become permanently stuck in sea tiles and must be disbanded.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "229801673",
-                  "hours_at_review": 47.8,
-                  "voted_up": false,
-                  "date": "2026-07-06",
-                  "review_text": "What can I say? Scandinavian charlatans baited me into buying several expansions after I played it at launch (I've played about 150 hours in total).\r\n\r\nYes, the game has improved.\r\n\r\nHas it gained soul? Still not. \r\nAre the naval invasion bugs fixed? Still not. \r\nHas the game stopped crashing in the 20th century? Still not. \r\netc.\r\n\r\nThe game isn't worth the money, even though it has ambitions on the scale of the British Empire.",
-                  "truncated": false,
-                  "minutes_at_review": 2870
-                },
-                {
-                  "recommendationid": "228718664",
-                  "hours_at_review": 61.9,
-                  "voted_up": false,
-                  "date": "2026-06-24",
-                  "review_text": "I'm loving this game and think that the things it aims to accomplish (economy and politics) are done extremely well - the polulation and manufacturing systems are fantastic and very satisfying to play around. I've also found the UI to be very nice (it has its problems in terms of layout but the way its built where you can keep going deeper and deeper into any menu by hovering over various pieces of text is great).\r\n\r\nBut I can't in good conscience recommend this game to anyone who has ambitions of conquest as its so buggy and frustrating.\r\n\r\nIf you focus only on the economy of the game then it is a great game, and you can still conquer fairly easily and without much trouble as long as you stick to only doing small scale land-only wars. In those aspects I'm loving this game and do intend to continue playing it.\r\n\r\nBut anything involving navies is terrible and sucks all the fun out of the game for a while. Theres a bug where your navy gets stuck on a sea tile unable to do anything, move, or get transfered or anything, the game says that it see's the navy as being in a battle and so it can't perform any other actions - the only 'solution' is to disband (destroy) it and then rebuild it from scratch, that can mean that you need to spend 10 years rebuilding your main fleet depending on your circumstances, and the game only lasts 100 years! This glich apparently can happen after a land invasion (which is a very common scenario in large scale wars) and theres a slew of other similar but slightly less bad gliches.\r\n\r\nseveral navies on the same time being unable to merge but if you transfer all the ships between them 1 by 1 then that works; 2 armies on the same tile sometimes being 'unable to reach each other'; enemy armies sometimes being able to walk onto your land without there being a front available and so you cant fight them; etc etc\r\n\r\nFrankly all of these are unacceptable in a finished game (It is still being developed and probably will continue to be for at least 5 m…",
-                  "truncated": true,
-                  "minutes_at_review": 3716
-                }
-              ]
-            },
-            {
-              "claim_id": "mid-becb24",
-              "claim": "Reviewers point out a lack of historical flavor, unique events, and distinct national focus trees compared to other grand strategy titles.",
+              "claim_id": "ear-5c30cc",
+              "claim": "Reviewers describe the game as feeling empty, under-polished, and lacking depth or flavor in its nations, political, and diplomatic systems.",
               "citation_verdict": "negative",
               "citation_split": {
                 "positive": 0,
@@ -767,412 +348,63 @@
               },
               "citations": [
                 {
-                  "recommendationid": "232239949",
-                  "hours_at_review": 67.1,
+                  "recommendationid": "244459441",
+                  "hours_at_review": 6.5,
+                  "minutes_at_review": 391,
                   "voted_up": false,
-                  "date": "2026-08-07",
-                  "review_text": "Really would have liked to see more historical events or even just...interesting events in general for flavour. Warfare and politics in the game are rather bland. 7/10 imo. It's ok, get it on discount.",
-                  "truncated": false,
-                  "minutes_at_review": 4028
+                  "date": "2026-12-23",
+                  "review_text": "Going to be adjusting my review to negative until they stop using AI, disclose when using AI and bring back the hard working employees that love these universes, understand these games, and truly care about the game. AI cant care, and shouldnt be used to replace people to save money. Help engineers and devs to speed up a process sure, but only ever assisting and never for gameplay and design elements. Paradox, get your shit together, we are going to stop spending money on your games and dlcs. The shareholders want profit, you can promise that profit will not exist while you utilize AI in this way. You can promise profit will exist when you get real people to make these games that are passionate and love the universe they are working within. This is not a review bomb, I own these games and have thousands of hours on paradox games. I will be updated every review to negative and I do not suggest you buy this product at this time. \n\nAlso genuinely didnt like this one on launch. Felt just way under done and under polished. Not fun.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "231611304",
-                  "hours_at_review": 27.3,
+                  "recommendationid": "244209047",
+                  "hours_at_review": 11.1,
+                  "minutes_at_review": 665,
                   "voted_up": false,
-                  "date": "2026-07-29",
-                  "review_text": "The RNG kills the game for me. Basically nothing historical happens. Every sandbox you play is just silly and whacky. If it was just alittle more structured like HOI4 I'd enjoy it more. Almost no historical events, the AI can't handle civil strife and just opts for constant civil wars instead of painfully easy reforms. I could have gotten a thousand hours out of this easy were it not for the poor RNG. now every time I think about playing it, I know things are just gonna get whacky and wierd and just not fun for me.",
-                  "truncated": false,
-                  "minutes_at_review": 1637
+                  "date": "2026-12-20",
+                  "review_text": "It felt kinda empty and paradox is probably gonna make it worse with agentic AI atp. Made employees use AI on all of their teams and quality control has gone down. I would avoid buying this game and instead find a way to play Victoria 2 without giving paradox money.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "229972447",
-                  "hours_at_review": 57.4,
+                  "recommendationid": "243723226",
+                  "hours_at_review": 5.8,
+                  "minutes_at_review": 345,
                   "voted_up": false,
-                  "date": "2026-07-08",
-                  "review_text": "I'm a big Paradox fan but this game is disappointingly bland. Once you learn how to play there's no depth to it. Every nation is basically the same, in game events are few and far between, and combat has little character with no unique units or tactics. \n\nCompare this to something like HOI where each nation gets its own focus tree, unique units, and a plethora of unique events. \n\nThis game has the bones to be great but it's underdeveloped. Recommend waiting 5 years until they release 5-10 expansions that should be part of the base game.",
-                  "truncated": false,
-                  "minutes_at_review": 3443
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "theme": "difficulty",
-          "claims": [
-            {
-              "claim_id": "mid-537195",
-              "claim": "Reviewers describe the game as having a steep learning curve and being difficult to understand or master for beginners.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 4,
-                "negative": 0
-              },
-              "citations": [
-                {
-                  "recommendationid": "232893501",
-                  "hours_at_review": 39.0,
-                  "voted_up": true,
-                  "date": "2026-08-15",
-                  "review_text": "It's a great game. Steep learning curve, but worth it. I find a lot of satisfaction in liberalising my country and beating the hell out of others. I also like to imagine how the history I'm doing is formed, and imagining a history class teaching why brazil owns half of South America. Of course, it does take a bit of a PC to run it, my laptop couldn't run this at all, but once I switched to a desktop I can play it really smoothly. If you like paradox and these type of games, I'd say buy it. And unlike Hoi4, playing with 0 DLCs is great anyways.",
-                  "truncated": false,
-                  "minutes_at_review": 2340
-                },
-                {
-                  "recommendationid": "232795204",
-                  "hours_at_review": 58.8,
-                  "voted_up": true,
-                  "date": "2026-08-14",
-                  "review_text": "This, as all grand strategy games from paradox, isn't for everyone. Steep learning curve, lack of defined goal, information overload, lack of QoL.\r\nBut among the grand strategy games this is my favorite by far. A wonderful exploration of an important time in history.",
-                  "truncated": false,
-                  "minutes_at_review": 3526
-                },
-                {
-                  "recommendationid": "232464379",
-                  "hours_at_review": 59.1,
-                  "voted_up": true,
-                  "date": "2026-08-09",
-                  "review_text": "A very enjoyable industrialization/proletarization-focused strategy game. As with other Paradox games, it is quite difficult to learn and master, but very rewarding once its mechanics start to click (especially if you enjoy fantasizing about council republics overthrowing monarchs and oligarchs. Ha).",
-                  "truncated": false,
-                  "minutes_at_review": 3546
-                },
-                {
-                  "recommendationid": "229903621",
-                  "hours_at_review": 29.2,
-                  "voted_up": true,
-                  "date": "2026-07-08",
-                  "review_text": "Very steep learning curve but lots of resources to help - incredibly deep economy sim!",
-                  "truncated": false,
-                  "minutes_at_review": 1750
-                }
-              ]
-            },
-            {
-              "claim_id": "mid-05f6fd",
-              "claim": "Reviewers state that the in-game tutorials are ineffective and inadequate for learning how to play.",
-              "citation_verdict": "mixed",
-              "citation_split": {
-                "positive": 1,
-                "negative": 1
-              },
-              "citations": [
-                {
-                  "recommendationid": "232059932",
-                  "hours_at_review": 21.5,
-                  "voted_up": false,
-                  "date": "2026-08-04",
-                  "review_text": "extremely complicated game. I like complexity and paradox games but this one is different. You may like it but I don't have the attention span to lock in to the minimum 2 hour long tutorials and/or 10 30 minute long videos to learn the game and the in game tutorials are terrible.",
-                  "truncated": false,
-                  "minutes_at_review": 1289
-                },
-                {
-                  "recommendationid": "229382212",
-                  "hours_at_review": 41.7,
-                  "voted_up": true,
-                  "date": "2026-07-02",
-                  "review_text": "After beating the tutorial, the game grants you with a degree in Economics.",
-                  "truncated": false,
-                  "minutes_at_review": 2500
-                }
-              ]
-            },
-            {
-              "claim_id": "mid-8bce89",
-              "claim": "Reviewers report that the game features a steep learning curve and a lack of clear, accessible in-game tutorials for its complex systems.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 4,
-                "negative": 1
-              },
-              "citations": [
-                {
-                  "recommendationid": "232893501",
-                  "hours_at_review": 39.0,
-                  "voted_up": true,
-                  "date": "2026-08-15",
-                  "review_text": "It's a great game. Steep learning curve, but worth it. I find a lot of satisfaction in liberalising my country and beating the hell out of others. I also like to imagine how the history I'm doing is formed, and imagining a history class teaching why brazil owns half of South America. Of course, it does take a bit of a PC to run it, my laptop couldn't run this at all, but once I switched to a desktop I can play it really smoothly. If you like paradox and these type of games, I'd say buy it. And unlike Hoi4, playing with 0 DLCs is great anyways.",
-                  "truncated": false,
-                  "minutes_at_review": 2340
-                },
-                {
-                  "recommendationid": "232795204",
-                  "hours_at_review": 58.8,
-                  "voted_up": true,
-                  "date": "2026-08-14",
-                  "review_text": "This, as all grand strategy games from paradox, isn't for everyone. Steep learning curve, lack of defined goal, information overload, lack of QoL.\r\nBut among the grand strategy games this is my favorite by far. A wonderful exploration of an important time in history.",
-                  "truncated": false,
-                  "minutes_at_review": 3526
-                },
-                {
-                  "recommendationid": "232464379",
-                  "hours_at_review": 59.1,
-                  "voted_up": true,
-                  "date": "2026-08-09",
-                  "review_text": "A very enjoyable industrialization/proletarization-focused strategy game. As with other Paradox games, it is quite difficult to learn and master, but very rewarding once its mechanics start to click (especially if you enjoy fantasizing about council republics overthrowing monarchs and oligarchs. Ha).",
-                  "truncated": false,
-                  "minutes_at_review": 3546
-                },
-                {
-                  "recommendationid": "232059932",
-                  "hours_at_review": 21.5,
-                  "voted_up": false,
-                  "date": "2026-08-04",
-                  "review_text": "extremely complicated game. I like complexity and paradox games but this one is different. You may like it but I don't have the attention span to lock in to the minimum 2 hour long tutorials and/or 10 30 minute long videos to learn the game and the in game tutorials are terrible.",
-                  "truncated": false,
-                  "minutes_at_review": 1289
-                },
-                {
-                  "recommendationid": "229903621",
-                  "hours_at_review": 29.2,
-                  "voted_up": true,
-                  "date": "2026-07-08",
-                  "review_text": "Very steep learning curve but lots of resources to help - incredibly deep economy sim!",
-                  "truncated": false,
-                  "minutes_at_review": 1750
-                }
-              ]
-            },
-            {
-              "claim_id": "mid-650695",
-              "claim": "Reviewers describe the combat and warfare mechanics as convoluted, frustrating, or lacking in direct control.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 1,
-                "negative": 4
-              },
-              "citations": [
-                {
-                  "recommendationid": "232613873",
-                  "hours_at_review": 29.3,
-                  "voted_up": false,
-                  "date": "2026-08-11",
-                  "review_text": "I'm gonna be real wait at least like another year before even thinking about investing your time, money and expectations for this game. Even after all these years it still somehow feels like it needs a few more years in the oven and somewhat bare-bones: warfare is nausea inducingly bad, optimization is horrible (even though I have a low-end pc, I still see the obvious performance issues even in high-end pc's), it needs at least ten patches on top of each other to fix all the bugs, AI is braindead on both ends of the spectrum which is genuinely awe-inspiring (not accepting even white peace when they're %60 occupied, throwing bodies at my front until they have more than a million dead and etc.) Overall, wait unless you just want to play to mess around, it's sadly not worth it.",
-                  "truncated": false,
-                  "minutes_at_review": 1760
-                },
-                {
-                  "recommendationid": "232513389",
-                  "hours_at_review": 23.6,
-                  "voted_up": true,
-                  "date": "2026-08-10",
-                  "review_text": "I kinda didn't enjoy this one as i like to play wide in paradox's games usually but in this one i really don't like the combat system like wtf is that and overall i don't understand ♥♥♥♥ at how this economic system works.",
-                  "truncated": false,
-                  "minutes_at_review": 1413
-                },
-                {
-                  "recommendationid": "232230061",
-                  "hours_at_review": 74.2,
-                  "voted_up": false,
-                  "date": "2026-08-06",
-                  "review_text": "Absolute catastrophic gameplay. You going from convoluted menu to convoluted menu, combat is nothing but a convoluted menu screen and the entire game is about as fun gameplay wise as a excel spread sheet",
-                  "truncated": false,
-                  "minutes_at_review": 4454
-                },
-                {
-                  "recommendationid": "228956537",
-                  "hours_at_review": 30.5,
-                  "voted_up": false,
-                  "date": "2026-06-27",
-                  "review_text": "Paradox its known for a GREEDY policy. \nThey release games striped from the most BASIC CONCEPTS.\n\nLike... planes and ships design in HOI 4.\n\nSo they make you pay for almost EVERY BASIC features\nSo you have to pay, but NOT for something NEW, something CREATIVE, or any INNOVATION.\nThey STRIP basic concepts out of the game. \nThen they make you pay to a ransom to release them, as if they were HOSTAGES.\n\n Even very BASIC COSMETICS, as the Eiffel Tower, were hidden behing a pay-wall. \n\nSo, when you play the basic game, you find many mechanisms that are SUB-NORMAL.\nAs i said, they dont sell you an improvement. they STRIP the game from the VERY BASIC concepts, to sell them later. \n\n So many mechanisms included in the basic game are PATHETIC. GRUESOME. PURE TRASH.  \n And thats what undermine this game. \n\n COMBAT SYSTEM its one of this problems. \n You CANT DO ANYTHING in combat. \n Many times, the FATE of your \"Empire\" its decided without your intervention.\n  \n  But dont worry. You may pay another U$D 20 for a VERY BASIC land combat \"control\"... \n And another U$D 20 for VERY BASIC ships design or \"control\"? \n\n Im a DLC buyer. I have HUNDREDS of DLCs...\n but paying for SUCH A BASIC GME MECHANISMs feels like extortion\n\n But not paying can make you randomly lose MANY HOURS of gameplay in any random event \n\n As I will not pay for BASIC concepts, I decided to stop playing",
-                  "truncated": false,
-                  "minutes_at_review": 1829
-                },
-                {
-                  "recommendationid": "228307766",
-                  "hours_at_review": 38.8,
-                  "voted_up": false,
-                  "date": "2026-06-19",
-                  "review_text": "The entire war system (from diplomatic plays, to naval fighting, to land fighting) makes me want to pull my hair out.\r\n\r\nOther than that, its another decent paradox game, and I love the love that the developers put into the economic system of the game.",
-                  "truncated": false,
-                  "minutes_at_review": 2325
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "theme": "access",
-          "claims": [
-            {
-              "claim_id": "mid-95cbcb",
-              "claim": "Reviewers encounter technical issues and errors with the Paradox Launcher preventing game access and license verification.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "231237225",
-                  "hours_at_review": 20.3,
-                  "voted_up": false,
-                  "date": "2026-07-24",
-                  "review_text": "Victoria 3 is the worst game I have ever played. You have to pay for updates. I wanted the new boats and planes to be free, but you have to pay $30 to get them. $30 for the new update that doesn’t even look good. The game also won’t even launch, and for some reason, takes so long to download. Using the “Paradox Launcher” to load the game, which is something you have to do, just says, “You don’t own the license for the game”. Which I do own a license for on Steam. But for some reason, the game license doesn’t transfer, so I can’t even play it on Steam. I would like a refund for the game because of those reasons. Also, because the game is just so boring since you can’t even get the new updates. Did I mention the Paradox Launcher sucks? The Paradox Launcher is so laggy and buggy. The game is also buggy and laggy. When I could play the game, it would crash so many times that I would need a NASA computer to count the number of times the game crashed. Another update cost $69.99 or $70. Another Update that cost an arm and a leg. JUST FOR A WHITE HOUSE AND CAPITAL BUILDING! They are the most greedy developers I have seen. Even EA is shocked about how greedy they are. They are the most greedy and corrupt people on this earth. Making you pay for updates that you should get by playing the game.",
-                  "truncated": false,
-                  "minutes_at_review": 1216
-                },
-                {
-                  "recommendationid": "228956537",
-                  "hours_at_review": 30.5,
-                  "voted_up": false,
-                  "date": "2026-06-27",
-                  "review_text": "Paradox its known for a GREEDY policy. \nThey release games striped from the most BASIC CONCEPTS.\n\nLike... planes and ships design in HOI 4.\n\nSo they make you pay for almost EVERY BASIC features\nSo you have to pay, but NOT for something NEW, something CREATIVE, or any INNOVATION.\nThey STRIP basic concepts out of the game. \nThen they make you pay to a ransom to release them, as if they were HOSTAGES.\n\n Even very BASIC COSMETICS, as the Eiffel Tower, were hidden behing a pay-wall. \n\nSo, when you play the basic game, you find many mechanisms that are SUB-NORMAL.\nAs i said, they dont sell you an improvement. they STRIP the game from the VERY BASIC concepts, to sell them later. \n\n So many mechanisms included in the basic game are PATHETIC. GRUESOME. PURE TRASH.  \n And thats what undermine this game. \n\n COMBAT SYSTEM its one of this problems. \n You CANT DO ANYTHING in combat. \n Many times, the FATE of your \"Empire\" its decided without your intervention.\n  \n  But dont worry. You may pay another U$D 20 for a VERY BASIC land combat \"control\"... \n And another U$D 20 for VERY BASIC ships design or \"control\"? \n\n Im a DLC buyer. I have HUNDREDS of DLCs...\n but paying for SUCH A BASIC GME MECHANISMs feels like extortion\n\n But not paying can make you randomly lose MANY HOURS of gameplay in any random event \n\n As I will not pay for BASIC concepts, I decided to stop playing",
-                  "truncated": false,
-                  "minutes_at_review": 1829
-                }
-              ]
-            },
-            {
-              "claim_id": "mid-2ccebd",
-              "claim": "Reviewers experience issues with the Paradox Launcher when trying to play.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 2
-              },
-              "citations": [
-                {
-                  "recommendationid": "231237225",
-                  "hours_at_review": 20.3,
-                  "voted_up": false,
-                  "date": "2026-07-24",
-                  "review_text": "Victoria 3 is the worst game I have ever played. You have to pay for updates. I wanted the new boats and planes to be free, but you have to pay $30 to get them. $30 for the new update that doesn’t even look good. The game also won’t even launch, and for some reason, takes so long to download. Using the “Paradox Launcher” to load the game, which is something you have to do, just says, “You don’t own the license for the game”. Which I do own a license for on Steam. But for some reason, the game license doesn’t transfer, so I can’t even play it on Steam. I would like a refund for the game because of those reasons. Also, because the game is just so boring since you can’t even get the new updates. Did I mention the Paradox Launcher sucks? The Paradox Launcher is so laggy and buggy. The game is also buggy and laggy. When I could play the game, it would crash so many times that I would need a NASA computer to count the number of times the game crashed. Another update cost $69.99 or $70. Another Update that cost an arm and a leg. JUST FOR A WHITE HOUSE AND CAPITAL BUILDING! They are the most greedy developers I have seen. Even EA is shocked about how greedy they are. They are the most greedy and corrupt people on this earth. Making you pay for updates that you should get by playing the game.",
-                  "truncated": false,
-                  "minutes_at_review": 1216
-                },
-                {
-                  "recommendationid": "228815001",
-                  "hours_at_review": 96.7,
-                  "voted_up": false,
-                  "date": "2026-06-25",
-                  "review_text": "I can't recommend this unless you're comfortable either paying for a DLC subscription service or forking over money to Paradox like it's going out of style. In case that wasn't frustrating enough, remember that Paradox's idea of stability has degraded to the point where, \"It just works.\"",
-                  "truncated": false,
-                  "minutes_at_review": 5801
+                  "date": "2026-12-13",
+                  "review_text": "As a long time Victoria 2 fan with an open mind I really tried to like this game, I tried it vanilla and with the DLCs and this game simply feels empty. The economy while very intricate is pulled down by terrible UIs that obfuscate simple information from the player. Many nations lack any sort of depth of flavor, not that flavor isn't there but rather it feels solely cosmetic. The political and diplomatic systems similarly feel hollow.  Between all of these things the extremely controversial and janky war system and the elephant in the room about undisclosed AI use, I can not recommend this game over its predecessor or other titles in this genre.",
+                  "truncated": false
                 }
               ]
             }
           ]
         }
       ],
+      "single_points": [],
       "sourcing": {
         "level": "baseline",
         "triggers": [],
-        "cited_reviews": 23,
-        "cited_recommend": 7,
-        "divergence_p": 0.000394,
+        "cited_reviews": 8,
+        "cited_recommend": 2,
+        "divergence_p": 0.698,
         "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
       }
     },
     {
-      "bucket": "veteran",
-      "label": "100h+",
-      "hours_range": "over 100 hours",
-      "pool_n": 637,
-      "pct_positive": 60.1,
+      "bucket": "mid",
+      "label": "20-100h",
+      "hours_range": "20-100 hours",
+      "pool_n": 262,
+      "pct_positive": 32.1,
       "muted": false,
       "n_note": null,
-      "summary": "Veterans battle crippling end game crashes, broken frontlines, and costly expansion pricing.",
+      "summary": "Mid-game play exposes spreadsheet-heavy mechanics, reliance on mods, and expensive downloadable content.",
       "themes": [
         {
-          "theme": "performance",
+          "theme": "difficulty",
           "claims": [
             {
-              "claim_id": "vet-d9d5ae",
-              "claim": "Updates introduce bugs and stability issues, including crashes during campaigns, diplomatic plays, or when running on specific APIs like Vulkan.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 4
-              },
-              "citations": [
-                {
-                  "recommendationid": "233177028",
-                  "hours_at_review": 1443.8,
-                  "voted_up": false,
-                  "date": "2026-08-19",
-                  "review_text": "I love this game, have loved it for quite a long time. Now it is completely unplayable, creating a campaign has like a 1 in 3 chance of crashing before reaching the mid game. I will not recommend for anyone to buy it in the current state.",
-                  "truncated": false,
-                  "minutes_at_review": 86626
-                },
-                {
-                  "recommendationid": "233025165",
-                  "hours_at_review": 694.5,
-                  "voted_up": false,
-                  "date": "2026-08-17",
-                  "review_text": "After update 1.13.10, this literally broke the game. on vulkan? immediate crash, exit code 1. use DX11? good luck running the game at anything more than 1fps. and you crash when you reach february 1836. With this situation, it is 100% unplayable.",
-                  "truncated": false,
-                  "minutes_at_review": 41673
-                },
-                {
-                  "recommendationid": "233011320",
-                  "hours_at_review": 636.2,
-                  "voted_up": false,
-                  "date": "2026-08-16",
-                  "review_text": "In 1.13.10 when you transfer a state in a diplomatic play the game crashes immediately, which makes the game completely unplayable (at least for me). \n\nYou don't have to release the game if you don't know whether it's playable okay? It's frustrating how Paradox is ruining this game when it's getting better. \n\nIf your programmers don't know how to write code, please give them Claude Code subscription for the sake of all players, fine?",
-                  "truncated": false,
-                  "minutes_at_review": 38171
-                },
-                {
-                  "recommendationid": "230988381",
-                  "hours_at_review": 966.0,
-                  "voted_up": false,
-                  "date": "2026-07-21",
-                  "review_text": "Version 1.13.9 is unstable. Frequent freezes in early game. The game suddenly freezes then won't respond.",
-                  "truncated": false,
-                  "minutes_at_review": 57958
-                }
-              ]
-            },
-            {
-              "claim_id": "vet-5cd98b",
-              "claim": "Multiplayer sessions suffer from out-of-sync errors, netcode problems, and save corruption over time.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 1,
-                "negative": 3
-              },
-              "citations": [
-                {
-                  "recommendationid": "232795679",
-                  "hours_at_review": 966.8,
-                  "voted_up": false,
-                  "date": "2026-08-14",
-                  "review_text": "I think Victoria 3 is a good game. It has an engaging gameplay loop, fun diplomacy, interesting politics, and several other positives I cannot be bothered to name right now. Because, this game is tarnished by one major thing. You see, I have friends, surprisingly, and I like to play this game with those friends. But because Paradox can't seem to be bothered to fix out-of-sync issues and netcode, I feel compelled to leave a negative review as a sign of protest and dissatisfaction. \n\n(And the issues are [i] really [/i] bad, we could barely make it 3 years to a week in game without having to restart the lobby, it's frustrating and made us all sad. For we love this game, we do. So let me play this game with my friends? (Jk, I know Paradox won't read this lol, lmao.))",
-                  "truncated": false,
-                  "minutes_at_review": 58009
-                },
-                {
-                  "recommendationid": "232632593",
-                  "hours_at_review": 385.1,
-                  "voted_up": false,
-                  "date": "2026-08-12",
-                  "review_text": "I love Victoria but multiplayer on the current version is unplayable. After 20 - 30 years in game the entire save corrupts from military/character mismatches. Meaning you have to simply enjoy the game until the 1870s which should be mid-game but instead that is your end since the entire save with your friends will crash out. Singleplayer this has no issue, its playable and enjoyable. But if you want to play with friends in the current state you have to roll back to before 1.13.x in order to have a stable game.",
-                  "truncated": false,
-                  "minutes_at_review": 23103
-                },
-                {
-                  "recommendationid": "231235941",
-                  "hours_at_review": 237.1,
-                  "voted_up": true,
-                  "date": "2026-07-24",
-                  "review_text": "Please fix desync issues, it's a bit silly. 1895 with two players, and the game is basically unplayable.",
-                  "truncated": false,
-                  "minutes_at_review": 14223
-                },
-                {
-                  "recommendationid": "232143514",
-                  "hours_at_review": 131.2,
-                  "voted_up": false,
-                  "date": "2026-08-05",
-                  "review_text": "Please do not buy this game - at least not in its current state. It is extremely unoptimized and suffers from constant lag spikes, crashes, and out-of-sync errors in multiplayer.\n\nLooking at their track record with other games, this isn't an isolated issue. Paradox only cares about pumping out new DLCs instead of fixing core bugs. This game has been out for over three years, and they still haven't done anything to clean up this mess.",
-                  "truncated": false,
-                  "minutes_at_review": 7873
-                }
-              ]
-            },
-            {
-              "claim_id": "vet-84050f",
-              "claim": "Reviewers note that multiplayer sessions suffer from desync errors, out-of-sync issues, and save file corruption or mismatches that require players to roll back to older game versions.",
+              "claim_id": "mid-2c2c3c",
+              "claim": "Reviewers describe the game as an economic simulation focused on numbers and spreadsheets, with a complex learning curve.",
               "citation_verdict": "negative",
               "citation_split": {
                 "positive": 1,
@@ -1180,156 +412,42 @@
               },
               "citations": [
                 {
-                  "recommendationid": "232795679",
-                  "hours_at_review": 966.8,
-                  "voted_up": false,
-                  "date": "2026-08-14",
-                  "review_text": "I think Victoria 3 is a good game. It has an engaging gameplay loop, fun diplomacy, interesting politics, and several other positives I cannot be bothered to name right now. Because, this game is tarnished by one major thing. You see, I have friends, surprisingly, and I like to play this game with those friends. But because Paradox can't seem to be bothered to fix out-of-sync issues and netcode, I feel compelled to leave a negative review as a sign of protest and dissatisfaction. \n\n(And the issues are [i] really [/i] bad, we could barely make it 3 years to a week in game without having to restart the lobby, it's frustrating and made us all sad. For we love this game, we do. So let me play this game with my friends? (Jk, I know Paradox won't read this lol, lmao.))",
-                  "truncated": false,
-                  "minutes_at_review": 58009
-                },
-                {
-                  "recommendationid": "232632593",
-                  "hours_at_review": 385.1,
-                  "voted_up": false,
-                  "date": "2026-08-12",
-                  "review_text": "I love Victoria but multiplayer on the current version is unplayable. After 20 - 30 years in game the entire save corrupts from military/character mismatches. Meaning you have to simply enjoy the game until the 1870s which should be mid-game but instead that is your end since the entire save with your friends will crash out. Singleplayer this has no issue, its playable and enjoyable. But if you want to play with friends in the current state you have to roll back to before 1.13.x in order to have a stable game.",
-                  "truncated": false,
-                  "minutes_at_review": 23103
-                },
-                {
-                  "recommendationid": "231235941",
-                  "hours_at_review": 237.1,
+                  "recommendationid": "244805311",
+                  "hours_at_review": 79.1,
+                  "minutes_at_review": 4747,
                   "voted_up": true,
-                  "date": "2026-07-24",
-                  "review_text": "Please fix desync issues, it's a bit silly. 1895 with two players, and the game is basically unplayable.",
-                  "truncated": false,
-                  "minutes_at_review": 14223
-                }
-              ]
-            },
-            {
-              "claim_id": "vet-b3659a",
-              "claim": "Reviewers report that creating a campaign crashes before reaching the mid-game, that updating to version 1.13.10 causes immediate crashes on Vulkan and frame rate drops on DX11, and that transferring a state in a diplomatic play causes the game to crash immediately.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 3
-              },
-              "citations": [
-                {
-                  "recommendationid": "233177028",
-                  "hours_at_review": 1443.8,
-                  "voted_up": false,
-                  "date": "2026-08-19",
-                  "review_text": "I love this game, have loved it for quite a long time. Now it is completely unplayable, creating a campaign has like a 1 in 3 chance of crashing before reaching the mid game. I will not recommend for anyone to buy it in the current state.",
-                  "truncated": false,
-                  "minutes_at_review": 86626
+                  "date": "2026-12-27",
+                  "review_text": "I mean this game is Excel Economics in a game. Complex, the focus is number go up. Not for someone wanting a small learning curve. Still getting beat myself. If someone wants a good GDP simulator you found the right game, but that’s niche. Too complicated otherwise.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "233025165",
-                  "hours_at_review": 694.5,
+                  "recommendationid": "244157394",
+                  "hours_at_review": 27.4,
+                  "minutes_at_review": 1644,
                   "voted_up": false,
-                  "date": "2026-08-17",
-                  "review_text": "After update 1.13.10, this literally broke the game. on vulkan? immediate crash, exit code 1. use DX11? good luck running the game at anything more than 1fps. and you crash when you reach february 1836. With this situation, it is 100% unplayable.",
-                  "truncated": false,
-                  "minutes_at_review": 41673
+                  "date": "2026-12-19",
+                  "review_text": "Company has produced slop for ages and now is mandating all it's employees use AI from here on out so there it is guaranteed to be making more game breaking slop at the same high prices. Sad to see what has become of Paradox. Its also very bizarre that the player (who is supposed to be the government) would be dictating things like a rabid cold warrior's idea of how a command economy works when you are playing as capitalist lazziez fare nations. It really pulls me out of the game that is supposed to be this deep economic simulation of the 19th Century",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "233011320",
-                  "hours_at_review": 636.2,
+                  "recommendationid": "244016516",
+                  "hours_at_review": 31.4,
+                  "minutes_at_review": 1885,
                   "voted_up": false,
-                  "date": "2026-08-16",
-                  "review_text": "In 1.13.10 when you transfer a state in a diplomatic play the game crashes immediately, which makes the game completely unplayable (at least for me). \n\nYou don't have to release the game if you don't know whether it's playable okay? It's frustrating how Paradox is ruining this game when it's getting better. \n\nIf your programmers don't know how to write code, please give them Claude Code subscription for the sake of all players, fine?",
-                  "truncated": false,
-                  "minutes_at_review": 38171
+                  "date": "2026-12-17",
+                  "review_text": "excel spread sheet, also paradox is a scam",
+                  "truncated": false
                 }
               ]
             }
           ]
         },
         {
-          "theme": "difficulty",
+          "theme": "content",
           "claims": [
             {
-              "claim_id": "vet-63e5c5",
-              "claim": "The military and war system features broken frontline mechanics, unexpected army movement routing, and problematic naval transport and invasion supply limits.",
-              "citation_verdict": "negative",
-              "citation_split": {
-                "positive": 0,
-                "negative": 4
-              },
-              "citations": [
-                {
-                  "recommendationid": "233044793",
-                  "hours_at_review": 605.4,
-                  "voted_up": false,
-                  "date": "2026-08-17",
-                  "review_text": "I wanted to love this game, but after hundreds of hours, the military system is actively punishing players for its own nonsensical logic.\r\n\r\n1. The Broken Frontline System: Armies teleport across impassable borders, random frontlines split out of nowhere, and tiny enemy enclaves instantly become the \"main front,\" forcing your main army on home soil to sit around doing nothing while taking supply penalties.\r\n\r\n2. Forced Surrender ♥♥♥♥♥♥♥♥: The game will force you into an unconditional surrender just because an AI snuck a tiny unit onto a worthless tile for a few months, completely ignoring your actual economic and military strength.\r\n\r\n3. The New Naval DLC Disaster: Thanks to the new naval mechanics, the mighty British Empire in 1836 can somehow only transport like two handfuls of battalions across the ocean. Because the same ignorant developers who ignore the terrible war system decided that a ship can only carry 0,7 battalions",
-                  "truncated": false,
-                  "minutes_at_review": 36322
-                },
-                {
-                  "recommendationid": "232827862",
-                  "hours_at_review": 146.3,
-                  "voted_up": false,
-                  "date": "2026-08-14",
-                  "review_text": "Could be a great game, and I keep coming to it again and again, but sooner or later I end up in a war and I remember why I rage quit the last game. THE F***ING, 100% disfunctional and completely bugged army movement!\r\n\r\nUntil Paradox fixes this I call this game completely unplayable",
-                  "truncated": false,
-                  "minutes_at_review": 8781
-                },
-                {
-                  "recommendationid": "232360106",
-                  "hours_at_review": 157.6,
-                  "voted_up": false,
-                  "date": "2026-08-08",
-                  "review_text": "The game was very good, and is probably one of the better paradox games.\n\nThat being said, in the current update the game is essentially completely broken with wars. Armies will take routes across the entire globe by sea to attack a front that shares a land border with you. Troops will attack in all directions, then the enemy will have a civil war and because thats not your war you no longer control that area, so your supply lines are instantly cut.",
-                  "truncated": false,
-                  "minutes_at_review": 9454
-                },
-                {
-                  "recommendationid": "232094350",
-                  "hours_at_review": 185.8,
-                  "voted_up": false,
-                  "date": "2026-08-05",
-                  "review_text": "Game was better at release solely because the war system is such a joke, trying to push through hudson bay to columbia district? youre gonna need ships to walk across the canadian wilderness! took over guatemala through a naval invasion and now trying to get your troops home? screw you! the HQ is in the pacific so sail around south america to get them back. Atleast when the economy was bad I wasnt dealing with this bs",
-                  "truncated": false,
-                  "minutes_at_review": 11149
-                }
-              ]
-            },
-            {
-              "claim_id": "vet-f57c12",
-              "claim": "Reviewers describe the learning curve as steep and note that understanding the economic and war systems takes substantial time and effort.",
-              "citation_verdict": "mixed",
-              "citation_split": {
-                "positive": 1,
-                "negative": 1
-              },
-              "citations": [
-                {
-                  "recommendationid": "232855111",
-                  "hours_at_review": 106.9,
-                  "voted_up": false,
-                  "date": "2026-08-15",
-                  "review_text": "not for me, really just couldn't get into it or really understand it. its first and foremost an economic simulator of the 1800's which i think could be really fun and im sure anyone would have a blast playing it but i just couldn't really understand it and for that reason im out.\n-Barbara",
-                  "truncated": false,
-                  "minutes_at_review": 6412
-                },
-                {
-                  "recommendationid": "231833121",
-                  "hours_at_review": 340.4,
-                  "voted_up": true,
-                  "date": "2026-08-01",
-                  "review_text": "Great game. One of the best economic Simulators. It also have a good war system. I will take a bit until you understand it and master it but it is very fun.",
-                  "truncated": false,
-                  "minutes_at_review": 20424
-                }
-              ]
-            },
-            {
-              "claim_id": "vet-d22337",
-              "claim": "Reviewers describe army movement and frontlines as malfunctioning, citing instances where armies take global sea routes across impassable borders or frontlines split unexpectedly.",
+              "claim_id": "mid-b2a9f5",
+              "claim": "Reviewers note that the game feels bland, boring, or lacking in flavor without the use of mods.",
               "citation_verdict": "negative",
               "citation_split": {
                 "positive": 0,
@@ -1337,31 +455,60 @@
               },
               "citations": [
                 {
-                  "recommendationid": "233044793",
-                  "hours_at_review": 605.4,
+                  "recommendationid": "244268160",
+                  "hours_at_review": 24.1,
+                  "minutes_at_review": 1447,
                   "voted_up": false,
-                  "date": "2026-08-17",
-                  "review_text": "I wanted to love this game, but after hundreds of hours, the military system is actively punishing players for its own nonsensical logic.\r\n\r\n1. The Broken Frontline System: Armies teleport across impassable borders, random frontlines split out of nowhere, and tiny enemy enclaves instantly become the \"main front,\" forcing your main army on home soil to sit around doing nothing while taking supply penalties.\r\n\r\n2. Forced Surrender ♥♥♥♥♥♥♥♥: The game will force you into an unconditional surrender just because an AI snuck a tiny unit onto a worthless tile for a few months, completely ignoring your actual economic and military strength.\r\n\r\n3. The New Naval DLC Disaster: Thanks to the new naval mechanics, the mighty British Empire in 1836 can somehow only transport like two handfuls of battalions across the ocean. Because the same ignorant developers who ignore the terrible war system decided that a ship can only carry 0,7 battalions",
-                  "truncated": false,
-                  "minutes_at_review": 36322
+                  "date": "2026-12-20",
+                  "review_text": "without mods like Bettrer Politics (even with dlcs) this is just an idle game",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "232827862",
-                  "hours_at_review": 146.3,
+                  "recommendationid": "244264007",
+                  "hours_at_review": 25.2,
+                  "minutes_at_review": 1514,
                   "voted_up": false,
-                  "date": "2026-08-14",
-                  "review_text": "Could be a great game, and I keep coming to it again and again, but sooner or later I end up in a war and I remember why I rage quit the last game. THE F***ING, 100% disfunctional and completely bugged army movement!\r\n\r\nUntil Paradox fixes this I call this game completely unplayable",
-                  "truncated": false,
-                  "minutes_at_review": 8781
+                  "date": "2026-12-20",
+                  "review_text": "The game came a long way but without mods its still very bland. Also, it comes as no surprise that paradox with its notorious business model would go head over toes into AI slop spree. Looks like its really time to move on...",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "claim_id": "mid-c96aaa",
+              "claim": "Reviewers report that the publisher mandated internal generative AI usage across development and failed to disclose it transparently.",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 0,
+                "negative": 3
+              },
+              "citations": [
+                {
+                  "recommendationid": "244458125",
+                  "hours_at_review": 70.2,
+                  "minutes_at_review": 4212,
+                  "voted_up": false,
+                  "date": "2026-12-23",
+                  "review_text": "Lying about ai usage. Boycotting Paradox games do to their lowering quality over time with hiding the mandatory ai usage pushing me over.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "232360106",
-                  "hours_at_review": 157.6,
+                  "recommendationid": "244345100",
+                  "hours_at_review": 20.7,
+                  "minutes_at_review": 1240,
                   "voted_up": false,
-                  "date": "2026-08-08",
-                  "review_text": "The game was very good, and is probably one of the better paradox games.\n\nThat being said, in the current update the game is essentially completely broken with wars. Armies will take routes across the entire globe by sea to attack a front that shares a land border with you. Troops will attack in all directions, then the enemy will have a civil war and because thats not your war you no longer control that area, so your supply lines are instantly cut.",
-                  "truncated": false,
-                  "minutes_at_review": 9454
+                  "date": "2026-12-21",
+                  "review_text": "Paradox is forcing their employees to use AI, saying that \"Using AI is mandatory. Refusing has consequences.\" and that they are now an \"AI-native\" company. They intentionally lied to their customers, trying to hide their AI usage until the players noticed it. Their games are now turning into pure AI slop.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "244027579",
+                  "hours_at_review": 69.5,
+                  "minutes_at_review": 4169,
+                  "voted_up": false,
+                  "date": "2026-12-17",
+                  "review_text": "Paradox is now internally pitching itself as an AI First company and requiring developers to use it in every way possible, on top of plotting on how to hide this from the players.  I will no longer be giving them any money.",
+                  "truncated": false
                 }
               ]
             }
@@ -1371,46 +518,135 @@
           "theme": "monetization",
           "claims": [
             {
-              "claim_id": "vet-e39c54",
-              "claim": "DLC pricing is considered exorbitant and overpriced relative to the content provided.",
+              "claim_id": "mid-8892b6",
+              "claim": "Reviewers report that DLC pricing is overly expensive and consider the company's pricing strategy greedy.",
               "citation_verdict": "negative",
               "citation_split": {
-                "positive": 0,
-                "negative": 3
+                "positive": 1,
+                "negative": 2
               },
               "citations": [
                 {
-                  "recommendationid": "232655826",
-                  "hours_at_review": 167.2,
-                  "voted_up": false,
-                  "date": "2026-08-12",
-                  "review_text": "Avoid all Paradox games at all costs. A once proud and amazing studio is gone, and in its place are broken games, and endless over priced DLC products that only change the game incrementally. They update policy gives you a third of new DLC's, but without any way of actually manipulating the new mechanics unless you pay for the whole thing. You might say, 'then don't download the updates', to which I will point out that all bug fixes are handled in these updates, and updates are tied to mods, so if you don't update the game nothing gets fixed and the mods break. Either way, you update the game and the publisher makes the game worse, you don't update and the game slowly loses functionality, your choice.",
-                  "truncated": false,
-                  "minutes_at_review": 10034
+                  "recommendationid": "244700843",
+                  "hours_at_review": 39.6,
+                  "minutes_at_review": 2374,
+                  "voted_up": true,
+                  "date": "2026-12-26",
+                  "review_text": "my favorite game after EU4, i like the era this game has which i can play as nation in their early stages just until the great war start. this game is okay even without DLC (and i love it). for the AI things, if what martin (the dev who write the transparancy AI using in this game) says are true, i just believe him..for now, but thank you for makin this great game.\r\n\r\njust a shame its paradox game, the scandinavian greedy company (i see u johan from tinto, greed company indeed) the dlc pricing are f***in stupid, buy it at discount ONLY, that worth the price.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "232542612",
-                  "hours_at_review": 701.1,
+                  "recommendationid": "244358532",
+                  "hours_at_review": 82.0,
+                  "minutes_at_review": 4922,
                   "voted_up": false,
-                  "date": "2026-08-10",
-                  "review_text": "Honestly I have really tried with this game but I can honestly say having played most Paradox titles and a host of other strategy and worldbuilders that this is the most unenjoyable and annoying game I have ever played. The RNG is insanely biased, the AI works as a wolfpack and makes sure you end up rage quitting and coming back like an addict trying to get some return on your investment, because by the end of the game's dev cycle which includes them dropping fixes that should be free for 30 euros, you have spent twice as much as you would for the best games on the market in any category. \r\n\r\nNeed to pass a law to avoid civil war? It will take 5 years even if 80% of the country supports it. Prepare a war and invade with 2-1 superiority? You watch as your commanders suddenly lose the ability to fight and seem to always lose the one decisive battle which means the war goes on for another 2 years. Try to colonise? the AI cuts directly in front and has absurd buffs.\r\n\r\nAnd the economy mechanic is even more laughable. I have seen AI countries with massive armies, economies and seemingly endless spending and bad laws and yet they never run a debt. Until I play them and they immediately become Greece on steroids. Prussia into Germany always means not doing any construction for basically 50 years. France is being in debt no matter what you do and then getting curbstomped by AI Germany that had no problems. Countries with no GDP can spend as much as they like which is hilarious given the game ties your credit limit to your buildings and you collect 0 dividend taxes without progressive laws (which AI never do). And wars with huge casualties do not make a dent in their economies. \r\n\r\nRussia is the only country worth playing. It's stupidly easy and gets boring by like 1900 but its hilarious that the \"dynamic\" politics system allows Russia to have high literacy, a massive working class, no SoL and yet there is no revolution. But try passing a different trade law as Germany and w…",
-                  "truncated": true,
-                  "minutes_at_review": 42069
+                  "date": "2026-12-22",
+                  "review_text": "Between the outrageous DLC prices that adds almost nothing to the game. And the AI used to get that $30 DLC out to you faster and buggier. And the season pass for the season pass so you can buy the season pass so you can save on the next season pass when the next season pass comes out with new season pass which doesn't include the last season pass but does include the new season pass for the season pass that just came out. Paradox interactive is worse than Electronic Arts, hate to say it but i think its true at this point.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "230927483",
-                  "hours_at_review": 163.7,
+                  "recommendationid": "243861051",
+                  "hours_at_review": 30.7,
+                  "minutes_at_review": 1844,
                   "voted_up": false,
-                  "date": "2026-07-20",
-                  "review_text": "I would like the game, if it was playable for a reasaonble price. But the DLC costs are extortiate. To go from the base game, to selectively having the 'good bits' it'd be over $50. While it's on sale. And I could eat that, but it feels bad doing that, when I know in another year I'll be in the same situation.\n\nAnd that would be fine, except that if you don't have the DLC, the game is designed to remind you of that, it's obnoxious. We get it paradox, we look like walking wallets.",
-                  "truncated": false,
-                  "minutes_at_review": 9821
+                  "date": "2026-12-15",
+                  "review_text": "Disappointing and very sad to see Paradox becoming one of these liar and greedy corporations. I genuinely hope it will ruin the company. It's not about using AI, it's about LYING about it. Your prices with 30 EUR for a DLC clearly shows how greedy you are. And that the use of AI has nothing to do with the quality of your game but rather saving costs and generating higher return to your shareholders and investors. You're laying off people while charging extortionate prices for your DLCs. I was promoting Paradox games to all my mates who like this genre and even in other game reviews. It was a huge mistake. I will never buy Paradox games again as I hate being lied to and I hate corporate greed. They probably don't care as they have no morals or principles 🤑 Developer and publisher is blocked. Bye",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "single_points": [],
+      "sourcing": {
+        "level": "baseline",
+        "triggers": [],
+        "cited_reviews": 11,
+        "cited_recommend": 2,
+        "divergence_p": 0.262,
+        "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
+      }
+    },
+    {
+      "bucket": "veteran",
+      "label": "100h+",
+      "hours_range": "over 100 hours",
+      "pool_n": 695,
+      "pct_positive": 40.4,
+      "muted": false,
+      "n_note": null,
+      "summary": "Long-term players cite late-game performance drops, disruptive updates, and sparse base content.",
+      "themes": [
+        {
+          "theme": "performance",
+          "claims": [
+            {
+              "claim_id": "vet-f6a552",
+              "claim": "Reviewers report that the game suffers from performance slowdowns during the mid and late game phases.",
+              "citation_verdict": "mixed",
+              "citation_split": {
+                "positive": 1,
+                "negative": 1
+              },
+              "citations": [
+                {
+                  "recommendationid": "244176559",
+                  "hours_at_review": 617.3,
+                  "minutes_at_review": 37039,
+                  "voted_up": false,
+                  "date": "2026-12-19",
+                  "review_text": "All this AI-gen and AI coding, and yet after 4 years the game still slows down significantly in mid and late game. Extremely slow gameplay and unpolished without the DLCs.\n\nWith DLCs some add more, some LITERALLY BREAK THE GAME, and the only reason the few good DLCs even work is that they reach the BARE MINIMUM OF BEING FUNCTIONAL. You pay for DLCs ranging from $3 to FUCKING $30!!!! THAT'S OVER HALF THE BASE GAME'S PRICE (Victoria 3: The Great Wave – Expansion) and that was a failure...\n\nI've spent 600 hours on this, hoping they would have improved over the years as developers. But now they have announced their stance and intentions on using AI in their workflow permanently, it seems that this here is truly their \"best\" as a company and that's a really big fucking shame...\n\nDon't bother paying for this. Greedy marketing that barely delivers what it advertises.\n\nAnd I advise people to find better games than this that actually prioritize this kind of game genre.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "244318932",
+                  "hours_at_review": 544.0,
+                  "minutes_at_review": 32643,
+                  "voted_up": true,
+                  "date": "2026-12-21",
+                  "review_text": "This is a wonderful economic-simulation game that I strongly recommend. Despite the current wave of negative reviews, they do not use AI where a human voice is expected and haven't used AI for artistic purposes, only for code and back-end services (which is fine for me). The late game suffers from a few issues and the naval system is still struggling, but it is a very enjoyable experience overall.",
+                  "truncated": false
                 }
               ]
             },
             {
-              "claim_id": "vet-c1cb23",
-              "claim": "Reviewers criticize the pricing of DLC packages and expansions, describing them as overpriced and costly when purchasing multiple add-ons.",
+              "claim_id": "vet-e77f77",
+              "claim": "Reviewers note that the game slows down significantly in the mid and late game.",
+              "citation_verdict": "mixed",
+              "citation_split": {
+                "positive": 1,
+                "negative": 1
+              },
+              "citations": [
+                {
+                  "recommendationid": "244318932",
+                  "hours_at_review": 544.0,
+                  "minutes_at_review": 32643,
+                  "voted_up": true,
+                  "date": "2026-12-21",
+                  "review_text": "This is a wonderful economic-simulation game that I strongly recommend. Despite the current wave of negative reviews, they do not use AI where a human voice is expected and haven't used AI for artistic purposes, only for code and back-end services (which is fine for me). The late game suffers from a few issues and the naval system is still struggling, but it is a very enjoyable experience overall.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "244176559",
+                  "hours_at_review": 617.3,
+                  "minutes_at_review": 37039,
+                  "voted_up": false,
+                  "date": "2026-12-19",
+                  "review_text": "All this AI-gen and AI coding, and yet after 4 years the game still slows down significantly in mid and late game. Extremely slow gameplay and unpolished without the DLCs.\n\nWith DLCs some add more, some LITERALLY BREAK THE GAME, and the only reason the few good DLCs even work is that they reach the BARE MINIMUM OF BEING FUNCTIONAL. You pay for DLCs ranging from $3 to FUCKING $30!!!! THAT'S OVER HALF THE BASE GAME'S PRICE (Victoria 3: The Great Wave – Expansion) and that was a failure...\n\nI've spent 600 hours on this, hoping they would have improved over the years as developers. But now they have announced their stance and intentions on using AI in their workflow permanently, it seems that this here is truly their \"best\" as a company and that's a really big fucking shame...\n\nDon't bother paying for this. Greedy marketing that barely delivers what it advertises.\n\nAnd I advise people to find better games than this that actually prioritize this kind of game genre.",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "theme": "access",
+          "claims": [
+            {
+              "claim_id": "vet-abd2da",
+              "claim": "Reviewers state that the publisher enforces mandatory generative AI usage for its developers with consequences for non-compliance.",
               "citation_verdict": "negative",
               "citation_split": {
                 "positive": 0,
@@ -1418,22 +654,22 @@
               },
               "citations": [
                 {
-                  "recommendationid": "232655826",
-                  "hours_at_review": 167.2,
+                  "recommendationid": "244331068",
+                  "hours_at_review": 116.8,
+                  "minutes_at_review": 7010,
                   "voted_up": false,
-                  "date": "2026-08-12",
-                  "review_text": "Avoid all Paradox games at all costs. A once proud and amazing studio is gone, and in its place are broken games, and endless over priced DLC products that only change the game incrementally. They update policy gives you a third of new DLC's, but without any way of actually manipulating the new mechanics unless you pay for the whole thing. You might say, 'then don't download the updates', to which I will point out that all bug fixes are handled in these updates, and updates are tied to mods, so if you don't update the game nothing gets fixed and the mods break. Either way, you update the game and the publisher makes the game worse, you don't update and the game slowly loses functionality, your choice.",
-                  "truncated": false,
-                  "minutes_at_review": 10034
+                  "date": "2026-12-21",
+                  "review_text": "As a lifelong fan of Paradox titles, it pains me to see the company fall so far and so quickly. Paradox has adopted a policy of forcing developers to use generative AI in their work. They have gone so far as to threaten consequences for employees who choose not to use it. This policy is destructive, anti-humanist and disgusting. Until these policies change, and those responsible for them are removed from the company they will never see another dollar from me again.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "230927483",
-                  "hours_at_review": 163.7,
+                  "recommendationid": "244217697",
+                  "hours_at_review": 440.0,
+                  "minutes_at_review": 26402,
                   "voted_up": false,
-                  "date": "2026-07-20",
-                  "review_text": "I would like the game, if it was playable for a reasaonble price. But the DLC costs are extortiate. To go from the base game, to selectively having the 'good bits' it'd be over $50. While it's on sale. And I could eat that, but it feels bad doing that, when I know in another year I'll be in the same situation.\n\nAnd that would be fine, except that if you don't have the DLC, the game is designed to remind you of that, it's obnoxious. We get it paradox, we look like walking wallets.",
-                  "truncated": false,
-                  "minutes_at_review": 9821
+                  "date": "2026-12-20",
+                  "review_text": "I like this game a lot, even when other Victoria fans were(rightfully) being very critical I was still bullish on Vicky 3.\n\nI can not, however, in good conscience support a company which mandates AI use among its employees and threatens them in the case of noncompliance. I will not pay another cent unless there is a change in direction.",
+                  "truncated": false
                 }
               ]
             }
@@ -1443,90 +679,114 @@
           "theme": "content",
           "claims": [
             {
-              "claim_id": "vet-83ebf2",
-              "claim": "Reviewers report that recent updates and naval mechanic changes introduce bugs regarding troop transport limits, overseas invasion splitting, and fleet movement.",
+              "claim_id": "vet-228a63",
+              "claim": "Reviewers state that the base game lacks sufficient content and leaves out features such as prestige goods.",
               "citation_verdict": "negative",
               "citation_split": {
                 "positive": 0,
-                "negative": 3
+                "negative": 2
               },
               "citations": [
                 {
-                  "recommendationid": "233044793",
-                  "hours_at_review": 605.4,
+                  "recommendationid": "244349376",
+                  "hours_at_review": 406.2,
+                  "minutes_at_review": 24372,
                   "voted_up": false,
-                  "date": "2026-08-17",
-                  "review_text": "I wanted to love this game, but after hundreds of hours, the military system is actively punishing players for its own nonsensical logic.\r\n\r\n1. The Broken Frontline System: Armies teleport across impassable borders, random frontlines split out of nowhere, and tiny enemy enclaves instantly become the \"main front,\" forcing your main army on home soil to sit around doing nothing while taking supply penalties.\r\n\r\n2. Forced Surrender ♥♥♥♥♥♥♥♥: The game will force you into an unconditional surrender just because an AI snuck a tiny unit onto a worthless tile for a few months, completely ignoring your actual economic and military strength.\r\n\r\n3. The New Naval DLC Disaster: Thanks to the new naval mechanics, the mighty British Empire in 1836 can somehow only transport like two handfuls of battalions across the ocean. Because the same ignorant developers who ignore the terrible war system decided that a ship can only carry 0,7 battalions",
-                  "truncated": false,
-                  "minutes_at_review": 36322
+                  "date": "2026-12-21",
+                  "review_text": "I could highlight that multiple features which defined the period -- foreign investment, gunboat diplomacy -- are gated behind DLC (albeit Paradox are much more generous than they used to be in this respect, at least). I could discuss how I have experienced lag and crashes, even on what is a relatively high-end PC. All of this pales in comparison, however, to the worst flaw of Victoria 3; it's just boring. \r\n\r\nVic3 does improve on the problems of its predecessor, to be fair; the politics are much more interactive and you can reform your country into several end states. In particular, socialism is much more interesting than in Vic2. The economy is also more interactive; no more laissez-faire parties getting elected and immediately crashing your economy, and no more putting reactionaries/socialists in power just to be able to build factories without waiting for capitalists. But even four years after release, every country feels more or less the same (DLC flavour notwithstanding).\r\n\r\nEvery game, you will pass the same laws to disempower the landowners/clerics. Every game, you will spend 90% of the game in the construction menu, mainly just to expand your construction sectors. Maybe you will be able to specialise your economy somewhat if your country has the potential to produce prestige goods (another feature not in the base game), but otherwise the economic gameplay is as repetitive and as complex than cookie clicking. There is nothing challenging or interesting about the process of internally developing your country.\r\n\r\nPossibly most egregious of all, Vic 3 is barely even a strategy game. The AI is -- in typical Paradox fashion -- generally incompetent and passive. It can't develop its economy as well as a player who knows what to do, which means it will never pose much of a challenge. Even if it could, AI countries will rarely attack or challenge you of their own accord unless you are playing as an unrecognised power (those states that were called 'uncivilised' in V…",
+                  "truncated": true
                 },
                 {
-                  "recommendationid": "233014303",
-                  "hours_at_review": 1765.2,
+                  "recommendationid": "244637605",
+                  "hours_at_review": 866.6,
+                  "minutes_at_review": 51999,
                   "voted_up": false,
-                  "date": "2026-08-17",
-                  "review_text": "This game was great until they changed the naval mechanics to whatever this is. There are now too many undisclosed mechanics/bugs that the game is essentially unplayable. I  bought the season pass for this but this was probably a massive mistake considering how terrible the state of the game has been since the naval update. There are a few areas which improved massively, treaties, straits and general diplomacy but when you combine that with broken naval transports any island  playstyle (excluding the UK) is too spastic to bother with.  Then there's the changes to conscripts which are good until you're mid war and can't combine it with any other army abroad (unless it also has conscripts) because it'll delete them all. Now the game doesn't say it'll do this you just get to lose the war instead as punishment for not knowing ahead of time.\r\n\r\nThere are also so many features/mechanics that its near impossible to actually exploit them properly because the game's length is too short to use them. Its like jamming EU4s mechanics into a game that lasts for a tenth of the time. Then also with every update theres more events which just add a level of tedium clicking through them all, its the same problem that CK and stellaris have where there are so many events included in the DLC that you can't properly play the game without having to either spam through them or slow your game right down that it takes a few days to get through a game. I genuinely believe this is a design problem these games have where the expectation is to play slow and properly consider your actions but everything takes so long to do you have to shift to 5 speed to actually get anywhere. So there's this constant pull to speed the game up because its so slow, but then as soon as you speed up you're brought right back down with 10 popups for an election you dont care about.\r\n\r\nNow don't get me wrong, I really did love this game but the naval update has soured the experience so hard that I just don't care to pl…",
-                  "truncated": true,
-                  "minutes_at_review": 105915
+                  "date": "2026-12-25",
+                  "review_text": "First up, this has nothing to do with the AI affair people are going on about. That's not what I'm looking at here.\n\nYet I've given this game, and Paradox, all the leeway I can. This is NOT as good as Victoria II. The lack of content in the base game is criminal. Not enough content for the Great Powers at minimum, or the important players in the era. Then we get to the DLC. Sure, it adds a lot of free content, but core mechanics are locked behind the paywall. \n\nIt also runs like a pig. It's so unoptimized.\n\nThe economic gameplay is fine, but when armies are all AI controlled with little ability for you to influence it. Stats, economy, all influence the combat system, but it's so severely RNG based. People will bring up VIC II's combat having RNG, but that was a dice roll which was ultimately influenced by your generals stats and good use of terrain. And also, you didn't have random frontage.\n\nIn VIC II, if you are in a relatively disadvantageous position (think Piedemont vs Austria), but you have a good 5 Defense General, you will move your armies behind rivers and onto hills/mountains, to force the enemy to take severe negatives crossing, losing manpower and troop numbers, and allowing you to turn a lopsided conflict into something more reasonable. You also know how many troops you have in the battle vs the enemy.\n\nLet's reverse the situation in VIC III: You have a good attack General as Austria. You attack Italy. You try to push plains with 3x their troop count. Oops, the General decides to do the 100th Battle of the Isonzo attacking into MOUNTAINS, and brings only 1000 troops, vs the Italians 15k. You take way more losses so you're war exhaustion spikes. What makes it worse, is that your General randomly rolls \"Lost\" on the random 7 day random combat modifier, therefore you take an additional 50% losses.\n\nLong story short:\n\nI gave Paradox enough rope. I gave them the chance to fix VIC III, and it is...playable now. With DLC. But too many issues are still there be…",
+                  "truncated": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "theme": "difficulty",
+          "claims": [
+            {
+              "claim_id": "vet-7efade",
+              "claim": "Reviewers describe the military and combat systems as heavily reliant on RNG and lacking direct control.",
+              "citation_verdict": "negative",
+              "citation_split": {
+                "positive": 0,
+                "negative": 2
+              },
+              "citations": [
+                {
+                  "recommendationid": "244350058",
+                  "hours_at_review": 694.1,
+                  "minutes_at_review": 41644,
+                  "voted_up": false,
+                  "date": "2026-12-21",
+                  "review_text": "Vic3 is a  game that i hate with a passion. No matter how much i try to enjoy it-it simply is not fun.\nMilitary: I was here from the start. The military system of Vic3 is and in my eyes, always will be ass. It is so bad that i much more prefer to micromanage multi continent Vic2 war. In Vic3 you simply have not a lot of control over it. You  build barracks and stack moddifiers (which is okay i guess?) but then the infamous front mechanic that they desperatly tried and failed to 'fix' by making it less clunky, but that still dosnt fix the core of the issue that you simply stare at who has more troops and who has the biggest modifier. The war is not FUN it is actually that bad that i simply cheat wars becouse i can't be bothered. I know that: \"vIcToRIA 3 iS a ecOnOmY sim gAMe.\" but that dosn't mean they had to make this insuffarble. The Wargool and crisis system is loosely added from Vic2. It is slow and makes something special (Picture this: \"In Galicia, aka austrian poland. the tension from turmoil reached 100% now there is a international question of polish independence, and you, having evaluated what you want pick a side in possibly very exciting great war, one which will drastically change the whole europe if not earth.\") into just a common affair, there is no sudden declaration of war but phases that are slow and annoying to deal with becouse the nation attacked can simply back down forcing you into possibly wasting infamy and precious time for nothing but one state.\nEconomy: I 'think' that the economy system in vic3 is okay? my major complaint is that every country at the start of the game is litterally starving, but you could rule it out as being historically accurate... maybe. The problem start when your eco pick up the pace, suddenelly pop growth stops, while avaible resources dwindle setting the massive    and i mean massive shortages of essential industrial goods that will make your gdp just tank in the game where it should almost always go up.\nAI: AI in t…",
+                  "truncated": true
                 },
                 {
-                  "recommendationid": "231944923",
-                  "hours_at_review": 1341.6,
+                  "recommendationid": "244637605",
+                  "hours_at_review": 866.6,
+                  "minutes_at_review": 51999,
                   "voted_up": false,
-                  "date": "2026-08-03",
-                  "review_text": "I love this game! i played more than 1300 hours. However, most recent DLC changed the game a lot! managing overseas troop transfer became extremely difficult. For example, I am playing as Japan, I have 100 troops I need to transfer. I have a fleet with 120 unit carrying capacity, I start an invasion to overseas region, my army split and only 20 of them are taken onboard! I have absolutely no idea why! tehre are other issues around naval controls! They just messed up sooooo much I could not recommend anyone this game at this point!!!",
-                  "truncated": false,
-                  "minutes_at_review": 80498
+                  "date": "2026-12-25",
+                  "review_text": "First up, this has nothing to do with the AI affair people are going on about. That's not what I'm looking at here.\n\nYet I've given this game, and Paradox, all the leeway I can. This is NOT as good as Victoria II. The lack of content in the base game is criminal. Not enough content for the Great Powers at minimum, or the important players in the era. Then we get to the DLC. Sure, it adds a lot of free content, but core mechanics are locked behind the paywall. \n\nIt also runs like a pig. It's so unoptimized.\n\nThe economic gameplay is fine, but when armies are all AI controlled with little ability for you to influence it. Stats, economy, all influence the combat system, but it's so severely RNG based. People will bring up VIC II's combat having RNG, but that was a dice roll which was ultimately influenced by your generals stats and good use of terrain. And also, you didn't have random frontage.\n\nIn VIC II, if you are in a relatively disadvantageous position (think Piedemont vs Austria), but you have a good 5 Defense General, you will move your armies behind rivers and onto hills/mountains, to force the enemy to take severe negatives crossing, losing manpower and troop numbers, and allowing you to turn a lopsided conflict into something more reasonable. You also know how many troops you have in the battle vs the enemy.\n\nLet's reverse the situation in VIC III: You have a good attack General as Austria. You attack Italy. You try to push plains with 3x their troop count. Oops, the General decides to do the 100th Battle of the Isonzo attacking into MOUNTAINS, and brings only 1000 troops, vs the Italians 15k. You take way more losses so you're war exhaustion spikes. What makes it worse, is that your General randomly rolls \"Lost\" on the random 7 day random combat modifier, therefore you take an additional 50% losses.\n\nLong story short:\n\nI gave Paradox enough rope. I gave them the chance to fix VIC III, and it is...playable now. With DLC. But too many issues are still there be…",
+                  "truncated": true
                 }
               ]
             },
             {
-              "claim_id": "vet-314972",
-              "claim": "Reviewers state that the game lacks content variety for major nations like the USA and Germany compared to other regions.",
-              "citation_verdict": "mixed",
+              "claim_id": "vet-70fee7",
+              "claim": "Reviewers state that updates alter existing mechanics and disrupt established playthrough strategies or campaigns.",
+              "citation_verdict": "positive",
               "citation_split": {
-                "positive": 1,
-                "negative": 1
+                "positive": 2,
+                "negative": 0
               },
               "citations": [
                 {
-                  "recommendationid": "232824015",
-                  "hours_at_review": 159.3,
+                  "recommendationid": "244303921",
+                  "hours_at_review": 2480.7,
+                  "minutes_at_review": 148843,
                   "voted_up": true,
-                  "date": "2026-08-14",
-                  "review_text": "It is quite fun although it is lacking in some regards when it comes to making things personal. One of the best parts of Paradox games like CK3 or HOI4 is making the country you play your own and the unique differences but in this its just different cultures and religions buying more or less of maybe one product and a handful of journal entries for a couple of the countries. They're adding more with DLC but it's missing a bit at the moment. Still good.",
-                  "truncated": false,
-                  "minutes_at_review": 9561
+                  "date": "2026-12-21",
+                  "review_text": " I love this game, but 1.15 put a feature that really ruined my experience a bit. If you enjoy carefully building spheres of influence, managing alliances, and planning strategic wars in Victoria 3, Update 1.15 introduces a diplomatic loophole that can ruin an entire campaign overnight.\nThe core issue is how aggressively the AI now abuses the Violate Sovereignty mechanic mid-war. Because the 1.15 changes allow nations to violate sovereignty on any neutral country that acts as a \"land bridge\" between disconnected war theaters, Great Powers like Britain treat half of Asia as a free highway—and worse, as instant military allies.\nIn a recent Russia campaign, I stepped in to defend Oman against Britain. Once the war started, Britain couldn’t easily reach my heartland, so it simply violated the sovereignty of Persia—a nation inside my own Power Bloc with maximum positive relations with me. Because Power Bloc membership doesn't automatically confer subject status and Violate Sovereignty only checks the aggressor’s relations with the target, Persia folded to Britain’s ultimatum and immediately joined the war against me. Moments later, Britain pulled the exact same move on a completely neutral Qing China, dragging millions of Chinese troops into a colonial dispute over Oman. \nSpending years pulling a neighbor into your sphere of influence means nothing if a rival can click a single button mid-war and flip them onto their side without any prior diplomatic play. It's so stupid. It happens after the diplomatic play ends, you don't get a chance to sway, counter-sway, or mobilize for a massive multi-front war before your own bloc members stab you in the back.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "232294277",
-                  "hours_at_review": 202.5,
-                  "voted_up": false,
-                  "date": "2026-08-07",
-                  "review_text": "It’s been almost 4 years and there still is no additional content for the USA, Germany, great wars, USA civil war, Great Depression, or scramble for Africa. Central Asia has more unique events than the USA or Germany… these devs are so out of touch with the community",
-                  "truncated": false,
-                  "minutes_at_review": 12148
+                  "recommendationid": "244680431",
+                  "hours_at_review": 515.4,
+                  "minutes_at_review": 30922,
+                  "voted_up": true,
+                  "date": "2026-12-26",
+                  "review_text": "I’ve really enjoyed this game over time, and the developers have consistently made changes to it. However, I’m disappointed with the recent updates because they’ve completely changed how I progress with a country I’ve spent a lot of time developing. I had a pretty solid strategy, and now I can’t even attack a neighboring country because of these changes. It’s just frustrating.\n\nThat said, it’s still a really neat simulation game, and for the record, I couldn’t care less whether they used AI to develop it.",
+                  "truncated": false
                 }
               ]
             }
           ]
         }
       ],
+      "single_points": [],
       "sourcing": {
-        "level": "escalated",
-        "triggers": [
-          "divergent"
-        ],
-        "cited_reviews": 21,
+        "level": "baseline",
+        "triggers": [],
+        "cited_reviews": 9,
         "cited_recommend": 3,
-        "divergence_p": 2.11e-05,
+        "divergence_p": 0.473,
         "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
       }
     }
   ],
   "footer": {
-    "pool_n": 1201,
-    "steam_total_reviews": 28224,
+    "pool_n": 1200,
+    "steam_total_reviews": 29443,
     "cohort_count": 4,
     "basis": "pre-quota pool swept at ingestion (a sample of Steam, not a census)"
   }

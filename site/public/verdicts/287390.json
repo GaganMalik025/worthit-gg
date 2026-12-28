@@ -1,7 +1,8 @@
 {
   "appid": "287390",
-  "game_name": "Metro: Last Light Redux",
-  "generated_at": "2026-08-21T11:31:52Z",
+  "game_name": "METRO Last Light Redux",
+  "generated_at": "2026-12-28T08:51:29Z",
+  "claims_verified": true,
   "art": {
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/287390/header.jpg?t=1725444535",
     "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/287390/capsule_231x87.jpg?t=1725444535",
@@ -12,139 +13,171 @@
     "synthesis": "gemini-3.5-flash-lite"
   },
   "cost": {
-    "model_calls": 6,
+    "model_calls": 12,
     "basis": "gemini requests charged to this appid on this quota day, on the machine that generated it. equals this run's cost on a fresh CI runner; a same-day regeneration on a dev machine accumulates. pipeline diagnostic - never rendered."
   },
   "verdict": {
     "word": "Buy",
-    "tagline": "Atmospheric post-apocalyptic shooter with deep story and survival mechanics.",
+    "tagline": "Atmospheric post-apocalyptic shooter with tense stealth and strict moral choices",
     "for_you_if": [
-      "you want an immersive story continuation",
-      "you enjoy tight survival shooter gameplay",
-      "you appreciate bundled campaign add-ons"
+      "you enjoy immersive atmospheric shooters",
+      "you want tense stealth challenges"
     ],
     "not_for_you_if": [
-      "you need technical tweaks to run on modern hardware",
-      "you dislike obscure moral tracking systems",
-      "you encounter unexpected gameplay crashes"
+      "you struggle with strict morality mechanics",
+      "you encounter display resolution restrictions",
+      "you are frustrated by checkpoint loops"
     ]
   },
   "split_bar": [
     {
       "bucket": "refund_window",
       "label": "<2h refund window",
-      "pool_n": 28,
-      "pct_positive": 78.6,
-      "muted": true
+      "pool_n": 37,
+      "pct_positive": 51.4,
+      "muted": false
     },
     {
       "bucket": "early",
       "label": "2-20h",
-      "pool_n": 938,
-      "pct_positive": 94.7,
+      "pool_n": 885,
+      "pct_positive": 92.5,
       "muted": false
     },
     {
       "bucket": "mid",
       "label": "20-100h",
-      "pool_n": 232,
-      "pct_positive": 99.6,
+      "pool_n": 265,
+      "pct_positive": 93.6,
       "muted": false
     },
     {
       "bucket": "veteran",
       "label": "100h+",
-      "pool_n": 2,
-      "pct_positive": 50.0,
+      "pool_n": 13,
+      "pct_positive": 92.3,
       "muted": true
     }
   ],
-  "distortion_flags": [],
+  "distortion_flags": [
+    {
+      "flag_id": "cohort_divergence",
+      "type": "segmentation",
+      "direction": null,
+      "shape": "monotonic_increase",
+      "sentence": "Initial satisfaction shifts across play time segments.",
+      "evidence": {
+        "sequence": [
+          {
+            "cohort": "refund_window",
+            "label": "under 2 hours",
+            "pct_positive": 51.4,
+            "pool_n": 37
+          },
+          {
+            "cohort": "early",
+            "label": "2-20 hours",
+            "pct_positive": 92.5,
+            "pool_n": 885
+          },
+          {
+            "cohort": "mid",
+            "label": "20-100 hours",
+            "pct_positive": 93.6,
+            "pool_n": 265
+          }
+        ],
+        "shape": "monotonic_increase",
+        "low_cohort": "refund_window",
+        "low_cohort_label": "under 2 hours",
+        "low_pct_positive": 51.4,
+        "low_pool_n": 37,
+        "high_cohort": "mid",
+        "high_cohort_label": "20-100 hours",
+        "high_pct_positive": 93.6,
+        "high_pool_n": 265,
+        "gap_pts": 42.2
+      }
+    }
+  ],
   "cohorts": [
     {
       "bucket": "refund_window",
       "label": "<2h refund window",
       "hours_range": "under 2 hours",
-      "pool_n": 28,
-      "pct_positive": 78.6,
-      "muted": true,
-      "n_note": "n=15 - too few reviews to call",
-      "summary": null,
-      "themes": [],
-      "sourcing": null
-    },
-    {
-      "bucket": "early",
-      "label": "2-20h",
-      "hours_range": "2-20 hours",
-      "pool_n": 938,
-      "pct_positive": 94.7,
+      "pool_n": 37,
+      "pct_positive": 51.4,
       "muted": false,
       "n_note": null,
-      "summary": "Players find navigation and the morality tracking system obscure without external assistance.",
+      "summary": "Players note resolution restriction issues on high end displays after recent updates",
       "themes": [
         {
-          "theme": "difficulty",
+          "theme": "performance",
           "claims": [
             {
-              "claim_id": "ear-870b7e",
-              "claim": "Reviewers point out that the morality system is untraceable and makes it difficult to secure the good ending without external guides.",
-              "citation_verdict": "positive",
+              "claim_id": "ref-4e1697",
+              "claim": "Reviewers report resolution restriction issues on 4K screens following a recent update.",
+              "citation_verdict": "negative",
               "citation_split": {
-                "positive": 2,
-                "negative": 0
+                "positive": 1,
+                "negative": 3
               },
               "citations": [
                 {
-                  "recommendationid": "232315483",
-                  "hours_at_review": 14.5,
-                  "voted_up": true,
-                  "date": "2026-08-08",
-                  "review_text": "I like metro but i feel like the moral system is extremely untraceable and hard to work with. \nI expect more quality of life changes or other aspects to ensure that i have a good standing. \nStealth is extremely barebones like the last game (judging by todays standards)\nBut I hate that there is certain aspect I might lose moral points that im consistently checking the wiki for what to do\n7/10 cyka blyat",
-                  "truncated": false,
-                  "minutes_at_review": 872
+                  "recommendationid": "238343940",
+                  "hours_at_review": 0.7,
+                  "minutes_at_review": 39,
+                  "voted_up": false,
+                  "date": "2026-10-23",
+                  "review_text": "Trash, they forced an update and the max resolution on my 4k screen is 1920x1600 ??? WTF? is that? A tiny box in the middle of my screen, LMAO. I have tried for an hour with compatibilty etc, nothing works and I cannot go back to the previous version it seems, waste of money for a MODERN UPGRADE......garbage. DID this trash ever work with windows 7 maybe? When only the highest of high end gpu's could play it at 4k? LMAO, MODERN UPDATE MY ARSE.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "231595835",
-                  "hours_at_review": 8.3,
-                  "voted_up": true,
-                  "date": "2026-07-29",
-                  "review_text": "A worthy, if samey, succesor.\r\n\r\nPros:\r\n- Wider selection of weapons.\r\n- Better animations and character models.\r\n- More variety in locations.\r\n\r\nCons:\r\n- Unecessary and occasionaly obtuse morality system.\r\n- Stealth is a tossup.\r\n- Annoying vehicle segments.",
-                  "truncated": false,
-                  "minutes_at_review": 499
-                }
-              ]
-            },
-            {
-              "claim_id": "ear-51fdcb",
-              "claim": "Reviewers state that the compass points toward the objective without indicating the actual path to get there.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 2,
-                "negative": 0
-              },
-              "citations": [
-                {
-                  "recommendationid": "232279656",
-                  "hours_at_review": 14.1,
-                  "voted_up": true,
-                  "date": "2026-08-07",
-                  "review_text": "Metro 2033 was already a 10/10 for me, this one adds more of what i like in these types of games. I love how we can choose to play stealth or just rampage in a lot of missions. The lore goes deeper and sets the story for exodus, excited to play that one.\n\nOne small complain i have is the compass. It points to where the objective is but not how to get there. It's not too difficult to figure it out but i wished it lead you the entire way",
-                  "truncated": false,
-                  "minutes_at_review": 846
+                  "recommendationid": "238340180",
+                  "hours_at_review": 2.0,
+                  "minutes_at_review": 119,
+                  "voted_up": false,
+                  "date": "2026-10-22",
+                  "review_text": "I don't usually do this but releasing a patch just to add menu bloatware to showcase your new game and claiming to \"Fix Bugs\" is just terrible business practice. First thing I loaded up and did was check the resolution settings just to see that i was still stuck at 1600x800 or something and that was the highest I could go. Easily \"fixed\" by disabling VRR but why should I do that when this is a \"Next Gen Update!\"",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "232825328",
-                  "hours_at_review": 16.2,
+                  "recommendationid": "238331406",
+                  "hours_at_review": 0.5,
+                  "minutes_at_review": 30,
                   "voted_up": true,
-                  "date": "2026-08-14",
-                  "review_text": "**Recommended, especially if you already played Metro 2033.**\r\n\r\nMetro: Last Light Redux is basically Metro 2033, but better in almost every way. The combat feels better, the environments are more varied, the pacing is stronger, and the game generally does a much better job of turning the Metro universe into an actual adventure rather than just a sequence of grim tunnels.\r\n\r\nOne of the biggest improvements is that **most of my frustrations with Metro 2033 are simply gone here**. In the first game, I regularly struggled to figure out where the game wanted me to go, whether something was scripted, whether an NPC had glitched, or whether I was missing some poorly marked exit. Last Light felt much clearer and smoother. I could spend my time actually playing the game instead of occasionally fighting the level design.\r\n\r\nThe biggest caveat is that I would **absolutely not recommend starting here**. Last Light assumes you understand Artyom, the Dark Ones, D6, the Rangers, and the basic political landscape of the Metro. Even having played 2033 recently, I occasionally had to remind myself who people were and what exactly the Red Line was trying to accomplish. Without the first game's context, I think a lot of the emotional weight of Artyom realizing what he did to the Dark Ones would be completely lost.\r\n\r\nLike the first game, the atmosphere is still the star. The stations feel lived-in, the surface is miserable and dangerous, and there is constantly a sense that you're moving through a much larger world than the relatively short campaign actually shows you. The story also gets much more interesting once the young Dark One joins Artyom and the game starts connecting his guilt over the first game's ending with the political struggle over D6.\r\n\r\nThere are still a few weaker sections. The railcar and swamp areas dragged a bit for me, especially when optional side paths seemed to offer very little of interest. But those moments never became the kind of friction I felt in Metro …",
-                  "truncated": true,
-                  "minutes_at_review": 975
+                  "date": "2026-10-22",
+                  "review_text": "Fixed with today's patch. Thank you... STILL, Can not select 4k. I've tried every fix, turn off G-syn... etc. Why is 2026 is this bug still not fixed?",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "233435515",
+                  "hours_at_review": 0.2,
+                  "minutes_at_review": 13,
+                  "voted_up": false,
+                  "date": "2026-08-22",
+                  "review_text": "WHEN WILL YOU MAKE EFFORT TO FIX THE RESOLUTION ON THIS AND 2033?!.",
+                  "truncated": false
                 }
               ]
             }
           ]
+        }
+      ],
+      "single_points": [
+        {
+          "point_id": "one-162560a0",
+          "text": "One reviewer says a recent update massively increased the installation size and added a marketing pop-up.",
+          "theme": "access",
+          "citation": {
+            "recommendationid": "238840910",
+            "hours_at_review": 0.3,
+            "minutes_at_review": 16,
+            "voted_up": false,
+            "date": "2026-10-29",
+            "review_text": "Thank Bog I bought a physical copy of the original game on release, since they de-listed it in favor of this. I hadn't even played Redux yet when they released the recent \"update,\" which massively increased the size of the installation just to include DLBS crapscaling and an unskippable \"send us your DNA sequence\" marketing pop-up every time you start the game.\n\nI'm just a veck looking for some dirty ultraviolence, stop bloating your game and making it worse.",
+            "truncated": false
+          }
         }
       ],
       "sourcing": {
@@ -153,7 +186,117 @@
           "thin"
         ],
         "cited_reviews": 4,
-        "cited_recommend": 4,
+        "cited_recommend": 1,
+        "divergence_p": 0.292,
+        "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
+      }
+    },
+    {
+      "bucket": "early",
+      "label": "2-20h",
+      "hours_range": "2-20 hours",
+      "pool_n": 885,
+      "pct_positive": 92.5,
+      "muted": false,
+      "n_note": null,
+      "summary": "Players find the strict morality system demanding and frustrating to navigate",
+      "themes": [
+        {
+          "theme": "difficulty",
+          "claims": [
+            {
+              "claim_id": "ear-a87df1",
+              "claim": "Reviewers describe the morality system as overly demanding and frustrating to navigate for obtaining the good ending.",
+              "citation_verdict": "positive",
+              "citation_split": {
+                "positive": 3,
+                "negative": 0
+              },
+              "citations": [
+                {
+                  "recommendationid": "244712646",
+                  "hours_at_review": 9.8,
+                  "minutes_at_review": 587,
+                  "voted_up": true,
+                  "date": "2026-12-26",
+                  "review_text": "[h1] SPOILERS WARNING, DO NOT READ UNLESS YOU COMPLETED METRO LAST LIGHT: close, i was THIS close to giving this game a bad review, THIS THIS tiny close. [/h1]\r\n\r\n[h1] now you might be asking me, why? why was i so close to giving such a masterpiece of a game a bad review. Well. This game's morality system is so fucking demanding its actually insane and not even funny, it's like the developers designed this game for jesus christ himself because he'd be the only one who avoids killing people and spreads joy, like you genuinely have to be a pacifist just to get the good ending and its a shocker. [/h1]\r\n\r\nokay so starting off with the start of the game, it's amazing, it immerses you instantly back into the world of metro as artyem the good ol ice cream wanting guy from the first game. This game actually dives deeper on artyem's story and life and i like that because it transforms him from just a random ranger to someone with their own life and story to tell\r\n\r\nthe game is great from the start, really the most powerful part of this game is the start and the end and the pavel boss fight (not even a boss fight just a shit show slapped with a boss fight sticker)\r\n\r\nnot to mention, we get more lore on the reich, the red line and so much more rich storytelling on the characters and factions and i REALLY love that. Just really good well written from the dev team im gonna be honest.\r\n\r\nyou also see titties in this game compared to the first one which... ok yeah but wheres the gay stripers too bro what if i want sausages\r\n\r\nand overall i think the outside areas are a lot more fun compared to the first game, just smth i wanted to add cuz i didn't really like the first game's outside areas that much just found it boring\r\n\r\ntheres no more annoying ass lurker enemies which thank god that would have been the last line for me and i would have given this game a bad review\r\n\r\nnow onto the bad\r\n\r\n1. the voice acting is fucking horrendous lmao, i dont care how big of a fan you are of metr…",
+                  "truncated": true
+                },
+                {
+                  "recommendationid": "244367785",
+                  "hours_at_review": 10.8,
+                  "minutes_at_review": 650,
+                  "voted_up": true,
+                  "date": "2026-12-22",
+                  "review_text": "A very fun experience that of which is only overshadowed by the sheer amount of bullshit you have to undergo to get the good, canon ending.\n\nI recommend it as a part of the bundle, and of the trilogy, but on its own—it's kind of frustrating.",
+                  "truncated": false
+                },
+                {
+                  "recommendationid": "243306961",
+                  "hours_at_review": 9.6,
+                  "minutes_at_review": 578,
+                  "voted_up": true,
+                  "date": "2026-12-08",
+                  "review_text": "        I went into this game right after completing the previous game and, like the previous game, I was happy to hop back into a familiar setting and mechanics. This review is going to be much shorter than the previous one because if I didn't, then I'd just be restating what I said about the other game.\r\n\r\n        The thing that was surprising about this game was the fact that it made itself more explicit when it came to the nudity of the characters, specifically in the Theater and Venice levels. Boobs... you see boobs. (Which I have no complaints about ;) )\r\n\r\n        Moving on, it seems they made the honor system a little differently than in the previous game. In the previous game, they made the honor choices more obvious and easier to understand if you were about to do a good thing or a bad thing. This game, on the other hand, made it a little more difficult. Aside from the obvious choices, now what you have to do is listen to some random NPCs' conversations about what they had for fuckin' breakfast or some dumb shit just to gain some good honor points.\r\n\r\n        They would also give bad points if you ended up getting into a gunfight after failing the many stealth missions because of the incredibly touchy enemy detection system, which is also very inconsistent because sometimes you could be standing right in front of them in this tiny shadow and not get caught, and other times they'd see you because your big toe poked out of the corner into some light, and now the whole complex knows where you are.\r\n\r\n        It seems like that was a common complaint, so it's relieving to know I wasn't alone on this. But it's especially frustrating to spend nearly ten hours on a game thinking you're doing everything right to get the good ending, just to find that you got bad boy points from having to air out a place because that one dude who's three miles away from everyone else saw your ass poke out into the light for a second.\r\n\r\n        Even though that stuff really takes a…",
+                  "truncated": true
+                }
+              ]
+            },
+            {
+              "claim_id": "ear-5b2753",
+              "claim": "Reviewers report that the morality system requires strict pacifism and listening to specific NPC conversations to achieve the good ending.",
+              "citation_verdict": "positive",
+              "citation_split": {
+                "positive": 2,
+                "negative": 0
+              },
+              "citations": [
+                {
+                  "recommendationid": "243306961",
+                  "hours_at_review": 9.6,
+                  "minutes_at_review": 578,
+                  "voted_up": true,
+                  "date": "2026-12-08",
+                  "review_text": "        I went into this game right after completing the previous game and, like the previous game, I was happy to hop back into a familiar setting and mechanics. This review is going to be much shorter than the previous one because if I didn't, then I'd just be restating what I said about the other game.\r\n\r\n        The thing that was surprising about this game was the fact that it made itself more explicit when it came to the nudity of the characters, specifically in the Theater and Venice levels. Boobs... you see boobs. (Which I have no complaints about ;) )\r\n\r\n        Moving on, it seems they made the honor system a little differently than in the previous game. In the previous game, they made the honor choices more obvious and easier to understand if you were about to do a good thing or a bad thing. This game, on the other hand, made it a little more difficult. Aside from the obvious choices, now what you have to do is listen to some random NPCs' conversations about what they had for fuckin' breakfast or some dumb shit just to gain some good honor points.\r\n\r\n        They would also give bad points if you ended up getting into a gunfight after failing the many stealth missions because of the incredibly touchy enemy detection system, which is also very inconsistent because sometimes you could be standing right in front of them in this tiny shadow and not get caught, and other times they'd see you because your big toe poked out of the corner into some light, and now the whole complex knows where you are.\r\n\r\n        It seems like that was a common complaint, so it's relieving to know I wasn't alone on this. But it's especially frustrating to spend nearly ten hours on a game thinking you're doing everything right to get the good ending, just to find that you got bad boy points from having to air out a place because that one dude who's three miles away from everyone else saw your ass poke out into the light for a second.\r\n\r\n        Even though that stuff really takes a…",
+                  "truncated": true
+                },
+                {
+                  "recommendationid": "244712646",
+                  "hours_at_review": 9.8,
+                  "minutes_at_review": 587,
+                  "voted_up": true,
+                  "date": "2026-12-26",
+                  "review_text": "[h1] SPOILERS WARNING, DO NOT READ UNLESS YOU COMPLETED METRO LAST LIGHT: close, i was THIS close to giving this game a bad review, THIS THIS tiny close. [/h1]\r\n\r\n[h1] now you might be asking me, why? why was i so close to giving such a masterpiece of a game a bad review. Well. This game's morality system is so fucking demanding its actually insane and not even funny, it's like the developers designed this game for jesus christ himself because he'd be the only one who avoids killing people and spreads joy, like you genuinely have to be a pacifist just to get the good ending and its a shocker. [/h1]\r\n\r\nokay so starting off with the start of the game, it's amazing, it immerses you instantly back into the world of metro as artyem the good ol ice cream wanting guy from the first game. This game actually dives deeper on artyem's story and life and i like that because it transforms him from just a random ranger to someone with their own life and story to tell\r\n\r\nthe game is great from the start, really the most powerful part of this game is the start and the end and the pavel boss fight (not even a boss fight just a shit show slapped with a boss fight sticker)\r\n\r\nnot to mention, we get more lore on the reich, the red line and so much more rich storytelling on the characters and factions and i REALLY love that. Just really good well written from the dev team im gonna be honest.\r\n\r\nyou also see titties in this game compared to the first one which... ok yeah but wheres the gay stripers too bro what if i want sausages\r\n\r\nand overall i think the outside areas are a lot more fun compared to the first game, just smth i wanted to add cuz i didn't really like the first game's outside areas that much just found it boring\r\n\r\ntheres no more annoying ass lurker enemies which thank god that would have been the last line for me and i would have given this game a bad review\r\n\r\nnow onto the bad\r\n\r\n1. the voice acting is fucking horrendous lmao, i dont care how big of a fan you are of metr…",
+                  "truncated": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "single_points": [
+        {
+          "point_id": "one-d44f4efe",
+          "text": "One reviewer says a crash at the same point in the middle of the game prevented them from finishing it.",
+          "theme": "performance",
+          "citation": {
+            "recommendationid": "244579734",
+            "hours_at_review": 5.9,
+            "minutes_at_review": 353,
+            "voted_up": false,
+            "date": "2026-12-25",
+            "review_text": "A good game but it stopped working in the middle of the game.  I kept crashing at the same point so i could not finish the game.",
+            "truncated": false
+          }
+        }
+      ],
+      "sourcing": {
+        "level": "escalated",
+        "triggers": [
+          "thin"
+        ],
+        "cited_reviews": 3,
+        "cited_recommend": 3,
         "divergence_p": 1.0,
         "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
       }
@@ -162,74 +305,18 @@
       "bucket": "mid",
       "label": "20-100h",
       "hours_range": "20-100 hours",
-      "pool_n": 232,
-      "pct_positive": 99.6,
+      "pool_n": 265,
+      "pct_positive": 93.6,
       "muted": false,
       "n_note": null,
-      "summary": "Longer-term players praise the rich narrative and varied modes while noting technical hurdles and opaque moral choices.",
+      "summary": "Players encounter checkpoint saving failures and collision bugs alongside unforgiving moral tracking",
       "themes": [
         {
-          "theme": "content",
+          "theme": "performance",
           "claims": [
             {
-              "claim_id": "mid-c9fcea",
-              "claim": "Reviewers note that the game includes multiple DLC levels featuring different characters and gameplay styles from the main campaign.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 5,
-                "negative": 0
-              },
-              "citations": [
-                {
-                  "recommendationid": "231760621",
-                  "hours_at_review": 47.7,
-                  "voted_up": true,
-                  "date": "2026-07-31",
-                  "review_text": "I’ve now 100% completed Metro: Last Light Redux on PlayStation, Xbox, and Steam, and out of the first two Metro games, this one is still my favorite.\n\nThe story continues from the canon ending of Metro 2033, where Artyom destroyed the Dark Ones, and I liked where they took it from there. The gameplay feels smoother, the levels have more variety, and it does not feel quite as claustrophobic as the first game. You still spend plenty of time underground, but there are more outdoor sections and different environments, which kept the game from feeling repetitive.\n\nThe two Redux games play very similarly, but Last Light feels more polished and improved overall.\n\nI also played all the DLC, and my favorite parts were the short missions with Anna, Pavel, and Khan. They do not drastically change the main story, but they add some nice background to the characters and the world. They are pretty short, so I probably would have been disappointed if I had paid full price for them separately. Since Redux includes them, though, they are definitely worth playing.\n\nI bought the Metro games together in a bundle on sale, and that is how I would recommend getting them. If you like atmospheric, story-driven single-player shooters, Metro: Last Light Redux is absolutely worth playing.\n\nThree platforms later, it is still my favorite of the first two.",
-                  "truncated": false,
-                  "minutes_at_review": 2863
-                },
-                {
-                  "recommendationid": "226948219",
-                  "hours_at_review": 23.1,
-                  "voted_up": true,
-                  "date": "2026-06-01",
-                  "review_text": "[h1]Metro: Covid & Babysitting[/h1]\n\n[h2]The Good[/h2]\n[list]\n    [*]Everything that was good in the first game, is the same in this one, satisfying gunplay, fantastic atmosphere and many others\n    [*]One of my bigger icks with the first game has been solved in this game, monster encounters and human encounters are a lot more balanced in this game, instead of mostly humans. It was a joy blasting through the different monsters, including the [spoiler]imposing boss designs[/spoiler]\n    [*]While not much in gameplay has changed, the new [spoiler]snipers[/spoiler] introduced are incredibly satisfying to play with\n    [*]The [spoiler]Dark One child wearing clothes[/spoiler] is super wholesome lol\n    [*]The DLC/extra missions are really fun, they either add unique gameplay mechanics, or add extra perspectives to the story, I especially love Kshatriya & Anna\n[/list]\n\n[h2]The Bad[/h2]\n[list]\n    [*]This game is a SLOG to replay, there's a lot more unskippable dialogue and walking sequences compared to the first game, much longer as well. Same applies to Moral Points, a lot of long conversations you have to listen to, and doesn't help that you potentially need to listen to them more than once if you need to reload a save\n    [*]The [spoiler]Dark One child having the voice of a generic child[/spoiler] really throws me off a bit, I understand it's probs a budget thing, but still\n[/list]\n\n[h2]The Random[/h2]\n[list]\n    [*]My boi Artyom [spoiler]got some GAME[/spoiler], HELL YEAH\n    [*]Stealth is pretty much the same with the first game, but this time around there's a lot more instances where you need to do stealth for Achievements or Moral Points, but it still works well for what it is (I still prefer guns blazing gunfights, esp with the snipers)\n    [*]It's honestly the same game as 2033 gameplay wise lmao, like almost no new mechanics, and a lot of things are just the exact same\n[/list]\n\n[h2]Overall Thoughts[/h2]\nHonestly this is almost the same game as 2033 gameplay wise…",
-                  "truncated": true,
-                  "minutes_at_review": 1387
-                },
-                {
-                  "recommendationid": "227435326",
-                  "hours_at_review": 34.5,
-                  "voted_up": true,
-                  "date": "2026-06-07",
-                  "review_text": "100% completed.\n\nMetro: Last Light improves on almost everything from Metro 2033. The gunplay and AI feel better (not great) and the story does a great job expanding the world of the Metro. The atmosphere is still incredible.\n\nThe DLC levels are really fun to play and you get to see the other side of things. The stealth is fun to play around but only on higher difficulty. Favorite game of the 3.\n\nHighly recommended.",
-                  "truncated": false,
-                  "minutes_at_review": 2073
-                },
-                {
-                  "recommendationid": "228884608",
-                  "hours_at_review": 42.7,
-                  "voted_up": true,
-                  "date": "2026-06-26",
-                  "review_text": "Now, I'd beaten the game, here's an update:\nGameplay similar to first METRO with added contents. Although I hardly find the \"DLCs\" entertaining. Some of it are quite difficult too. There's one effing funny dialogue in PAVEL chapter though. (one need to stay still and listened every words of it, no regret)\n\nIt's a continuation of METRO saga, which is good. I'd bought this along with the third entry and I think it'll be another good run later on.\n\nOh btw, I play it using M&K on pc this time. There's sniper weapon now, super satisfying.\n\n----------------------------------------------------------------------------\n\nNooooo, Steam Cloud is partially working only. First time I started it on pc, then I downloaded it on Steamdeck and turning it on. The game unlocked chapters are there but the diaries isn’t….\n\nGot it very cheap + bundled with Exodus, so I’m not really complaining but I’m gonna leave dislike at the moment. (loved the first entry btw)",
-                  "truncated": false,
-                  "minutes_at_review": 2560
-                },
-                {
-                  "recommendationid": "228906044",
-                  "hours_at_review": 27.4,
-                  "voted_up": true,
-                  "date": "2026-06-26",
-                  "review_text": "Metro Last Light Redux - 100%\n\nCombat: As good as the last one. Guns feel perfect for this world, and you have a great variation through the entire game. Headshots are satisfying, and both stealth or guns blazing feel like viable options.\nWorld Building: Metro is one of my more favourite settings. Most of it being in an underground metro making things creepy, dark and very end of the world type of feeling. \nStory: Really good. The previous game was solid, but this one pushes it a bit further, with feelings of forgiving or revenge. Was fully engaged from start to finish, and had some memorable side characters.\nAchievements: This one is a mix. I loved my first playthrough, having to do specific stuff in certain levels made it alot of fun to go through. Collectibles were also decently easy to find, though a decent grind. But with any game having achievements for multiple endings/difficulty, replaying games is never too fun for me. Then there's also the extra levels, some were great, some were terrible. \nAll in all though, i had a solid experience, that ended on a tiny bit of a sour note with repetition and some grinding levels.",
-                  "truncated": false,
-                  "minutes_at_review": 1646
-                }
-              ]
-            },
-            {
-              "claim_id": "mid-24c1f4",
-              "claim": "Reviewers report that the campaign includes bundled DLC missions focused on different characters from the universe.",
+              "claim_id": "mid-726b03",
+              "claim": "Reviewers report that checkpoints can fail to save correctly, forcing progress loss or chapter restarts when dying during difficult encounters.",
               "citation_verdict": "positive",
               "citation_split": {
                 "positive": 2,
@@ -237,51 +324,51 @@
               },
               "citations": [
                 {
-                  "recommendationid": "232361601",
-                  "hours_at_review": 40.4,
+                  "recommendationid": "244823085",
+                  "hours_at_review": 23.9,
+                  "minutes_at_review": 1433,
                   "voted_up": true,
-                  "date": "2026-08-08",
-                  "review_text": "Metro: Last Light Redux is a masterclass in atmospheric, post-apocalyptic storytelling. Building on the incredible foundation of its predecessor, the game plunges you back into the hauntingly beautiful, radiation-blasted ruins of the Moscow metro system.\r\n\r\nThe Redux edition includes all previously released DLC and adds new gameplay modes, letting you choose between a tense, survival-horror experience or a more action-focused shooter. Exceptional lighting, sound design, and environmental details make every encounter with the mutated deep-dwelling horrors genuinely thrilling. For newcomers to the series, this is the definitive way to experience Artyom's journey.\r\n\r\nKey Highlights\r\n\r\n* Immersive Atmosphere: The game perfectly captures the dread and claustrophobia of the underground tunnels, contrasted with the lethal beauty of the irradiated surface.\r\n\r\n* Play Your Way: With the addition of \"Survival\" and \"Spartan\" modes, you can choose between a scarce, methodical survival experience or a more combat-heavy, resource-rich approach.\r\n\r\n* The Definitive Package: It includes all the original DLC, adding hours of extra content and different perspectives on the Metro universe.\r\n",
-                  "truncated": false,
-                  "minutes_at_review": 2425
+                  "date": "2026-12-27",
+                  "review_text": "This was my first METRO game and I really enjoyed it and I´m gonna play another one definitely. The game has unique post apocalyptic atmosphere, it is full of plenty kinds of mutants, beasts and boss fights. As main character Artyom you are fighting for your clan in underground world, especially against Neonazi and Reds (Communistst) enemies. Artyom has unique connection with creatures below the underground world. No next spoilers. Story of the series is really amazing.   The graphics are spectacular, underground world, world below especially really detailed Red Square etc. I haven´t played it on maximum details. I passed it on Spartan difficulty within 24 hours. The game is real challenge, especially some passages when you are fighting against multiple enemies plus boss. Sometimes you have to die many, many times in order to find out, how to pass the situation you are standing against. I give the game 9/10 points, the only negative is, that sometimes it makes really stupid save moment and you can´t pass to the next progress, because you are out of medkits, HP and in worse moments also out of oxygen filters, which are very important on the world below underground. Sometimes you have to restart the whole chapter. Every FPS player should pass at least one game of this unique series. Artyom...savior of Metro.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "231760621",
-                  "hours_at_review": 47.7,
+                  "recommendationid": "244353134",
+                  "hours_at_review": 26.2,
+                  "minutes_at_review": 1573,
                   "voted_up": true,
-                  "date": "2026-07-31",
-                  "review_text": "I’ve now 100% completed Metro: Last Light Redux on PlayStation, Xbox, and Steam, and out of the first two Metro games, this one is still my favorite.\n\nThe story continues from the canon ending of Metro 2033, where Artyom destroyed the Dark Ones, and I liked where they took it from there. The gameplay feels smoother, the levels have more variety, and it does not feel quite as claustrophobic as the first game. You still spend plenty of time underground, but there are more outdoor sections and different environments, which kept the game from feeling repetitive.\n\nThe two Redux games play very similarly, but Last Light feels more polished and improved overall.\n\nI also played all the DLC, and my favorite parts were the short missions with Anna, Pavel, and Khan. They do not drastically change the main story, but they add some nice background to the characters and the world. They are pretty short, so I probably would have been disappointed if I had paid full price for them separately. Since Redux includes them, though, they are definitely worth playing.\n\nI bought the Metro games together in a bundle on sale, and that is how I would recommend getting them. If you like atmospheric, story-driven single-player shooters, Metro: Last Light Redux is absolutely worth playing.\n\nThree platforms later, it is still my favorite of the first two.",
-                  "truncated": false,
-                  "minutes_at_review": 2863
+                  "date": "2026-12-21",
+                  "review_text": "The game nails the atmosphere and has a really gripping story that keeps you hooked from start to finish. That said, it's definitely held back by some out-of-place boss fights and an annoying bug that resets your language to English every time you boot up the game.\n\nCheckpoints also randomly fail to save for no reason, which gets super frustrating if you die on harder difficulties. The unnecessary telemetry added in the next-gen update doesn't help either. Overall, it's still worth playing for the story and immersion, as long as you can put up with a few technical headaches!",
+                  "truncated": false
                 }
               ]
             },
             {
-              "claim_id": "mid-8ad259",
-              "claim": "Reviewers describe the narrative as a direct continuation of the first game's story, focusing on redemption and factions in the metro.",
-              "citation_verdict": "positive",
+              "claim_id": "mid-0ac126",
+              "claim": "Reviewers describe encountering invisible walls and geometry collision issues during gameplay.",
+              "citation_verdict": "mixed",
               "citation_split": {
-                "positive": 2,
-                "negative": 0
+                "positive": 1,
+                "negative": 1
               },
               "citations": [
                 {
-                  "recommendationid": "232723082",
-                  "hours_at_review": 30.1,
+                  "recommendationid": "238321895",
+                  "hours_at_review": 28.6,
+                  "minutes_at_review": 1719,
                   "voted_up": true,
-                  "date": "2026-08-13",
-                  "review_text": "\"The hellfire I created with my own hands using D6's missiles was not enough to illuminate the darkness within my soul; now, a single ray of hope, born from the ashes, awaits me so that I may pay the price for my sins.\"\r\n\r\nMetro: Last Light, the claustrophobic dread of our underground existence is magnified by the crushing weight of my own guilt after annihilating the Dark Ones. This chapter of my journey transcends mere survival; it is a desperate quest for redemption as the Metro's factions—blinded by greed and twisted ideologies—march toward a devastating war over the D6 bunker. Guided by the last surviving Little Dark One, I have come to realize that the terrifying mutants and the suffocating radiation of the surface are secondary to the monstrous ambitions of my fellow men. Balancing tense stealth, brutal firefights, and the relentless scarcity of our ruined world, this profound psychological odyssey proves that even in our darkest tunnels, a single spark of forgiveness might be enough to light the way forward, making it a haunting 10/10 masterpiece on the endurance of the human spirit.",
-                  "truncated": false,
-                  "minutes_at_review": 1808
+                  "date": "2026-10-22",
+                  "review_text": "28,7 + 36,0 hours in the metro, ~5 playthroughs in total, and, of course, 49/49 achievements on both accounts...\n\nhttps://steamcommunity.com/sharedfiles/filedetails/?id=3817804524\n\nUnlike 2033 and Exodus, Last Light wasn't based on the books – Metro 2034 narrates about Hunter (who survived the 1st book, unlike in Redux) and some new characters trying to save the Metro from a plague starting to break out. Artyom only makes a cameo appearance in the end, so there's no even Anna, no D6 siege, no Red Line's evil plans, no Dark Ones. Thus, Last Light introduces an original storyline that was co-written by Glukhovsky himself and who actually wanted to create a bridge between the events of the 1st and 2nd books. And the implementation of this new narrative arc, to my mind, turned out just great\n\nhttps://steamcommunity.com/sharedfiles/filedetails/?id=3817805399\n\nNot that I'm complaining, but Last Light has some quirks that I myself find a bit annoying. On the Torchlight level, there's an invisible wall that prevents Artyom to go through cobweb, not until Pavel takes up a torch and burns it out himself. On the Nightfall level, sometimes Spartans don't push the log for Artyom to cross and enter the Church (in my case, they tried to shoot some random shrimp that escaped to the swamps, forever... until I found it myself and barely managed to kill it through the water). And it's probably the extent of my complaints...\n\n...Maybe except for English voiceover. Both the books and games were conceptualized with the Russian cultural perspective, so, as it's always better to play in the language it was initially developed in, Russian would be the best choice. I played in both RU and ENG, and, being a RU native speaker, I just cannot stand the English voiceover of the whole game series, this absolutely terrible and unbearable Eastern European accent, that we usually speak... Btw, when I heard bandits talking, it instantly reminded me of S.T.A.L.K.E.R. – their prison slang is almost the …",
+                  "truncated": true
                 },
                 {
-                  "recommendationid": "228713247",
-                  "hours_at_review": 31.4,
-                  "voted_up": true,
-                  "date": "2026-06-24",
-                  "review_text": "Sequels often downgraded from their predecessor, but not with Metro series. The story is deeper and longer; it's about redeeming yourself (player or Artyom) after what he did in the first game (canon bad ending). Unlike the previous game, you have to work harder to gain canon good ending in this sequel.\n\nI like the irony in this game: \"If it's hostile you kill it\". Turns out it isn't hostile but you killed it already...",
-                  "truncated": false,
-                  "minutes_at_review": 1887
+                  "recommendationid": "237313733",
+                  "hours_at_review": 36.4,
+                  "minutes_at_review": 2182,
+                  "voted_up": false,
+                  "date": "2026-10-09",
+                  "review_text": "Good sequel, kept the spirit of the metro series, but the bugs are abhorrent. One time I got stuck in low speed because I threw a grenade on top of a corpse while searching it. Couldnt find a way to unbug my speed so I restarted from the start of chapter. Swamp level has a really good design, it made me go around in circles a lot and there wasnt a lot of filters, so I struggled a ton in that level from the air issue.\n\nNevermind, too many bugs and unpleasant events, random slowdowns (I am aware that water and swamp slows you, not those.). reloads are clunky, charging up weapons like tihar gun is clunky, I hold R and it randomly let go of the charging and then randomly puts the hand on it again to prevent shooting.\n\nHitsboxes are janky as hell, I have clear shot but there is just invisible walls in between me and them somehow and they can hit me back from same angle.\n\nSame problem with invisible walls, somewhere seems like its walkable terrain, but the game just blocks me and throws me underwater.",
+                  "truncated": false
                 }
               ]
             }
@@ -291,8 +378,8 @@
           "theme": "difficulty",
           "claims": [
             {
-              "claim_id": "mid-cc65a2",
-              "claim": "Reviewers describe the hidden moral point system as obscure or frustrating to track when attempting to achieve the canon good ending.",
+              "claim_id": "mid-f25aa0",
+              "claim": "Reviewers mention that the morality system is unforgiving and tracking moral points without a guide is problematic.",
               "citation_verdict": "positive",
               "citation_split": {
                 "positive": 3,
@@ -300,193 +387,59 @@
               },
               "citations": [
                 {
-                  "recommendationid": "229652339",
-                  "hours_at_review": 25.6,
+                  "recommendationid": "244101523",
+                  "hours_at_review": 22.0,
+                  "minutes_at_review": 1320,
                   "voted_up": true,
-                  "date": "2026-07-05",
-                  "review_text": "Its a Classic Metro Franchise.. Had a lot of fun with the stealth gameplay and story. \r\n\r\nMy only gripe is that the devs odd choice of implementing the hidden moral points which is useless in the world of Metro. Showing mercy to people who would kill you in an instant and after all the \"good\" choices you dont even know if you have enough points to get the actual canon ending. 💀\r\n",
-                  "truncated": false,
-                  "minutes_at_review": 1534
+                  "date": "2026-12-18",
+                  "review_text": "While the story itself is pretty good and the 2nd besti have to say that the love plot is pretty rushed and it doesnt help that anna is asshole for most of the game. The moral system is also super unforgiving and having played the game 3 times already (currently on my 4th) i still havent gotten the good ending\r\nThe combat and gameplay are mostly the same with the only difference being that you cant have 3 guns anymore\r\n7/10 tries a little too much but its still good",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "227104455",
-                  "hours_at_review": 30.2,
+                  "recommendationid": "240772088",
+                  "hours_at_review": 28.6,
+                  "minutes_at_review": 1713,
                   "voted_up": true,
-                  "date": "2026-06-03",
-                  "review_text": "The second best in the series of METRO TITLES!\r\n- The gameplay is not that tough, but playing survivor mode on ranger difficulty is a bit challenging (PLAYING ON NORMAL IS FINE THO)\r\n\r\n- The game is still buggy at some points (FORCES ME TO RESTART THE DLC LEVEL ESPECIALLY SNIPER TEAM)\r\n\r\n- Stealth is total fun. You can literally get pass through the enemies nearly in front of them un-noticed in darkness.\r\n\r\n- Story somehow relates to the previous title \"Metro 2033\" (SAME KEY POINTS TO D6, KHAN, THE DARK ONES, etc.)\r\n\r\n- Good Ending is only possible when you collect enough Moral Points which sometime feels a bit awkward because you have to explore the whole map to hunt them, and counts on your GOOD & BAD DEEDS.\r\n\r\n- Soundtrack is as cool as the previous title, but a bit more touchy.\r\n\r\n- Interaction animations (Takedowns, Environmental) are still competing with the modern titles where the animations are completely missing in newer games (PLUS POINT).\r\n\r\n- Also, please give ARTYOM some voice of freedom (HE INNOCENT IS TOTALLY A MUTE PROTAGONIST). I wish he could speak!\r\n\r\n[MY OVERALL RATINGS] 9.5/10\r\n100% RECOMMENDED if you have the played and enjoyed surviving in METRO 2033.",
-                  "truncated": false,
-                  "minutes_at_review": 1810
+                  "date": "2026-11-22",
+                  "review_text": "After 100% Metro 2033, I decided to move to Last Light. The game has several quality of life improvements over 2033 which makes the game less annoying overall, but I still had to reset a couple of levels due to some events required for progress not triggering. Some sections with the shrimp enemies are plain awful, and the one where you are waiting for the boat is simply a nightmare. Thankfully I only had spartan remaining and playing in normal is always an option for both modes. \r\n\r\nI did 2 runs this last time. one to enjoy the story once more, which I hoped would be the only run while I completed collectibles and other achievements, and the other as a speedrun because I accidentally collected way too many moral points. The moral system for the endings remains to be one of those things that you sadly need a guide for because tracking them remains problematic.\r\n\r\nAs for the dlc levels, The tower is by far the worst. Is just wave after wave of enemies with very little help. Checkpoints, thankfully, are a thing after completing each set of waves. I had to tried a few times each set, but I got through. Choose normal, make your life easier, that dlc is not worth it. Khan and Anna are the best and Pavel focuses a lot on stealth and managing resources.\r\n\r\nIn general, is a better time than 2033 and I would recommend it.",
+                  "truncated": false
                 },
                 {
-                  "recommendationid": "228952806",
-                  "hours_at_review": 31.9,
+                  "recommendationid": "238867524",
+                  "hours_at_review": 20.7,
+                  "minutes_at_review": 1243,
                   "voted_up": true,
-                  "date": "2026-06-27",
-                  "review_text": "games an actual masterpeice only problem for me was a few crashes in the final mission and i cannot manage to get the good ending",
-                  "truncated": false,
-                  "minutes_at_review": 1915
-                }
-              ]
-            },
-            {
-              "claim_id": "mid-70cd32",
-              "claim": "Reviewers report that the game includes a hidden moral system where player actions and choices determine which ending is unlocked.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 2,
-                "negative": 0
-              },
-              "citations": [
-                {
-                  "recommendationid": "231753841",
-                  "hours_at_review": 21.5,
-                  "voted_up": true,
-                  "date": "2026-07-31",
-                  "review_text": "First of all I will say it was way easier to find the notes/diary pages in Last Light than redux and its essential that you find all as thy are not only collectable but gives internal thiughts of artyom which adds flavour to the game\r\n\r\nI thoroughly enjoyed it and I loved playing it way more than the first one which you do have to play as Last light is sequel and makes the story all more interesting in 2nd Game\r\n\r\nI love the atmosphere in these games as well as the weapon mechanism, some of the horror elements were very good\r\n\r\nI got the redemption ending in 1st run which got me the achievement and saving D6 achievement and I am shocked as less than 15% of players have achieved this cause thats the canon ending-to wash away your sins you must forgive your enemies and some other force of nature will come to save you\r\n\r\nthere is a hidden moral system in the game based on your action\r\ngood behaviour rewards positive moral points and leads to good ending/redemption\r\n\r\nThe game did crash a few times for no reason othrwise it was good, i had fun\r\n\r\ncertain boss fights are a bit tedious which I have to admit but\r\nOVERALL rating- 9.8/10",
-                  "truncated": false,
-                  "minutes_at_review": 1288
-                },
-                {
-                  "recommendationid": "229118322",
-                  "hours_at_review": 34.9,
-                  "voted_up": true,
-                  "date": "2026-06-29",
-                  "review_text": "After finishing Metro 2033 Redux, I couldn't wait to continue Artyom's story in Metro: Last Light Redux. I also read Dmitry Glukhovsky's Metro novels, so experiencing the games after reading the books made the world feel even more immersive.\n\nWhat I love most about this series is the atmosphere. The Metro is dark, mysterious, and constantly keeps you on edge. Every station has its own personality, and even after many hours I still found myself slowing down just to take in the environment and listen to the conversations around me.\n\nLast Light improves almost everything from Metro 2033. The gunplay feels better, stealth is more enjoyable, weapon customization adds more depth, and the story does a great job expanding the world without losing the feeling of isolation and survival.\n\nI also appreciate that the game doesn't rely only on action. Some of my favorite moments were simply exploring the tunnels, discovering small details, and seeing how people try to survive in such a harsh world.\n\nEven today, the Redux version looks fantastic. The lighting, sound design, and overall atmosphere still compete with many modern games.\n\nNow I've completed both Metro 2033 Redux and Metro: Last Light Redux, and I can honestly say this has become one of my favorite game series. I can't wait to continue with Metro Exodus.\n\nIf you enjoy story-driven games with incredible world-building and atmosphere, don't skip this one. It's absolutely worth your time.",
-                  "truncated": false,
-                  "minutes_at_review": 2091
-                }
-              ]
-            },
-            {
-              "claim_id": "mid-0c1e71",
-              "claim": "Reviewers state that the title offers different difficulty settings and play styles, such as survival and spartan modes.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 2,
-                "negative": 0
-              },
-              "citations": [
-                {
-                  "recommendationid": "232694157",
-                  "hours_at_review": 34.5,
-                  "voted_up": true,
-                  "date": "2026-08-13",
-                  "review_text": "A short but memorable FPS with an incredible atmosphere and a compelling story.\n\n100% Completion\nTime : 34.5H\nCompletion Difficulty : 5/10\nPlaythroughs : 2\nMissables : Yes\nGuide Recommended : Optional - for collectibles\nNotable requirements : Complete the main game on survival and spartan, various specific chapter challenges.",
-                  "truncated": false,
-                  "minutes_at_review": 2071
-                },
-                {
-                  "recommendationid": "232361601",
-                  "hours_at_review": 40.4,
-                  "voted_up": true,
-                  "date": "2026-08-08",
-                  "review_text": "Metro: Last Light Redux is a masterclass in atmospheric, post-apocalyptic storytelling. Building on the incredible foundation of its predecessor, the game plunges you back into the hauntingly beautiful, radiation-blasted ruins of the Moscow metro system.\r\n\r\nThe Redux edition includes all previously released DLC and adds new gameplay modes, letting you choose between a tense, survival-horror experience or a more action-focused shooter. Exceptional lighting, sound design, and environmental details make every encounter with the mutated deep-dwelling horrors genuinely thrilling. For newcomers to the series, this is the definitive way to experience Artyom's journey.\r\n\r\nKey Highlights\r\n\r\n* Immersive Atmosphere: The game perfectly captures the dread and claustrophobia of the underground tunnels, contrasted with the lethal beauty of the irradiated surface.\r\n\r\n* Play Your Way: With the addition of \"Survival\" and \"Spartan\" modes, you can choose between a scarce, methodical survival experience or a more combat-heavy, resource-rich approach.\r\n\r\n* The Definitive Package: It includes all the original DLC, adding hours of extra content and different perspectives on the Metro universe.\r\n",
-                  "truncated": false,
-                  "minutes_at_review": 2425
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "theme": "performance",
-          "claims": [
-            {
-              "claim_id": "mid-fd3cec",
-              "claim": "Reviewers note that the game experiences crashes during gameplay.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 2,
-                "negative": 0
-              },
-              "citations": [
-                {
-                  "recommendationid": "231753841",
-                  "hours_at_review": 21.5,
-                  "voted_up": true,
-                  "date": "2026-07-31",
-                  "review_text": "First of all I will say it was way easier to find the notes/diary pages in Last Light than redux and its essential that you find all as thy are not only collectable but gives internal thiughts of artyom which adds flavour to the game\r\n\r\nI thoroughly enjoyed it and I loved playing it way more than the first one which you do have to play as Last light is sequel and makes the story all more interesting in 2nd Game\r\n\r\nI love the atmosphere in these games as well as the weapon mechanism, some of the horror elements were very good\r\n\r\nI got the redemption ending in 1st run which got me the achievement and saving D6 achievement and I am shocked as less than 15% of players have achieved this cause thats the canon ending-to wash away your sins you must forgive your enemies and some other force of nature will come to save you\r\n\r\nthere is a hidden moral system in the game based on your action\r\ngood behaviour rewards positive moral points and leads to good ending/redemption\r\n\r\nThe game did crash a few times for no reason othrwise it was good, i had fun\r\n\r\ncertain boss fights are a bit tedious which I have to admit but\r\nOVERALL rating- 9.8/10",
-                  "truncated": false,
-                  "minutes_at_review": 1288
-                },
-                {
-                  "recommendationid": "228952806",
-                  "hours_at_review": 31.9,
-                  "voted_up": true,
-                  "date": "2026-06-27",
-                  "review_text": "games an actual masterpeice only problem for me was a few crashes in the final mission and i cannot manage to get the good ending",
-                  "truncated": false,
-                  "minutes_at_review": 1915
-                }
-              ]
-            },
-            {
-              "claim_id": "mid-15b8c2",
-              "claim": "Reviewers report that turning up tessellation too high causes graphical issues.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 2,
-                "negative": 0
-              },
-              "citations": [
-                {
-                  "recommendationid": "228998895",
-                  "hours_at_review": 22.2,
-                  "voted_up": true,
-                  "date": "2026-06-27",
-                  "review_text": "Fantastic follow up to 2033. LL is much longer and gives the world more development. the stealth remains somewhat basic and at times frustrating but not enough to make you abandon that play style. the game still looks great and I'd recommend it to anyone that enjoyed the first entry. \r\n\r\nPutting tessellation at 16x caused graphical bugs for me, so I'd suggest leaving it at 8x. I would also avoid Alt-Tab-ing as this sometimes caused delayed crashing that would interrupt gameplay",
-                  "truncated": false,
-                  "minutes_at_review": 1330
-                },
-                {
-                  "recommendationid": "226481340",
-                  "hours_at_review": 49.0,
-                  "voted_up": true,
-                  "date": "2026-05-26",
-                  "review_text": "It may have some slight issues running on modern / current gen hardware but this game is a Classic, its story holds up even to today cannot recommend it highly enough.",
-                  "truncated": false,
-                  "minutes_at_review": 2938
-                }
-              ]
-            },
-            {
-              "claim_id": "mid-521b10",
-              "claim": "Reviewers mention that the game requires technical fixes or modifications to run properly on modern hardware.",
-              "citation_verdict": "positive",
-              "citation_split": {
-                "positive": 2,
-                "negative": 0
-              },
-              "citations": [
-                {
-                  "recommendationid": "230283040",
-                  "hours_at_review": 24.2,
-                  "voted_up": true,
-                  "date": "2026-07-12",
-                  "review_text": "A good, if dated, euro-jank FPS game that holds up well enough for one playthrough. You come to Metro for the world but not the writing. Just a heads up: It requires some fixing to get running well such as mods to remove the unskippable intro movies and disabling anti-aliasing to get more than 30 FPS on modern hardware.",
-                  "truncated": false,
-                  "minutes_at_review": 1451
-                },
-                {
-                  "recommendationid": "226481340",
-                  "hours_at_review": 49.0,
-                  "voted_up": true,
-                  "date": "2026-05-26",
-                  "review_text": "It may have some slight issues running on modern / current gen hardware but this game is a Classic, its story holds up even to today cannot recommend it highly enough.",
-                  "truncated": false,
-                  "minutes_at_review": 2938
+                  "date": "2026-10-29",
+                  "review_text": "Cool ass game with amazing graphics, story and tiny details everywhere but trying to get the good ending its a pain, spare every main villan, stealth+knock out as much as i could throught, gave the teddy bear to the kid and donated to the baggers and i still got the bad ending, the game is fire even tho the morality system is pretty hard 🔥🔥",
+                  "truncated": false
                 }
               ]
             }
           ]
         }
       ],
+      "single_points": [
+        {
+          "point_id": "one-5da7daf3",
+          "text": "One reviewer says the main character runs like an old grandma and movement feels slow and clunky throughout the game.",
+          "theme": "difficulty",
+          "citation": {
+            "recommendationid": "237269308",
+            "hours_at_review": 33.8,
+            "minutes_at_review": 2027,
+            "voted_up": true,
+            "date": "2026-10-09",
+            "review_text": "I finally got 100% achievements in Metro: Last Light, so I've played enough to know exactly what this game does right and wrong.\n\nLet's start with the worst part: the main character runs like a old grandma. Seriously, movement feels slow and clunky throughout the entire game. There were so many moments where I just wanted the character to move faster, but nope.\n\nThe game also stuck/freezed multiple times, crashed unexpectedly, and closed itself on several occasions. On top of that, I encountered quite a few bugs during my playthrough.\n\nNow, to be fair, not everything is bad.\n\nThe story is good, the atmosphere is excellent, and the post-apocalyptic environment is one of the game's strongest points. The Metro tunnels and world design are immersive and memorable. The Steam achievements are also enjoyable to hunt, which is why I ended up getting all of them. But despite the good story and environment, the technical issues, bugs, crashes, and sluggish movement ruined much of the experience for me.\n\nGood story? Yes.\n\nGreat atmosphere? Yes.\n\nFun achievements? Yes.\n\nSmooth gameplay? Absolutely not.\n\nFor me, this game ended up being a frustrating experience and I can't recommend it. A good story alone isn't enough to make up for all the problems I faced.\n\nVerdict: A beautiful world trapped inside a broken, annoying game.",
+            "truncated": false
+          }
+        }
+      ],
       "sourcing": {
         "level": "baseline",
         "triggers": [],
-        "cited_reviews": 17,
-        "cited_recommend": 17,
-        "divergence_p": 1.0,
+        "cited_reviews": 7,
+        "cited_recommend": 6,
+        "divergence_p": 0.371,
         "basis": "pipeline diagnostic - counts of cited reviews, never rendered; see invariant 13"
       }
     },
@@ -494,19 +447,20 @@
       "bucket": "veteran",
       "label": "100h+",
       "hours_range": "over 100 hours",
-      "pool_n": 2,
-      "pct_positive": 50.0,
+      "pool_n": 13,
+      "pct_positive": 92.3,
       "muted": true,
-      "n_note": "n=2 - too few reviews to call",
+      "n_note": "n=10 - too few reviews to call",
       "summary": null,
       "themes": [],
+      "single_points": [],
       "sourcing": null
     }
   ],
   "footer": {
     "pool_n": 1200,
-    "steam_total_reviews": 24050,
-    "cohort_count": 2,
+    "steam_total_reviews": 25054,
+    "cohort_count": 3,
     "basis": "pre-quota pool swept at ingestion (a sample of Steam, not a census)"
   }
 }
